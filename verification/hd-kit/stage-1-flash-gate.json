@@ -1,0 +1,180 @@
+{
+  "status": "fail",
+  "assets": [
+    {
+      "id": "flash-1",
+      "image": "public\\hdpack\\candidates\\flash\\flash-1.png",
+      "sha256": "ea7b51d5083d370cd4b8fdbd172a3d769e59ed69d7f5e1c8ea6c2a6a307f99a0",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 28.34375,
+          "minimum": 6,
+          "alphaCrop": [
+            171,
+            113,
+            1078,
+            1110
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 175.13275769959031,
+          "range": [
+            120,
+            255
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "flash-2",
+      "image": "public\\hdpack\\candidates\\flash\\flash-2.png",
+      "sha256": "5b57c765c1ceebd17a38097777e3b18568abcf44a23ae904f84fbe96f7d57e5e",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 26.125,
+          "minimum": 6,
+          "alphaCrop": [
+            196,
+            229,
+            1032,
+            1013
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 166.45315165250128,
+          "range": [
+            120,
+            255
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "flash-3",
+      "image": "public\\hdpack\\candidates\\flash\\flash-3.png",
+      "sha256": "0ba325e13a428b39847c865d21c292c089b39bc6b63f690fc1baa3b5ab38be2c",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 32.5625,
+          "minimum": 6,
+          "alphaCrop": [
+            106,
+            97,
+            1148,
+            1140
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 156.55190506192065,
+          "range": [
+            120,
+            255
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "flash-4",
+      "image": "public\\hdpack\\candidates\\flash\\flash-4.png",
+      "sha256": "6665f9233519ea4af703900bf9f221fa0e1f7003121550c9ce33fc4b230364d3",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 24.75,
+          "minimum": 6,
+          "alphaCrop": [
+            229,
+            205,
+            1021,
+            995
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 183.54026734250252,
+          "range": [
+            120,
+            255
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    }
+  ],
+  "scope": "Six independent checks. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
+}

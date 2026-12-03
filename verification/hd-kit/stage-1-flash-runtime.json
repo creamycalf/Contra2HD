@@ -1,0 +1,82 @@
+{
+  "status": "候选",
+  "reports": [
+    {
+      "mode": "solo",
+      "results": [
+        {
+          "frame": 754,
+          "used": true,
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 755,
+          "used": true,
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 756,
+          "used": true,
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 757,
+          "used": true,
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "terminal": {
+        "frame": 12256,
+        "stage": 2,
+        "parity": true
+      }
+    },
+    {
+      "mode": "coop",
+      "results": [
+        {
+          "frame": 1095,
+          "used": true,
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 1096,
+          "used": true,
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 1097,
+          "used": true,
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 1098,
+          "used": true,
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "terminal": {
+        "frame": 6502,
+        "stage": 2,
+        "parity": true
+      }
+    }
+  ],
+  "scope": "Original power-on first-stage route. Exact selected flash candidate, on/off screenshot comparisons and endpoint parity. Default off; full art acceptance pending."
+}

@@ -74,6 +74,10 @@ export class NativeHdRenderer {
    if(!catalogRes.ok||!manifestRes.ok)throw Error('素材清单不可用');
    const catalog:NativeCatalog=await catalogRes.json(),manifest:{pages:Page[]}=await manifestRes.json();
    this.core.presentation.catalog=catalog;this.compactCodes=new Set(catalog.sprites.filter(s=>s.compact).map(s=>s.code));this.nativeSprites=new Map(catalog.sprites.map(s=>[s.code,s]));
+   if(new URLSearchParams(location.search).get('effects')==='v2'){
+    const candidate:{pages:Page[]}=await(await fetch('/hdpack/candidates/flash/manifest.json')).json();
+    manifest.pages.push(...candidate.pages);
+   }
    const entries=await Promise.all(manifest.pages.map(async page=>{
     const img=new Image();img.src=page.image;await img.decode();
     const work=document.createElement('canvas');work.width=img.width;work.height=img.height;const ctx=work.getContext('2d',{willReadFrequently:true})!;ctx.drawImage(img,0,0);const data=ctx.getImageData(0,0,img.width,img.height).data;

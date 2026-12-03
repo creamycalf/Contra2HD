@@ -9,3 +9,8 @@
 - 否定：第二轮concrete-fine纵向接缝RMS13.149超12；不选用。所有候选无滤镜或插值增密度。
 - 候选：运行时地面开关对照在output/terrain-runtime-review-final，solo/coop各2600、2721、2800、3000的-on/-off.png；录屏为各自3000-3180.webm。保持默认关闭。
 - 否定：重点看solo-2600-on.png左下至右上的旧斜坡宽条，仍有重影；塔楼未改。原型的坡线已按ROM跨单元轮廓修正，尚未通过整关美术与脚底终验。
+
+## T3 尖刺闪光
+- 候选：内置image_gen一轮四张，完整提示词及来源为assets/candidates/stage-1-flash/provenance.json；原图保存public/hdpack/candidates/flash/flash-1..4.png。
+- 候选：flash-2通过，密度26.125；对比图output/art-gate/stage-1-flash/comparison.png。其余三张中心锚点偏差超1，否定，不接入。
+- 候选：?effects=v2开启flash-2，默认关闭。实战对照output/stage-1-flash-review/solo-754..757-on/off.png、coop-1095..1098-on/off.png。看中心、尖刺边缘和亮度；效果尺寸及计时沿用原版。

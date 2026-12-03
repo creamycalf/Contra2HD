@@ -1,0 +1,128 @@
+{
+  "assets": [
+    {
+      "id": "flash-1",
+      "image": "public/hdpack/candidates/flash/flash-1.png",
+      "nativeSize": [
+        32,
+        30
+      ],
+      "transparent": true,
+      "toneRange": [
+        120,
+        255
+      ],
+      "requiresAnchors": true,
+      "anchors": [
+        {
+          "pixel": [
+            453.5628764884427,
+            498.5970114405791
+          ],
+          "native": [
+            0,
+            0
+          ],
+          "scale": 28.34375,
+          "origin": [
+            -16,
+            -14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flash-2",
+      "image": "public/hdpack/candidates/flash/flash-2.png",
+      "nativeSize": [
+        32,
+        30
+      ],
+      "transparent": true,
+      "toneRange": [
+        120,
+        255
+      ],
+      "requiresAnchors": true,
+      "anchors": [
+        {
+          "pixel": [
+            408.8300724773743,
+            380.76762176574414
+          ],
+          "native": [
+            0,
+            0
+          ],
+          "scale": 26.125,
+          "origin": [
+            -16,
+            -14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flash-3",
+      "image": "public/hdpack/candidates/flash/flash-3.png",
+      "nativeSize": [
+        32,
+        30
+      ],
+      "transparent": true,
+      "toneRange": [
+        120,
+        255
+      ],
+      "requiresAnchors": true,
+      "anchors": [
+        {
+          "pixel": [
+            521.242259193995,
+            521.6966610980159
+          ],
+          "native": [
+            0,
+            0
+          ],
+          "scale": 32.5625,
+          "origin": [
+            -16,
+            -14
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flash-4",
+      "image": "public/hdpack/candidates/flash/flash-4.png",
+      "nativeSize": [
+        32,
+        30
+      ],
+      "transparent": true,
+      "toneRange": [
+        120,
+        255
+      ],
+      "requiresAnchors": true,
+      "anchors": [
+        {
+          "pixel": [
+            396.78480220686515,
+            405.95933225265196
+          ],
+          "native": [
+            0,
+            0
+          ],
+          "scale": 24.75,
+          "origin": [
+            -16,
+            -14
+          ]
+        }
+      ]
+    }
+  ]
+}

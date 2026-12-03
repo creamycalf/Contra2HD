@@ -1,0 +1,31 @@
+{
+  "status": "候选",
+  "tool": "built-in image_gen",
+  "round": 1,
+  "assets": [
+    {
+      "id": "flash-1",
+      "prompt": "Use case: stylized-concept. Asset type: Super C HD single-frame spike explosion sprite candidate. Input image is STYLE REFERENCE ONLY: the existing sprite atlas; focus on bottom row, second column golden spiky impact flash. Generate ONE isolated compact gold-white six point starburst, centered in one 1024x1024 canvas. High detail next generation physically lit 2.5D game VFX, sharp white-hot central core, restrained warm orange/gold rays and detailed tiny glowing flecks. Target displayed bounds only 32 by 30 native pixels; compact readable silhouette, visible content occupies 80 percent canvas and never touches edges. Symmetric composition around bright core at exact canvas center. Real transparent alpha background, soft glow may fade to zero within generous transparent margin. No scene, no floor, no debris outside central footprint, no text, no grid, no atlas, no smoke cloud. No large empty transparent halo. Keep original compact explosion role and timing. This is one alternate art choice for ONE existing frame, not an animation frame sequence.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23be9-18d0-75c2-a05f-73984aaf90f2\\exec-ca19a05a-8512-4567-b466-c24c7837f892.png",
+      "image": "public/hdpack/candidates/flash/flash-1.png"
+    },
+    {
+      "id": "flash-2",
+      "prompt": "Use case: stylized-concept. Asset type: Super C HD single-frame spike explosion sprite candidate. Input image is STYLE REFERENCE ONLY: the existing sprite atlas; focus on bottom row, second column golden spiky impact flash. Generate ONE isolated compact orange-white asymmetric eight point starburst, centered in one 1024x1024 canvas. High detail next generation physically lit 2.5D game VFX, sharp white-hot central core, restrained warm orange/gold rays and detailed tiny glowing flecks. Target displayed bounds only 32 by 30 native pixels; compact readable silhouette, visible content occupies 80 percent canvas and never touches edges. Symmetric composition around bright core at exact canvas center. Real transparent alpha background, soft glow may fade to zero within generous transparent margin. No scene, no floor, no debris outside central footprint, no text, no grid, no atlas, no smoke cloud. No large empty transparent halo. Keep original compact explosion role and timing. This is one alternate art choice for ONE existing frame, not an animation frame sequence.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23be9-18d0-75c2-a05f-73984aaf90f2\\exec-598d2ffd-e475-48fd-8c64-8732603633a7.png",
+      "image": "public/hdpack/candidates/flash/flash-2.png"
+    },
+    {
+      "id": "flash-3",
+      "prompt": "Use case: stylized-concept. Asset type: Super C HD single-frame spike explosion sprite candidate. Input image is STYLE REFERENCE ONLY: the existing sprite atlas; focus on bottom row, second column golden spiky impact flash. Generate ONE isolated compact hot white impact star with copper sparks, centered in one 1024x1024 canvas. High detail next generation physically lit 2.5D game VFX, sharp white-hot central core, restrained warm orange/gold rays and detailed tiny glowing flecks. Target displayed bounds only 32 by 30 native pixels; compact readable silhouette, visible content occupies 80 percent canvas and never touches edges. Symmetric composition around bright core at exact canvas center. Real transparent alpha background, soft glow may fade to zero within generous transparent margin. No scene, no floor, no debris outside central footprint, no text, no grid, no atlas, no smoke cloud. No large empty transparent halo. Keep original compact explosion role and timing. This is one alternate art choice for ONE existing frame, not an animation frame sequence.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23be9-18d0-75c2-a05f-73984aaf90f2\\exec-7d7efdd8-8ad2-446d-9b29-d05730e6e4b9.png",
+      "image": "public/hdpack/candidates/flash/flash-3.png"
+    },
+    {
+      "id": "flash-4",
+      "prompt": "Use case: stylized-concept. Asset type: Super C HD single-frame spike explosion sprite candidate. Input image is STYLE REFERENCE ONLY: the existing sprite atlas; focus on bottom row, second column golden spiky impact flash. Generate ONE isolated compact pale gold sharp impact flash with short radial rays, centered in one 1024x1024 canvas. High detail next generation physically lit 2.5D game VFX, sharp white-hot central core, restrained warm orange/gold rays and detailed tiny glowing flecks. Target displayed bounds only 32 by 30 native pixels; compact readable silhouette, visible content occupies 80 percent canvas and never touches edges. Symmetric composition around bright core at exact canvas center. Real transparent alpha background, soft glow may fade to zero within generous transparent margin. No scene, no floor, no debris outside central footprint, no text, no grid, no atlas, no smoke cloud. No large empty transparent halo. Keep original compact explosion role and timing. This is one alternate art choice for ONE existing frame, not an animation frame sequence.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23be9-18d0-75c2-a05f-73984aaf90f2\\exec-978e626c-b383-4231-a726-8201f51c2dc3.png",
+      "image": "public/hdpack/candidates/flash/flash-4.png"
+    }
+  ]
+}

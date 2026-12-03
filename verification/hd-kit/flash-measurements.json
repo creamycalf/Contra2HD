@@ -1,0 +1,99 @@
+{
+  "status": "\u5019\u9009",
+  "reference": "ROM catalog sprite-0f rotational centre at native origin; fixed existing nativeBounds [-16,-14,32,30]",
+  "tone": "Candidate warm impact range 120..255, visual reference existing effect atlas",
+  "measurements": [
+    {
+      "id": "flash-1",
+      "size": [
+        1254,
+        1254
+      ],
+      "alphaCrop": [
+        171,
+        113,
+        1078,
+        1110
+      ],
+      "corePixel": [
+        453.5628764884427,
+        498.5970114405791
+      ],
+      "scale": 28.34375,
+      "meanLuminance": 175.13275769959031,
+      "projected": [
+        0.0022183546087823913,
+        3.5910742735375187
+      ]
+    },
+    {
+      "id": "flash-2",
+      "size": [
+        1254,
+        1254
+      ],
+      "alphaCrop": [
+        196,
+        229,
+        1032,
+        1013
+      ],
+      "corePixel": [
+        408.8300724773743,
+        380.76762176574414
+      ],
+      "scale": 26.125,
+      "meanLuminance": 166.45315165250128,
+      "projected": [
+        -0.3510020104354332,
+        0.5748371967748955
+      ]
+    },
+    {
+      "id": "flash-3",
+      "size": [
+        1254,
+        1254
+      ],
+      "alphaCrop": [
+        106,
+        97,
+        1148,
+        1140
+      ],
+      "corePixel": [
+        521.242259193995,
+        521.6966610980159
+      ],
+      "scale": 32.5625,
+      "meanLuminance": 156.55190506192065,
+      "projected": [
+        0.007439821696582527,
+        2.0213945826645947
+      ]
+    },
+    {
+      "id": "flash-4",
+      "size": [
+        1254,
+        1254
+      ],
+      "alphaCrop": [
+        229,
+        205,
+        1021,
+        995
+      ],
+      "corePixel": [
+        396.78480220686515,
+        405.95933225265196
+      ],
+      "scale": 24.75,
+      "meanLuminance": 183.54026734250252,
+      "projected": [
+        0.031709180075360166,
+        2.4023972627334125
+      ]
+    }
+  ]
+}

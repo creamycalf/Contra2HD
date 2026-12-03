@@ -1,0 +1,48 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {pathToFileURL} from 'node:url';
+import {createServer} from 'vite';
+const {chromium}=await import(pathToFileURL(process.argv[2]).href);
+const audit=JSON.parse(fs.readFileSync('verification/hd-kit/installed-audit.json'));
+const server=await createServer({configFile:false,server:{host:'127.0.0.1',port:5189,strictPort:true,hmr:false,watch:{ignored:['**/output/**','**/dist/**']}}});
+await server.listen();const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+try{
+ const reports=[];
+ for(const mode of ['solo','coop']){
+  const frames=fs.readFileSync(`output/controller-validation/${mode}-eight-stages-fullcredits.fm2`,'utf8').split(/\r?\n/).filter(l=>l.startsWith('|')).map(l=>l.split('|').slice(2,4).map(p=>[...p].reduce((m,c,i)=>m|(c!=='.'&&c!==' '?1<<(7-i):0),0)));
+  const page=await browser.newPage();await page.goto('http://127.0.0.1:5189/');
+  const report=await page.evaluate(async({frames,audit})=>{
+   const {NesCore}=await import('/src/emu/NesCore.ts'),{NativeHdRenderer}=await import('/src/render/NativeHdRenderer.ts');
+   const core=new NesCore();core.loadRomBuffer(await(await fetch('/roms/superc.nes')).arrayBuffer());core.nativeScene.verified=true;core.muted=true;
+   const renderer=new NativeHdRenderer(document.createElement('canvas'),core);await renderer.assetsReady;
+   const manifest=await(await fetch('/hdpack/actors/manifest.json')).json(),identities=new Map(),counts=new Map();
+   manifest.pages.forEach((page,pi)=>page.frames.forEach(frame=>{
+    const key=page.kind==='native'?`native:${frame.code}`:`${page.kind}:${page.kind==='player'?page.player:page.palette}:${frame.code}`;
+    const index=counts.get(key)||0;counts.set(key,index+1);
+    const art=renderer.variants.get(key)?.[index];if(!art)throw Error(`Unmapped runtime art ${key}`);
+    const id=`public\\hdpack\\actors\\manifest.json:$.pages[${pi}]/code${frame.code}/cell${frame.cell}`;
+    identities.set(art,{id,image:page.image,page:pi,code:frame.code,cell:frame.cell});
+   }));
+   const seen=new Map(),native=new Map();let frame=0,observed=0,emptySpriteSamples=0;
+   for(;frame<frames.length;frame++){
+    core.nativeBackground.enabled=false;const pad=frames[frame];for(let p=1;p<=2;p++)for(let b=0;b<8;b++)core.nes[pad[p-1]&(1<<b)?'buttonDown':'buttonUp'](p,b);core.stepFrame();
+    const scene=core.nativeScene.scene;if(scene?.gameRoutine===4&&scene.stage===1)break;
+    if(scene?.gameRoutine!==4||scene.stage!==0||scene.levelRoutine!==3)continue;observed++;
+    for(const actor of [...scene.players,...scene.enemies,...scene.projectiles]){
+     if(!actor.visible)continue;
+     if(actor.kind!=='player'&&actor.code===1){emptySpriteSamples++;continue;}
+     const selected=renderer.findArt(actor),identity=selected&&identities.get(selected),type=`${actor.kind}/type${actor.type}/code${actor.code}/palette${actor.attr&3}`;
+     const target=identity?seen:native,key=identity?identity.id:type;
+     let entry=target.get(key);if(!entry){entry={...(identity||{id:type}),first:frame+1,last:frame+1,count:0,types:[]};target.set(key,entry);}
+     entry.last=frame+1;entry.count++;if(!entry.types.includes(type))entry.types.push(type);
+    }
+   }
+   const bindings=[...seen.values()].map(b=>{const a=audit.assets.find(a=>a.id===b.id);return {...b,status:a?.status||'needs-evidence',checks:a?.checks||null};});
+   return {terminal:frame+1,stage:core.nativeScene.scene.stage+1,observed,emptySpriteSamples,bindings,native:[...native.values()]};
+  },{frames,audit});assert.equal(report.stage,2);reports.push({mode,...report});console.log({mode,bindings:report.bindings.length,native:report.native.length,frames:report.observed});await page.close();
+ }
+ const bindings=new Map();for(const r of reports)for(const b of r.bindings)bindings.set(b.id,b);
+ const densityFailures=[...bindings.values()].filter(b=>b.checks?.density?.status==='fail');
+ const report={status:'候选',scope:'Exact selected runtime sprite bindings, original power-on first-stage input, both modes. Existing gate measurements joined by manifest page/frame identity. Unknown objects remain native. No new asset acceptance.',reports,uniqueBindings:bindings.size,densityFailures};
+ fs.writeFileSync('verification/hd-kit/stage-1-runtime-art.json',JSON.stringify(report,null,2));console.log({uniqueBindings:bindings.size,densityFailures:densityFailures.length});
+}finally{await browser.close();await server.close();}
