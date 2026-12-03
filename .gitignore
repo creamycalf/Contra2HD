@@ -23,3 +23,27 @@ __pycache__/
 *token*.txt
 *credentials*
 
+# Generated art and media stay local; keep code, manifests and provenance in Git.
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[wW][eE][bB][pP]
+*.[aA][vV][iI][fF]
+*.[gG][iI][fF]
+*.[bB][mM][pP]
+*.[tT][gG][aA]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[pP][sS][dD]
+*.[kK][rR][aA]
+*.[eE][xX][rR]
+*.[hH][dD][rR]
+*.[kK][tT][xX]
+*.[kK][tT][xX]2
+*.[dD][dD][sS]
+*.[wW][aA][vV]
+*.[mM][pP]3
+*.[oO][gG][gG]
+*.[fF][lL][aA][cC]
+*.[mM]4[aA]
+

@@ -4,14 +4,14 @@
 
 ## 本地运行
 
-需要Node.js、npm和Git LFS。克隆后先拉取高清素材：
+需要Node.js、npm和Git。高清图片与音频仅在本地维护，不再提交Git或Git LFS。克隆后初始化参考子模块与依赖：
 
 ```powershell
-git lfs install
-git lfs pull
 git submodule update --init --recursive
 npm ci
 ```
+
+运行前需从自己的素材备份恢复图片和音频至原相对路径（主要为`public/hdpack/`、`public/assets/`和`public/art-direction/`）；仓库保留源码、资源清单和来源说明，单独克隆不含完整运行素材。现有本地工程的素材无需移动或删除。
 
 仓库不包含原版ROM。将本地使用的Super C ROM放到`public/roms/superc.nes`；当前高清映射只适用于工程已验证版本，指纹见`src/emu/NativeSceneReader.ts`。
 
