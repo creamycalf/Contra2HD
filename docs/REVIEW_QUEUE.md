@@ -38,3 +38,7 @@
 - 候选：output/stage-4-environment/solo-review.png和coop-review.png，32组沿途截图；重点看电梯落脚、竖井接缝、旋转炮遮挡、暗部亮度。
 - 候选：output/stage-4-industrial/active.png及pauseFirst.png；当前电弧/蒸汽保护、暂停结果见verification/hd-kit/stage-4-industrial.json。
 - 候选：output/art-gate/stage-4-materials/comparison.png，3项复用材质通过，无新增生图。8种原生对象和旧远景密度问题仍未解决。
+
+## 第5关
+- 候选：output/stage-5-environment/solo-review.png与coop-review.png，共29组相机区段截图；重点看悬崖台阶、落脚、伸缩机关、屋顶连接与Boss前。
+- 候选：output/art-gate/stage-5-materials/comparison.png，复用岩石/苔藓/灰钢/红钢，无新增生图。角色/装饰实测清单verification/hd-kit/stage-5-*。

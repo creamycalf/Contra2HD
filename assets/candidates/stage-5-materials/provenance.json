@@ -1,0 +1,23 @@
+{
+  "status": "候选",
+  "method": "Reuse unchanged generated source images; generation prompts in original stage-1/2/3-materials provenance.",
+  "repeatNative": 128,
+  "assets": [
+    [
+      "rock",
+      "stage-3-materials/round-2/rock.png"
+    ],
+    [
+      "moss",
+      "stage-3-materials/round-2/moss.png"
+    ],
+    [
+      "grey-steel",
+      "stage-2-materials/blue-steel.png"
+    ],
+    [
+      "red-steel",
+      "stage-1-materials/steel.png"
+    ]
+  ]
+}

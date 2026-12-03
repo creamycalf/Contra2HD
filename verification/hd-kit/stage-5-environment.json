@@ -1,0 +1,1899 @@
+{
+  "status": "候选",
+  "scope": "Original power-on inputs; 120-frame prop observation and fixed image samples; per-frame depth camera observation. Internal world scene enabled. Coverage proves renderer provenance only, never semantic ownership within generated art. Depth luminance is measured without an acceptance threshold. Prop bottom/pivot artwork alignment still needs independent reference.",
+  "legend": {
+    "white": "remaining native sprite, HD actors composited later",
+    "green": "terrain only",
+    "yellow": "terrain and old world scene",
+    "magenta": "world scene outside candidate terrain"
+  },
+  "reports": [
+    {
+      "mode": "solo",
+      "samples": [
+        {
+          "frame": 47520,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52992,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 667332,
+            "protectedWrites": 0,
+            "luma": 85.45644290339534,
+            "travelX": 0,
+            "travelY": -21,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -198.77778438234446,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -198.77778438234446,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 14,
+              "kind": "cliff-mechanism",
+              "x": 224,
+              "y": 21
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 48000,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 49720,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 966960,
+            "protectedWrites": 0,
+            "luma": 89.30180160237462,
+            "travelX": 0,
+            "travelY": -247,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -168.70002600070097,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -168.70002600070097,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 13,
+              "kind": "cliff-mechanism",
+              "x": 192,
+              "y": 135
+            },
+            {
+              "id": 14,
+              "kind": "cliff-mechanism",
+              "x": 224,
+              "y": 7
+            },
+            {
+              "id": 3,
+              "kind": "cliff-ground-gun",
+              "x": 160,
+              "y": 199
+            },
+            {
+              "id": 8,
+              "kind": "cliff-ground-gun",
+              "x": 0,
+              "y": 103
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 50520,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52512,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 928980,
+            "protectedWrites": 0,
+            "luma": 84.43471411766835,
+            "travelX": 0,
+            "travelY": -521,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -134.2638885409379,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -134.2638885409379,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 15,
+              "kind": "cliff-mechanism",
+              "x": 160,
+              "y": 41
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 50760,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52736,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1143252,
+            "protectedWrites": 0,
+            "luma": 86.68053607453443,
+            "travelX": 0,
+            "travelY": -759,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -107.48853561442513,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -107.48853561442513,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 14,
+              "kind": "cliff-mechanism",
+              "x": 96,
+              "y": 199
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 51000,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1187604,
+            "protectedWrites": 0,
+            "luma": 88.65421311264836,
+            "travelX": 0,
+            "travelY": -978,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -86.08021358350106,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -86.08021358350106,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 51600,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1237356,
+            "protectedWrites": 0,
+            "luma": 84.97598308733991,
+            "travelX": 0,
+            "travelY": -1250,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -64.05602308798501,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -64.05602308798501,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 52200,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1422900,
+            "protectedWrites": 0,
+            "luma": 88.55515896328951,
+            "travelX": 349,
+            "travelY": -1431,
+            "candidatePlacement": {
+              "x": -746.3302581755855,
+              "y": -52.09574167008941,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -746.3302581755855,
+              "y": -52.09574167008941,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 52440,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1689660,
+            "protectedWrites": 0,
+            "luma": 86.75222995684358,
+            "travelX": 589,
+            "travelY": -1325,
+            "candidatePlacement": {
+              "x": -830.8841973495311,
+              "y": -58.85000410214198,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -830.8841973495311,
+              "y": -58.85000410214198,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 52560,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 898092,
+            "protectedWrites": 0,
+            "luma": 86.90393054211626,
+            "travelX": 709,
+            "travelY": -1137,
+            "candidatePlacement": {
+              "x": -870.1325702422233,
+              "y": -72.5966821980522,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -870.1325702422233,
+              "y": -72.5966821980522,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 52680,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53248,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1518624,
+            "protectedWrites": 0,
+            "luma": 87.17223760198576,
+            "travelX": 828,
+            "travelY": -1137,
+            "candidatePlacement": {
+              "x": -906.711983544281,
+              "y": -72.5966821980522,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -906.711983544281,
+              "y": -72.5966821980522,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 135,
+              "kind": "metal-roof-turret",
+              "x": 68,
+              "y": 129
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 52920,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 0,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1200168,
+            "protectedWrites": 0,
+            "luma": 88.68592663184057,
+            "travelX": 1050,
+            "travelY": -1003,
+            "candidatePlacement": {
+              "x": -968.209853205989,
+              "y": -83.84500977252752,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -968.209853205989,
+              "y": -83.84500977252752,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 53040,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52736,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1139328,
+            "protectedWrites": 0,
+            "luma": 89.17259803723844,
+            "travelX": 1148,
+            "travelY": -958,
+            "candidatePlacement": {
+              "x": -992.4761744459086,
+              "y": -87.89941082168116,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -992.4761744459086,
+              "y": -87.89941082168116,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 137,
+              "kind": "metal-roof-turret",
+              "x": 68,
+              "y": 126
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 53280,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 0,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1226880,
+            "protectedWrites": 0,
+            "luma": 88.71272354642292,
+            "travelX": 1280,
+            "travelY": -966,
+            "candidatePlacement": {
+              "x": -1022.3841916525665,
+              "y": -87.16842245589024,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1022.3841916525665,
+              "y": -87.16842245589024,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 53400,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 0,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1658880,
+            "protectedWrites": 0,
+            "luma": 86.92754287217764,
+            "travelX": 1249,
+            "travelY": -1025,
+            "candidatePlacement": {
+              "x": -1015.6433162373407,
+              "y": -81.91368075978798,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1015.6433162373407,
+              "y": -81.91368075978798,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [
+        {
+          "id": 14,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 21,
+          "first": 47520,
+          "last": 50760,
+          "samples": 6,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 259,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 17,
+          "kind": "cliff-mechanism",
+          "x": 192,
+          "y": 51,
+          "first": 47760,
+          "last": 47760,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 258,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 18,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 163,
+          "first": 47760,
+          "last": 50640,
+          "samples": 3,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 259,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 2,
+          "kind": "cliff-ground-gun",
+          "x": 160,
+          "y": 115,
+          "first": 47760,
+          "last": 47760,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-ground-guns/states-v2.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 38
+          },
+          "effectivePixels": {
+            "w": 227,
+            "h": 258
+          },
+          "density": 6.7894736842105265
+        },
+        {
+          "id": 3,
+          "kind": "cliff-ground-gun",
+          "x": 160,
+          "y": 138,
+          "first": 47880,
+          "last": 48120,
+          "samples": 3,
+          "image": "/hdpack/props/cliff-ground-guns/states-v2.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 38
+          },
+          "effectivePixels": {
+            "w": 227,
+            "h": 258
+          },
+          "density": 6.7894736842105265
+        },
+        {
+          "id": 8,
+          "kind": "cliff-ground-gun",
+          "x": 0,
+          "y": 42,
+          "first": 47880,
+          "last": 48120,
+          "samples": 3,
+          "image": "/hdpack/props/cliff-ground-guns/states-v2.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 38
+          },
+          "effectivePixels": {
+            "w": 226,
+            "h": 255
+          },
+          "density": 6.7105263157894735
+        },
+        {
+          "id": 13,
+          "kind": "cliff-mechanism",
+          "x": 192,
+          "y": 135,
+          "first": 48000,
+          "last": 50160,
+          "samples": 19,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 259,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 16,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 35,
+          "first": 48240,
+          "last": 48240,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 259,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 9,
+          "kind": "cliff-ground-gun",
+          "x": 0,
+          "y": 131,
+          "first": 48240,
+          "last": 48240,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-ground-guns/states-v2.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 38
+          },
+          "effectivePixels": {
+            "w": 225,
+            "h": 255
+          },
+          "density": 6.7105263157894735
+        },
+        {
+          "id": 3,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 35,
+          "first": 48360,
+          "last": 50160,
+          "samples": 12,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 260,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 11,
+          "kind": "cliff-ground-gun",
+          "x": 0,
+          "y": 131,
+          "first": 48360,
+          "last": 50160,
+          "samples": 16,
+          "image": "/hdpack/props/cliff-ground-guns/states-v2.png",
+          "bounds": {
+            "x": 0,
+            "y": 32,
+            "w": 32,
+            "h": 6
+          },
+          "effectivePixels": {
+            "w": 222,
+            "h": 66
+          },
+          "density": 6.9375
+        },
+        {
+          "id": 4,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 38,
+          "first": 49080,
+          "last": 50280,
+          "samples": 4,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 264,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 2,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 38,
+          "first": 49920,
+          "last": 49920,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 260,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 1,
+          "kind": "cliff-mechanism",
+          "x": 0,
+          "y": 27,
+          "first": 50040,
+          "last": 50040,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 259,
+            "h": 258
+          },
+          "density": 8.0625
+        },
+        {
+          "id": 5,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 218,
+          "first": 50400,
+          "last": 50640,
+          "samples": 2,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 258,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 8,
+          "kind": "cliff-mechanism",
+          "x": 0,
+          "y": 170,
+          "first": 50400,
+          "last": 50400,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 259,
+            "h": 248
+          },
+          "density": 7.75
+        },
+        {
+          "id": 15,
+          "kind": "cliff-mechanism",
+          "x": 160,
+          "y": 41,
+          "first": 50520,
+          "last": 50520,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 259,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 135,
+          "kind": "metal-roof-turret",
+          "x": 68,
+          "y": 129,
+          "first": 52680,
+          "last": 53160,
+          "samples": 2,
+          "image": "/hdpack/props/metal-roof-turret/six-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 16,
+            "w": 32,
+            "h": 16
+          },
+          "effectivePixels": {
+            "w": 471,
+            "h": 163
+          },
+          "density": 10.1875
+        },
+        {
+          "id": 137,
+          "kind": "metal-roof-turret",
+          "x": 68,
+          "y": 126,
+          "first": 53040,
+          "last": 53040,
+          "samples": 1,
+          "image": "/hdpack/props/metal-roof-turret/six-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 1,
+            "w": 32,
+            "h": 31
+          },
+          "effectivePixels": {
+            "w": 471,
+            "h": 430
+          },
+          "density": 13.870967741935484
+        }
+      ],
+      "terminal": {
+        "frame": 55100,
+        "stage": 6,
+        "parity": true
+      }
+    },
+    {
+      "mode": "coop",
+      "samples": [
+        {
+          "frame": 51480,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53184,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 647136,
+            "protectedWrites": 0,
+            "luma": 86.33952087400633,
+            "travelX": 0,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 14,
+              "kind": "cliff-mechanism",
+              "x": 224,
+              "y": 0
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 51600,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52992,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 746532,
+            "protectedWrites": 0,
+            "luma": 85.63673032919976,
+            "travelX": 0,
+            "travelY": -37,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -196.62820831211107,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -196.62820831211107,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 15,
+              "kind": "cliff-mechanism",
+              "x": 224,
+              "y": 37
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 52560,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 50752,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 971136,
+            "protectedWrites": 0,
+            "luma": 89.2971055652298,
+            "travelX": 0,
+            "travelY": -258,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -167.26274516038941,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -167.26274516038941,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 1,
+              "kind": "cliff-mechanism",
+              "x": 224,
+              "y": 18
+            },
+            {
+              "id": 13,
+              "kind": "cliff-mechanism",
+              "x": 192,
+              "y": 146
+            },
+            {
+              "id": 8,
+              "kind": "cliff-ground-gun",
+              "x": 0,
+              "y": 114
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 53640,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52512,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 968472,
+            "protectedWrites": 0,
+            "luma": 88.63385849218254,
+            "travelX": 0,
+            "travelY": -543,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -131.6499466716792,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -131.6499466716792,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 1,
+              "kind": "cliff-mechanism",
+              "x": 160,
+              "y": 63
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 53880,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53120,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1162008,
+            "protectedWrites": 0,
+            "luma": 88.12473355014227,
+            "travelX": 0,
+            "travelY": -772,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -106.12763151689691,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -106.12763151689691,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 14,
+              "kind": "cliff-mechanism",
+              "x": 96,
+              "y": 212
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 54240,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1150884,
+            "protectedWrites": 0,
+            "luma": 84.42162449541361,
+            "travelX": 0,
+            "travelY": -1030,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -81.47939389619097,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -81.47939389619097,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 57720,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1259496,
+            "protectedWrites": 0,
+            "luma": 84.91144039036355,
+            "travelX": 0,
+            "travelY": -1235,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -65.14097916453,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -65.14097916453,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 58800,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1365120,
+            "protectedWrites": 0,
+            "luma": 88.62020430620193,
+            "travelX": 327,
+            "travelY": -1430,
+            "candidatePlacement": {
+              "x": -738.2484350463361,
+              "y": -52.15625781245407,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -738.2484350463361,
+              "y": -52.15625781245407,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 59040,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53248,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1281528,
+            "protectedWrites": 0,
+            "luma": 87.85904063999135,
+            "travelX": 567,
+            "travelY": -1281,
+            "candidatePlacement": {
+              "x": -823.4494730581731,
+              "y": -61.86027654871023,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -823.4494730581731,
+              "y": -61.86027654871023,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 59280,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53248,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1227600,
+            "protectedWrites": 0,
+            "luma": 87.66348350796866,
+            "travelX": 765,
+            "travelY": -1135,
+            "candidatePlacement": {
+              "x": -887.6487042594576,
+              "y": -72.75555246626001,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -887.6487042594576,
+              "y": -72.75555246626001,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 135,
+              "kind": "metal-roof-turret",
+              "x": 131,
+              "y": 127
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 59520,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1445184,
+            "protectedWrites": 0,
+            "luma": 87.84665918034865,
+            "travelX": 996,
+            "travelY": -1052,
+            "candidatePlacement": {
+              "x": -954.0810391552799,
+              "y": -79.58897560966476,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -954.0810391552799,
+              "y": -79.58897560966476,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 59640,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52736,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1050408,
+            "protectedWrites": 0,
+            "luma": 88.25404245754677,
+            "travelX": 1113,
+            "travelY": -960,
+            "candidatePlacement": {
+              "x": -984.0128699003633,
+              "y": -87.71625014620103,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -984.0128699003633,
+              "y": -87.71625014620103,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 137,
+              "kind": "metal-roof-turret",
+              "x": 103,
+              "y": 128
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 59760,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53536,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1171008,
+            "protectedWrites": 0,
+            "luma": 88.90279352687969,
+            "travelX": 1233,
+            "travelY": -960,
+            "candidatePlacement": {
+              "x": -1012.0966532740185,
+              "y": -87.71625014620103,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1012.0966532740185,
+              "y": -87.71625014620103,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 59880,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 0,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1658880,
+            "protectedWrites": 0,
+            "luma": 86.96493669235437,
+            "travelX": 1280,
+            "travelY": -1016,
+            "candidatePlacement": {
+              "x": -1022.3841916525665,
+              "y": -82.6997375542473,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1022.3841916525665,
+              "y": -82.6997375542473,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 60000,
+          "stage": 5,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 0,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1655424,
+            "protectedWrites": 0,
+            "luma": 87.02161466815788,
+            "travelX": 1217,
+            "travelY": -1041,
+            "candidatePlacement": {
+              "x": -1008.5037781400367,
+              "y": -80.53002212599007,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1008.5037781400367,
+              "y": -80.53002212599007,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [
+        {
+          "id": 14,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 0,
+          "first": 51480,
+          "last": 53880,
+          "samples": 6,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 259,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 15,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 37,
+          "first": 51600,
+          "last": 51960,
+          "samples": 2,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 259,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 2,
+          "kind": "cliff-ground-gun",
+          "x": 160,
+          "y": 77,
+          "first": 51720,
+          "last": 51720,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-ground-guns/states-v2.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 38
+          },
+          "effectivePixels": {
+            "w": 227,
+            "h": 258
+          },
+          "density": 6.7894736842105265
+        },
+        {
+          "id": 13,
+          "kind": "cliff-mechanism",
+          "x": 192,
+          "y": 68,
+          "first": 51840,
+          "last": 53520,
+          "samples": 14,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 259,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 18,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 180,
+          "first": 51840,
+          "last": 53760,
+          "samples": 3,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 259,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 4,
+          "kind": "cliff-ground-gun",
+          "x": 160,
+          "y": 132,
+          "first": 51840,
+          "last": 52200,
+          "samples": 4,
+          "image": "/hdpack/props/cliff-ground-guns/states-v2.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 38
+          },
+          "effectivePixels": {
+            "w": 225,
+            "h": 309
+          },
+          "density": 7.03125
+        },
+        {
+          "id": 17,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 182,
+          "first": 52320,
+          "last": 52320,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 258,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 5,
+          "kind": "cliff-ground-gun",
+          "x": 160,
+          "y": 134,
+          "first": 52320,
+          "last": 52320,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-ground-guns/states-v2.png",
+          "bounds": {
+            "x": 0,
+            "y": 32,
+            "w": 32,
+            "h": 6
+          },
+          "effectivePixels": {
+            "w": 224,
+            "h": 61
+          },
+          "density": 7
+        },
+        {
+          "id": 8,
+          "kind": "cliff-ground-gun",
+          "x": 0,
+          "y": 90,
+          "first": 52440,
+          "last": 52560,
+          "samples": 2,
+          "image": "/hdpack/props/cliff-ground-guns/states-v2.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 38
+          },
+          "effectivePixels": {
+            "w": 226,
+            "h": 255
+          },
+          "density": 6.7105263157894735
+        },
+        {
+          "id": 1,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 18,
+          "first": 52560,
+          "last": 53640,
+          "samples": 3,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 259,
+            "h": 258
+          },
+          "density": 8.0625
+        },
+        {
+          "id": 4,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 99,
+          "first": 52680,
+          "last": 52920,
+          "samples": 2,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 264,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 9,
+          "kind": "cliff-ground-gun",
+          "x": 0,
+          "y": 195,
+          "first": 52680,
+          "last": 53160,
+          "samples": 5,
+          "image": "/hdpack/props/cliff-ground-guns/states-v2.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 38
+          },
+          "effectivePixels": {
+            "w": 225,
+            "h": 255
+          },
+          "density": 6.7105263157894735
+        },
+        {
+          "id": 3,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 101,
+          "first": 52800,
+          "last": 52800,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 260,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 11,
+          "kind": "cliff-mechanism",
+          "x": 0,
+          "y": 54,
+          "first": 53040,
+          "last": 53040,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 258,
+            "h": 243
+          },
+          "density": 7.59375
+        },
+        {
+          "id": 5,
+          "kind": "cliff-mechanism",
+          "x": 160,
+          "y": 167,
+          "first": 53760,
+          "last": 53760,
+          "samples": 1,
+          "image": "/hdpack/props/cliff-mechanisms/states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 258,
+            "h": 245
+          },
+          "density": 7.65625
+        },
+        {
+          "id": 135,
+          "kind": "metal-roof-turret",
+          "x": 131,
+          "y": 127,
+          "first": 59280,
+          "last": 59400,
+          "samples": 2,
+          "image": "/hdpack/props/metal-roof-turret/six-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 16,
+            "w": 32,
+            "h": 16
+          },
+          "effectivePixels": {
+            "w": 471,
+            "h": 163
+          },
+          "density": 10.1875
+        },
+        {
+          "id": 137,
+          "kind": "metal-roof-turret",
+          "x": 103,
+          "y": 128,
+          "first": 59640,
+          "last": 59640,
+          "samples": 1,
+          "image": "/hdpack/props/metal-roof-turret/six-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 1,
+            "w": 32,
+            "h": 31
+          },
+          "effectivePixels": {
+            "w": 471,
+            "h": 430
+          },
+          "density": 13.870967741935484
+        }
+      ],
+      "terminal": {
+        "frame": 61767,
+        "stage": 6,
+        "parity": true
+      }
+    }
+  ]
+}
