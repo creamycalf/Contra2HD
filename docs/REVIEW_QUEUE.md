@@ -14,3 +14,8 @@
 - 候选：内置image_gen一轮四张，完整提示词及来源为assets/candidates/stage-1-flash/provenance.json；原图保存public/hdpack/candidates/flash/flash-1..4.png。
 - 候选：flash-2通过，密度26.125；对比图output/art-gate/stage-1-flash/comparison.png。其余三张中心锚点偏差超1，否定，不接入。
 - 候选：?effects=v2开启flash-2，默认关闭。实战对照output/stage-1-flash-review/solo-754..757-on/off.png、coop-1095..1098-on/off.png。看中心、尖刺边缘和亮度；效果尺寸及计时沿用原版。
+
+## T3 环境
+- 候选：output/stage-1-environment的14组*-hd/native/depth/ownership.png。重点看坡面重影、天空重复、塔楼平台和角色接触；洋红色代表旧场景碰撞外覆盖，不是可删除区域。
+- 否定：旧远景实际显示密度不足6，verification/hd-kit/depth-runtime-density.json列出实际值及同纵横比最低原图尺寸。
+- 候选：隔离背景亮度及保留原生像素保护见stage-1-environment.json；色调与整关锚点仍待审。

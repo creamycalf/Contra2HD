@@ -1,0 +1,118 @@
+{
+  "status": "候选",
+  "method": "Source PNG dimensions divided by actual backdrop cover scale including overscan. No resizing. Density only, no tone/semantic approval.",
+  "assets": [
+    {
+      "stage": 1,
+      "image": "/hdpack/scenes/depth/stage-1-far-warm-v2.png",
+      "width": 1295,
+      "height": 1215,
+      "overscan": 1.28,
+      "density": 3.9520263671875,
+      "status": "否定",
+      "minimum": 6,
+      "minimumSameAspectSize": {
+        "width": 1967,
+        "height": 1845
+      }
+    },
+    {
+      "stage": 2,
+      "image": "/hdpack/scenes/depth/stage-2-far-v1.png",
+      "width": 1536,
+      "height": 1024,
+      "overscan": 1.12,
+      "density": 3.8095238095238093,
+      "status": "否定",
+      "minimum": 6,
+      "minimumSameAspectSize": {
+        "width": 2420,
+        "height": 1613
+      }
+    },
+    {
+      "stage": 3,
+      "image": "/hdpack/scenes/depth/stage-3-far-storm-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "overscan": 1.28,
+      "density": 3.3333333333333335,
+      "status": "否定",
+      "minimum": 6,
+      "minimumSameAspectSize": {
+        "width": 2765,
+        "height": 1844
+      }
+    },
+    {
+      "stage": 4,
+      "image": "/hdpack/scenes/depth/stage-4-far-horror-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "overscan": 1.28,
+      "density": 3.3333333333333335,
+      "status": "否定",
+      "minimum": 6,
+      "minimumSameAspectSize": {
+        "width": 2765,
+        "height": 1844
+      }
+    },
+    {
+      "stage": 5,
+      "image": "/hdpack/scenes/depth/stage-5-far-v1.png",
+      "width": 1536,
+      "height": 1024,
+      "overscan": 1.28,
+      "density": 3.3333333333333335,
+      "status": "否定",
+      "minimum": 6,
+      "minimumSameAspectSize": {
+        "width": 2765,
+        "height": 1844
+      }
+    },
+    {
+      "stage": 6,
+      "image": "/hdpack/scenes/depth/stage-6-far-horror-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "overscan": 1.12,
+      "density": 3.8095238095238093,
+      "status": "否定",
+      "minimum": 6,
+      "minimumSameAspectSize": {
+        "width": 2420,
+        "height": 1613
+      }
+    },
+    {
+      "stage": 7,
+      "image": "/hdpack/scenes/depth/stage-7-far-horror-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "overscan": 1.28,
+      "density": 3.3333333333333335,
+      "status": "否定",
+      "minimum": 6,
+      "minimumSameAspectSize": {
+        "width": 2765,
+        "height": 1844
+      }
+    },
+    {
+      "stage": 8,
+      "image": "/hdpack/scenes/depth/stage-8-far-horror-v2.png",
+      "width": 1536,
+      "height": 1024,
+      "overscan": 1.28,
+      "density": 3.3333333333333335,
+      "status": "否定",
+      "minimum": 6,
+      "minimumSameAspectSize": {
+        "width": 2765,
+        "height": 1844
+      }
+    }
+  ]
+}

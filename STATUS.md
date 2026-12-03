@@ -82,3 +82,8 @@
 - 已安装：逐关环境证据脚本scripts/audit-stage-environment.mjs。
 - 候选：第1关单双人各7组固定帧原图/高清/覆盖/背景，output/stage-1-environment；精选verification/hd-kit/stage-1-environment.json。只读、稳定和第1关终点状态一致。
 - 否定：用碰撞外区域作为删除遮罩。solo-2600旧场景碰撞外覆盖35041像素，混有建筑和旧坡边；继续保留未知装饰和塔楼，不进行整屏清除。
+
+## T3 环境核对接续
+- 候选：第1关14组隔离背景，保留原生精灵/非空地形/边框写入0，实测亮度130.97~139.97；未定义色调合格范围。
+- 否定：现有远景按真实cover/overscan后的密度，第一关3.952、第2/6关3.810，其余3.333；verification/hd-kit/depth-runtime-density.json。
+- 候选：每30帧抽查第一关未绘制独立worldProps；整图塔楼不具备独立底部锚点证据。默认关闭的地形与闪光开关保留。
