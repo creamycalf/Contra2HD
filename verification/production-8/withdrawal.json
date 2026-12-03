@@ -1,0 +1,14 @@
+{
+  "status": "WITHDRAWN-AFTER-USER-REVIEW",
+  "image": "/hdpack/scenes/world/stage-1-second-tower-storey-v1.png",
+  "pixels": [
+    1726,
+    911
+  ],
+  "sourceSha256": "969afe46d34918d55cb7ae67b5609e270b8b9947d78430c46fe08421d8ef612c",
+  "manifestBeforeSha256": "627545e2b8d7c13ba0644cf66fcc1fda93d28db5160dafb7a68587daf6e63b08",
+  "manifestAfterSha256": "1e9e0da3d46571fddba312fd20a16c40ee734abb883d639d642e51dfb960b227",
+  "visualReview": "Frames2900/2957/3000/3100 checked. Three left vents preserved; upper wall/roof/porch aligned to native footprint. Expanded authorized static clip removed left old-building ghost. Old second supports and adjacent ground are still low density and visibly unaccepted. Not whole-stage acceptance.",
+  "scope": "Second tower upper only. Existing other regions unchanged; no simulation/collision changes.",
+  "reason": "Lower slab registered 8 native pixels too low; candidate gameplay screenshots failed foot contact and whole-scene continuity. Earlier campaign PASS is technical progression only and belongs to the withdrawn resource snapshot."
+}

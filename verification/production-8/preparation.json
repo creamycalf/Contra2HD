@@ -1,0 +1,61 @@
+{
+  "status": "DENSITY-PASS-CANDIDATE-NOT-INSTALLED",
+  "sourceSha256": "7fe1b855933da3842897ea3b3fcaaa9b4484e291d37870cb13dd1a8749a18ef9",
+  "manifestBeforeSha256": "008d8ac41fd4774e202a66d539dcb49c1ddc565131d374af4d00c079c146c831",
+  "sourcePixels": [
+    1254,
+    1254
+  ],
+  "metadataPreserved": true,
+  "frames": [
+    {
+      "player": 0,
+      "code": 22,
+      "cell": 0,
+      "alphaCrop": [
+        27,
+        244,
+        614,
+        422
+      ],
+      "minimumDensity": 11.866666666666667
+    },
+    {
+      "player": 0,
+      "code": 23,
+      "cell": 1,
+      "alphaCrop": [
+        25,
+        243,
+        610,
+        421
+      ],
+      "minimumDensity": 11.866666666666667
+    },
+    {
+      "player": 1,
+      "code": 22,
+      "cell": 2,
+      "alphaCrop": [
+        27,
+        243,
+        614,
+        423
+      ],
+      "minimumDensity": 12.0
+    },
+    {
+      "player": 1,
+      "code": 23,
+      "cell": 3,
+      "alphaCrop": [
+        26,
+        238,
+        611,
+        421
+      ],
+      "minimumDensity": 12.2
+    }
+  ],
+  "scope": "Four declared alpha crops only; actual visibility, silhouette and gameplay acceptance require runtime review. No resampling."
+}

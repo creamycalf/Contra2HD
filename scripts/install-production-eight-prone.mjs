@@ -1,0 +1,18 @@
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import assert from 'node:assert/strict';
+const root='output/production-8/prone',target='public/hdpack/actors/manifest.json';
+const report=JSON.parse(fs.readFileSync(`${root}/gameplay/verification.json`));
+assert(report.status==='RUNTIME-CHECKS-PASS-ART-REVIEW-REQUIRED');
+assert.equal(JSON.parse(fs.readFileSync(`${root}/separated-trigger/verification.json`)).status,'RUNTIME-CHECKS-PASS-ART-REVIEW-REQUIRED');
+const prep=JSON.parse(fs.readFileSync(`${root}/preparation.json`));
+assert.equal(crypto.createHash('sha256').update(fs.readFileSync(target)).digest('hex'),prep.manifestBeforeSha256,'Production changed since preparation');
+const manifest=JSON.parse(fs.readFileSync(`${root}/candidate.json`));
+const image='public/hdpack/actors/players-prone-four-v2.png';
+assert(!fs.existsSync(image),'Refuse overwrite');
+fs.copyFileSync('output/production-7/prone/prone-four-v2.png',image);
+for(const page of manifest.pages)if(page.image==='/output/production-7/prone/prone-four-v2.png')page.image='/hdpack/actors/players-prone-four-v2.png';
+fs.writeFileSync(target,JSON.stringify(manifest,null,2)+'\n');
+fs.copyFileSync('output/production-7/prone/provenance.json','public/hdpack/actors/players-prone-four-v2.provenance.json');
+fs.writeFileSync(`${root}/installation.json`,JSON.stringify({status:'INSTALLED',image,sourceSha256:prep.sourceSha256,manifestAfterSha256:crypto.createHash('sha256').update(fs.readFileSync(target)).digest('hex'),scope:'Four alpha crops pass density; candidate power-on directions pass runtime contribution/read-only/stability. Same-position co-op remains partially occluded; separate-position diagnostic acceptance and latest normal campaign are recorded separately.'},null,2));
+console.log('Installed four prone bindings; native metadata preserved.');

@@ -5,7 +5,8 @@ import {createServer} from 'vite';
 
 const mode=process.argv[3]||'solo';assert(['solo','coop'].includes(mode));
 const manifestPath=process.argv.find(v=>v.startsWith('--manifest='))?.slice(11)||'output/production-7/continuous/candidate.json',expectedCount=Number(process.argv.find(v=>v.startsWith('--count='))?.slice(8)||3);
-const targets=JSON.parse(fs.readFileSync('output/production-7/widescreen/native-bounds-audit.json')).results.find(r=>r.mode===mode).towerFrames;
+const targets=process.argv.find(v=>v.startsWith('--frames='))?.slice(9).split(',').map(Number)||JSON.parse(fs.readFileSync('output/production-7/widescreen/native-bounds-audit.json')).results.find(r=>r.mode===mode).towerFrames;
+const regionId=process.argv.find(v=>v.startsWith('--region='))?.slice(9);
 const root=process.argv.find(v=>v.startsWith('--output='))?.slice(9)||`output/production-7/continuous/identity-${mode}`;
 fs.mkdirSync(root,{recursive:true});
 const pads=fs.readFileSync(`output/controller-validation/${mode}-eight-stages-fullcredits.fm2`,'utf8').split(/\r?\n/).filter(l=>l.startsWith('|')).slice(0,Math.max(...targets)).map(l=>l.split('|').slice(2,4).map(p=>[...p].reduce((m,c,i)=>m|(c!=='.'&&c!==' '?1<<(7-i):0),0)));
@@ -18,15 +19,15 @@ try{
  const page=await browser.newPage(),errors=[];page.on('pageerror',e=>errors.push(String(e)));
  await page.route('**/hdpack/scenes/world/manifest.json',r=>r.fulfill({contentType:'application/json',body:fs.readFileSync(manifestPath,'utf8')}));
  await page.goto('http://127.0.0.1:5189');
- await page.evaluate(async expectedCount=>{
+ await page.evaluate(async ({expectedCount,regionId})=>{
   const {NesCore}=await import('/src/emu/NesCore.ts'),{NativeHdRenderer}=await import('/src/render/NativeHdRenderer.ts');
   const core=new NesCore();core.loadRomBuffer(await(await fetch('/roms/superc.nes')).arrayBuffer());core.nativeScene.verified=true;core.muted=true;
   const canvas=document.createElement('canvas');canvas.width=256;canvas.height=240;
   const renderer=new NativeHdRenderer(canvas,core);await renderer.assetsReady;await renderer.worldScenes.load(core,true);
-  renderer.worldScenes.regions=renderer.worldScenes.regions.filter(r=>r.id.endsWith('-v5'));
+  renderer.worldScenes.regions=renderer.worldScenes.regions.filter(r=>regionId?r.id===regionId:r.id.endsWith('-v5'));
   if(renderer.worldScenes.regions.length!==expectedCount)throw Error('Unexpected continuous material count');
   window.lab={core,renderer,canvas,frame:0};
- },expectedCount);
+ },{expectedCount,regionId});
  const results=[];
  for(const target of targets){
   const result=await page.evaluate(({pads,target})=>{

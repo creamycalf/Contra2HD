@@ -1,0 +1,18 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+const root='output/production-8/second-tower',path='public/hdpack/scenes/world/manifest.json';
+const before=fs.readFileSync(path),base=JSON.parse(before),candidate=JSON.parse(fs.readFileSync(`${root}/candidate.json`));
+const id='stage-1-second-tower-storey-v1',region=candidate.regions.find(r=>r.id===id);
+assert(region);assert.deepEqual(candidate.regions.filter(r=>r.id!==id),base.regions);
+for(const mode of ['solo','coop'])assert.equal(JSON.parse(fs.readFileSync(`${root}/identity-${mode}/verification.json`)).status,'PASS');
+assert.equal(JSON.parse(fs.readFileSync(`${root}/density-v3-final/density-gate.json`)).status,'PASS');
+assert.equal(JSON.parse(fs.readFileSync(`${root}/gameplay-clip-fixed/verification.json`)).status,'TECHNICAL-CHECKS-PASS-ART-REVIEW-REQUIRED');
+assert(!fs.existsSync(`${root}/manifest-before-install.json`));
+const image='/hdpack/scenes/world/stage-1-second-tower-storey-v1.png';assert(!fs.existsSync('public'+image));
+const bytes=fs.readFileSync(region.image.slice(1));fs.writeFileSync('public'+image,bytes);
+base.regions.push({...region,image});fs.writeFileSync(`${root}/manifest-before-install.json`,before);
+fs.writeFileSync(path,JSON.stringify(base,null,2));
+const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+fs.writeFileSync(`${root}/installation.json`,JSON.stringify({status:'INSTALLED-PARTIAL-ART-IMPROVEMENT',image,pixels:[bytes.readUInt32BE(16),bytes.readUInt32BE(20)],sourceSha256:sha(bytes),manifestBeforeSha256:sha(before),manifestAfterSha256:sha(fs.readFileSync(path)),visualReview:'Frames2900/2957/3000/3100 checked. Three left vents preserved; upper wall/roof/porch aligned to native footprint. Expanded authorized static clip removed left old-building ghost. Old second supports and adjacent ground are still low density and visibly unaccepted. Not whole-stage acceptance.',scope:'Second tower upper only. Existing other regions unchanged; no simulation/collision changes.'},null,2));
+console.log('Installed second tower upper; lower supports and ground still require remaking.');

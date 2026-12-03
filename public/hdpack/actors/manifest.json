@@ -231,26 +231,6 @@
           }
         },
         {
-          "code": 22,
-          "cell": 5,
-          "nativeBounds": {
-            "x": -16,
-            "y": 4,
-            "width": 32,
-            "height": 15
-          }
-        },
-        {
-          "code": 23,
-          "cell": 6,
-          "nativeBounds": {
-            "x": -16,
-            "y": 5,
-            "width": 32,
-            "height": 15
-          }
-        },
-        {
           "code": 24,
           "cell": 7,
           "nativeBounds": {
@@ -874,26 +854,6 @@
             "y": -14,
             "width": 19,
             "height": 33
-          }
-        },
-        {
-          "code": 22,
-          "cell": 5,
-          "nativeBounds": {
-            "x": -16,
-            "y": 4,
-            "width": 32,
-            "height": 15
-          }
-        },
-        {
-          "code": 23,
-          "cell": 6,
-          "nativeBounds": {
-            "x": -16,
-            "y": 5,
-            "width": 32,
-            "height": 15
           }
         },
         {
@@ -8662,6 +8622,64 @@
           ],
           "cell": 0,
           "recoil": false
+        }
+      ]
+    },
+    {
+      "kind": "player",
+      "player": 0,
+      "image": "/hdpack/actors/players-prone-four-v2.png",
+      "columns": 2,
+      "rows": 2,
+      "frames": [
+        {
+          "code": 22,
+          "cell": 0,
+          "nativeBounds": {
+            "x": -16,
+            "y": 4,
+            "width": 32,
+            "height": 15
+          }
+        },
+        {
+          "code": 23,
+          "cell": 1,
+          "nativeBounds": {
+            "x": -16,
+            "y": 5,
+            "width": 32,
+            "height": 15
+          }
+        }
+      ]
+    },
+    {
+      "kind": "player",
+      "player": 1,
+      "image": "/hdpack/actors/players-prone-four-v2.png",
+      "columns": 2,
+      "rows": 2,
+      "frames": [
+        {
+          "code": 22,
+          "cell": 2,
+          "nativeBounds": {
+            "x": -16,
+            "y": 4,
+            "width": 32,
+            "height": 15
+          }
+        },
+        {
+          "code": 23,
+          "cell": 3,
+          "nativeBounds": {
+            "x": -16,
+            "y": 5,
+            "width": 32,
+            "height": 15
+          }
         }
       ]
     }

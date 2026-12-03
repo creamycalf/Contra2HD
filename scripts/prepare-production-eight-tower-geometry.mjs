@@ -1,0 +1,17 @@
+import fs from 'node:fs';
+import {registrationGrid} from './lib/scene-registration-grid.mjs';
+const root='output/production-8/tower-geometry';fs.mkdirSync(root,{recursive:true});
+const m=JSON.parse(fs.readFileSync('public/hdpack/scenes/world/manifest.json'));
+const first=m.regions.find(r=>r.id==='stage-1-tower-storey-v5');
+first.registration.h=72;first.clip.h=80;
+first.mesh=registrationGrid([0,100,1630,1729],[0,8,144,152],[0,128,799,910],[0,8,64,72]);
+const support=m.regions.find(r=>r.id==='stage-1-tower-supports-v5');
+support.registration.y=432;support.registration.h=80;support.clip.y=432;support.clip.h=80;
+support.mesh=registrationGrid([0,1774],[0,144],[0,887],[0,80]);
+const second=JSON.parse(fs.readFileSync('output/production-8/second-tower/new-materials.json')).regions[0];
+second.registration.h=72;second.clip.h=80;
+second.mesh=registrationGrid([0,82,1552,1726],[0,8,160,176],[0,128,808,911],[0,8,64,72]);
+m.regions.push(second);
+fs.writeFileSync(`${root}/candidate.json`,JSON.stringify(m,null,2));
+fs.writeFileSync(`${root}/new-materials.json`,JSON.stringify({enabled:false,regions:[first,support,second]},null,2));
+fs.writeFileSync(`${root}/geometry-evidence.json`,JSON.stringify({status:'CANDIDATE-NOT-INSTALLED',source:'output/production-6/final-art/base-upper-native.png',sourceOrigin:{x:1728,y:0},landmarks:{roof:[360,368],wall:[368,424],porch:[424,432],steel:[432,512]},previousError:'Old upper registration treated the last8 rows containing steel as part of concrete building; porch was8 native pixels too low. Corrected first-wall gutters from16 to8. Renderer coordinates only; native positions and collision unchanged.'},null,2));

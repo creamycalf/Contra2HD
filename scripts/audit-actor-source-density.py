@@ -2,10 +2,11 @@
 import hashlib
 import json
 import math
+import sys
 from pathlib import Path
 from PIL import Image
 
-root = Path('output/production-7/resolution')
+root = Path(sys.argv[1] if len(sys.argv) > 1 else 'output/production-7/resolution')
 root.mkdir(parents=True, exist_ok=True)
 manifest_path = Path('public/hdpack/actors/manifest.json')
 manifest = json.loads(manifest_path.read_text(encoding='utf-8'))

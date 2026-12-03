@@ -1,0 +1,16 @@
+{
+  "status": "GENERATED-NOT-INSTALLED-NOT-GAMEPLAY-ACCEPTED",
+  "image": "prone-four-v2.png",
+  "pixels": {
+    "w": 1254,
+    "h": 1254
+  },
+  "tool": "built-in image_gen",
+  "prompt": "Use case: stylized-concept. Asset: original HD 2.5D game character sprite atlas, precisely TWO columns and TWO rows, four separate prone rifle poses on transparent background, square canvas requested1600x1600 highest true detail. Input1 is historical pose/geometry reference ONLY: row2 cells2 and3 show the original prone body pose. Inputs2 and3 are previously authored original character design references: preserve their character identities, gear and clothing, but redraw at higher genuine detail. TOP ROW: player1, muscular brown-haired man with blue headband and trailing short blue ties, black tactical vest, bare muscular arms, blue combat trousers, black boots, black compact rifle. BOTTOM ROW: player2, muscular sandy-blond man with red headband and short red trailing ties, black tactical vest, bare muscular arms, dark red combat trousers, black boots, black compact rifle. Each man lies prone horizontally, boots at LEFT, head and rifle at RIGHT, cheek aligned to stock, elbows low braced for firing; body head and gun all fit inside individual cell. LEFT COLUMN is steady aim; RIGHT COLUMN same pose with very subtle firing recoil in shoulder and hands. NO muzzle flashes, effects or bullets baked into atlas. Preserve full horizontal silhouette about32:15 native bounds, boots to muzzle complete; do not make heads overly large. Each character fills roughly85% cell width and35% cell height, vertically centered within each cell with clean transparent separation. High quality physically shaded stylized3D materials, visible cloth seams, restrained skin pores, clean readable anatomy, consistent warm-neutral top-left key light, no ground shadow. No native pixels or enlarged old image. No text, frame numbers, grid lines, logos or watermark. Transparent gaps and negative spaces, no colored matte fringe.",
+  "references": [
+    "output/native-reference/player-reference-2.png",
+    "public/hdpack/actors/p1-native-11-20-v1.png",
+    "public/hdpack/actors/p2-native-11-20-v1.png"
+  ],
+  "source": "C:/Users/lxx/.codex/generated_images/01a23901-2ab9-7491-869e-0876898d4a6b/exec-9090a7b5-ec1c-48ec-8e06-e128da27928c.png"
+}
