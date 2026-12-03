@@ -106,3 +106,7 @@ Git素材策略：图片/音频仅本地保留，不再提交。508张图片已�
 - 候选：现有树叶/水流单人当前检查通过，暂停300帧冻结/恢复，verification/hd-kit/stage-3-dynamics.json；整关美术未终验。
 - 候选：两轮8张材质，water及第二轮soil/rock/moss通过，真实密度9.797，assets/candidates/stage-3-materials。
 - 否定：第二轮边沿横接缝RMS13.837>12，不再生成；旧整图分层和远景3.333密度仍阻塞地面/整关终验。
+
+## 第3关角色审计
+- 候选：原始单双人逐帧125个实际绑定，无可见未绑定项；低密度仅code15闪光及code21/22源激光，verification/hd-kit/stage-3-runtime-art.json。
+- 候选：闪光可用现有effects=v2默认关闭候选；激光实际解析显示，复用第2关失败记录，不重生成。
