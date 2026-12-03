@@ -1,0 +1,6 @@
+{
+  "generator": "image_gen",
+  "key": "fortress-cores",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a20cca-16ff-7483-9e8a-fca8a7f10621\\exec-04f86c4b-6af9-4669-bc28-844bda959242.png",
+  "prompt": "Create four exact matching reactor-core animation parts in a 2x2 equal-cell transparent game atlas. FIRST reference defines exact silhouettes, component arrangement and four emission states. SECOND reference is approved full fortress and must define identical ivory metal, dark recessed housing and detailed machining. Each cell has identical geometry: central circular reactor in an octagonal ring, four cardinal three-slot mechanical brackets, four diagonal bolts, and two small diagonal indicator lights in each corner. Top-left bright red/orange emission, top-right medium dark red, bottom-left completely OFF black reactor with small ivory central pin and white lower arc, bottom-right very dark maroon emission. Preserve source positions and equal 2x2 registration with small same margins; no outlines around cells. Orthographic front view. Keep nonemissive metal identical across cells. No ground, cloudy shadows, glow outside the actual source objects, background or labels. Background must have zero alpha everywhere outside the machinery. Match reactor from approved fortress closely; these parts replace its middle section."
+}

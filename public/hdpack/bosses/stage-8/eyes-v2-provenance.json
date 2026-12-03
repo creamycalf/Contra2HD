@@ -1,0 +1,6 @@
+{
+  "generator": "image_gen",
+  "source": "exec-225f97eb-e173-4636-b6e6-2e8a54a2c987.png",
+  "reference": "output/boss-references/stage-8/eyes-v2.png",
+  "prompt": "Five native eye states, 3x2 atlas; three forehead eyes and two small face eye patches. Ivory porous bone and dark graphite material. Transparent exterior. Final alpha correction requested removal of brown background and shadows; original generated alpha preserved."
+}

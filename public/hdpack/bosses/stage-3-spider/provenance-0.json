@@ -1,0 +1,6 @@
+{
+  "generator": "image_gen",
+  "n": 0,
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a20cca-16ff-7483-9e8a-fca8a7f10621\\exec-15edbec0-15ed-4f06-8724-875f36955665.png",
+  "prompt": "Edit this robot sprite: remove ALL cloudy gray-brown background, diffuse illumination, ambient mist and cast shadow surrounding and BETWEEN its legs. Preserve every metal part and exact geometry, position and framing, colors and internal recesses. Outside the physical robot, every pixel must be fully transparent alpha zero. No halo or feathered glow, no ground or backdrop. Clean isolated game sprite cutout."
+}

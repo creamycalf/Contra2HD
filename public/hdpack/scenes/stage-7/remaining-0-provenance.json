@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "stage": 7,
+  "page": 0,
+  "name": "remaining-0",
+  "reference": "output/production-3-residual-audit/stage-7/remaining-0.png",
+  "prompt": "Use case: style-transfer. Precisely registered 4x4 equal-cell transparent game atlas. Native source defines exact geometry and placement. Render dark red organic cavern walls with vivid orange vein boundaries, thin dark green sinewy diamond lattice, scattered emerald green alien skull clusters, and a tiny purple glowing organic orb where shown. Smooth detailed realistic 2.5D surfaces. Keep ALL source silhouettes, cropped edges, negative space and relative positions unchanged. No margin or grid. The black background is true alpha empty space including skull eye holes and lattice openings. Colored material opaque. Do not add skulls, platforms, roots or objects to empty regions. Keep each cell independent and empty cells empty. No letters or actors. Consistent subtle upper-left light; no glow extending beyond source footprint.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-2a5d13ba-3a7d-49fd-8208-f2893c014bd1.png"
+}

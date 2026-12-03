@@ -1,0 +1,23 @@
+{
+  "name": "superc-hd",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "start": "node scripts/serve-build.mjs --open",
+    "verify:scenes": "node scripts/test-native-background.mjs && node scripts/build-scene-production-references.mjs && node scripts/test-native-scene-modules.mjs",
+    "verify:depth": "node scripts/test-native-depth-mask.mjs",
+    "capture:scene-variants": "node scripts/capture-scene-variants.mjs && node scripts/build-scene-production-references.mjs --observed",
+    "verify:native": "node scripts/build-native-catalog.mjs && node scripts/probe-native-menu.mjs && node scripts/test-native-scene.mjs && node scripts/build-enemy-references.mjs && node scripts/build-native-levels.mjs && node scripts/build-actor-manifest.mjs"
+  },
+  "dependencies": {
+    "jsnes": "^1.2.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.2",
+    "vite": "^5.4.10"
+  }
+}

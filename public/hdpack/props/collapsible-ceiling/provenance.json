@@ -1,0 +1,7 @@
+{
+  "prompt": "Edit the one metal pipe coupler image. Keep identical photoreal weathered gunmetal material, horizontal cylinder axis, two vertical clamping bands, lighting and transparent background. CHANGE ONLY PROPORTION: the object's visible silhouette must be 16 units wide by 14 units tall, nearly square. Shorten the wide central pipe body greatly, bring both bands much closer together. Do not squeeze the circular rivet heads or stretch texture: reconstruct a physically SHORT coupler stub with a short central barrel. Two bands remain close to the ends, left and right end margins tiny. Original object reference is second image, its silhouette is authoritative. One complete coupler centered, no shadow/background/text. Transparent canvas.",
+  "tool": "built-in image_gen",
+  "source": "exec-49cd61b1-7204-4d6f-86f9-c2238b51a795.png",
+  "status": "internal-installed-awaiting-native-state-verification",
+  "installed": "public/hdpack/props/collapsible-ceiling/coupler-v2.png"
+}

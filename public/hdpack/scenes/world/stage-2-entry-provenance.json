@@ -1,0 +1,176 @@
+{
+  "status": "internal-candidate-awaiting-native-overlay-review",
+  "coordinateSpace": "native-camera",
+  "region": {
+    "x": 0,
+    "y": 2640,
+    "w": 256,
+    "h": 480
+  },
+  "references": [
+    "output/whole-level-maps/physical-art-reference/stage-2-entry.png",
+    "output/whole-level-maps/physical-solo/stage-2-observed.png",
+    "public/art-direction/v2/stage1-unified.png"
+  ],
+  "prompt": "Create a production bitmap foreground environment for a realistic next-generation 2.5D remake of Super C stage 2. Reference 1 is the exact native-camera geometry crop, a 256-by-480 world rectangle spanning two vertically consecutive screens. Reference 2 is the complete observed stage map: use it to understand this entrance's blue steel military-floor zone and the coherent upward route; DO NOT reproduce the entire long map in the output. Reference 3 establishes the desired physically detailed, realistically lit material quality only; do not use its side-view camera.\nOutput ONLY the region of Reference 1, portrait aspect ratio 256:480, high detail as large as supported. STRICT overhead orthographic game view with the exact original slight projected wall faces. Preserve all wall footprints, corners, widths, broken wall outlines, open paths and relative positions from reference 1. There is an upper-left concrete barrier, a lower-right broken concrete barrier, and a lower-left cropped wall fragment. Keep these precisely in place. Do not redesign routes or add any walls, stairs, crates or obstacles. No horizon, sky, buildings in perspective, characters, tanks, enemies, guns, vehicles, bullets, UI, text, border or grid annotations.\nReplace the blue checker-like ground with a single coherent FULLY OPAQUE dark blue-gray military steel/concrete floor across the entire canvas, with realistic broad slab joints, subtle worn blue paint, damp microtexture, fine scratches, embedded flush drainage strips and gentle reflected cold light. The black diamonds and triangles in the old pixel floor are surface pattern/shadow, NOT holes: fill them with the same solid floor and correct contact shadows. No transparency anywhere, no checkerboard transparency, no black cutout voids. Small round blue devices in the original crop are excluded from this static texture; continue uninterrupted floor under them. The real game renders dynamic devices separately.\nWall tops and faces are realistically chipped gray concrete with natural aggregate, restrained steel edge reinforcement, physically correct ambient occlusion and a consistent soft upper-left key light. Mild ominous industrial atmosphere, restrained warm electrical reflection at wall bases, but NO baked lightning or animated smoke. Realistic next-generation 3D-rendered PBR quality, crisp full-resolution textures, coherent scale, clean geometry and clear playable floor. Faithful compositional redraw of the exact reference crop, not a concept illustration.",
+  "generatedSource": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-e9327118-1e45-494f-b239-ffd5d9eebc39.png",
+  "installedCandidate": "public/hdpack/scenes/world/stage-2-entry-candidate.png",
+  "actualSize": [
+    916,
+    1717
+  ],
+  "mesh": {
+    "source": [
+      [
+        0,
+        0
+      ],
+      [
+        916,
+        0
+      ],
+      [
+        916,
+        1717
+      ],
+      [
+        0,
+        1717
+      ],
+      [
+        0,
+        158
+      ],
+      [
+        683,
+        158
+      ],
+      [
+        0,
+        270
+      ],
+      [
+        683,
+        270
+      ],
+      [
+        330,
+        620
+      ],
+      [
+        0,
+        620
+      ],
+      [
+        572,
+        505
+      ],
+      [
+        330,
+        505
+      ],
+      [
+        450,
+        818
+      ],
+      [
+        916,
+        818
+      ],
+      [
+        450,
+        1260
+      ],
+      [
+        916,
+        1260
+      ],
+      [
+        0,
+        1378
+      ],
+      [
+        204,
+        1717
+      ]
+    ],
+    "target": [
+      [
+        0,
+        0
+      ],
+      [
+        256,
+        0
+      ],
+      [
+        256,
+        480
+      ],
+      [
+        0,
+        480
+      ],
+      [
+        0,
+        48
+      ],
+      [
+        192,
+        48
+      ],
+      [
+        0,
+        80
+      ],
+      [
+        192,
+        80
+      ],
+      [
+        96,
+        176
+      ],
+      [
+        0,
+        176
+      ],
+      [
+        160,
+        144
+      ],
+      [
+        96,
+        144
+      ],
+      [
+        128,
+        240
+      ],
+      [
+        256,
+        240
+      ],
+      [
+        128,
+        368
+      ],
+      [
+        256,
+        368
+      ],
+      [
+        0,
+        400
+      ],
+      [
+        64,
+        480
+      ]
+    ]
+  },
+  "notes": [
+    "Output has continuous opaque floor and coherent overhead materials. Generated vertical landmark shifts require registration against actual native camera geometry.",
+    "Production manifest remains disabled. Wall edges, source coverage and floor-device ownership require in-game verification."
+  ]
+}

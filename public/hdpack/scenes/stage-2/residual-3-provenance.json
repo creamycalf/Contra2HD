@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 2,
+  "page": 3,
+  "prompt": "Use case: style-transfer. Exact 4x4 production atlas. Reference specifies grey metal and cream concrete panel areas in each cell. Preserve exact straight and diagonal material boundaries, all negative space, edge strips, black trim and crenellated detail. All grey and cream areas are fully opaque material. Convert to fine realistic concrete and metal surface texture with subtle 2.5D bevel at existing edges. No new shapes, props, cracks, holes, actors or labels. No padding and NO outlines between cells. Black empty space true alpha. Do NOT make the diagonal boundary into a crack: it is a clean angled change of material plane. ",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-798a512a-096a-4d38-829d-4b6a2c926998.png",
+  "reference": "output/production-3-residual-audit/stage-2/palette-3.png"
+}

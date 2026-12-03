@@ -1,0 +1,11 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22c1c-ea79-7de0-a4a1-176054be403f/exec-b2468684-43d4-446d-b0a6-2745db0df8b3.png",
+  "references": [
+    "output/boss-references/stage-8/body-0.png",
+    "output/boss-references/stage-8/eyes-v2.png",
+    "public/hdpack/bosses/stage-8/body-1-v1.png"
+  ],
+  "design": "Original final-nest material revision within existing native body/eye footprints. Layered stress-chipped ash-grey ivory, graphite folds, restrained oxblood tendons, calcified death-mask face. Original claws, dome, lower aperture and two face-eye body states retained. Five-part atlas preserves original forehead lid and small face-eye states.",
+  "scope": "Candidate bitmap replacement only; exact native state bindings unchanged, visual acceptance pending."
+}

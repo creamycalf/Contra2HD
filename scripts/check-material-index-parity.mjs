@@ -1,0 +1,14 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {pathToFileURL} from 'node:url';
+const {chromium}=await import(pathToFileURL(process.argv[2]).href),browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true}),results=[];
+try{const page=await browser.newPage();await page.route('**/@vite/client',r=>r.fulfill({contentType:'application/javascript',body:''}));await page.goto('http://127.0.0.1:5176');await page.evaluate(async()=>{const {NesCore}=await import('/src/emu/NesCore.ts'),{NativeHdRenderer}=await import('/src/render/NativeHdRenderer.ts');const core=new NesCore();core.loadRomBuffer(await(await fetch('/roms/superc.nes')).arrayBuffer());core.nativeScene.verified=true;const canvas=document.createElement('canvas');canvas.width=1024;canvas.height=960;const renderer=new NativeHdRenderer(canvas,core);await renderer.assetsReady;window.lab={core,renderer,canvas};});
+for(const [stage,frame]of [[1,6300],[2,27572],[3,33960],[3,36000],[4,50636],[5,58500],[6,67500],[7,78300],[8,85500]]){
+ const result=await page.evaluate(state=>{const{core,renderer,canvas}=window.lab;core.nes.fromJSON(state);core.nativeScene.reset();core.presentation.reset();core.nativeBackground.reset();core.stepFrame();const before=JSON.stringify(core.nes.toJSON());renderer.render();const indexed=canvas.toDataURL(),s=renderer.scenes,optimized=s.fragmentIndexes.get(s.fragments),indexedPixels=s.replacedPixels,groups=new Map();
+ for(const d of s.fragments){const columns=d.columns||4,key=d.stage+':'+columns+':'+d.signatures.length/columns,list=groups.get(key)||[];list.push(d);groups.set(key,list);}
+ // Deliberately bypass the tile index and verify every material in its shape
+ // group, exactly as the earlier linear candidate scan did.
+ s.fragmentIndexes.set(s.fragments,{get:key=>groups.get(key.split(':').slice(0,3).join(':'))||[]});renderer.render();const linearPixels=s.replacedPixels,identical=indexed===canvas.toDataURL();s.fragmentIndexes.set(s.fragments,optimized);renderer.render();return{identical,indexedPixels,linearPixels,stable:indexed===canvas.toDataURL(),readOnly:before===JSON.stringify(core.nes.toJSON())};
+ },JSON.parse(fs.readFileSync(`output/production-3-coop-visual/stage-${stage}-frame-${frame}.state.json`)));
+ assert(result.identical&&result.stable&&result.readOnly);assert.equal(result.indexedPixels,result.linearPixels);results.push({stage,frame,...result});console.log(results.at(-1));
+}
+fs.writeFileSync('output/production-3-material-edges/index-parity.json',JSON.stringify({status:'PASS',scope:'Nine actual recorded states across all eight stages; indexed native material selection produces exactly the same 1024x960 rendered PNG and covered pixel count as scanning all authored candidates.',results},null,2));
+}finally{await browser.close();}

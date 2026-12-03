@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 2,
+  "page": 2,
+  "prompt": "Use case: style-transfer. Exact production 4x4 game scene atlas. Original attached reference is shape and placement authority. Overhead military base, cream concrete, charcoal metal trim, olive green floor, orange machinery, navy metal grating. Detailed realistic 2.5D. Preserve every cell exactly at same size and position, exact silhouette, straight and diagonal panel transitions, cutouts and grey/cream material boundaries. Native dark green is SOLID OPAQUE FLOOR not transparency. Black empty areas true alpha. No padding, grid lines, fog, semitransparent material, no actors or labels. Keep all material to exact edges for seamless corresponding joins.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-deff0e4c-8b55-466f-b559-0f87b9123749.png",
+  "reference": "output/production-3-residual-audit/stage-2/palette-2.png"
+}

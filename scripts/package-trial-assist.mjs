@@ -1,0 +1,4 @@
+import fs from 'node:fs';import path from 'node:path';
+const old=path.resolve('output/releases/SuperC-HD-eight-stage-trial-2026-11-30'),root=path.resolve('output/releases/SuperC-HD-99Lives-AllStages-2026-11-30');if(fs.existsSync(root))throw Error('Do not overwrite existing release');fs.cpSync(old,root,{recursive:true});fs.cpSync('dist',path.join(root,'dist'),{recursive:true});
+fs.copyFileSync('output/trial-assist/native-report.json',path.join(root,'validation/trial-assist-native.json'));
+fs.writeFileSync(path.join(root,'99命与选关说明.txt'),'2026-11-30\n\n按用户要求加入99命和八关自由选择。默认第1关；顶部选关后点击“进入所选关”即可立即重开到该关，保留当前单/双人模式。首次选择后点“单人开始”或“双人合作”决定人数。\n\n每次开局两名玩家各99命（单人只设置1P）；原RAM保存98条备用命，加当前1命，共99。不是无敌或无限生命，死亡照常扣命。顶部显示准确命数，原版勋章HUD有显示上限。\n\n这是用户授权的试玩辅助：在原菜单初始化后指定原关号，并在开局设置生命数。不修改ROM，不使用存档注入。包内原单/双人完整通关报告是未启用这些辅助的流程基线；新增辅助另外验证16组合。\n\n美术和高清音乐仍在制作，详见试玩说明.txt。音乐参考 https://www.youtube.com/watch?v=uSXcfiArtIA 尚未接入高清音乐，本包使用原配乐和音效。\n');console.log(root);

@@ -1,0 +1,13 @@
+{
+  "generator": "image_gen",
+  "page": 6,
+  "reference": "output/production-3-material-edges/page-6",
+  "prompt": "Use case: style-transfer. Faithful Super C HD production environment edge-material atlas. Input image is exact native CHR geometry reference. Create a wide 2:1 rectangular RGBA atlas with EXACTLY 2 columns and 4 rows, eight equal wide cells (each cell has 4:1 aspect). No gutters, no drawn grid, no margins. First two rows porous grey/ivory alien bone wall fragments. Third row left purple skeletal alien vein ridge, right grey/ivory bone fragment. Bottom row purple flesh/biomechanical wall strips with brighter magenta veins, dark negative spaces. Preserve original partial shapes; no whole new skulls or extra ornaments. Transform the reference pixel materials into detailed realistic 2.5D sculpted art with consistent upper-left lighting. Keep every cell's original silhouette, placement, proportions, hue, occupied material and void boundaries. These are cropped horizontal strips of complete environment modules, not framed icons. Do not recenter, enlarge or rearrange their partial contents. Original transparent/black voids must remain actual transparent alpha; occupied material including dark shadows must remain opaque. No extra geometry, text, labels, figures, background scenes, borders or new framing. Fine nonpixel textures; no traced pixel staircase surfaces. Align all connection points exactly to the reference. IMPORTANT: dark green, grey and purple in the reference are OPAQUE material even when nearly black. Do not remove or fade any of that material. Only existing alpha-transparent voids are transparent.\nCORRECTION PRIORITY: Image1 is the native geometry reference. Image2 is the first HD draft to correct. Keep texture style but conform silhouettes to image1; material must occupy the same proportions of each cell. Do not turn dark material into transparent holes. Do not enlarge negative spaces or thin solid structures. First two rows: restore thicker grey and ivory bony structures so their original silhouette is retained. No extra large cutouts; every grey native segment remains solid. Row3 right is PURPLE, correctly keep that purple biomechanical fragment.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-64e29bd5-e143-4d6a-825a-ab10f0a75845.png",
+  "excludeCells": [
+    0,
+    1,
+    2,
+    3
+  ]
+}

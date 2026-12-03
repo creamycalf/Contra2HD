@@ -1,0 +1,4 @@
+import fs from 'node:fs';import {encodePng} from './png-utils.mjs';
+const dir='output/production-3-continuous-bone-materials',all=JSON.parse(fs.readFileSync(`${dir}/report.json`)).missing,frames=all.map((m,cell)=>({...m,id:41000+cell,aliases:[41000+cell],cell})),width=1024,height=512,pixels=Buffer.alloc(width*height*4);
+for(const m of frames)for(let y=0;y<32;y++)for(let x=0;x<32;x++){const t=(y>>3)*4+(x>>3),v=+m.signatures[t][y%8*8+x%8];if(!v)continue;const color=m.palettes[t][v];for(let dy=0;dy<8;dy++)for(let dx=0;dx<8;dx++){const i=((Math.floor(m.cell/4)*256+y*8+dy)*width+m.cell%4*256+x*8+dx)*4;pixels[i]=color&255;pixels[i+1]=color>>8&255;pixels[i+2]=color>>16&255;pixels[i+3]=255;}}
+fs.writeFileSync(`${dir}/bones.png`,encodePng(width,height,pixels));fs.writeFileSync(`${dir}/bones.json`,JSON.stringify({columns:4,rows:2,frames},null,2));

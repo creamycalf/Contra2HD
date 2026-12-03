@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 1,
+  "page": 8,
+  "version": 2,
+  "prompt": "Edit this existing Super C HD environment atlas into true alpha-transparent cutouts. EXACT square 4x4 grid of sixteen equal cells, no gutters. Preserve all sixteen cells in identical normalized registration. Preserve every wall, stair, slope, ledge, red rusty steel girder, cream bevel and concrete silhouette. Remove open black sky and air outside structures to FULL alpha transparency, retain small dark windows and recesses within solid material. Cloud cells should contain only the same purple/orange cloud fragments with transparent surroundings; no black rectangular backdrop or mountain rectangles. Smooth tiny pixel steps into natural fine chipped contours within the same overall silhouette. Physically shaded detailed 2.5D, same colors and upper-left light. No new objects, text, border, grid or background shadow. Do not shift, rotate or rearrange any module.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a211b7-5db5-7c20-864c-1860ede3c7a8/exec-1367fd68-7478-4d1c-9863-6a81cb2025b7.png"
+}

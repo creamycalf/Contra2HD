@@ -1,0 +1,36 @@
+{
+  "status": "internal-five-state-candidate-not-final-art-acceptance",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22264-8307-77f2-ae18-647e41567bbf/exec-08bd501e-c87b-4030-a5c8-b6f8ce2cc591.png",
+  "output": "boss-atlas-v2.png",
+  "prompt": "Use case background-extraction. Edit target attached5-state creature atlas. Keep canvas2048x768, exact3columns2rows layout and all5 creatures pixel aligned. Remove ALL gray/white background, baked shadow, haze and ground from between and behind creatures. True alpha0 for every background pixel, including entire bottom-right sixthcell, gaps between every rib and around silhouettes. Only solid creature material alpha255, narrow anti-aliased edge1..2px allowed. DO NOT repaint/relight/rescale/reposition/redesign creatures, add outlines or change poses. Preserve all current details and gaps. No studio backdrop, no gradients, no smoke/shadow under objects. This is a transparent isolated game animation sheet for compositing over dark landscape. The original atlas's lowalpha gray haze must disappear completely. Exact same artwork, remove backing only.",
+  "review": [
+    "Tool again visibly shows background haze; audit actual alpha and reject any baked haze.",
+    "Do not replace production Boss until art/alpha and exact five-state alignment accepted."
+  ],
+  "mapping": [
+    {
+      "frame": 0,
+      "cell": 2
+    },
+    {
+      "frame": 1,
+      "cell": 0
+    },
+    {
+      "frame": 2,
+      "cell": 1
+    },
+    {
+      "frame": 3,
+      "cell": 3
+    },
+    {
+      "frame": 4,
+      "cell": 4
+    }
+  ],
+  "limitations": [
+    "Partial body alpha remains; no final opacity acceptance.",
+    "Full rolling continuity and original every-action validation remain."
+  ]
+}

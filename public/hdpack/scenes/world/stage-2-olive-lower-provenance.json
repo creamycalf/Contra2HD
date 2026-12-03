@@ -1,0 +1,163 @@
+{
+  "status": "internal-candidate-awaiting-native-edge-review",
+  "region": {
+    "x": 0,
+    "y": 1760,
+    "w": 256,
+    "h": 560
+  },
+  "prompt": "Create a faithful realistic next-generation 2.5D foreground environment for Super C AREA 2. Reference 1 is the exact native-camera map crop (256 pixels wide by 560 high); output ONLY that region in the same 256:560 portrait aspect ratio. Reference 2 is the adjoining already-authored scene, use its TOP olive steel floor for exact material continuity and its concrete wall material. Reference 3 is the complete observed level map for context only, do not copy its full layout.\nStrict overhead orthographic game camera with the original small projected wall faces. Fully opaque floor over the entire canvas, no transparency, no black holes. The only solid architecture is two mirrored tapered concrete side barriers in the upper half, at native positions: left polygon outer x0..48 at y128, widening toward x96 by y256; right mirrored x160..256. Preserve their exact tops, sloped inner faces, and pointed lower ends. Their light top band begins at y128 (22.86% height); left top horizontal edge x8..48, inner sloping face descends to x96,y256 (45.71% height); right begins x208..248 and ends x160,y256. Preserve the narrow open central path, exactly matching reference1. No extra platforms, crates, ramps or walls. The black triangular zones below the walls are shadows on solid floor, NOT gaps or voids; continue the same olive floor, with realistic soft shadows.\nTwo tanks near y350 in reference1 are dynamic enemies: REMOVE BOTH tanks completely and show uninterrupted floor underneath. No vehicles, enemies, characters, bullets, guns, turrets, circular devices, UI, text, borders or annotations. Continuous dark military olive-painted steel floor: use EXACT same panel width about one eighth of image width, panel height half their width, fine seams, small flush rivets, irregular worn paint and subdued moisture reflections as the top olive material of reference2. Same subtle cold upper-left illumination, desaturated charcoal/olive palette, gray chipped concrete with natural aggregate and dark wall faces. High-end PBR realistic 3D rendered environment, clean structural geometry, crisp textures, ominous but readable industrial setting. No cartoon style, no pixel imitation, no baked smoke/lightning. Highest supported detail. Edge-to-edge material continuity with the neighboring olive floor, uniform grid scale and seamless tonal balance.",
+  "references": [
+    "output/whole-level-maps/physical-art-reference/stage-2-olive-lower.png",
+    "public/hdpack/scenes/world/stage-2-transition-candidate.png",
+    "output/whole-level-maps/physical-solo/stage-2-observed.png"
+  ],
+  "generatedSource": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-ffc9b14c-a762-4cd9-b7c4-39c88dec527d.png",
+  "actualSize": [
+    848,
+    1855
+  ],
+  "installedCandidate": "public/hdpack/scenes/world/stage-2-olive-lower-candidate.png",
+  "mesh": {
+    "source": [
+      [
+        0,
+        0
+      ],
+      [
+        848,
+        0
+      ],
+      [
+        848,
+        1855
+      ],
+      [
+        0,
+        1855
+      ],
+      [
+        0,
+        426
+      ],
+      [
+        143,
+        426
+      ],
+      [
+        706,
+        426
+      ],
+      [
+        848,
+        426
+      ],
+      [
+        0,
+        538
+      ],
+      [
+        143,
+        538
+      ],
+      [
+        706,
+        538
+      ],
+      [
+        848,
+        538
+      ],
+      [
+        0,
+        867
+      ],
+      [
+        310,
+        867
+      ],
+      [
+        532,
+        867
+      ],
+      [
+        848,
+        867
+      ],
+      [
+        424,
+        1000
+      ]
+    ],
+    "target": [
+      [
+        0,
+        0
+      ],
+      [
+        256,
+        0
+      ],
+      [
+        256,
+        560
+      ],
+      [
+        0,
+        560
+      ],
+      [
+        0,
+        128
+      ],
+      [
+        48,
+        128
+      ],
+      [
+        208,
+        128
+      ],
+      [
+        256,
+        128
+      ],
+      [
+        0,
+        160
+      ],
+      [
+        48,
+        160
+      ],
+      [
+        208,
+        160
+      ],
+      [
+        256,
+        160
+      ],
+      [
+        0,
+        256
+      ],
+      [
+        96,
+        256
+      ],
+      [
+        160,
+        256
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        128,
+        300
+      ]
+    ]
+  }
+}

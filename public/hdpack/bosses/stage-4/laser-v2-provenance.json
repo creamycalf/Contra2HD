@@ -1,0 +1,12 @@
+{
+  "prompt": "Create a production transparent VFX texture for the original Super C chandelier laser. Reference1 is the old beam texture to replace; reference2 is the new realistic emitter, match its ivory-white core with a subtle pale green rim. A single perfectly straight vertical continuous beam, canvas width:height1:2. The beam passes through both top and bottom edges without caps or endpoints; its brightness and cross-section are constant from top to bottom, so adjacent original OAM/background segments have no visible joins. Bright warm-white inner core occupies central35% of width. Thin restrained pale green luminous fringes transition smoothly into genuine transparency; outermost15% on both left and right entirely transparent. No opaque dark/green background, no rectangular border, no starburst, spark, smoke, emitter hardware, pedestal, text or multiple beams. Realistic film VFX light rather than a fluorescent green flat stripe. Maintain a clear readable dangerous beam. A delicate vertical filament texture is allowed but no large brightness pulsing or horizontal bands. Actual transparent RGBA, not checkerboard, black or white matte.",
+  "tool": "built-in image_gen",
+  "source": "exec-6629b9f4-7125-4255-9f21-d55780b25875.png",
+  "status": "internal-installed-awaiting-complete-boss-state-verification",
+  "sharedNativeCrop": {
+    "sx": 0.3269447576099211,
+    "sy": 0,
+    "sw": 0.3461104847801578,
+    "sh": 1
+  }
+}

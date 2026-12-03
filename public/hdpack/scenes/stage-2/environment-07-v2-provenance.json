@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 2,
+  "page": 7,
+  "version": 2,
+  "prompt": "Edit this existing HD Super C environment atlas. Preserve EXACT 4x4 grid, sixteen equal square cells, all normalized geometry and registration, same realistic 2.5D material details and colors. Only make the open black empty exterior portions TRUE alpha transparency and refine obvious tiny pixel stairs to naturally chipped fine edges. Preserve ALL dark solid surfaces, grated floor recesses, window recesses, shadows belonging to material, and tiny isolated metal fragments. Do not interpret dark blue or charcoal panels as empty. No new geometry or decorations, no layout shift, no grid/gutters, no background glow or shadow. Keep original view/projection; side view for stage1, strict overhead for stage2. All opaque complete floor/wall modules remain complete opaque squares. Keep strict overhead projection and all existing geometry; thin mesh and tiny fragments stay in their native cells.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a211b7-5db5-7c20-864c-1860ede3c7a8/exec-211b2d71-ca9d-4ee7-90fc-c986b538f745.png"
+}

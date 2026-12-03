@@ -1,0 +1,3 @@
+import fs from 'node:fs';
+const root='public/hdpack/scenes/world',m=JSON.parse(fs.readFileSync(`${root}/manifest.json`)),e=JSON.parse(fs.readFileSync(`${root}/stage-2-exit.json`)),gate=m.regions.find(r=>r.id==='stage-2-gate');
+gate.clip={x:0,y:448,w:256,h:352};m.regions=m.regions.filter(r=>r.id!=='stage-2-upper-arena');m.regions.push({id:'stage-2-upper-arena',stage:2,image:e.image,source:gate.source,coordinateSpace:'native-camera',clip:{x:0,y:136,w:256,h:312},registration:e.clip,mesh:e.mesh,preserveModules:gate.preserveModules,preserveFloor:gate.preserveFloor});fs.writeFileSync(`${root}/manifest.json`,JSON.stringify(m,null,2));console.log({upper:'Same registered bitmap for native approach, IRQ arena and exit',clip:gate.clip});

@@ -1,0 +1,7 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22c1c-ea79-7de0-a4a1-176054be403f/exec-de88b053-3d16-4516-8e3f-7d751dc8a7e5.png",
+  "reference": "output/production-sprites/effects-12-1a.png",
+  "design": "Original detonation/open smoke-ring/fragmented decay sequence, compact matte red bullet, four white-core cyan-envelope beam directions. Nine occupied cells, seven empty. Existing native bounds, CHR and palette bindings unchanged. Guarded analytic player laser rendering still supplies runtime beam core.",
+  "scope": "Installed; atlas and in-game negative/source/readability review remain distinct from full action coverage."
+}

@@ -1,0 +1,13 @@
+{
+  "status": "internal-candidate-awaiting-native-validation",
+  "tool": "built-in imagegen",
+  "prompt": "Create a production game prop atlas, realistic next-generation 2.5D materials, TRUE transparent RGBA. Reference 1 is the exact original four states of one grass-covered pop-up cannon; reference 2 is the new jungle's material and lighting style. Output 2 columns by 2 rows, four equal cells, no labels/no text/no borders. One isolated side-view low wedge-shaped armored cannon per cell. Match the ORIGINAL left-facing mechanical silhouette and original action progression, with identical moss-coated scratched warm-grey metal and worn hinges. Top left: barely opened low horizontal metal lip, barrel not extended, very low flattened silhouette. Top right: fully raised triangular/wedge side casing with short left-facing horizontal muzzle, sloped right rear and round side hinge, moss cap. Bottom left: same raised casing, barrel and assembly slightly shifted left in locked firing position, preserve exact identity. Bottom right: destroyed/sunk collapsed low hatch, dark hollow recess with only a little jagged bent metal and moss remaining, NO standing turret, no blast/fire/smoke. Objects should fill most cell width but have generous transparent padding without clipping. SIDE view, only subtly visible top surfaces, do not turn into overhead camera. Remove ALL native green background/grass rectangles, trees, forest backdrop, soil slabs: background fully transparent in each cell, only actual cannon metal and moss attached to its top visible. Native reference green is scenery not part of prop. Do not add bullets, soldiers, muzzle flash or extra barrels. Cool diffuse jungle light, photoreal PBR steel, fine corrosion, clear compact original silhouette. Canvas 1536x1024.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-6249dfe0-4e01-4b77-bfde-ae2f81b47b92.png",
+  "reference": "output/whole-map-redesign/grass-turret/native-four-poses.png",
+  "actualSize": [
+    1536,
+    1024
+  ],
+  "alphaZeroPixels": 840126,
+  "installed": "public/hdpack/props/grass-turret/body-states-v1.png"
+}

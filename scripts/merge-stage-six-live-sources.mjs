@@ -1,0 +1,3 @@
+import fs from 'node:fs';
+const root='public/hdpack/scenes/world/',all=JSON.parse(fs.readFileSync('output/review-2026-11-30/stage6-complete-sources.json')).sources;
+for(const id of ['stage-6-entry','stage-6-lower-continuation','stage-6-blue-continuous']){const p=root+id+'-sources.json',j=JSON.parse(fs.readFileSync(p)),key=v=>[v.cell,v.chrIndex,v.paletteSlot,v.signature,v.palette.join(',')].join('/'),merged=new Map(j.sources.map(v=>[key(v),v]));for(const v of all)merged.set(key(v),v);j.sources=[...merged.values()];j.scope='Independent exact original local-cell CHR/index/palette; every-frame solo/coop stage6 evidence. No wildcard palette or RGB matching.';fs.writeFileSync(p,JSON.stringify(j));console.log(id,j.sources.length);}

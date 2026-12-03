@@ -1,0 +1,12 @@
+{
+  "generator": "image_gen",
+  "stage": 4,
+  "page": 3,
+  "prompt": "Use case: style-transfer. Production 4x4 game scene atlas, sixteen equal cells, source modules at exact positions in native reference. Convert colored native geometry into detailed realistic 2.5D industrial metal. Dark cobalt ribbed conduits, grey-blue honeycomb lattice, emerald green platforms with thin light upper trim, tiny red indicators; green mechanical housing fragments where shown. Preserve every silhouette, size, position and cell-boundary crop exactly. Black negative spaces become real transparent alpha, never add connecting material or background. Solid colored surfaces opaque. No margins, no grid lines, no actors or text, no mist. Empty cells stay empty. Frame shapes are authoritative; do not invent complete objects from partial fragments.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-10a3f7fc-8052-4070-8560-a3d71f23421d.png",
+  "excludeCells": [
+    6,
+    7
+  ],
+  "reference": "output/production-3-residual-audit/stage-4/palette-3.png"
+}

@@ -1,0 +1,6 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a211b7-5db5-7c20-864c-1860ede3c7a8/exec-12115f8c-97e8-4b6d-9d17-83ed264570b0.png",
+  "prompt": "Use case: precise-object-edit. Game production asset: Super C stage 6 destroyed Suspicious Face cavern. Image 1 is authoritative native geometry, Image 2 is the existing HD material reference. Recreate image 1 with image 2's realistic ivory porous bone, subdued red connective tissue, upper-left lighting and 2.5D finish. Crucial: THREE DISTINCT concentric upward-opening U-shaped bone arcs, not a single oval. Outer arc follows left/right edges and bottom at 92% height; middle arc runs from (16%,52%) through (50%,72%) to (84%,52%); inner arc from (21%,39%) through (50%,58%) to (79%,39%). Preserve the outer top-corner partial arcs, same aspect ratio 2.5:1, exact normalized silhouettes and empty spacing of image 1. Everything black in native reference is fully transparent. No face, eyes, teeth, additional bones, scenery, text, glow or pixel art. The three bone arcs must remain visibly separated by transparent gaps. Render a transparent production sprite.",
+  "scope": "Restores three native concentric bone arcs; phase isolation checked separately."
+}

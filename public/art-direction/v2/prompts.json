@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "status": "visual-direction-only; not runtime frames",
+  "unified": {
+    "file": "stage1-unified.png"
+  },
+  "environment": {
+    "prompt": "Precise removal edit of this complete Super C HD art-direction scene. Create a clean ENVIRONMENT PLATE with exactly the same full image dimensions, camera, geometry, architecture, ground, perspective, background, framing, colors and lighting. Remove BOTH small commandos near the lower center, their weapons, their cast shadows, ALL glowing orange/white projectiles (including by right upper beam and lower right), and ALL HUD text/icons at the very top. Seamlessly reconstruct the exact concrete walkway, steel beam, rubble and sky that would have been behind those removed elements. Keep every pillar, rust-red steel beam, ground slab seam, curb and wall facade in precisely its original location. Do not redesign anything or add objects. Do not shift the ground surface, alter scene scale, crop, zoom, add padding or change the visual style. Full-bleed opaque environment image, absolutely no characters, projectiles, life icons, letters, UI or watermark. This is a scene art source plate, not a completed game level map.",
+    "file": "stage1-environment.png"
+  }
+}

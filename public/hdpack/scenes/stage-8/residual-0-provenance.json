@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 8,
+  "page": 0,
+  "prompt": "Use case: style-transfer. Production 4 by 4 scene module atlas. Attached native reference is exact placement and silhouette authority. Transform each cell independently into realistic detailed 2.5D alien environment art. Purple violet alien rib structures, diagonal organic struts and biomechanical wall membranes. Keep all 16 cells fixed, no margins or new objects. Preserve material extent edge to edge, crisp continuous corresponding boundaries. Native black gaps are transparent alpha, dark colored tissue remains opaque. No fog, no fade at edges, no grid lines, no actors or UI. Preserve all small structures.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-85dba702-1bbf-4aae-a8c1-56bc993c02ef.png",
+  "reference": "output/production-3-residual-audit/stage-8/palette-0.png"
+}

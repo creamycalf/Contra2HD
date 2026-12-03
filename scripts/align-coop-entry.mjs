@@ -1,0 +1,5 @@
+import fs from 'node:fs';import jsnes from 'jsnes';
+const [input,output]=process.argv.slice(2),lines=fs.readFileSync(input,'utf8').split(/\r?\n/),records=lines.filter(l=>l.startsWith('|')),n=new jsnes.NES({onFrame:()=>{},onAudioSample:()=>{}});n.loadROM(fs.readFileSync('public/roms/superc.nes','binary'));
+function step(line){const pads=line.split('|').slice(2,4);for(let p=1;p<=2;p++)for(let b=0;b<8;b++)n[pads[p-1][7-b]!=='.'?'buttonDown':'buttonUp'](p,b);n.frame();}for(const l of records)step(l);
+const names='RLDUTSBA';for(let f=0;f<240;f++){const r=n.cpu.mem,dx=r[0x54c]-r[0x54d],dy=r[0x532]-r[0x533],p2=2|(Math.abs(dx)>0?(dx>0?128:64):0)|(r[0x5d]&&Math.abs(dy)>0?(dy>0?32:16):0),line='|0|......B.|'+[...names].map((c,i)=>p2&(1<<(7-i))?c:'.').join('')+'||';step(line);records.push(line);if(f>32&&Math.abs(dx)<=1&&Math.abs(dy)<=1&&r[0xae]===0&&r[0xaf]===0)break;}
+fs.writeFileSync(output,lines.filter(l=>l&&!l.startsWith('|')).join('\n')+'\n'+records.join('\n')+'\n');console.log({frames:records.length,lives:n.cpu.mem.slice(0x53,0x55),x:n.cpu.mem.slice(0x54c,0x54e),y:n.cpu.mem.slice(0x532,0x534)});

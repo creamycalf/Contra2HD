@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 5,
+  "page": 2,
+  "prompt": "Use case: style-transfer. HD game production atlas 4 by 4 equal cells, each source module exactly registered to native reference. Render smooth detailed realistic 2.5D materials without changing silhouettes or positioning: olive and dark green industrial wall panels, ivory horizontal mechanical ledges, cyan/blue/violet energy-cloud fragments, grey and ivory craggy rock with saturated green moss at exact edges, circular pale mechanical ports with dark crimson interiors or cracked pale closed interior exactly as reference. Preserve existing small 5 and 6 markings where shown, no other text. Preserve each partial fragment and cropping. Source black negative areas must be transparent alpha; colored solid panels opaque. No new objects, no floor, no rim around cells, no padding or grid lines. Match material detail consistently across modules; no checkerboard or black baked background.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-5186c980-0442-4716-b13a-3a1d835e2931.png",
+  "reference": "output/production-3-residual-audit/stage-5/palette-2.png"
+}

@@ -1,0 +1,11 @@
+import fs from 'node:fs';import {pathToFileURL} from 'node:url';
+const{chromium}=await import(pathToFileURL(process.argv[2]).href),browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+try{const page=await browser.newPage();await page.goto('http://127.0.0.1:5176');const results=await page.evaluate(async()=>{
+ const{NesCore}=await import('/src/emu/NesCore.ts'),{NativeSceneRenderer}=await import('/src/render/NativeSceneRenderer.ts');const core=new NesCore();core.loadRomBuffer(await(await fetch('/roms/superc.nes')).arrayBuffer());const renderer=new NativeSceneRenderer();await renderer.load(core);const results=[];
+ for(const[stage,pack]of renderer.stages){const seen=new Set();for(const source of pack.sources){const art=pack.art.get(source.id);if(!art||seen.has(art.identity))continue;seen.add(art.identity);
+ const c=document.createElement('canvas');c.width=32;c.height=32;const ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(art.image,art.x,art.y,art.sizeX,art.sizeY,0,0,32,32);const data=ctx.getImageData(0,0,32,32).data;let nativeOccupied=0,transparentOccupied=0,lowAlphaOccupied=0,solidInterior=0,transparentInterior=0;
+ const occupied=(x,y)=>x>=0&&x<32&&y>=0&&y<32&&+source.signatures[(y>>3)*4+(x>>3)][y%8*8+x%8]>0;
+ for(let y=0;y<32;y++)for(let x=0;x<32;x++)if(occupied(x,y)){nativeOccupied++;const a=data[(y*32+x)*4+3];if(a<32)transparentOccupied++;if(a<240)lowAlphaOccupied++;if(x>=2&&x<30&&y>=2&&y<30&&[-2,-1,0,1,2].every(dy=>[-2,-1,0,1,2].every(dx=>occupied(x+dx,y+dy)))){solidInterior++;if(a<64)transparentInterior++;}}
+ if(transparentInterior||nativeOccupied===1024&&lowAlphaOccupied)results.push({stage,id:source.id,identity:art.identity,nativeOccupied,transparentOccupied,lowAlphaOccupied,solidInterior,transparentInterior});
+ }}return results.sort((a,b)=>b.transparentInterior-a.transparentInterior);
+ });fs.writeFileSync('output/native-reference/scene-art-alpha-audit.json',JSON.stringify({scope:'Diagnostic only: generated alpha versus native occupied interior. Thin silhouette differences require visual review; not an art acceptance score.',results},null,2));console.log(results.slice(0,25));}finally{await browser.close();}

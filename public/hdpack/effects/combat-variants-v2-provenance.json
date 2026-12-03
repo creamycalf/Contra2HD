@@ -1,0 +1,11 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22c1c-ea79-7de0-a4a1-176054be403f/exec-e6e0d582-d1cc-4ff8-b99e-ef1d84d303ca.png",
+  "reference": "output/production-3-actors/combat-variants.png",
+  "design": "Original matte oxidized iron grenade eight poses, three ammunition color variants, five winged M/S/L/F/R pickups. Same original code/palette/CHR, native bounds and recoil bindings. Alpha cleanup and L correction in final edit.",
+  "rejected": [
+    "exec-eaf61401 still jewel-like",
+    "exec-afa4ddf1 semi-opaque white matte and I/L error"
+  ],
+  "scope": "Installed revision; alpha corners inspected zero. Actual gameplay size and complete animation review pending."
+}

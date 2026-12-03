@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 3,
+  "page": 1,
+  "prompt": "Use case: style-transfer. Exact 4x4 production game environment atlas. Authoritative native reference attached. Side-view jungle with mossy olive rocks and ledges, bright green dense foliage and hanging vines, cobalt blue water, grey cream concrete bridge structures. Realistic HD 2.5D preserve all sixteen cell positions, silhouette, material boundaries, ledge elevations and shapes. Transparent gaps true alpha, all colored material opaque with no fog or fade. No new objects, borders, text, actors, no cell padding. ",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-04696fc0-bb78-4396-9a49-2b094399aced.png",
+  "reference": "output/production-3-residual-audit/stage-3/palette-1.png"
+}

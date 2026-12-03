@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "scope": "World-space domain/collision primitives only, not wired into gameplay. Tests 16:9/16:10 activation coverage, projectile passage beyond native edge, swept enemy collision, independent weapon expiry, signed coordinates. No claim of completed widescreen mode.",
+  "results": [
+    {
+      "aspect": 1.7777777777777777,
+      "width": 426.66666666666663,
+      "nativeCoverageRejected": true,
+      "beyondNativeEnemyVisible": true,
+      "beyondNativeProjectileRetained": true,
+      "worldImpact": 0.6125,
+      "weaponRangePreserved": true,
+      "signedWorldCoordinates": true
+    },
+    {
+      "aspect": 1.6,
+      "width": 384,
+      "nativeCoverageRejected": true,
+      "beyondNativeEnemyVisible": true,
+      "beyondNativeProjectileRetained": true,
+      "worldImpact": 0.6125,
+      "weaponRangePreserved": true,
+      "signedWorldCoordinates": true
+    }
+  ]
+}

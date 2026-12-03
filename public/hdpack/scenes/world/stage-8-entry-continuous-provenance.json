@@ -1,0 +1,213 @@
+{
+  "status": "internal-candidate-art-and-geometry-review-required",
+  "reference": "output/whole-level-maps/physical-art-reference/stage-8-entry-continuous.png",
+  "registration": {
+    "x": 0,
+    "y": 720,
+    "w": 768,
+    "h": 240
+  },
+  "prompt": "Use case: stylized-concept. Production foreground asset for a genuinely modern realistic 2.5D horror action game. Image1 is EXACT original three-screen map geometry 768x240. Rebuild as one continuous sculpted environment, orthographic side view, full canvas ratio 3.2:1, ideally 2560x800. Preserve every outer contour, walkable top surface, slope start/end and ceiling depth from reference. Purple represents solid foreground: top ceiling strip with its hanging masses; bottom thick continuous walkway flat until x352,y176 then rising to x448,y128, plateau to x576 then descending to right edge y192 approximately (reference governs exact coordinates). Keep ALL black open play space transparent. Green/blue spiral patches are NOT solid terrain: omit them, transparent air. No enemies, egg objects, bullets, characters, HUD. Material direction: massive charcoal ossified rib structures fused with weathered graphite machinery, muted bruised violet cartilage and sparse dark burgundy tendon underlayers. Build larger purposeful forms across multiple old tiles, varied bone plates wrapping support beams, recessed fibrous tissue, mechanical joints buried in growth. NO repeated skull wallpaper, NO repeated oval medallions, NO tiles, NO fluorescent purple or green, NO orange glowing edges. Convincing material roughness: mostly matte eroded bone, satin tissue, selective tiny wet glints, broad soft key light from upper left, deep coherent contact shadows. Readable lighter desaturated worn top edges where player stands, visible bevel and thickness inside original silhouette without expanding collision. Detailed cinematic AAA game asset with clear large/medium/small form hierarchy; do not make every surface equally noisy. No background painted in the transparent play space. All solid bone and tissue MUST be opaque alpha255, even dark crevices. Transparent only true air outside terrain. No text, watermark, fake checkerboard.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a226c5-e545-79b1-af6b-89e5a042a7d5/exec-05e7f8e1-cf6c-4ad2-9409-24f266933706.png",
+  "output": "output/whole-map-redesign/production-5/stage-8-entry-v1.png",
+  "actualSize": [
+    2172,
+    724
+  ],
+  "mesh": {
+    "source": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        724
+      ],
+      [
+        20,
+        0
+      ],
+      [
+        20,
+        724
+      ],
+      [
+        1075,
+        0
+      ],
+      [
+        1075,
+        724
+      ],
+      [
+        1320,
+        0
+      ],
+      [
+        1320,
+        724
+      ],
+      [
+        1820,
+        0
+      ],
+      [
+        1820,
+        724
+      ],
+      [
+        2160,
+        0
+      ],
+      [
+        2160,
+        724
+      ],
+      [
+        2172,
+        0
+      ],
+      [
+        2172,
+        724
+      ],
+      [
+        20,
+        534
+      ],
+      [
+        1075,
+        534
+      ],
+      [
+        1320,
+        390
+      ],
+      [
+        1820,
+        390
+      ],
+      [
+        2160,
+        576
+      ],
+      [
+        0,
+        534
+      ],
+      [
+        2172,
+        580
+      ]
+    ],
+    "target": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        240
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        8,
+        240
+      ],
+      [
+        384,
+        0
+      ],
+      [
+        384,
+        240
+      ],
+      [
+        480,
+        0
+      ],
+      [
+        480,
+        240
+      ],
+      [
+        640,
+        0
+      ],
+      [
+        640,
+        240
+      ],
+      [
+        760,
+        0
+      ],
+      [
+        760,
+        240
+      ],
+      [
+        768,
+        0
+      ],
+      [
+        768,
+        240
+      ],
+      [
+        8,
+        176
+      ],
+      [
+        384,
+        176
+      ],
+      [
+        480,
+        128
+      ],
+      [
+        640,
+        128
+      ],
+      [
+        760,
+        188
+      ],
+      [
+        0,
+        176
+      ],
+      [
+        768,
+        192
+      ]
+    ]
+  },
+  "installed": "public/hdpack/scenes/world/stage-8-entry-continuous-v1.png",
+  "review": [
+    "First independent sample 78884 and 79100 stable/read-only with zero sprite/border damage; 200 rows only, retained purple bands = art FAIL.",
+    "Per-column native address correction under test; no final acceptance.",
+    "Generated material still needs alpha/solid silhouette and full rolling review."
+  ],
+  "geometryCorrection": {
+    "reason": "Native screenshot and ROM module review overrides approximate prompt landmarks.",
+    "upSlopeStart": 384,
+    "upSlopeEnd": 480,
+    "downSlopeStart": 640,
+    "scope": "UV registration only; original physics untouched"
+  },
+  "validation": {
+    "scope": "Independent power-on solo movie, samples 78884 and 79100 after UV correction. Not complete level acceptance.",
+    "report": "output/whole-map-redesign/production-5/stage8-slope-fixed/verification.json",
+    "stable": true,
+    "readOnly": true,
+    "spriteDamage": 0,
+    "borderDamage": 0,
+    "rows": 232
+  }
+}

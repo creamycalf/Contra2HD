@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 6,
+  "page": 2,
+  "prompt": "Use case: style-transfer. Production 4x4 environment atlas. Reference is authoritative original 16 cells. Preserve exact silhouette, diagonals, curved bone borders, red eye sockets, ribs, and all material extents. Overhead alien lair realistic ivory bone structure with dark grey solid recessed material, glossy crimson eyes and red/blue sinewy floor areas. Keep native BLACK empty regions true transparent, but all colored material and grey recesses completely opaque. No haze or edge fading. Each cell retains position and scale, fills matching exact edges, no padding or new features. Realistic HD 2.5D, matching ivory bone lighting of previous assets. No text or actors.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-263c6aad-46ed-4262-b341-a5f4f74606fa.png",
+  "reference": "output/production-3-residual-audit/stage-6/palette-2.png"
+}

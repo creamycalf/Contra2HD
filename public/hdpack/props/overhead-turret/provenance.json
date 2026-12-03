@@ -1,0 +1,21 @@
+{
+  "status": "internal-candidate-awaiting-live-validation",
+  "prompt": "Production asset for Super C AREA 2: one coherent realistic next-generation 2.5D complete rotating turret, six animation states, transparent background. The reference image shows the exact six original native full turret poses in reading order: right, down-right, down, down-left, left, destroyed. Match this reference layout exactly. Reproduce the SAME whole square armored pedestal and hemispherical gun for all states, changing only the cannon yaw and destruction. Original top-down orthographic camera with shallow visible lower/front bevel; no isometric tilt. Each pedestal is a square pale weathered concrete/armor slab, clipped bevel corners, dark metal lower lip with tiny green central indicator and three narrow white slots at bottom. Center of the round steel gun dome is about x32,y25 in each64x64 cell; its diameter approximately32. Short thick cannon points horizontally right, southeast, down, southwest, left respectively. These are five consistent yaw rotations of the same gun, no multiple cannons and no mismatched base. The sixth is the identical base and lower indicator with the entire dome destroyed into a blackened, opaque, crumpled metal cavity and bent rim; do not remove the base or create a transparent hole. Original tiny black perimeter is alpha outside silhouette only.\nEXACT SHEET: THREE equal columns and TWO equal rows, six square cells, landscape 3:2 aspect, clear transparent margins about5% inside each cell. Row1=right, down-right, down; row2=down-left, left, destroyed. All six bases identical dimensions, identical alignment, straight parallel edges, all fully visible, no perspective drift. Soft cool upper-left illumination, desaturated warm-gray concrete/armor, dark gunmetal, realistic brushed steel wear, rivets, subtle oily grime, micro surface detail. Physical PBR AAA military-horror game quality, restrained realistic highlights, not glossy toy, not cartoon. Do not redesign the round dome into a tank, tower or human. Whole base and gun as a single continuous object in every cell, no fragment tiling. No olive floor baked in, no text, labels, UI, characters, bullets, muzzle flashes, smoke, loose flying debris, particles or cell borders. True RGBA transparent exterior, metal cavity opaque. High detail and sharp silhouettes.",
+  "references": [
+    "native-six-poses.png"
+  ],
+  "generatedSource": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-12507558-6e76-46de-bfed-ce4a4cffe801.png",
+  "installed": "public/hdpack/props/overhead-turret/body-states-v1.png",
+  "actualSize": [
+    1536,
+    1024
+  ],
+  "atlas": [
+    3,
+    2
+  ],
+  "notes": [
+    "Native complete reference: native-six-poses.png; all-poses.json records four power-on observed states and two original ROM-decoded states.",
+    "Generated RGBA contains transparent exterior; complete pedestal and dome rendered together."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "status": "internal-whole-cap-ports-candidate",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22264-8307-77f2-ae18-647e41567bbf/exec-cd098e7a-34df-4dd0-ab17-e3190cecc319.png",
+  "output": "boss-ports-v1.png",
+  "prompt": "Production realistic2.5D alien animation sheet. EXACT layout1column3rows, each row very wide6:1 aspect, overall2:1 canvas e.g1536x768. Input1 exact original ROM geometry: each row contains THREE evenly spaced separate small hanging bony emission ports, each32x16native. Row1 fully closed rounded bony lobe, row2 half open with two thin hanging side claws, row3 fully open wider curled claws/dark cavity; match original positions and occupied silhouette. Input2 material/identity reference: these are the THREE LOWER LOBES at bottom of this boss, do NOT draw full creature or any upper face/arms. Derive ports directly from same lower lobes of input2 with weathered ivory chitin, dark sinew seams and tiny restrained red inner cavity. Keep exactly same size/light/outline across portstates except opening parts. Three ports per row, SAME model repeated; closed row1 small solid tapered central lobe only, halfopen row2 adds two hanging side prongs, open row3 curved claw pair opens laterally. Original source shape authoritative, no gold bone/toy/plastic. Realistic fine porous bone and microcracks. Each row group fits96x16original shape, smalltransparent margins, no interrow bleed, no backdrop/smoke/glow/shadow. All other pixels true alpha0 including air belowclosedports and all gaps. Solidbone alpha255 with only narrowedge antialias. No text/gridlines/labels/skulls or extra characters. DO NOT add upperbody/bossface. Precisely3ports eachrow,9isolatedports total.",
+  "grid": [
+    1,
+    3
+  ],
+  "review": [
+    "Triple port group per row; crop native occupied bounds separately for closed8/half16/open8.",
+    "All three states need original actual flow matching and wrong-pattern rejection; whole Boss art still unaccepted."
+  ],
+  "installed": "public/hdpack/bosses/stage-5/three-port-states-v1.png",
+  "nativeRegion": {
+    "x": 16,
+    "y": 56,
+    "w": 96,
+    "h": 24
+  },
+  "patternSource": "boss-port-cap-templates.json",
+  "limitations": [
+    "Original16-high terminal-only composition produced duplicated parent organ; failure screenshots retained.",
+    "Current full cap composition and whole-body poses require final visual action review."
+  ]
+}

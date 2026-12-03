@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 1,
+  "page": 1,
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-710932a3-5c08-4f0d-9521-4006d309caaf.png",
+  "prompt": "Use case: style-transfer. Exact 4x4 production environment atlas from authoritative native reference. Military harbor: cream/grey concrete wall panels and diagonal bracing, red steel girders, purple/orange cloud fragments. Convert native shapes to realistic high-definition 2.5D materials while retaining exact cell locations, scale, internal material boundaries and silhouette. All reference colored material is opaque including darkest colors; actual black empty spaces are true alpha. No fog, fading edges, or cell padding. No new actors, text, structures, outlines or borders. Seamless corresponding edges, consistent lighting. ",
+  "reference": "output/production-3-residual-audit/stage-1/palette-1.png"
+}

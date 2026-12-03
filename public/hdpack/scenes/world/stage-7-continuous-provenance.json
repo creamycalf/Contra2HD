@@ -1,0 +1,18 @@
+{
+  "status": "Internal installed continuous-scene candidate; complete final-game acceptance pending",
+  "scope": "Stage7 entry y0..1568, angular throat y1504..2192, lower platforms/cavern y2112..3360. Original masks, damage/cleared patterns and destroyed-spawn module identities authorize drawing; no simulation writes.",
+  "sources": {
+    "entry": "exec-9e1c84a6-7212-468a-92c7-ea756eff47e3",
+    "throat": "exec-23113c1a-48aa-4275-8468-cd7f834554f2",
+    "lower": "exec-b5c8dccc-10c2-4371-baaf-73649e2fae23"
+  },
+  "technicalEvidence": [
+    "output/production-6/stage7-throat/report.json",
+    "output/production-6/stage7-throat-coop/report.json",
+    "output/production-6/final-art/stage7-complete-sources.json",
+    "output/production-6/final-art/stage7-destroyed-spawn-sources.json"
+  ],
+  "limitations": "Diagnostic sample checks do not certify every source/action or every frame. Full power-on 72000 sample preserved before destroyed-spawn correction; current correction checked in snapshot72000. No full updated solo/coop render acceptance yet. Rejected white nest asset is excluded.",
+  "latestValidation": "PRODUCTION_6_DELIVERY_PROGRESS_2026-12-01.md",
+  "finalAcceptance": false
+}

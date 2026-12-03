@@ -1,0 +1,202 @@
+{
+  "rom": "superc.nes",
+  "prgKB": 128,
+  "chrKB": 128,
+  "totalTiles": 8192,
+  "scale": 4,
+  "tilePx": 32,
+  "pages": [
+    {
+      "page": 0,
+      "file": "chr_page_00.png",
+      "firstTile": 0,
+      "tileCount": 256
+    },
+    {
+      "page": 1,
+      "file": "chr_page_01.png",
+      "firstTile": 256,
+      "tileCount": 256
+    },
+    {
+      "page": 2,
+      "file": "chr_page_02.png",
+      "firstTile": 512,
+      "tileCount": 256
+    },
+    {
+      "page": 3,
+      "file": "chr_page_03.png",
+      "firstTile": 768,
+      "tileCount": 256
+    },
+    {
+      "page": 4,
+      "file": "chr_page_04.png",
+      "firstTile": 1024,
+      "tileCount": 256
+    },
+    {
+      "page": 5,
+      "file": "chr_page_05.png",
+      "firstTile": 1280,
+      "tileCount": 256
+    },
+    {
+      "page": 6,
+      "file": "chr_page_06.png",
+      "firstTile": 1536,
+      "tileCount": 256
+    },
+    {
+      "page": 7,
+      "file": "chr_page_07.png",
+      "firstTile": 1792,
+      "tileCount": 256
+    },
+    {
+      "page": 8,
+      "file": "chr_page_08.png",
+      "firstTile": 2048,
+      "tileCount": 256
+    },
+    {
+      "page": 9,
+      "file": "chr_page_09.png",
+      "firstTile": 2304,
+      "tileCount": 256
+    },
+    {
+      "page": 10,
+      "file": "chr_page_10.png",
+      "firstTile": 2560,
+      "tileCount": 256
+    },
+    {
+      "page": 11,
+      "file": "chr_page_11.png",
+      "firstTile": 2816,
+      "tileCount": 256
+    },
+    {
+      "page": 12,
+      "file": "chr_page_12.png",
+      "firstTile": 3072,
+      "tileCount": 256
+    },
+    {
+      "page": 13,
+      "file": "chr_page_13.png",
+      "firstTile": 3328,
+      "tileCount": 256
+    },
+    {
+      "page": 14,
+      "file": "chr_page_14.png",
+      "firstTile": 3584,
+      "tileCount": 256
+    },
+    {
+      "page": 15,
+      "file": "chr_page_15.png",
+      "firstTile": 3840,
+      "tileCount": 256
+    },
+    {
+      "page": 16,
+      "file": "chr_page_16.png",
+      "firstTile": 4096,
+      "tileCount": 256
+    },
+    {
+      "page": 17,
+      "file": "chr_page_17.png",
+      "firstTile": 4352,
+      "tileCount": 256
+    },
+    {
+      "page": 18,
+      "file": "chr_page_18.png",
+      "firstTile": 4608,
+      "tileCount": 256
+    },
+    {
+      "page": 19,
+      "file": "chr_page_19.png",
+      "firstTile": 4864,
+      "tileCount": 256
+    },
+    {
+      "page": 20,
+      "file": "chr_page_20.png",
+      "firstTile": 5120,
+      "tileCount": 256
+    },
+    {
+      "page": 21,
+      "file": "chr_page_21.png",
+      "firstTile": 5376,
+      "tileCount": 256
+    },
+    {
+      "page": 22,
+      "file": "chr_page_22.png",
+      "firstTile": 5632,
+      "tileCount": 256
+    },
+    {
+      "page": 23,
+      "file": "chr_page_23.png",
+      "firstTile": 5888,
+      "tileCount": 256
+    },
+    {
+      "page": 24,
+      "file": "chr_page_24.png",
+      "firstTile": 6144,
+      "tileCount": 256
+    },
+    {
+      "page": 25,
+      "file": "chr_page_25.png",
+      "firstTile": 6400,
+      "tileCount": 256
+    },
+    {
+      "page": 26,
+      "file": "chr_page_26.png",
+      "firstTile": 6656,
+      "tileCount": 256
+    },
+    {
+      "page": 27,
+      "file": "chr_page_27.png",
+      "firstTile": 6912,
+      "tileCount": 256
+    },
+    {
+      "page": 28,
+      "file": "chr_page_28.png",
+      "firstTile": 7168,
+      "tileCount": 256
+    },
+    {
+      "page": 29,
+      "file": "chr_page_29.png",
+      "firstTile": 7424,
+      "tileCount": 256
+    },
+    {
+      "page": 30,
+      "file": "chr_page_30.png",
+      "firstTile": 7680,
+      "tileCount": 256
+    },
+    {
+      "page": 31,
+      "file": "chr_page_31.png",
+      "firstTile": 7936,
+      "tileCount": 256
+    }
+  ]
+}

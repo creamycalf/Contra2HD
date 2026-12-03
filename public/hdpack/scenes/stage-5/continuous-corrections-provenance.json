@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "stage": 5,
+  "page": 4,
+  "name": "continuous-corrections",
+  "reference": "output/production-3-continuous-materials-solo-stage-5/corrections.png",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-d598c0ee-9440-44c4-99ef-3cfa6662ff46.png",
+  "prompt": "Render this exact 2 by 2 game atlas layout as detailed smooth HD 2.5D bone architecture on genuine transparent background. Each cell is a 512x512 square at exactly the positions in reference 1. Keep the second reference's aged ivory bone cannon material. NO additional objects, margins, grid lines, labels, frames, padding or recentering. TOP LEFT: the complete circular bone wall cannon fills its square, its off-white spherical center has a narrow twin-barrel stalk pointing exactly HORIZONTALLY LEFT (9 o'clock); retain its orange-red recessed ring. TOP RIGHT: reproduce ONLY the partial bone-and-stone bridge/beam arrangement at the exact reference coordinates: the top quarter is empty transparent, horizontal narrow slabs start about y28% of this cell, vertical/diagonal supports in its lower half, opaque low bottom base. Do not extend anything into another cell. BOTTOM LEFT: ONLY the tiny clipped ivory/grey hanging bone structure attached to the TOP-LEFT corner of this cell, occupying roughly x0..25%, y0..31%; all the rest completely transparent. BOTTOM RIGHT: ONLY the cropped row of pale bone arches at the TOP EDGE of its cell, height about 31% of the cell, all below fully transparent. Crucial: do not center or enlarge the two bottom fragments, do not invent a whole door, do not combine the top-right and bottom-right into one scaled fixture. Reference 1 controls all geometry and holes, reference 2 only material. Smooth curves and coherent fossil details, grey recessed shadow surfaces remain opaque, black exterior and open gaps are alpha, no pixel blocks or stair steps. Square output."
+}

@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 1,
+  "name": "alpha-panel-224",
+  "reference": "output/production-3-alpha-review/panel-224.png",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-03a6a928-dcab-4e70-aa55-27cf6b5b29a8.png",
+  "prompt": "ONE square production game architecture cutout sprite, exact registration/geometry of reference1. Reference2 only material style. Original beige=fully opaque warm ivory concrete; grey=fully opaque charcoal concrete; white=solid highlighted trim. BLACK=fully transparent OPEN AIR, absolutely no drawing in those black regions. Not dark recesses: these are cut-through air holes. No soft background gradient, haze, shadows outside solid shapes, checkerboard or glass. Fine realistic 2.5D concrete grain and subtle upper-left lighting, no extra architecture, no inset margin, occupy full canvas boundaries exactly as original. Complex stair and diagonal wall. Upper-right large solid ivory region bounded on left by a downward-right slant. Lower-right has solid charcoal diagonal wall, stepped ivory highlights. Left side has three stair recesses: each original black shape is a transparent air hole, with ivory stepped treads and charcoal rim. Preserve all grey solid planes, all ivory solid planes including large top and right. Original black stair gaps and diagonal narrow gap stay entirely empty alpha zero."
+}

@@ -1,0 +1,3 @@
+[submodule "references/nes-super-c"]
+	path = references/nes-super-c
+	url = https://github.com/vermiceli/nes-super-c.git

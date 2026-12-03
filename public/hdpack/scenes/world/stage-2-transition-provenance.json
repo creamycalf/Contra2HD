@@ -1,0 +1,119 @@
+{
+  "status": "internal-candidate-awaiting-seam-review",
+  "target": "output/whole-map-redesign/stage-2-transition-first.png",
+  "reason": "Blue slab grid eight columns differs from adjacent broad slab scale. First result not installed.",
+  "prompt": "Edit reference 1 (the olive-green to blue-floor transition region) to match the adjacent material in reference 2. Correct ONLY the BLUE FLOOR'S SLAB SCALE and seams; keep the olive green upper zone, horizontal threshold location, concrete fragment, bottom partial wall, lighting, canvas proportions and every structural edge unchanged.\nThe blue floor currently has eight narrow columns of small square plates, which is wrong. Replace that blue-floor pattern with the SAME broad industrial blue-gray slabs as reference 2: vertical primary joints near 15%, 49%, and 80% of canvas width, about three broad full slab columns with partial edge columns; broad irregular rectangular slabs in height, about 350 to 450 output pixels high. Use the same subtle fine scratches, blue paint density, wet low-gloss highlights, embedded very thin flush drainage lines and metallic border detail as reference 2. No narrow checkerboard grid. Keep every concrete wall boundary unchanged, and preserve the exact blue/olive transition location. Do not add any object. Entire output is opaque. No actors, vehicles, devices, text, UI, sky, transparency or black void. The output remains a straight-down orthographic game environment texture at the exact original aspect ratio, not an illustration. Reference 2 is material scale guidance only; do not copy its extra walls into reference1.",
+  "generatedSource": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-ac4aaa13-64fc-4237-95d9-092221f3a1ef.png",
+  "firstRejectedSource": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-e91c6d86-b97a-4b2e-bfbe-539474157aff.png",
+  "actualSize": [
+    916,
+    1717
+  ],
+  "mesh": {
+    "source": [
+      [
+        0,
+        0
+      ],
+      [
+        916,
+        0
+      ],
+      [
+        916,
+        1717
+      ],
+      [
+        0,
+        1717
+      ],
+      [
+        0,
+        592
+      ],
+      [
+        916,
+        592
+      ],
+      [
+        0,
+        627
+      ],
+      [
+        916,
+        627
+      ],
+      [
+        0,
+        1402
+      ],
+      [
+        0,
+        1596
+      ],
+      [
+        655,
+        1596
+      ],
+      [
+        655,
+        1717
+      ]
+    ],
+    "target": [
+      [
+        0,
+        0
+      ],
+      [
+        256,
+        0
+      ],
+      [
+        256,
+        480
+      ],
+      [
+        0,
+        480
+      ],
+      [
+        0,
+        160
+      ],
+      [
+        256,
+        160
+      ],
+      [
+        0,
+        176
+      ],
+      [
+        256,
+        176
+      ],
+      [
+        0,
+        400
+      ],
+      [
+        0,
+        448
+      ],
+      [
+        192,
+        448
+      ],
+      [
+        192,
+        480
+      ]
+    ]
+  },
+  "notes": [
+    "Initial narrow blue slab grid rejected. Revision uses adjoining broad blue slab scale.",
+    "Shared wall remains owned by entry region. Transition ends at worldy2640 before its wall geometry.",
+    "Native palette/CHR changes, dynamic tank ownership and cross-region seams still require replay checks. Manifest disabled."
+  ]
+}

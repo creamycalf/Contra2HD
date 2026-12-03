@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-25",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: style-transfer. Production transparent 4x4 game sprite atlas for a faithful Super C HD remaster. The attached image is the exact native pose/layout reference. Recreate each occupied equal cell as detailed realistic 2.5D game art, not pixel art or a filter. Keep the exact reference object count, order, orientation, proportions, silhouette, internal negative spaces and per-frame differences. One isolated subject per occupied cell, no cross-cell elements. Square atlas, 4 equal columns and 4 equal rows. Maintain transparent padding around each object so the complete silhouette fits each cell. Consistent warm upper-left key light, soft cool rim light, crisp natural materials readable at small game size. No background, floor, labels, text, grid, border, watermark or cast shadows. Truly transparent background and empty cells. 14 occupied cells. First nine: same armored tank gunner seen from overhead three-quarter angle, seated/embedded waist, holding heavy cannon pointing downward, diagonal down-left and directly left. Row1 col1-3 red armor; row1 col4 and row2 col1-2 green armor; row2 col3-4 and row3 col1 blue armor. Match identical armor design and exact gun angle/pose. Row3 col2 through row4 col2 are five states of two narrow metallic blue electrode towers with pale cyan electricity between them; match precise arc locations. Last two cells empty.",
+  "reference": "output/verified-enemy-references/mechanized.png",
+  "image": "mechanized-v1.png",
+  "scope": "Native CHR verified production sprites. Complete live gameplay verification pending."
+}

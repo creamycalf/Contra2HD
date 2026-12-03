@@ -1,0 +1,10 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-76e92958-c3e7-4e4f-8a4e-a61cb30e0863.png",
+  "prompt": "Use case: precise-object-edit. Repair the FIRST image, a Super C HD game terrain atlas. SECOND image is the authoritative original native geometry layout, same 4 columns x4 rows. Keep existing detailed concrete, steel and cloud art style and exact cell alignment. TWO REQUIRED FIXES: (1) Remove ALL thin white/grey rectangular grid outlines and cell borders throughout the atlas, especially around alpha-transparent sky regions. No boundary strokes or rectangles should remain; transparency must go cleanly to the edge wherever no material exists in reference. Do not remove real floor rails or concrete structural seams. (2) Restore the MISSING CLOUD in row4 column1: native source has a purple cloud with orange-yellow sunset underside occupying ONLY x=28.125% to100% and y=0% to25% of that one square cell, touching its TOP and RIGHT edges. The rest of that cell is fully transparent. This small cloud must connect to the cloud in row3 col1 above and the row4 col2 cloud to its right. Render it in exactly the same vivid dark purple/orange style as the other clouds. Do not leave this cell empty. Keep all sixteen cells, no padding or rearrangement, no drawn grid, no added text, no new objects, no checkerboard baked into image. Preserve genuine transparent alpha wherever original reference has empty sky.",
+  "references": [
+    "public/hdpack/scenes/stage-1/environment-08-v2.png",
+    "output/scene-atlas-references/stage-1-page-08.png"
+  ],
+  "changes": "Remove baked rectangular atlas border strokes and restore missing native cloud ID132 (cell12)."
+}

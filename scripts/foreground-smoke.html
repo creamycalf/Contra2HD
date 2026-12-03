@@ -1,0 +1,20 @@
+<!doctype html><html><meta charset="utf-8"><style>body{background:#10151b;color:#fff;font:16px system-ui;margin:24px}canvas{width:768px;height:720px}#result{max-width:1050px}</style><h1>第一关 · 高清前景素材接入</h1><p id="result">RUNNING</p><canvas width="1024" height="960"></canvas><script type="module">
+import {FaithfulHdRenderer} from '/src/render/FaithfulHdRenderer.ts';import {findPatch} from '/src/render/ExactPatchMatcher.ts';
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d'),renderer=new FaithfulHdRenderer(canvas);
+try{
+ await renderer.assetsReady;if(!renderer.status.startsWith('已接入'))throw Error(renderer.status);
+ const data=await fetch('/output/original-reference/stage1-foreground-frame.json').then(r=>r.json()),frame=Uint32Array.from(data.pixels,p=>(p|0xff000000)>>>0),before=frame.slice(),mask=Uint8Array.from(data.mask),state={stage:0,scrollX:data.scrollX};
+ const pack=await fetch('/hdpack/faithful-pack.json').then(r=>r.json());const regions=[];const counts={};
+ for(const p of pack.entries){const ref=await fetch(p.reference).then(r=>r.json());const matches=findPatch(frame,256,240,ref);counts[p.id]=matches.length;for(const m of matches)regions.push({...m,width:ref.width,height:ref.height});}
+ if(Object.values(counts).some(n=>n===0))throw Error('Asset did not match '+JSON.stringify(counts));
+ renderer.mode='classic';renderer.render(frame,0,state,mask);const original=ctx.getImageData(0,0,1024,960).data;
+ renderer.mode='hd';renderer.render(frame,0,state,mask);const hd=ctx.getImageData(0,0,1024,960).data;let changed=0;
+ for(let y=0;y<960;y++)for(let x=0;x<1024;x++){const i=(y*1024+x)*4;if(original[i]!==hd[i]||original[i+1]!==hd[i+1]||original[i+2]!==hd[i+2]){changed++;const nx=Math.floor(x/4),ny=Math.floor(y/4);if(!mask[ny*256+nx]&&!regions.some(r=>nx>=r.x&&nx<r.x+r.width&&ny>=r.y&&ny<r.y+r.height))throw Error('Changed outside mask or reference');}}
+ if(frame.some((v,i)=>v!==before[i]))throw Error('Native frame mutated');
+ // A foreign opaque pixel inside every mapped region must survive the replacement pass.
+ for(const r of regions){const occluded=frame.slice(),x=r.x+Math.floor(r.width/2),y=r.y+Math.floor(r.height/2);occluded[y*256+x]=0xff19fe37;const occlusionMask=mask.slice();occlusionMask[y*256+x]=0;renderer.render(occluded,0,state,occlusionMask);const c=ctx.getImageData(x*4+2,y*4+2,1,1).data;if(c[0]!==55||c[1]!==254||c[2]!==25)throw Error('Occluder overwritten');}
+ for(const p of pack.entries.filter(p=>p.cutout)){const im=new Image();im.src=p.image;await im.decode();const a=document.createElement('canvas');a.width=im.width;a.height=im.height;const ac=a.getContext('2d');ac.drawImage(im,0,0);const alpha=ac.getImageData(0,0,a.width,a.height).data;let zero=0;for(let i=3;i<alpha.length;i+=4)if(alpha[i]===0)zero++;if(zero<alpha.length/40)throw Error('Missing cutout alpha');}
+ renderer.render(frame,0,state,mask);
+ document.querySelector('#result').textContent=`PASS · ${JSON.stringify(counts)} · ${changed} changed pixels confined to approved areas; occluders preserved; native frame immutable; cutout alpha verified. This is an integration sample, not finished art coverage.`;
+}catch(e){document.querySelector('#result').textContent='FAIL '+e.stack;}
+</script></html>

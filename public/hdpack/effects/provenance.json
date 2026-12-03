@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "date": "2026-11-24",
+  "assets": [
+    {
+      "id": "effects-02-11",
+      "file": "effects-02-11-v1.png",
+      "method": "Built-in image_gen",
+      "reference": "output/production-sprites/effects-02-11.png",
+      "prompts": [
+        "Production transparent sprite atlas for Super C HD, replacing the exact reference atlas in a native game renderer. 4 columns by 4 rows, 1024x1024 square, sixteen equal 256x256 cells. Keep original cell ordering and each object's aspect ratio, direction and silhouette. All sixteen cells occupied. Row 1: four-pronged small impact flash; filled small explosion; hollow small explosion ring; compact red-hot bullet with white core. Row 2: metallic hot projectile; small horizontal flying weapon capsule; winged metal badge letter M; winged metal badge letter S. Row 3: winged metal badges with exact letters L, F, R, B. Row 4: winged falcon emblem without letter; sharp starburst explosion; clustered larger explosion; decaying explosion embers. Realistic 2.5D materials: orange red incandescent plasma with brilliant small white core, physically shaded gunmetal/copper capsules and metallic winged weapon badges, restrained luminous edge so bullet hitbox stays readable. Center each object within its own cell with generous transparent padding, no crossing cells, no grid lines, no captions or extra symbols. Badge letters only as specified. Treat source image as exact composition and shape reference, not a pixel-art style. Genuine alpha transparency, transparent holes in ring explosions, no black matte, no background scene, no characters. This is final-use sprite production, not concept art.",
+        "Edit this transparent 4x4 sprite atlas. Preserve cell order, all badge letters and object identities. Critical corrections: row 1 column 4 must be a SMALL SPHERICAL RED-ORANGE BULLET with white glint, NOT a medical cross, badge or health pickup. Row 2 column 1 must be a compact spherical metallic red bullet with white glint, not a large equipment housing. Reduce EVERY object so ALL visible pixels including embers/glow fit inside the central 70% of its own equal-size cell, with completely empty 15% margins on all sides; no particles crossing cells. Keep genuinely transparent background and ring holes. Crisp game assets, no extra text. Exactly four equal columns and four equal rows."
+      ],
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a20cca-16ff-7483-9e8a-fca8a7f10621\\exec-b7e395b1-f3fa-4e6a-8c3e-2c3b390645cb.png"
+    },
+    {
+      "id": "effects-12-1a",
+      "file": "effects-12-1a-v1.png",
+      "method": "Built-in image_gen",
+      "reference": "output/production-sprites/effects-12-1a.png",
+      "prompts": [
+        "Production transparent sprite atlas for Super C HD, replacing the exact reference atlas in a native game renderer. 4 columns by 4 rows, 1024x1024 square, sixteen equal 256x256 cells. Keep original cell ordering and each object's aspect ratio, direction and silhouette. Only the first nine cells occupied; remaining seven cells fully transparent. Row 1: full bright explosion ball; open circular explosion ring; faint decaying ring; vertical narrow laser. Row 2: horizontal laser; upward-right slash laser; downward-right slash laser; compact hot projectile. Row 3 column 1: full compact explosion ball. Realistic 2.5D materials: orange red incandescent plasma with brilliant small white core, physically shaded gunmetal/copper capsules and metallic winged weapon badges, restrained luminous edge so bullet hitbox stays readable. Center each object within its own cell with generous transparent padding, no crossing cells, no grid lines, no captions or extra symbols. Badge letters only as specified. Treat source image as exact composition and shape reference, not a pixel-art style. Genuine alpha transparency, transparent holes in ring explosions, no black matte, no background scene, no characters. This is final-use sprite production, not concept art.",
+        "Edit this transparent 4x4 sprite atlas. Preserve original first nine occupied cells and keep other seven cells completely transparent. Critical correction: row 2 column 4 must be a SMALL SPHERICAL RED-ORANGE BULLET with small white glint, not a pod or equipment housing. Reduce EVERY object so ALL visible pixels including embers/glow fit inside the central 70% of its own cell with completely empty 15% margins. In particular the horizontal laser in row 2 column 1 must not touch the sheet edge or neighboring cells. Keep laser directions, circular ring holes, and genuinely transparent background. Exactly four equal columns and four equal rows.",
+        "Remove ALL background and backdrop glow from this sprite atlas. Make the white/gray/pink sheet background COMPLETELY TRANSPARENT with actual alpha=0, including inside ring holes and all seven empty cells. Preserve only the nine distinct fireball, ring, laser and bullet objects in exactly their existing cells and orientations. No white matte, no black matte, no background haze, no sheet-wide glow. Keep localized bright fire detail belonging to each object. Do not add anything. This is background removal for a production transparent game atlas."
+      ],
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a20cca-16ff-7483-9e8a-fca8a7f10621\\exec-33de984e-2880-4030-97a5-46df8bb336a3.png"
+    }
+  ]
+}

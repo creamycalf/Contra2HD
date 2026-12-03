@@ -1,0 +1,162 @@
+{
+  "status": "internal-candidate-awaiting-native-edge-review",
+  "region": {
+    "x": 0,
+    "y": 1280,
+    "w": 256,
+    "h": 560
+  },
+  "prompt": "Create a production continuous foreground bitmap for the realistic next-generation 2.5D Super C AREA 2 military interior. Reference1 is EXACT native-camera geometry, a 256x560 crop; output only that crop at the same portrait aspect ratio. Reference2 is the immediately adjacent authored olive floor and concrete barrier, match material, floor panel grid width, tones and lighting exactly. Reference3 is the complete actually observed level, context only.\nOverhead orthographic view, same small projected wall faces as native reference. Fully opaque solid olive steel floor across the whole image; black grid diamonds and black triangles in reference1 are floor shadows/patterns, never holes. One large cropped concrete structure occupies the upper-right: at native x128..256 its flat slab roof starts y80 and ends near y144 with a ragged chipped horizontal front lip; below that lip, a tall dark concrete/steel braced face extends down to y288. Keep the left edge exactly x128, base y288 and roof top y80, relative to full256x560 canvas. Its right edge is cropped by image border. Preserve the tiny cropped wall fragments at the very top edge as in reference1. Main walkway on the left and lower half stays open, without new obstacles. Use high-detail chipped gray concrete with exposed natural aggregate and restrained steel reinforcement, subtle shadows on floor. Two round gun emplacements at (96,192) and (32,320) in reference1 are dynamic enemies: omit BOTH entirely including bases; uninterrupted olive floor there. No tanks, turrets, actors, bullets, text, UI, decorations that resemble obstacles.\nFloor is the same desaturated dark olive painted steel from reference2: panels width about 1/8 canvas width, fine joints, small flush corner rivets, subtle irregular wear, understated damp reflections and dirt. Consistent realistic upper-left soft cool key, deep readable charcoal wall faces, restrained ominous industrial mood. Real PBR 3D materials, crisp detail, no cartoon or pixel smoothing. No baked fog or lightning. Strict faithful geometry, no perspective vanishing point, no isometric angle, no added building or floor steps. Highest supported resolution, edge-to-edge composition.",
+  "references": [
+    "output/whole-level-maps/physical-art-reference/stage-2-olive-middle.png",
+    "output/whole-map-redesign/stage-2-olive-lower-candidate.png",
+    "output/whole-level-maps/physical-solo/stage-2-observed.png"
+  ],
+  "generatedSource": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-6aba6d11-57ae-44df-9b12-b26a60614f4a.png",
+  "actualSize": [
+    848,
+    1855
+  ],
+  "installedCandidate": "public/hdpack/scenes/world/stage-2-olive-middle-candidate.png",
+  "mesh": {
+    "source": [
+      [
+        0,
+        0
+      ],
+      [
+        848,
+        0
+      ],
+      [
+        848,
+        1855
+      ],
+      [
+        0,
+        1855
+      ],
+      [
+        424,
+        310
+      ],
+      [
+        848,
+        310
+      ],
+      [
+        424,
+        528
+      ],
+      [
+        848,
+        528
+      ],
+      [
+        424,
+        700
+      ],
+      [
+        848,
+        700
+      ],
+      [
+        424,
+        1015
+      ],
+      [
+        848,
+        1015
+      ],
+      [
+        0,
+        1015
+      ],
+      [
+        424,
+        1250
+      ],
+      [
+        848,
+        1250
+      ],
+      [
+        0,
+        1250
+      ]
+    ],
+    "target": [
+      [
+        0,
+        0
+      ],
+      [
+        256,
+        0
+      ],
+      [
+        256,
+        560
+      ],
+      [
+        0,
+        560
+      ],
+      [
+        128,
+        80
+      ],
+      [
+        256,
+        80
+      ],
+      [
+        128,
+        144
+      ],
+      [
+        256,
+        144
+      ],
+      [
+        128,
+        200
+      ],
+      [
+        256,
+        200
+      ],
+      [
+        128,
+        288
+      ],
+      [
+        256,
+        288
+      ],
+      [
+        0,
+        288
+      ],
+      [
+        128,
+        376
+      ],
+      [
+        256,
+        376
+      ],
+      [
+        0,
+        376
+      ]
+    ]
+  },
+  "preserveModules": [
+    144,
+    145,
+    148,
+    149
+  ],
+  "geometryCorrection": "Prompt white lip y144 was imprecise: native rows show roof starts80, panel division144, chipped white lip approximately190..212; dark face ends288. Mesh uses lip200, not144. Numeric native-only review in inspect-native-map-crop.mjs."
+}

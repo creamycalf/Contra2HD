@@ -1,0 +1,7 @@
+{
+  "generator": "image_gen",
+  "stage": 8,
+  "page": 2,
+  "path": "C:/Users/lxx/.codex/generated_images/01a211b7-5db5-7c20-864c-1860ede3c7a8/exec-72b22aa9-3602-4399-8eae-7a1a6b64a7e8.png",
+  "prompt": "Create a true high-definition 2.5D game environment atlas based exactly on this native Super C stage 8 reference. EXACT 4 columns and 4 rows, 16 equal square cells in the same order, square total canvas. Each cell maps a native 32x32 module. Reproduce the EXACT silhouettes, positions, slopes, edges and empty spaces independently in every cell. Organic alien skeletal architecture: magenta-purple glossy chitin, ribbed vertebrae, bony arches, membrane openings and three distinct closed/part-open/wide-open mouth states. These are animation states; preserve each difference faithfully, no invented identical clones. Realistic detailed wet chitin surfaces, coherent upper-left highlights, dark purple recessed depth. Smooth organic curves, no pixel blocks. All black exterior/empty areas and holes are fully transparent. No background scenery, characters, UI, outlines, labels, borders or gutters; no extra platforms or material. Preserve exact module registration so adjacent native modules join. Only the first five cells are occupied, including pale grey stone in cell 5; remaining eleven cells must be completely transparent."
+}

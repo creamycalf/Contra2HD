@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "page": 7,
+  "reference": "output/production-3-material-edges/page-7",
+  "prompt": "Use case: style-transfer. Faithful Super C HD production environment edge-material atlas. Input image is exact native CHR geometry reference. Create a wide 2:1 rectangular RGBA atlas with EXACTLY 2 columns and 4 rows, eight equal wide cells (each cell has 4:1 aspect). No gutters, no drawn grid, no margins. Only FIRST ROW has art: two purple alien biomechanical wall fragments with magenta highlights and deep purple shadows, organic veins/ribs. All THREE remaining rows must be empty transparent. No extras or repositioning. Transform the reference pixel materials into detailed realistic 2.5D sculpted art with consistent upper-left lighting. Keep every cell's original silhouette, placement, proportions, hue, occupied material and void boundaries. These are cropped horizontal strips of complete environment modules, not framed icons. Do not recenter, enlarge or rearrange their partial contents. Original transparent/black voids must remain actual transparent alpha; occupied material including dark shadows must remain opaque. No extra geometry, text, labels, figures, background scenes, borders or new framing. Fine nonpixel textures; no traced pixel staircase surfaces. Align all connection points exactly to the reference. IMPORTANT: dark green, grey and purple in the reference are OPAQUE material even when nearly black. Do not remove or fade any of that material. Only existing alpha-transparent voids are transparent.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-e1007d61-c02c-42c0-8e75-40bf2b61d67c.png",
+  "excludeCells": []
+}

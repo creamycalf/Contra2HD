@@ -1,0 +1,11 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-fa038b64-b459-4304-b860-0a0d8c5fc390.png",
+  "prompt": "Use case: style-transfer. Production Super C HD boss damage-flash sprite atlas, TWO square cells in one horizontal row, on real transparent alpha. Image1 is authoritative native CHR geometry for the two damage states, black opaque shapes with grey forehead weak point; transparent regions are holes, not black. Image2 is visual identity reference: its THIRD COLUMN shows the exact fully open mouth head (top) and fully open circular abdominal core (bottom). Create only these two poses side by side, head left, core right. Render them as a nearly black charcoal shadow version of the sculpted bone-and-vine original, preserving the full silhouette, exact shape and position in each cell from Image1. The forehead brain is dim medium grey, and the rest is very dark almost-black subtle detailed bone. Core is an almost-black circular bony ring with a completely transparent central hole, no glow. Head eye sockets and mouth cavity transparent; outside transparent. Faint detailed charcoal texture can define shapes but no ivory or green bright parts, no background fill, no rectangular backdrop, no text. Consistent centered 64x64-equivalent bounding geometry; do not crop tips. High-definition sculpted 2.5D game art, smooth nonpixel contours. Keep all anatomical parts and pose identity of reference third-column images.",
+  "references": [
+    "output/boss-references/stage-7/dark-parts.png",
+    "public/hdpack/bosses/stage-7/parts-v1.png"
+  ],
+  "reference": "output/boss-references/stage-7/dark-parts.png",
+  "nativeState": "output/production-3-solo-visual/stage-7-frame-78300.state.json"
+}

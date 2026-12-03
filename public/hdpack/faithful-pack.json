@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "status": "first-stage foreground and background samples; incomplete coverage",
+  "entries": [
+    {
+      "id": "stage1-front-facade-sample",
+      "reference": "/hdpack/reference/stage1-ground.json",
+      "image": "/hdpack/generated/stage1-ground.png"
+    },
+    {
+      "id": "stage1-walkway-0-0",
+      "reference": "/hdpack/reference/stage1-walkway-0-0.json",
+      "image": "/hdpack/generated/stage1-walkway.png",
+      "cutout": false,
+      "crop": [
+        0,
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "stage1-walkway-32-0",
+      "reference": "/hdpack/reference/stage1-walkway-32-0.json",
+      "image": "/hdpack/generated/stage1-walkway.png",
+      "cutout": false,
+      "crop": [
+        0.5,
+        0,
+        0.5,
+        1
+      ]
+    },
+    {
+      "id": "stage1-broken-column-0-0",
+      "reference": "/hdpack/reference/stage1-broken-column-0-0.json",
+      "image": "/hdpack/generated/stage1-broken-column.png",
+      "cutout": true,
+      "crop": [
+        0,
+        0,
+        1,
+        0.3333333333333333
+      ]
+    },
+    {
+      "id": "stage1-broken-column-0-32",
+      "reference": "/hdpack/reference/stage1-broken-column-0-32.json",
+      "image": "/hdpack/generated/stage1-broken-column.png",
+      "cutout": true,
+      "crop": [
+        0,
+        0.3333333333333333,
+        1,
+        0.3333333333333333
+      ]
+    },
+    {
+      "id": "stage1-broken-column-0-64",
+      "reference": "/hdpack/reference/stage1-broken-column-0-64.json",
+      "image": "/hdpack/generated/stage1-broken-column.png",
+      "cutout": true,
+      "crop": [
+        0,
+        0.6666666666666666,
+        1,
+        0.3333333333333333
+      ]
+    },
+    {
+      "id": "stage1-steel-frame-0-0",
+      "reference": "/hdpack/reference/stage1-steel-frame-0-0.json",
+      "image": "/hdpack/generated/stage1-steel-frame.png",
+      "cutout": true,
+      "crop": [
+        0,
+        0,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "id": "stage1-steel-frame-32-0",
+      "reference": "/hdpack/reference/stage1-steel-frame-32-0.json",
+      "image": "/hdpack/generated/stage1-steel-frame.png",
+      "cutout": true,
+      "crop": [
+        0.5,
+        0,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "id": "stage1-steel-frame-0-32",
+      "reference": "/hdpack/reference/stage1-steel-frame-0-32.json",
+      "image": "/hdpack/generated/stage1-steel-frame.png",
+      "cutout": true,
+      "crop": [
+        0,
+        0.4,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "id": "stage1-steel-frame-32-32",
+      "reference": "/hdpack/reference/stage1-steel-frame-32-32.json",
+      "image": "/hdpack/generated/stage1-steel-frame.png",
+      "cutout": true,
+      "crop": [
+        0.5,
+        0.4,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "id": "stage1-steel-frame-0-64",
+      "reference": "/hdpack/reference/stage1-steel-frame-0-64.json",
+      "image": "/hdpack/generated/stage1-steel-frame.png",
+      "cutout": true,
+      "crop": [
+        0,
+        0.8,
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "id": "stage1-steel-frame-32-64",
+      "reference": "/hdpack/reference/stage1-steel-frame-32-64.json",
+      "image": "/hdpack/generated/stage1-steel-frame.png",
+      "cutout": true,
+      "crop": [
+        0.5,
+        0.8,
+        0.5,
+        0.2
+      ]
+    }
+  ]
+}

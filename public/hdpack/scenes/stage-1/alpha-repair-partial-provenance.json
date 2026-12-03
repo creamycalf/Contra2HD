@@ -1,0 +1,15 @@
+{
+  "generator": "image_gen",
+  "stage": 1,
+  "name": "alpha-repair-partial",
+  "reference": "output/production-3-alpha-review/stage-1.png",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-c3018f02-2102-4407-b43a-6c45aa631733.png",
+  "prompt": "Create exactly 3 columns by 2 rows of equal square seamless game environment modules. Reference1 is authoritative original geometry, reference2 is material style only. Full 3:2 aspect ratio atlas, transparent RGBA, no padding, no borders, no text. Match reference2 warm ivory concrete walls, dark charcoal textured concrete shadow planes, muted blue accents, realistic detailed 2.5D surface, subtle top-left highlights. CRITICAL: preserve EVERY beige/light-grey and grey solid area from reference1. Grey is solid charcoal material, never transparency. Only original black areas are transparent holes. The old atlas reference2 missed large beige planes: restore them using original reference1. First cell TOP LEFT: ivory concrete completely fills the upper-right triangular half, charcoal diagonal below, blue patchwork lower-left. Do not leave the upper-right triangle transparent. Top MIDDLE: ivory wall top-right and bottom-left with central stepped dark recess, hanging ivory vertical bars, keep large upper-right plane opaque. Top RIGHT: entire right half ivory/charcoal wall with window, left solid charcoal section with 3 narrow white raised strips; upper-right ivory rectangle fully opaque right to top boundary. Bottom LEFT: complex ivory/charcoal stair-step wall with slanted trim and three inset stair cells on far left, preserve all reference shapes and DON'T add empty triangular holes in beige planes. Bottom MIDDLE: continuous ivory wall occupying upper-right and bottom-right, charcoal inset shape left, preserve solid ivory upper-right region. Bottom RIGHT: almost fully solid ivory concrete tile across top two-thirds, two thin grey/white horizontal seams, bottom cropped dark-grey damaged wall sliver; original black gaps only. All materials opaque with fine texture and consistent warm ivory/charcoal values, no fake cracks that become transparency. Exact cell geometry, no padding/zoom. Output six cells only.",
+  "excludeCells": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "note": "Only solid modules 39 and 3 accepted. Other cells have incorrect haze in native voids and are excluded."
+}

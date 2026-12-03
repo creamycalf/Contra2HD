@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22c1c-ea79-7de0-a4a1-176054be403f/exec-102605f3-e1bd-40c7-8b55-f07c8d662815.png",
+  "previousRevision": "C:/Users/lxx/.codex/generated_images/01a22c1c-ea79-7de0-a4a1-176054be403f/exec-4d8cb80d-c6e2-4014-8f98-21f57e5748ae.png",
+  "reference": "output/production-sprites/effects-02-11.png",
+  "design": "Original4x4 effect atlas using existing native sprite bindings. Distinct impact, smoke/fire explosion and decay silhouettes, matte red/metal bullets. V3 selectively brightens copper/amber metal projectile at row2 column1 for gameplay readability. Pickup letters retained.",
+  "evidence": "output/production-6/effects-v3-review/report.json",
+  "scope": "Installed same native frame bindings. Ten diagnostics and41 effect instances passed stable/read-only; not full projectile/variant coverage."
+}

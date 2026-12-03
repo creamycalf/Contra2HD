@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "stage": 6,
+  "page": 0,
+  "name": "continuous-floor-variants",
+  "reference": "output/production-3-continuous-materials-solo-stage-6/floor-variants.png",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-43733b09-85d5-4fd7-9ca0-775160b860b3.png",
+  "prompt": "Create a production game texture atlas: exactly FOUR columns by THREE rows of square panels, edge-to-edge with NO margins, grid lines, labels, borders or text. Image 1 is the authoritative original texture layout: keep the exact large coiling shapes and their arrangement in every cell. Image 2 is the existing HD material style reference only. Re-render image 1 as the same high-detail 2.5D organic alien floor material: smooth curved intertwined thick sinewy tubes, subtle specular highlights and dark recessed tissue, no pixel squares or staircase edges. All panels are solid opaque floor with dark material in the gaps; absolutely no transparency, no silhouettes, no rim, no separate floating objects. Top row deep indigo violet, middle row dark aubergine purple/magenta, bottom row deep dark oxblood red. These are native palette states, keep them distinctly dark with controlled highlights, not bright blue/red as image 2. The four columns repeat the identical four shapes for each color row, preserve their direction and edge continuity. Orthographic top-down surface, uniform lighting and scale, tightly filled whole rectangular atlas, no cast shadows outside cells, no new bones or objects. Output aspect ratio 4:3."
+}

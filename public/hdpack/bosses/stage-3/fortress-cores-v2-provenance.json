@@ -1,0 +1,7 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22c1c-ea79-7de0-a4a1-176054be403f/exec-ad12e40c-deb9-4c59-bb49-ab6abd8c590c.png",
+  "reference": "output/boss-references/stage-3/fortress-core-atlas.png",
+  "design": "Original material revision retaining native bright armor in the night forest. Matte off-white powder-coated steel, restrained machined edges, dark gaskets and recessed blue coolant. Same four panels, central socket and four core/indicator states, same native geometry and source guards.",
+  "scope": "Candidate bitmap revision only; exact original frame/CHR/palette bindings and native IRQ behavior unchanged. Gameplay and visual acceptance pending."
+}

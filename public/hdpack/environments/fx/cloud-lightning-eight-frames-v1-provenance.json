@@ -1,0 +1,10 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Create a production VFX sprite sheet with genuine transparent RGBA background: ONE realistic distant blue-white cloud lightning discharge in EIGHT chronological exposure frames. Exactly FOUR equal columns by TWO equal rows, reading left to right top then bottom, no grid lines, labels or text. Each frame is the SAME fixed-position branching lightning tree, centered in its own cell, with 12 percent completely empty margins on all sides. Cell aspect1:1; preferred sheet2048x1024. Start point near cell center-x,y15percent, trunk zigzags to y75percent and several extremely fine irregular natural sidebranches extend to x20..80percent. Do not touch cell edges. Realistic high-speed photographed lightning with fine bright white core, restrained cold blue corona fading cleanly into transparent alpha. Not a broad neon zigzag or solid cartoon symbol. Frame1 faint developing filaments; frame2 more branched leader; frame3 peak return stroke; frame4 reduced luminous channel; frame5 weaker secondary pulse along same path; frame6 fading thin afterglow; frame7 very faint partial afterglow; frame8 barely visible residual filaments. Keep brightness restrained enough for a dark cinematic jungle game background, no giant opaque bloom. All eight cells same exact registration and recognizable same bolt topology, no duplicates of full landscape. The supplied storm jungle is ONLY a lighting/mood reference. Do NOT include clouds, forest, sky, surfaces, smoke blocks, checkerboards, black/grey backing, sheet frames or UI. Transparent spaces and clear separators; isolated luminous filaments only. It is a cosmetic distant sky animation and must not resemble an enemy attack.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-06a7f9e0-4e25-44d8-bb96-26733ad22145.png",
+  "reference": "output/whole-map-redesign/stage-3-storm-depth-v2.png",
+  "output": "output/whole-map-redesign/cloud-lightning-eight-frames-v1.png",
+  "columns": 4,
+  "rows": 2,
+  "status": "generated-awaiting-alpha-and-runtime-inspection"
+}

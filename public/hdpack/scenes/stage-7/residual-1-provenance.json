@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 7,
+  "page": 1,
+  "prompt": "Use case: style-transfer. Production game environment atlas 4x4 equal square cells, precise native reference geometry. Make realistic 2.5D alien cavern materials: emerald green clusters of small skeletal alien skulls and dark green sinewy diamond lattice, ivory bone arches and beams with grey crevices, dark red organic wall with orange vein borders. Match EXACT shapes, relative size, placement and cut-off fragments in reference; preserve cell boundaries without gutters. Source black regions remain truly transparent; colored material fully opaque. Green skull clusters retain count and placement; no extra bones in empty regions. Lattice remains thin green strands with transparent openings. No characters, no lettering, no extra rim, no scenery background, no invented platforms. Consistent fine material detail and subdued directional light.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-f8f180df-b34c-42aa-9f3f-808adeeebdfc.png",
+  "reference": "output/production-3-residual-audit/stage-7/palette-1.png"
+}

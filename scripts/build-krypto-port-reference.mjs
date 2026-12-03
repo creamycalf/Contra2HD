@@ -1,0 +1,7 @@
+import fs from 'node:fs';import {encodePng} from './png-utils.mjs';
+const root='output/whole-map-redesign/stage-5-cliff',rom=fs.readFileSync('public/roms/superc.nes'),base=JSON.parse(fs.readFileSync('output/boss-references/stage-5/frames.json')).frames[0];
+function signature(tile){const o=131088+(tile<128?90:6)*1024+(tile%128)*16;return Array.from({length:64},(_,i)=>String((rom[o+(i>>3)]>>(7-i%8)&1)|((rom[o+8+(i>>3)]>>(7-i%8)&1)<<1))).join('');}
+const variants=[[[83,84,85,86],[0,0,0,0]],[[87,88,89,90],[0,91,92,0]],[[93,94,95,96],[0,0,0,0]]];
+const frames=variants.map(([top,bottom],frame)=>{const indices=[...top,...top,...(frame===2?[94,93,95,96]:top),...bottom,...bottom,...bottom];return{frame,kind:'krypto-ports',columns:12,rows:2,indices,signatures:indices.map(signature),palettes:indices.map(()=>base.palettes[130])};});
+const scale=8,w=96*scale,h=48*scale,rgba=Buffer.alloc(w*h*4);for(const f of frames)for(let y=0;y<16;y++)for(let x=0;x<96;x++){const i=Math.floor(y/8)*12+Math.floor(x/8),v=Number(f.signatures[i][y%8*8+x%8]),c=f.palettes[i][v];for(let dy=0;dy<scale;dy++)for(let dx=0;dx<scale;dx++){const o=(((f.frame*16+y)*scale+dy)*w+x*scale+dx)*4;rgba[o]=c&255;rgba[o+1]=c>>8&255;rgba[o+2]=c>>16&255;rgba[o+3]=v?255:0;}}
+fs.writeFileSync(`${root}/boss-ports-reference.png`,encodePng(w,h,rgba));fs.writeFileSync(`${root}/boss-port-templates.json`,JSON.stringify({scope:'Original bank8 ports table: closed/half/open. Three repeated32x16 ports; third fully-open pair differs exactly as original.',frames},null,2));

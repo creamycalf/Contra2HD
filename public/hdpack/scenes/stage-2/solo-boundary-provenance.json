@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "stage": 2,
+  "name": "solo-boundary",
+  "reference": "output/production-3-solo-residual-audit/stage-2/boundary.png",
+  "prompt": "Use case: style-transfer. Create a square transparent RGBA game material atlas exactly registered to supplied native CHR reference in a strict 4x4 equal-cell grid, no gutters. This is production artwork for faithful 2.5D Super C HD. Transform only the occupied shapes to detailed realistic HD materials; preserve each location, color and partial edge. Row1 col1 is white/salmon/magenta sunset cloud underside. Row1 col2/3 are partial beige concrete angled reinforcement tubes; col4 is geometric beige industrial panel. Row2 cols1/2 beige concrete platforms with dark grey shading and thin metal inset bars; cols3/4 vertical industrial pipe fragments with beige narrow horizontal platform at bottom. Row3 cols1/2 dark green steel machine silhouette, small turquoise lights at bottom, partial slope on left and flat upper edge on right, do not add frame or surround. Row3 cols3/4 purple alien biomechanical ribs and skeletal walls. Row4 col1 orange/red twisted biological root column. Row4 cols2/3/4 EMPTY transparent. Geometry is exact. Keep voids transparent alpha, keep solids opaque. Do not enlarge or center items. No grid lines, text, borders, padding, background scene, extra items. Realistic sculpted concrete, worn steel, alien ribs with unified upper-left soft lighting. Do not retain pixel block texture.",
+  "originalReference": "output/production-3-solo-residual-audit/boundary",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-ea2d910b-0d52-43a8-ad83-2f4d2a7741b8.png"
+}

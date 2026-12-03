@@ -1,0 +1,11 @@
+{
+  "method": "Built-in image_gen",
+  "status": "installed-outfit-consistent-with-original",
+  "references": [
+    "public/hdpack/ui/v2/title-background.png",
+    "public/art-direction/v2/stage1-unified.png"
+  ],
+  "prompt": "Use case: precise-object-edit. Edit the title background image (image 1) with exactly one consistency correction. The two adult commandos must wear the classic bare-chested outfit shown by the heroes in image 2, with realistic nonsexual muscular anatomy and believable skin, instead of the dark sleeveless shirts/vests. Preserve the two characters' identities, body positions, red/blue bandanas, matching red/blue combat trousers, existing rifles and hands. Preserve the entire composition, fortress, atmospheric lighting, ground, sky, lower organic infestation and all blank central space. Do not change the weapons or introduce extra straps/armor. The original game uses bare-chested heroes, so this title must match the gameplay character art. Photorealistic next-generation 2.5D cinematic rendering, not cartoon. Landscape 1536x1024. No text, logo, letters, watermark or new objects. Only remove the shirts and render the natural chests/backs in their place; everything else remains unchanged.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-8de1ab22-aa77-4d0a-b36d-315ba3f6ea7c.png",
+  "installed": "/hdpack/ui/v2/title-background.png"
+}

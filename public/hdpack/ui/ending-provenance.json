@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "reference": "output/ending-native/credits-600.png and helicopter.png decoded from real ending",
+  "sources": [
+    "exec-3b385c7b-5b38-4cae-a9d0-6df5b3a82950.png",
+    "exec-d441c52e-35b5-4e7f-9a1c-870be7cfb658.png"
+  ],
+  "prompt": "Native ending rescue helicopter in two rotor poses; orange-purple layered dusk clouds and mountains. Exact original prompts recorded in conversation, tool store unavailable."
+}

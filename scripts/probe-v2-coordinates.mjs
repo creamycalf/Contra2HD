@@ -1,0 +1,3 @@
+import fs from 'node:fs';import j from 'jsnes';const n=new j.NES({onFrame:()=>{},onAudioSample:()=>{}});n.loadROM(fs.readFileSync('public/roms/superc.nes').toString('binary'));for(let i=0;i<1300;i++){if(i===600||i===790)n.buttonDown(1,3);if(i===610||i===800)n.buttonUp(1,3);n.frame();}
+function snap(label){console.log(label);for(let a=0x80;a<0x100;a+=16)console.log(a.toString(16),n.cpu.mem.slice(a,a+16));console.log('oam',Array.from({length:64},(_,i)=>{const[y,t,a,x]=n.ppu.spriteMem.slice(i*4,i*4+4);return{x,y,t,a}}).filter(o=>o.y>32&&o.y<232));}
+snap('idle');n.buttonDown(1,6);for(let i=0;i<10;i++)n.frame();n.buttonUp(1,6);snap('left');n.buttonDown(1,0);for(let i=0;i<10;i++)n.frame();n.buttonUp(1,0);snap('jump');

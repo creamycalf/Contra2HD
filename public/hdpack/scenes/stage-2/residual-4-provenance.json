@@ -1,0 +1,12 @@
+{
+  "generator": "image_gen",
+  "stage": 2,
+  "page": 4,
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-8ecb2456-c201-41f8-b68d-fba029c55b76.png",
+  "prompt": "Exact edit of this 4x4 atlas. Upper-left cell (row1 column1, x=0 to25% image width) LOWER HALF (y=12.5% to25% image height) must be filled by solid opaque dark olive green floor, matching the adjacent olive rectangle in row1 column2. This new olive band extends horizontally from left edge across BOTH first two cells, y12.5%..25%. Keep everything else unchanged, especially remaining shapes, all transparent regions outside that specified rectangle. No new features or grid lines.",
+  "excludeCells": [
+    0,
+    1
+  ],
+  "reference": "output/production-3-residual-audit/stage-2/palette-4.png"
+}

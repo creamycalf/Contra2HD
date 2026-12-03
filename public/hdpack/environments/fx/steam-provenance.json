@@ -1,0 +1,15 @@
+{
+  "status": "internal-anchored-effects-awaiting-runtime-verification",
+  "layout": {
+    "columns": 4,
+    "rows": 2
+  },
+  "purpose": "True generated translucent steam animation, to be anchored at registered military vent/drain locations. No gameplay changes.",
+  "prompt": "Production VFX sprite sheet: eight consecutive frames of one realistic faint industrial steam puff venting upward, for a next-generation 2.5D overhead military facility. EXACT layout four columns by two rows, eight equal square cells, transparent background and transparent empty margins, no visible grid lines, no labels or numerals. Read frames left-to-right then next row. Each cell uses identical fixed camera, scale and emitter origin at bottom center, with the plume fully contained within its own cell and comfortable transparent separation from neighboring cells.\nFrame1: a tiny faint soft vapor wisp just above the bottom-center emitter. Frame2: the same puff growing upward, with a slight right drift. Frame3: the same coherent puff rises and expands. Frame4: mid-rise soft translucent curls. Frame5: larger dilute vapor drifting a little right. Frame6: higher, softer, dissipating. Frame7: thin fading remnants. Frame8: extremely faint wisps nearly dissolved. Keep physical continuity and subdued scale; no explosive blast, no flame, no sparks, no solid white cloud. Cold gray-white translucent steam with subtle blue-gray scattered light, complex realistic fluid detail, feathered alpha, designed to composite gently over dark blue steel flooring. True semi-transparent alpha inside the steam and fully transparent background, not a painted black background. No vent object, pipe, floor, actors, text, shadow rectangle, UI, glow border or checkerboard image. Wide2:1 canvas, high resolution, consistently aligned equal cells.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-2b7826d2-f1ea-49f1-a30e-ad8d8ef547a5.png",
+  "installed": "public/hdpack/environments/fx/steam-burst-v1.png",
+  "notes": [
+    "Generated eight frames grow and drift; runtime opacity envelope supplies final dissipation and frame interpolation.",
+    "Only second-stage registered grate positions enabled internally. Native frame clock; region source/sprite mask."
+  ]
+}

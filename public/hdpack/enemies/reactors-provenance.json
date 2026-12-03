@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-25",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: style-transfer. Production transparent 4x4 game sprite atlas for a faithful Super C HD remaster. The attached image is exact native geometry and frame order. Recreate each occupied equal cell as detailed realistic 2.5D game art, not pixel art or a filter. Preserve exact pose, orientation, count, proportions, silhouette, and per-frame differences. One separate subject per occupied cell. Square canvas divided invisibly into 4 equal columns and 4 equal rows. Keep each complete object inside its cell with transparent padding. Consistent upper-left soft light and crisp natural materials, readable at small size. No background, floor, text, numbers, grid, border, extra props or cast shadows. Real transparency, including all empty cells. 11 occupied cells. Row1 all4: four precise native animation frames of fiery red-orange circular energy rings, retain hollow transparent center and native ring thickness, different bright arc segments as reference. Row2col1/2: pulsing red poisonous organic blobs. Row2col3: luminous circular red boss helicopter reactor/heart with white hot center and segmented organic metallic ring. Row2col4 and row3col1: rotating red plasma bubbles with native hollow lobes. Row3col2/3: pulsing red insect gel. Last five cells empty. Keep source contour, detailed energetic translucent edges within silhouette, no broad added halos.",
+  "reference": "output/verified-enemy-references/reactors.png",
+  "image": "reactors-v1.png",
+  "scope": "Native CHR verified production sprites. Complete live gameplay verification pending."
+}

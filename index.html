@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>超级魂斗罗 · 八关试玩版 | SUPER C HD</title>
+    <link rel="icon" type="image/png" href="/hdpack/ui/title-logo-v1.png" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- Top Tactical Header -->
+      <header class="top-bar">
+        <div class="brand">
+          <span class="brand-badge">2.5D HD REMASTER</span>
+          <h1>SUPER C <span class="sub">超级魂斗罗</span></h1>
+        </div>
+
+        <div class="mode-switcher" role="group" aria-label="画质模式">
+          <button class="mode-btn active" data-mode="hd">高清画面</button>
+          <button class="mode-btn" data-mode="split">分屏对比</button>
+          <button class="mode-btn" data-mode="classic">FC 原版</button>
+        </div>
+
+        <div class="actions">
+          <label class="icon-btn">选关 <select id="trial-stage" aria-label="选择关卡"><option value="1">第1关</option><option value="2">第2关</option><option value="3">第3关</option><option value="4">第4关</option><option value="5">第5关</option><option value="6">第6关</option><option value="7">第7关</option><option value="8">第8关</option></select></label>
+          <button id="btn-stage-enter" class="icon-btn" disabled>进入所选关</button>
+          <label class="icon-btn">亮度 <input id="scene-brightness" type="range" min="85" max="150" value="118" aria-label="高清画面亮度" style="width:75px" /><output id="scene-brightness-value">118%</output></label>
+          <button id="btn-scenes" class="icon-btn" disabled>新版场景：开</button>
+          <button id="btn-audio" class="icon-btn" title="声音开关">🔊 声音</button>
+          <button id="btn-pause" class="icon-btn" title="暂停/继续">⏸ 暂停</button>
+          <button id="btn-reset" class="icon-btn" title="重置游戏">↺ 重置</button>
+          <label class="icon-btn file-btn" title="加载其他 Super C .nes ROM">
+            📂 换ROM
+            <input id="rom-input" type="file" accept=".nes" hidden />
+          </label>
+          <button id="btn-debug" class="icon-btn" title="RAM状态调试">🛠 调试</button>
+        </div>
+      </header>
+
+      <!-- Main Stage Container -->
+      <main class="stage-wrapper">
+        <div class="viewport-frame">
+          <!-- Tactical HUD Overlay (HD Mode) -->
+          <div id="hd-hud" class="hd-hud hidden">
+            <div class="hud-players-group">
+              <div class="hud-player">
+                <div class="portrait-box">
+                  <img id="p1-portrait" src="/assets/portrait_p1.jpg" alt="Bill Rizer" />
+                  <span class="p-tag">P1</span>
+                </div>
+                <div class="hud-stats">
+                  <div class="hud-name">BILL RIZER <span class="hud-rank">COMMANDO</span></div>
+                  <div class="hud-row">
+                    <span class="hud-label">LIVES</span>
+                    <span id="hud-lives" class="hud-val lives-val">03</span>
+                    <span class="hud-label">WEAPON</span>
+                    <span id="hud-weapon" class="weapon-badge">R</span>
+                  </div>
+                </div>
+              </div>
+
+              <div id="hud-p2" class="hud-player hud-p2 hidden">
+                <div class="portrait-box p2-border">
+                  <img id="p2-portrait" src="/assets/portrait_p2.jpg" alt="Lance Bean" />
+                  <span class="p-tag p2-tag">P2</span>
+                </div>
+                <div class="hud-stats">
+                  <div class="hud-name">LANCE BEAN <span class="hud-rank">CO-OP</span></div>
+                  <div class="hud-row">
+                    <span class="hud-label">LIVES</span>
+                    <span id="hud-lives-p2" class="hud-val lives-val p2-val">03</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="hud-center">
+              <div class="stage-pill">
+                <span class="dot"></span>
+                <span id="hud-stage">STAGE 01 · OUTPOST</span>
+              </div>
+              <div id="hud-fps" class="fps-readout">60 FPS · MMC3</div>
+            </div>
+          </div>
+
+          <!-- Primary Render Canvas -->
+          <canvas id="game-canvas" width="1024" height="960"></canvas>
+
+          <!-- Start / Click-to-Play Overlay -->
+          <div id="start-overlay" class="start-overlay">
+            <div class="overlay-card">
+              <div class="overlay-tag">SUPER C · HD ART REMASTER IN PROGRESS</div>
+              <img class="title-logo" src="/hdpack/ui/title-logo-v1.png" alt="SUPER C 超级魂斗罗" />
+              <p>99命 · 八关自由选择 · 单人／双人<br />场景、动作与高清配乐仍在制作中</p>
+              <button id="btn-start-game" class="primary-btn">▶ 单人开始</button>
+              <button id="btn-start-2p" class="primary-btn">▶ 双人合作</button>
+              <div class="key-hints">
+                <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / 方向键：移动</span>
+                <span><kbd>J</kbd> / <kbd>Z</kbd>：射击</span>
+                <span><kbd>K</kbd> / <kbd>X</kbd>：跳跃</span>
+                <span>2P：<kbd>T</kbd><kbd>F</kbd><kbd>G</kbd><kbd>H</kbd> 移动 · <kbd>N</kbd> 射击 · <kbd>M</kbd> 跳跃</span>
+                <span><kbd>Enter</kbd>：原版暂停 / 菜单开始</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collapsible RAM / OAM Debug Panel -->
+        <aside id="debug-panel" class="debug-panel hidden">
+          <div class="debug-header">
+            <span>RAM / OAM 实时探针</span>
+            <button id="btn-close-debug" class="close-btn">✕</button>
+          </div>
+          <pre id="debug-output">等待游戏运行...</pre>
+        </aside>
+      </main>
+
+      <!-- Bottom Control Bar & Touch Pad -->
+      <footer class="bottom-bar">
+        <span id="trial-lives">99命 · 八关全开</span>
+        <div class="controls-legend">
+          <span><strong>移动</strong> WASD / 方向键</span>
+          <span><strong>射击</strong> J / Z</span>
+          <span><strong>跳跃</strong> K / X</span>
+          <span><strong>开始/暂停</strong> Enter</span>
+          <span><strong>选择</strong> Shift</span>
+          <span><strong>切换画质</strong> 1 / 2 / 3</span>
+        </div>
+        <button id="btn-touch-toggle" class="icon-btn small">📱 触屏手柄</button>
+      </footer>
+      <div id="asset-status" role="status" style="padding:5px 16px;color:#a9b8c9;font-size:12px;text-align:center">正在加载…</div>
+
+      <!-- Virtual Touch Controller (for Android / Mobile) -->
+      <div id="touch-controls" class="touch-controls hidden">
+        <div class="dpad">
+          <button class="t-btn up" data-key="UP">▲</button>
+          <button class="t-btn left" data-key="LEFT">◀</button>
+          <button class="t-btn right" data-key="RIGHT">▶</button>
+          <button class="t-btn down" data-key="DOWN">▼</button>
+        </div>
+        <div class="center-btns">
+          <button class="t-btn meta" data-key="SELECT">SELECT</button>
+          <button class="t-btn meta" data-key="START">START</button>
+        </div>
+        <div class="ab-btns">
+          <button class="t-btn action b-btn" data-key="B">射 B</button>
+          <button class="t-btn action a-btn" data-key="A">跳 A</button>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
+
+

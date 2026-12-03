@@ -1,0 +1,15 @@
+import fs from 'node:fs';import crypto from 'node:crypto';import {pathToFileURL} from 'node:url';
+const {chromium}=await import(pathToFileURL(process.argv[2]).href),input=process.argv[3]||'output/controller-validation/planned-core-prefix.fm2',base=process.argv[4]||'http://127.0.0.1:5176';
+const frames=fs.readFileSync(input,'utf8').split(/\r?\n/).filter(s=>s.startsWith('|')).map(line=>line.split('|').slice(2,4).map(pad=>[...pad].reduce((mask,c,i)=>mask|((c!=='.'&&c!==' ')?1<<(7-i):0),0)));
+const out=process.argv[5]||'output/movie-presentation',minimum=Number(process.argv[6]||8400);fs.mkdirSync(out,{recursive:true});const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
+try{
+ const page=await browser.newPage({viewport:{width:1024,height:960}});await page.goto(base);
+ await page.evaluate(async()=>{const {NesCore}=await import('/src/emu/NesCore.ts'),{NativeHdRenderer}=await import('/src/render/NativeHdRenderer.ts');const core=new NesCore();core.loadRomBuffer(await(await fetch('/roms/superc.nes')).arrayBuffer());core.muted=true;core.nativeScene.verified=true;document.body.innerHTML='<canvas id="capture" width="1024" height="960"></canvas>';document.body.style.margin='0';const renderer=new NativeHdRenderer(document.querySelector('canvas'),core);await renderer.assetsReady;window.movie={core,renderer,seen:new Set()};});
+ const captures=[];
+ for(let start=0;start<frames.length;start+=300){
+  const result=await page.evaluate(({frames,start})=>{const {core,renderer,seen}=window.movie;for(const pads of frames){for(let p=1;p<=2;p++)for(let bit=0;bit<8;bit++)core.nes[pads[p-1]&(1<<bit)?'buttonDown':'buttonUp'](p,bit);core.stepFrame();for(const a of core.presentation.replaced)seen.add(a.kind+':'+a.code+':'+(a.attr&3));}renderer.render();return {frame:start+frames.length,scene:core.nativeScene.scene,replaced:renderer.replacedCount,bossTiles:renderer.bosses.matchedTiles,bossParts:renderer.bosses.partsDrawn,hud:core.presentation.replacedHud,seen:[...seen]};},{frames:frames.slice(start,start+300),start});
+  if(result.frame>=minimum){const file=`frame-${result.frame}`;await page.screenshot({path:`${out}/${file}.png`});const raw=await page.evaluate(()=>{const {core}=window.movie;return {ram:core.getRam().slice(0,2048),background:{rows:core.nativeBackground.rows,tiles:core.nativeBackground.tiles},palette:core.nes.ppu.imgPalette,nametables:core.nes.ppu.nameTable.map(t=>({tile:t.tile,attrib:t.attrib})),scene:core.nativeScene.scene};});fs.writeFileSync(`${out}/${file}.json`,JSON.stringify(raw));fs.writeFileSync(`${out}/${file}.state.json`,JSON.stringify(await page.evaluate(()=>window.movie.core.nes.toJSON())));captures.push(result);console.log(JSON.stringify({frame:result.frame,stage:result.scene.stage+1,replaced:result.replaced}));}
+ }
+ fs.writeFileSync(`${out}/verification.json`,JSON.stringify({input,inputSha256:crypto.createHash('sha256').update(fs.readFileSync(input)).digest('hex'),method:'Original power-on, recorded controller stream; captures and art observations, not completed-game acceptance.',captures},null,2));
+}finally{await browser.close();}
+

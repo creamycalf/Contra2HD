@@ -1,0 +1,38 @@
+{
+  "generator": "image_gen",
+  "jobs": [
+    {
+      "references": [
+        "frame-0.png",
+        "frame-1.png"
+      ],
+      "prompt": "Create a transparent RGBA production game environment atlas with ONE COLUMN and TWO equal ROWS, total aspect ratio 1024:640. Reference 1 defines the exact normal pose for the upper cell; reference 2 defines the lightning-illuminated palette state for the lower cell. Each cell is a full-width 256x80 native cloud-band composition, here rendered at high definition. Rebuild as realistic detailed volumetric 2.5D storm clouds, NOT pixel art or dotted dithering. Preserve EXACT spatial composition and silhouette envelope: large continuous diagonal cloud bank rising from lower left toward upper right, uneven scalloped lower edge, transparent empty upper-left region and lower cutouts, two cropped small wisps touching the top at the reference positions. The main cloud bank must continue flush through both left and right cell edges, without margins, card shape, borders or surrounding rectangle. Upper state: dark purple upper cloud body, burnt orange middle and golden amber illuminated underside. Lower state: IDENTICAL cloud texture and geometry under the native brief flash, white upper cloud, warm coral middle and vivid pink/lilac underside. Preserve the thin straight vertical rappel rope exactly at x=45.8 percent of each cell from top to bottom, width only 0.8 percent of cell, golden in upper cell, pale pink during flash in lower. Do not shift, thicken or bend the rope. Use the same complete cloud geometry and light direction for both rows, only illumination changes. This is an in-game transparent layer, no helicopter, person, platform, landscape, stars, lightning bolts, fog outside silhouette, labels, letters, grid lines, border, background or checkerboard. Full empty regions are real alpha transparency.",
+      "status": "requested"
+    },
+    {
+      "source": "exec-94df0d7e-ac0e-4cda-bc24-32fdb402c45e.png",
+      "prompt": "Edit the attached two-row transparent cloud atlas. Remove BOTH thin straight vertical ropes completely (the gold line in the upper row and pink line in the lower row). Continue the cloud texture naturally behind each removed line and restore actual alpha transparency where that line passed through empty space. Preserve every other cloud, all color states, exact two-row cell positions, framing, sizes and silhouettes unchanged. No new objects or padding. Keep true transparent background. The result must contain clouds only, no ropes or vertical lines.",
+      "reason": "Generated rope is not at exact native x117 and is too wide. Keep clouds as whole image; composite the generated rope separately at native coordinates.",
+      "status": "requested"
+    }
+  ],
+  "sources": [
+    "exec-94df0d7e-ac0e-4cda-bc24-32fdb402c45e.png",
+    "exec-6882aefe-76f2-4497-8715-6e5ac60dc981.png"
+  ],
+  "rope": "Runtime alpha crop from the generated isolated vertical segment, placed at native x117 with native 1-pixel width; no generated file pixels edited.",
+  "crops": [
+    {
+      "sx": 0.44766708701134933,
+      "sy": 0.019153225806451613,
+      "sw": 0.004413619167717529,
+      "sh": 0.04032258064516129
+    },
+    {
+      "sx": 0.44766708701134933,
+      "sy": 0.5191532258064516,
+      "sw": 0.004413619167717529,
+      "sh": 0.04032258064516129
+    }
+  ]
+}

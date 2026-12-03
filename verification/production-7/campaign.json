@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "sourcesUnchanged": true,
+  "scope": "Installed production assets only. Independent original power-on inputs for both modes, no RAM writes/state loads. Render every60 frames; stability/read-only every900. Not all-frame visual acceptance, recording, density or final delivery approval.",
+  "reports": [
+    {
+      "mode": "solo",
+      "scope": "Independent power-on original movie, all emulation frames advanced, latest HD presentation sampled every60 frames at256x240; repeat/read-only every900. No RAM writes or state loads. Does not certify every artwork/action or continuous render determinism.",
+      "inputSha256": "9f6b84228033f42b080afef384f7f327b8d1cca9aa89d480a5636f6b274cafe6",
+      "errors": [],
+      "frame": 91844,
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "cleared": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "endingFrames": 3044,
+      "renderedSamples": 1530,
+      "progressionPassed": true,
+      "sampleChecksPassed": true,
+      "status": "EIGHT-STAGE-PROGRESSION-AND-SAMPLES-PASS",
+      "checkCount": 102
+    },
+    {
+      "mode": "coop",
+      "scope": "Independent power-on original movie, all emulation frames advanced, latest HD presentation sampled every60 frames at256x240; repeat/read-only every900. No RAM writes or state loads. Does not certify every artwork/action or continuous render determinism.",
+      "inputSha256": "aad5d3859d9e901790fa792cf63bf12916def328d63a7d76c73f9e7f4a07e941",
+      "errors": [],
+      "frame": 91122,
+      "stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "cleared": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "endingFrames": 3052,
+      "renderedSamples": 1518,
+      "progressionPassed": true,
+      "sampleChecksPassed": true,
+      "status": "EIGHT-STAGE-PROGRESSION-AND-SAMPLES-PASS",
+      "checkCount": 101
+    }
+  ]
+}

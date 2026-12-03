@@ -1,0 +1,7 @@
+{
+  "generator": "image_gen",
+  "source": "exec-1cdfb4b7-d29a-4320-b171-cfed79d5d920.png",
+  "prompt": "Edit this existing complete Super C final boss image. Preserve the entire composition, canvas, transparent background, every bone plate, texture, dark recess, contour, position and upper-left lighting. Change ONLY the small ordinary humanoid eye in the face at approximately x48%, y41%: open that small eyelid to show a pale ivory eyeball and a dark pupil looking toward the left. Keep its existing brow, cheek, nose and all adjacent bone skin seamlessly identical. The much larger circular forehead eye at x63%,y18% stays closed unchanged. Do not add a rectangular patch, frame, edge seam, extra eye, shadow background, label or any other alteration. Output complete boss with alpha transparency, identical canvas and silhouette to reference.",
+  "reference": "body-0-v1.png",
+  "scope": "Complete body with small humanoid eye open, native tiles b9/ba; forehead eye remains independently animated."
+}

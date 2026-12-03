@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "date": "2026-11-24",
+  "assets": [{
+    "file": "stage1-environment-v1.png",
+    "method": "Built-in image_gen",
+    "status": "generated-candidate-not-runtime-approved",
+    "references": ["public/art-direction/v2/stage1-unified.png", "output/native-reference/hd-stage-1.png"],
+    "prompt": "Create a production environment-only HD remake asset for Super C stage 1. Input 1 is the approved material / lighting style reference. Input 2 is the exact native layout reference: preserve every platform top, concrete column, rust-red girder and floor boundary at EXACT normalized positions and proportions of the GAME CANVAS (exclude outer caption and borders). Replace pixel rendering with cohesive detailed realistic 2.5D materials consistent with input 1. Orthographic side view. Keep all silhouettes and geometry fixed; no added platforms. Remove ALL characters, bullets, medals, HUD, captions and text. The background gaps should contain deep subdued blue industrial haze and distant low-contrast installations with atmospheric depth. Output just the environment canvas in 16:15 aspect ratio at high resolution. This is one source environment module for production, not a promotional screenshot. No characters, text or UI.",
+    "review": "Environment-only art generated and inspected. Detailed geometry differs from the source; no per-module boundary validation or seam validation. Do not use as a looping level background or claim playable HD scene coverage."
+  }]
+}

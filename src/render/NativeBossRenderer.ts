@@ -1,0 +1,156 @@
+import type {NesCore} from '../emu/NesCore';
+import type {NativeDepthRenderer} from './NativeDepthRenderer';
+import type {NativeWorldSceneRenderer} from './NativeWorldSceneRenderer';
+import {locateNativeBoss,nativeBossTileMatches,nativeFortressPartBottom,matchNativeBossRegion,matchNativeBossPalette,type BossPattern,type BossRegion} from './NativeBossFrames';
+interface Overlay {image:string;sx:number;sy:number;sw:number;sh:number;x:number;y:number;width:number;height:number}
+interface Frame extends BossPattern {frame:number;image?:string;cell?:number;atlasColumns?:number;atlasRows?:number;palettes?:number[][];overlays?:Overlay[]}
+interface Part extends Frame {kind:string;cell:number;palettes?:number[][];useBody?:boolean}
+interface PartSheet {columns:number;rows:number;image:string;parts:Part[]}
+interface Pack {stationaryRailSignature?:string;stage:number;enemyType:number;activeMinState?:number;activeStates?:number[];alternateActivation?:{enemyType:number;states:number[];frames:number[]};anchorMinMatches?:number;uniqueAnchor?:boolean;exactBodyPalette?:boolean;frames:Frame[];wholeFrames?:boolean;repeatBottomRows?:number;residualFrames?:number[];sceneryFrames?:number[];partUnderlay?:"body";dynamicRegions:BossRegion[];rotorRegions?:BossRegion[];floor?:{signature:string;colorIndex:number;palette?:number[];image?:string};floorHalo?:{right:number;bottom:number;samples:{x:number;y:number;signature:string;palette:number[]}[]};parts:PartSheet;extraPartSheets?:PartSheet[]}
+interface ImageCrop {image:HTMLImageElement;sx:number;sy:number;sw:number;sh:number}
+export class NativeBossRenderer {
+ public matchedTiles=0;public partsDrawn=0;public ready=false;
+ private bodies=[...Array.from({length:8},(_,i)=>new NativeBossBodyRenderer(i+1)),new NativeBossBodyRenderer(3,'stage-3-spider'),new NativeBossBodyRenderer(6,'stage-6-face'),new NativeBossBodyRenderer(6,'stage-6-entrance'),new NativeBossBodyRenderer(1,'stage-1-intro'),new NativeBossBodyRenderer(1,'stage-1-intro-storm')];
+ async load(core:NesCore):Promise<void>{await Promise.all(this.bodies.map(b=>b.load(core)));this.ready=this.bodies.some(b=>b.ready);}
+ render(ctx:CanvasRenderingContext2D,core:NesCore,depth:NativeDepthRenderer,width:number,height:number,world?:NativeWorldSceneRenderer):void {
+  this.matchedTiles=0;this.partsDrawn=0;for(const b of this.bodies){b.render(ctx,core,depth,width,height,world);this.matchedTiles+=b.matchedTiles;this.partsDrawn+=b.partsDrawn;}
+ }
+}
+/** Whole native background bosses with independently observed moving parts.
+ * Source signatures are checked on the displayed frame, never predicted from AI. */
+class NativeBossBodyRenderer {
+ public ready=false;public matchedTiles=0;public partsDrawn=0;
+ private pack?:Pack;private images=new Map<number,HTMLImageElement|HTMLCanvasElement>();private parts=new Map<Part,ImageCrop>();
+ private overlays=new Map<Overlay,HTMLImageElement>();
+ private floorImage?:HTMLImageElement;
+ private layer=document.createElement('canvas');private mask=document.createElement('canvas');private maskCtx:CanvasRenderingContext2D;private pixels:ImageData;
+ constructor(private stage:number,private directory=`stage-${stage}`){this.mask.width=256;this.mask.height=240;this.maskCtx=this.mask.getContext('2d')!;this.pixels=this.maskCtx.createImageData(256,240);}
+ async load(core:NesCore):Promise<void>{
+  const response=await fetch(`/hdpack/bosses/${this.directory}/manifest.json`);if(!response.ok||!response.headers.get('content-type')?.includes('json'))return;this.pack=await response.json();
+  await Promise.all(this.pack!.frames.filter(f=>f.image).map(async f=>{const image=new Image();image.src=f.image!;await image.decode();
+   if(f.cell!==undefined&&f.atlasColumns&&f.atlasRows){const crop=document.createElement('canvas'),cw=image.width/f.atlasColumns,ch=image.height/f.atlasRows;crop.width=Math.round(cw);crop.height=Math.round(ch);crop.getContext('2d')!.drawImage(image,f.cell%f.atlasColumns*cw,Math.floor(f.cell/f.atlasColumns)*ch,cw,ch,0,0,crop.width,crop.height);this.images.set(f.frame,crop);}else this.images.set(f.frame,image);
+  }));
+  await Promise.all(this.pack!.frames.flatMap(f=>f.overlays||[]).map(async o=>{const image=new Image();image.src=o.image;await image.decode();this.overlays.set(o,image);}));
+  if(this.pack!.floor?.image){const image=new Image();image.src=this.pack!.floor!.image!;await image.decode();this.floorImage=image;}
+  const pack=this.pack!;
+  for(const sheet of [pack.parts,...(pack.extraPartSheets||[])]){
+  if(!sheet.image)continue;const image=new Image();image.src=sheet.image;await image.decode();const canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const c=canvas.getContext('2d',{willReadFrequently:true})!;c.drawImage(image,0,0);const pixels=c.getImageData(0,0,image.width,image.height).data,cw=image.width/sheet.columns,ch=image.height/sheet.rows;
+  for(const part of sheet.parts){const ox=Math.round(part.cell%sheet.columns*cw),oy=Math.round(Math.floor(part.cell/sheet.columns)*ch);let x1=Math.ceil(cw),y1=Math.ceil(ch),x2=-1,y2=-1;
+   for(let y=0;y<ch;y++)for(let x=0;x<cw;x++)if(pixels[((oy+y)*image.width+ox+x)*4+3]>=96){x1=Math.min(x1,x);y1=Math.min(y1,y);x2=Math.max(x2,x);y2=Math.max(y2,y);}
+   if(x2>=0)this.parts.set(part,{image,sx:ox+x1,sy:oy+y1,sw:x2-x1+1,sh:y2-y1+1});
+  }
+  }
+  pack.parts.parts.push(...(pack.extraPartSheets||[]).flatMap(s=>s.parts));
+  this.ready=this.images.size>0;core.nativeBackground.enabled=true;
+ }
+ render(ctx:CanvasRenderingContext2D,core:NesCore,depth:NativeDepthRenderer,width:number,height:number,world?:NativeWorldSceneRenderer):void {
+  this.matchedTiles=0;this.partsDrawn=0;const pack=this.pack,scene=core.nativeScene.scene;
+  if(!this.ready||!pack||!scene||scene.stage+1!==pack.stage)return;
+  const primary=scene.enemies.some(e=>e.type===pack.enemyType&&(pack.activeStates?pack.activeStates.includes(e.state):e.state>=(pack.activeMinState??3)));
+  const alternate=pack.alternateActivation&&scene.enemies.some(e=>e.type===pack.alternateActivation!.enemyType&&pack.alternateActivation!.states.includes(e.state));
+  const active=primary||alternate,frames=primary?pack.frames:alternate?pack.frames.filter(f=>pack.alternateActivation!.frames.includes(f.frame)):pack.frames.filter(f=>pack.residualFrames?.includes(f.frame)||pack.sceneryFrames?.includes(f.frame));if(!frames.length)return;
+  const observer=core.nativeBackground,anchors=(pack.wholeFrames?frames:[frames[0]]).map(f=>locateNativeBoss(observer,f,[...pack.dynamicRegions,...(pack.rotorRegions||[])],pack.anchorMinMatches,pack.uniqueAnchor)).filter(p=>p!==null).sort((a,b)=>b!.matches-a!.matches),origin=anchors[0];if(!origin)return;
+  const scored=frames.filter(f=>this.images.has(f.frame)).map(f=>({f,matches:f.signatures.reduce((n,s,i)=>{
+   const x=origin.x+i%f.columns*8,y=origin.y+Math.floor(i/f.columns)*8,row=observer.rows[Math.max(8,y)],col=row?(x+row.fineX)/8:-1;
+   const paletteMatches=!pack.exactBodyPalette||!f.palettes?.[i]?.some((v,p)=>p!==0&&s.includes(String(p))&&row?.palettes[col]?.[p]!==v);
+   return n+Number(paletteMatches&&nativeBossTileMatches(observer,s,x,y));
+  },0)})).sort((a,b)=>b.matches-a.matches);
+  const frame=scored[0]?.f;if(!frame)return;
+  // Zero-pattern holes do not establish a palette-bound body on their own.
+  // Require at least one occupied tile whose displayed palette also agrees.
+  if(pack.exactBodyPalette&&!frame.signatures.some((signature,i)=>{
+   if(!/[123]/.test(signature))return false;const x=origin.x+i%frame.columns*8,y=origin.y+Math.floor(i/frame.columns)*8,row=observer.rows[Math.max(8,y)],col=row?(x+row.fineX)/8:-1;
+   return nativeBossTileMatches(observer,signature,x,y)&&!frame.palettes?.[i]?.some((v,p)=>p!==0&&signature.includes(String(p))&&row?.palettes[col]?.[p]!==v);
+  }))return;
+  // Residual scenery has no live entity anchor: require every visible tile.
+  if(!active&&frame.signatures.some((signature,i)=>{
+   const localX=i%frame.columns*8,localY=Math.floor(i/frame.columns)*8;
+   // Authored scenery can be visible before activation and after defeat.
+   // Its changing regions retain their independent exact-pattern permission.
+   if(pack.sceneryFrames?.includes(frame.frame)&&pack.dynamicRegions.some(r=>localX>=r.x&&localX<r.x+r.width&&localY>=r.y&&localY<r.y+r.height))return false;
+   const x=origin.x+localX,y=origin.y+localY;
+   // A partially clipped edge tile may straddle the native HUD/scene IRQ.
+   // Complete interior tiles establish scenery identity; the drawing pass
+   // still verifies every individual edge scanline before allowing its mask.
+   return x>=8&&x+8<=248&&y>=8&&y+8<=232&&!nativeBossTileMatches(observer,signature,x,y);
+  }))return;
+  if(this.layer.width!==width||this.layer.height!==height){this.layer.width=width;this.layer.height=height;}
+  const c=this.layer.getContext('2d')!,mask=this.pixels.data;mask.fill(0);c.clearRect(0,0,width,height);c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
+  const backdrop=()=>{
+   // Whole continuous floor owns this approach. The independently matched
+   // native boss footprint can recover its floor under the transparent hull;
+   // copying the existing canvas elsewhere avoids a second floor scale.
+   if(pack.stage===2&&world?.enabled){c.drawImage(ctx.canvas,0,0,width,height);if(world.renderKnownObjectBackdrop(c,core,width,height,{x:origin.x,y:origin.y,w:frame.columns*8+(pack.floorHalo?.right||0),h:frame.rows*8+(pack.floorHalo?.bottom||0)}))return;}
+   if(pack.stage===6&&world?.enabled&&world.renderKnownObjectBackdrop(c,core,width,height,{x:origin.x,y:origin.y,w:frame.columns*8,h:frame.rows*8},depth))return;
+   if(this.floorImage){c.drawImage(this.floorImage,0,0,width,height);return;}
+   if(pack.floor){for(const row of observer.rows){if(!row)continue;const i=row.tiles.findIndex(id=>observer.tiles[id]?.signature===pack.floor!.signature);if(i<0)continue;const value=row.palettes[i][pack.floor.colorIndex];c.fillStyle=`rgb(${value&255},${value>>8&255},${value>>16&255})`;c.fillRect(0,0,width,height);return;}}
+   c.fillStyle='#080c14';c.fillRect(0,0,width,height);depth.renderBackdrop(c,core,width,height);
+  };backdrop();
+  c.save();c.scale(width/256,height/240);c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';c.drawImage(this.images.get(pack.wholeFrames?frame.frame:0)!,origin.x,origin.y,frame.columns*8,frame.rows*8);
+  for(const overlay of frame.overlays||[]){const image=this.overlays.get(overlay);if(image)c.drawImage(image,overlay.sx*image.width,overlay.sy*image.height,overlay.sw*image.width,overlay.sh*image.height,origin.x+overlay.x,origin.y+overlay.y,overlay.width,overlay.height);}
+  // The stage-three fortress repeats its final native row up to the IRQ
+  // boundary. Extend only that authored edge; actual scanline CHR below
+  // independently permits or rejects it, including the transition to ground.
+  const repeatRows=pack.repeatBottomRows||0,bodyImage=this.images.get(pack.wholeFrames?frame.frame:0)!;
+  for(let row=0;row<repeatRows;row++)c.drawImage(bodyImage,0,bodyImage.height*(frame.rows-1)/frame.rows,bodyImage.width,bodyImage.height/frame.rows,origin.x,origin.y+(frame.rows+row)*8,frame.columns*8,8);
+  // The hull is constant; only the authored rotor regions switch frames.
+  if(pack.rotorRegions?.length){c.save();c.beginPath();for(const r of pack.rotorRegions)c.rect(origin.x+r.x,origin.y+r.y,r.width,r.height);c.clip();c.setTransform(1,0,0,1,0,0);if(pack.stage===6)backdrop();else{c.fillStyle='#080c14';c.fillRect(0,0,width,height);depth.renderBackdrop(c,core,width,height);}c.scale(width/256,height/240);c.drawImage(this.images.get(frame.frame)!,origin.x,origin.y,frame.columns*8,frame.rows*8);c.restore();}
+  const mark=(x:number,y:number)=>{for(let yy=Math.max(8,y);yy<Math.min(232,y+8);yy++)for(let xx=Math.max(8,x);xx<Math.min(248,x+8);xx++){const i=yy*256+xx;if(!core.presentation.spriteVisible[i])mask[i*4+3]=255;}this.matchedTiles++;};
+  // Floor permission comes from each displayed scanline's CHR and palette.
+  // The finite arena plane never masks players, projectiles or unknown terrain.
+  if(this.floorImage&&pack.floor){for(let y=8;y<232;y++){const row=observer.rows[y];if(!row)continue;for(let col=0;col<row.tiles.length;col++){
+   if(observer.tiles[row.tiles[col]]?.signature!==pack.floor.signature||pack.floor.palette?.some((v,i)=>row.palettes[col][i]!==v))continue;
+   const x=col*8-row.fineX;for(let xx=Math.max(8,x);xx<Math.min(248,x+8);xx++){const i=y*256+xx;if(!core.presentation.spriteVisible[i])mask[i*4+3]=255;}
+  }}}
+  // Original blank shadow tiles extend beyond the tank hull rectangle. Their
+  // exact displayed perimeter belongs to the already located complete boss,
+  // not the far industrial void. Unknown perimeter patterns stay untouched.
+  if(world?.enabled&&pack.floorHalo){for(const s of pack.floorHalo.samples){const x=origin.x+s.x,y=origin.y+s.y;for(let dy=0;dy<8;dy++){
+   const row=observer.rows[y+dy];if(!row||row.y<8||row.y>=232||row.fineY!==dy)continue;const col=(x+row.fineX)/8;if(!Number.isInteger(col)||observer.tiles[row.tiles[col]]?.signature!==s.signature||s.palette.some((v,i)=>i!==0&&s.signature.includes(String(i))&&row.palettes[col]?.[i]!==v))continue;
+   for(let xx=Math.max(8,x);xx<Math.min(248,x+8);xx++){const i=row.y*256+xx;if(!core.presentation.spriteVisible[i])mask[i*4+3]=255;}
+  }}}
+  for(let i=0;i<frame.signatures.length+repeatRows*frame.columns;i++){const x=i%frame.columns*8,y=Math.floor(i/frame.columns)*8,signature=frame.signatures[i<frame.signatures.length?i:frame.signatures.length-frame.columns+i%frame.columns];
+   if(world?.enabled&&y===0&&signature===pack.stationaryRailSignature)continue;
+   if(pack.dynamicRegions.some(r=>x>=r.x&&x<r.x+r.width&&y>=r.y&&y<r.y+r.height))continue;
+   // IRQ splits may cut through a tile during destruction shake. Authorize
+   // each actually displayed scanline independently, retaining unknown rows.
+   const xx=origin.x+x,yy=origin.y+y;let visible=false;
+   for(let dy=0;dy<8;dy++){
+    const row=observer.rows[yy+dy];if(!row||row.y<8||row.y>=232||row.fineY!==dy)continue;
+    const col=(xx+row.fineX)/8;if(!Number.isInteger(col)||observer.tiles[row.tiles[col]]?.signature!==signature)continue;
+    if(pack.exactBodyPalette&&frame.palettes?.[i]?.some((value,index)=>index!==0&&signature.includes(String(index))&&row.palettes[col]?.[index]!==value))continue;
+    for(let px=Math.max(8,xx);px<Math.min(248,xx+8);px++){const index=row.y*256+px;if(!core.presentation.spriteVisible[index])mask[index*4+3]=255;}
+    visible=true;
+   }if(visible)this.matchedTiles++;
+  }
+  const partBottom=pack.stage===3&&pack.enemyType===0x4b?nativeFortressPartBottom(observer,core.nativeScene.ram):232;
+  for(const region of pack.dynamicRegions){
+   const candidates=pack.parts.parts.filter(p=>p.kind===region.kind&&matchNativeBossRegion(observer,p,origin.x+region.x,origin.y+region.y,partBottom)&&(!p.palettes||matchNativeBossPalette(observer,p,p.palettes,origin.x+region.x,origin.y+region.y,partBottom)));if(candidates.length!==1)continue;
+   const p=candidates[0],art=this.parts.get(p);if(!art)continue;const x=origin.x+region.x,y=origin.y+region.y;
+   // Restore the backdrop beneath the changing door before drawing its new pose.
+   c.save();c.beginPath();c.rect(x,y,region.width,region.height);c.clip();c.setTransform(1,0,0,1,0,0);if(pack.partUnderlay==="body")c.drawImage(this.images.get(0)!,origin.x/256*width,origin.y/240*height,frame.columns*8/256*width,frame.rows*8/240*height);else backdrop();c.restore();
+   let x1=p.columns*8,y1=p.rows*8,x2=-1,y2=-1;
+   p.signatures.forEach((s,i)=>{for(let yy=0;yy<8;yy++)for(let xx=0;xx<8;xx++)if(s[yy*8+xx]!=='0'){const px=i%p.columns*8+xx,py=Math.floor(i/p.columns)*8+yy;x1=Math.min(x1,px);y1=Math.min(y1,py);x2=Math.max(x2,px);y2=Math.max(y2,py);}});
+   const referenceFineX=observer.rows[Math.max(8,y)]?.fineX??0;
+   // The original IRQ may change fine X during a moving/quake frame.
+   // Preserve that actual per-scanline displacement for the authored part.
+   for(let line=Math.max(8,y);line<Math.min(partBottom,y+region.height);line++){
+    const row=observer.rows[line];if(!row)continue;const shift=referenceFineX-row.fineX;
+    c.save();c.beginPath();c.rect(x+shift,line,region.width,1);c.clip();if(p.useBody)c.drawImage(this.images.get(pack.wholeFrames?frame.frame:0)!,origin.x+shift,origin.y,frame.columns*8,frame.rows*8);else c.drawImage(art.image,art.sx,art.sy,art.sw,art.sh,x+x1+shift,y+y1,x2-x1+1,y2-y1+1);c.restore();
+   }
+   // Complete visible tiles identify a part. A clipped IRQ boundary tile
+   // can differ; authorize its actual matching scanlines independently.
+   for(let i=0;i<p.signatures.length;i++){
+    const xx=x+i%p.columns*8,yy=y+Math.floor(i/p.columns)*8,signature=p.signatures[i];let visible=false;
+    for(let dy=0;dy<8;dy++){
+     const row=observer.rows[yy+dy];if(!row||row.y<8||row.y>=partBottom||row.fineY!==dy)continue;
+     const col=(xx+referenceFineX)/8;if(!Number.isInteger(col)||observer.tiles[row.tiles[col]]?.signature!==signature)continue;
+     if(p.palettes?.[i]?.some((value,index)=>index!==0&&signature.includes(String(index))&&row.palettes[col]?.[index]!==value))continue;
+     const displayedX=col*8-row.fineX;for(let px=Math.max(8,displayedX);px<Math.min(248,displayedX+8);px++){const index=row.y*256+px;if(!core.presentation.spriteVisible[index])mask[index*4+3]=255;}visible=true;
+    }if(visible)this.matchedTiles++;
+   }this.partsDrawn++;
+  }
+  c.restore();this.maskCtx.putImageData(this.pixels,0,0);c.globalCompositeOperation='destination-in';c.imageSmoothingEnabled=false;c.drawImage(this.mask,0,0,width,height);c.globalCompositeOperation='source-over';ctx.drawImage(this.layer,0,0);
+ }
+}
+

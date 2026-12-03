@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "stage": 6,
+  "page": 0,
+  "count": 4,
+  "style": "Overhead cave terrain fragments: hanging dark green vegetation and pale ivory/grey craggy rock edges. Preserve strict overhead geometry.",
+  "prompt": "Realistic high-definition 2.5D game environment atlas, exact square 4 columns by 4 rows, equal cells, no gutters. Native reference is authoritative. Recreate EVERY cell individually, preserving exact normalized silhouettes, geometry, holes, fragments and registration. Smooth detailed natural/material surfaces with coherent upper-left light, no pixel blocks. All black exterior/empty regions fully transparent alpha, retain dark material recesses. No new structures, characters, text, borders or background. Overhead cave terrain fragments: hanging dark green vegetation and pale ivory/grey craggy rock edges. Preserve strict overhead geometry. First 4 cells occupied; remaining cells completely transparent.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a211b7-5db5-7c20-864c-1860ede3c7a8/exec-0e3d68ad-0603-4038-aeb3-2649ed3d4cab.png"
+}

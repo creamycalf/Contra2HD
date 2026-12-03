@@ -1,0 +1,6 @@
+{
+  "generator": "image_gen",
+  "id": 20064,
+  "prompt": "Use case: style-transfer. One square tile, exact native reference composition. Upper right triangular grey METAL plate bounded by a diagonal from x50%,y0 to x100%,y50%; a narrow cream strip at right edge. Upper left area is transparent. At vertical y50% to56.25% there is a very THIN opaque olive-green horizontal strip across full width. BELOW y56.25%, everything is completely transparent. Do not fill lower half with material. Render existing grey and green shapes as subtle realistic textured surfaces with minimal bevel, exact silhouette, flat orthographic view. Do not add borders, props, screws, holes, scenery, labels. Black areas of native reference must be true transparent. Preserve thin green strip height precisely.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-c00639e0-19ef-4999-830a-d23e72df318c.png"
+}

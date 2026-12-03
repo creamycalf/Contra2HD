@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 3,
+  "page": 0,
+  "prompt": "Use case: style-transfer. Exact 4x4 game environment atlas. Convert the attached original reference to detailed realistic HD 2.5D materials. Side-view jungle: cobalt water, mossy olive rocks, hanging foliage, pale bridge edges. Preserve all sixteen cell positions, silhouette extents, holes and material boundaries exactly, each cell occupies a quarter width and height. No padding, no border lines, no actors, text or extra objects. Dark colored surfaces stay solid. Native transparent gaps remain true alpha. Smooth materials without pixel edges. Use consistent lighting. Do not turn separate cells into one new scene.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-fcfd45ba-4b2c-4fc2-b0c7-d331ddb384a3.png",
+  "reference": "output/production-3-residual-audit/stage-3/palette-0.png"
+}

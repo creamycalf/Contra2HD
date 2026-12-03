@@ -1,0 +1,9 @@
+import fs from 'node:fs';const source='output/whole-map-redesign/stage-5-cliff',root='public/hdpack/props/cliff-ground-guns';fs.mkdirSync(root,{recursive:true});
+const decoded=JSON.parse(fs.readFileSync(`${source}/ground-gun-templates.json`)).frames,observed=['solo','coop'].flatMap(mode=>JSON.parse(fs.readFileSync(`${source}/ground-gun-power-on-${mode}.json`)).frames),frames=[];
+fs.copyFileSync(`${source}/ground-gun-initial-v1.png`,`${root}/initial-v1.png`);
+for(const f of decoded){const variants=observed.filter(v=>v.id===f.id),unique=[...new Map((variants.length?variants:[f]).map(v=>[JSON.stringify([v.signatures,v.palettes]),v])).values()];let top=32;for(let y=0;y<32;y++)for(let x=0;x<32;x++)if(f.signatures[Math.floor(y/8)*4+Math.floor(x/8)][y%8*8+x%8]!=='0')top=Math.min(top,y);
+ // Full actual64px includes placement-specific untouched rock. Runtime
+ // verifies every visible CHR/palette in this complete recorded footprint.
+ const initial=f.id===0||f.id===6;
+ for(const v of unique)frames.push({id:f.id,kind:'cliff-ground-gun',stage:5,columns:4,rows:8,signatures:v.signatures,palettes:v.palettes,image:initial?'/hdpack/props/cliff-ground-guns/initial-v1.png':'/hdpack/props/cliff-ground-guns/states-v2.png',cell:initial?f.id/6:f.id,atlasColumns:initial?2:6,atlasRows:initial?1:2,bounds:{x:0,y:top,w:32,h:38-top}});}
+fs.copyFileSync(`${source}/ground-gun-v2.png`,`${root}/states-v2.png`);fs.writeFileSync(`${root}/manifest.json`,JSON.stringify({scope:'Original full32x64 gun/base pattern authorization; initial0/6 use corrected barrel artwork. Preview only.',frames},null,2));const j=JSON.parse(fs.readFileSync(`${source}/ground-gun-correction-job.json`));j.installed=`${root}/states-v2.png`;j.status='internal-all12-candidates-with-separate-initial-correction';fs.writeFileSync(`${root}/provenance.json`,JSON.stringify(j,null,2));console.log({frames:frames.length,bounds:frames.map(f=>({id:f.id,bounds:f.bounds}))});

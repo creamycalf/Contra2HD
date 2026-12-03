@@ -1,0 +1,10 @@
+{
+  "generator": "image_gen",
+  "stage": 7,
+  "page": 1,
+  "name": "remaining-1",
+  "reference": "output/production-3-residual-audit/stage-7/remaining-1.png",
+  "prompt": "Edit this 4x4 atlas with exactly one change: remove the small purple orb inserted beside the green skull in row 1 column 3 (third cell, zero based cell 2). Replace that orb with transparent empty space; preserve the green skull beside it. Do not change anything else at all. Preserve original image dimensions, all other objects and real transparent alpha.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-c8fbacec-b37c-4ac5-b0cb-35970d236d59.png",
+  "referenceImage": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-13c7d28e-49a4-42f3-b148-399e5bbf6a7b.png"
+}

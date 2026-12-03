@@ -1,0 +1,254 @@
+{
+  "manifestPath": "output/production-7/continuous/tower-only-materials.json",
+  "scope": "Actual immutable PNG dimensions and weakest singular value per renderer source triangle. Includes transparent margins conservatively; no alpha or crop exemption. Canvas interpolation adds no source detail. Backdrop-restoration-only entries are not material replacement assets. Density does not certify artistic quality.",
+  "regions": [
+    {
+      "id": "stage-1-tower-storey-v5",
+      "stage": 1,
+      "image": "/output/production-7/continuous/tower-storey-v5.png",
+      "pixels": {
+        "w": 1729,
+        "h": 910
+      },
+      "registration": {
+        "x": 2136,
+        "y": 360,
+        "w": 152,
+        "h": 80
+      },
+      "restorationOnly": false,
+      "globalMinimum": 11.375,
+      "localMinimum": 6.1875,
+      "invalidTriangles": [],
+      "triangles": [
+        {
+          "indices": [
+            0,
+            1,
+            4
+          ],
+          "min": 6.25,
+          "max": 16,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            1,
+            2,
+            5
+          ],
+          "min": 12.75,
+          "max": 16,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            4,
+            1,
+            5
+          ],
+          "min": 6.25,
+          "max": 16,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            2,
+            3,
+            6
+          ],
+          "min": 6.1875,
+          "max": 16,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            5,
+            2,
+            6
+          ],
+          "min": 12.75,
+          "max": 16,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            6,
+            3,
+            7
+          ],
+          "min": 6.1875,
+          "max": 16,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            4,
+            5,
+            8
+          ],
+          "min": 6.25,
+          "max": 10.484375,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            5,
+            6,
+            9
+          ],
+          "min": 10.484375,
+          "max": 12.75,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            8,
+            5,
+            9
+          ],
+          "min": 6.25,
+          "max": 10.484375,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            6,
+            7,
+            10
+          ],
+          "min": 6.1875,
+          "max": 10.484375,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            9,
+            6,
+            10
+          ],
+          "min": 10.484375,
+          "max": 12.75,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            10,
+            7,
+            11
+          ],
+          "min": 6.1875,
+          "max": 10.484375,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            8,
+            9,
+            12
+          ],
+          "min": 6.25,
+          "max": 13.875,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            9,
+            10,
+            13
+          ],
+          "min": 12.75,
+          "max": 13.875,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            12,
+            9,
+            13
+          ],
+          "min": 6.25,
+          "max": 13.875,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            10,
+            11,
+            14
+          ],
+          "min": 6.1875,
+          "max": 13.875,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            13,
+            10,
+            14
+          ],
+          "min": 12.75,
+          "max": 13.875,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            14,
+            11,
+            15
+          ],
+          "min": 6.1875,
+          "max": 13.875,
+          "orientation": 1
+        }
+      ],
+      "meets1080": true,
+      "meets1440": true,
+      "meets2160": false
+    },
+    {
+      "id": "stage-1-tower-supports-v5",
+      "stage": 1,
+      "image": "/output/production-7/continuous/tower-supports-v5.png",
+      "pixels": {
+        "w": 1774,
+        "h": 887
+      },
+      "registration": {
+        "x": 2144,
+        "y": 440,
+        "w": 144,
+        "h": 72
+      },
+      "restorationOnly": false,
+      "globalMinimum": 12.319444444444445,
+      "localMinimum": 12.319444444444445,
+      "invalidTriangles": [],
+      "triangles": [
+        {
+          "indices": [
+            0,
+            1,
+            2
+          ],
+          "min": 12.319444444444445,
+          "max": 12.319444444444445,
+          "orientation": 1
+        },
+        {
+          "indices": [
+            2,
+            1,
+            3
+          ],
+          "min": 12.319444444444445,
+          "max": 12.319444444444445,
+          "orientation": 1
+        }
+      ],
+      "meets1080": true,
+      "meets1440": true,
+      "meets2160": true
+    }
+  ]
+}

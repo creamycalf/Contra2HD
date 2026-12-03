@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "stage": 4,
+  "page": 1,
+  "count": 4,
+  "style": "Side-view emerald green metal walls, pale edge strips, circular fixtures, dark blue-grey chain-link mesh fragments.",
+  "prompt": "Realistic high-definition 2.5D game environment atlas, exact square 4 columns by 4 rows, equal cells, no gutters. Native reference is authoritative. Recreate EVERY cell individually, preserving exact normalized silhouettes, geometry, holes, fragments and registration. Smooth detailed natural/material surfaces with coherent upper-left light, no pixel blocks. All black exterior/empty regions fully transparent alpha, retain dark material recesses. No new structures, characters, text, borders or background. Side-view emerald green metal walls, pale edge strips, circular fixtures, dark blue-grey chain-link mesh fragments. First 4 cells occupied; remaining cells completely transparent.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a211b7-5db5-7c20-864c-1860ede3c7a8/exec-e2d4d457-9186-4b6d-9c04-c8342ec1389d.png"
+}

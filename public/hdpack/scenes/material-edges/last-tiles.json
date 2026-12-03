@@ -1,0 +1,86 @@
+{
+  "columns": 2,
+  "rows": 2,
+  "frames": [
+    {
+      "stage": 3,
+      "columns": 1,
+      "rows": 1,
+      "signatures": [
+        "3322211203222122232211302322113030221132322112023212220202211302"
+      ],
+      "palettes": [
+        [
+          0,
+          57599,
+          27227,
+          12048
+        ]
+      ],
+      "cell": 0,
+      "first": "solo/stage-3-frame-25603",
+      "identity": "dca50d895230aacbcaa5f755210c4ef8dd449ffe0281fb575379a9ea302c8290",
+      "trimPadding": true
+    },
+    {
+      "stage": 6,
+      "columns": 1,
+      "rows": 1,
+      "signatures": [
+        "3333330023333333222223332112222232222112333322220333333300003333"
+      ],
+      "palettes": [
+        [
+          0,
+          16316664,
+          12899815,
+          5395026
+        ]
+      ],
+      "cell": 1,
+      "first": "solo/stage-6-frame-61200",
+      "identity": "9c9437ad7462d4aef83b81823abf5c464245eb5c0690565e8b3e83f5f86ea28f",
+      "trimPadding": true
+    },
+    {
+      "stage": 6,
+      "columns": 1,
+      "rows": 1,
+      "signatures": [
+        "0033333333333332333222222222211221122223222233333333333033330000"
+      ],
+      "palettes": [
+        [
+          0,
+          16316664,
+          12899815,
+          5395026
+        ]
+      ],
+      "cell": 2,
+      "first": "solo/stage-6-frame-61200",
+      "identity": "a9eae0f4a32dd544b8a9b76f6f2df28875fbe82f62a7d914dd6daf34042386b7",
+      "trimPadding": true
+    },
+    {
+      "stage": 6,
+      "columns": 1,
+      "rows": 1,
+      "signatures": [
+        "3000003333000000033330000033333300003333333000003333333300333333"
+      ],
+      "palettes": [
+        [
+          0,
+          16316664,
+          12899815,
+          5395026
+        ]
+      ],
+      "cell": 3,
+      "first": "solo/stage-6-frame-57600",
+      "identity": "935c140117f9f5e3f7b4b859618225673c724dade3625e8d6974233a42c9ee2e",
+      "trimPadding": true
+    }
+  ]
+}

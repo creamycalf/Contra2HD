@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "stage": 7,
+  "page": 0,
+  "count": 16,
+  "style": "Side-view alien green tendrils with cobalt blue/violet chitin and cyan highlights; top row includes warm orange organic ribs. Preserve original color zoning.",
+  "prompt": "Realistic high-definition 2.5D game environment atlas, exact square 4 columns by 4 rows, equal cells, no gutters. Native reference is authoritative. Recreate EVERY cell individually, preserving exact normalized silhouettes, geometry, holes, fragments and registration. Smooth detailed natural/material surfaces with coherent upper-left light, no pixel blocks. All black exterior/empty regions fully transparent alpha, retain dark material recesses. No new structures, characters, text, borders or background. Side-view alien green tendrils with cobalt blue/violet chitin and cyan highlights; top row includes warm orange organic ribs. Preserve original color zoning. First 16 cells occupied; remaining cells completely transparent.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a211b7-5db5-7c20-864c-1860ede3c7a8/exec-3a2b9070-5ebf-4a72-8880-99fc9523d4aa.png"
+}

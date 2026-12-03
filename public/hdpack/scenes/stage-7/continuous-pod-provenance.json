@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 7,
+  "name": "continuous-pod",
+  "reference": "output/production-3-continuous-materials-solo-stage-7/pod.png",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-3165ae49-b844-4f33-90fe-12c8e2362338.png",
+  "prompt": "Generate ONE production game sprite on a truly transparent square canvas. Reference 1 is the authoritative original NES CHR geometry for an alien purple egg pod in its raised crown state. Reference 2 is style only: match the purple pod at row 3 column 2 of that atlas, the glossy veined purple organic shell, luminous magenta egg core, tendril roots, realistic 2.5D game material. Output only this ONE pod, not the atlas. Preserve reference 1 composition: upper empty space 15.6% of canvas, crown from x15.6% to84.4% at y15.6..37.5%, glowing oval egg body x21.9..75% y34..84%, rooted foot reaching both lower canvas corners, touching bottom edge. Three outward curling purple crown prongs, open side gaps, central crown cusp. Strong smooth glowing magenta egg membrane and dark purple fleshy ribs, intricate organic veins and dimensional highlights. Side view straight-on orthographic, no ground plane, no external shadow, no black background, no border/text/UI, no extra objects. Keep occupied silhouette and empty spaces aligned with reference 1, but fully painted high resolution realistic organic material rather than pixel art. Preserve full roots at bottom canvas boundary, no padding beyond the provided reference geometry."
+}

@@ -1,0 +1,10 @@
+{
+  "generator": "image_gen",
+  "stage": 7,
+  "page": 2,
+  "name": "remaining-2",
+  "reference": "output/production-3-residual-audit/stage-7/remaining-2.png",
+  "prompt": "Use case: style-transfer. Reference is a 4x4 square sprite atlas with ONLY ONE SMALL GREEN ORGANIC OBJECT inside the bottom-right quarter of its top-left cell. Render that small rounded green alien skull/nodule in realistic 2.5D emerald chitin. It is approximately a 1/8-image-size round object located x12.5%..25% y12.5%..25% of full image. Match exact reference shape, placement and size. Absolutely NO orange, NO red, NO purple, NO surrounding vine, NO ring, NO other skulls. The entire remainder of image is empty true transparent alpha. Do not enlarge or center it. No text.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-feee96f5-7409-437d-9c00-228e1b176d8b.png",
+  "referenceImage": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/output/production-3-residual-audit/stage-7/remaining-2.png"
+}

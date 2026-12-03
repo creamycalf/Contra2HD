@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-25",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: style-transfer. Production transparent 4x4 game sprite atlas for a faithful Super C HD remaster. The attached image is exact native geometry and frame order. Recreate each occupied equal cell as detailed realistic 2.5D game art, not pixel art or a filter. Preserve exact pose, orientation, count, proportions, silhouette, and per-frame differences. One separate subject per occupied cell. Square canvas divided invisibly into 4 equal columns and 4 equal rows. Keep each complete object inside its cell with transparent padding. Consistent upper-left soft light and crisp natural materials, readable at small size. No background, floor, text, numbers, grid, border, extra props or cast shadows. Real transparency, including all empty cells. 12 occupied cells, three full rows. Row1 all4, row2col1 and2: six native angular views of an alien serpent head, ivory/gray bony plates over dark crimson fleshy skin, mouth cavity and teeth in matching orientations; render as the same creature, no extra neck outside silhouette. Row2col3: round bony crimson serpent body segment. Row2col4: compact red luminous projectile. Row3col1/2: same purple wall-clinging organic Manooki creature, huge sideways mouth opening left, fleshy spine and lumpy suction pads. Row3col3/4: two exact red plasma projectile animation frames. Entire row4 empty.",
+  "reference": "output/verified-enemy-references/serpent-manooki.png",
+  "image": "serpent-manooki-v1.png",
+  "scope": "Native CHR verified production sprites. Complete live gameplay verification pending."
+}

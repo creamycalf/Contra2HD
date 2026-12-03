@@ -1,0 +1,6 @@
+{
+  "generator": "image_gen",
+  "source": "exec-8f819e9e-d38b-49f6-bcc0-647a7730f6e1.png",
+  "reference": "output/boss-references/stage-8/floor-band.png",
+  "prompt": "Create a faithful HD 2.5D environment strip for the final Super C boss arena. EXACT 8:1 wide aspect, matches the first reference's entire 256x32 native geometry with no rearrangement. Reference 1 is authoritative layout, reference 2 sets the approved glossy magenta-purple bone/chitin texture. Reproduce all diagonal ribs, open black gaps, vertical vertebra columns, and small top scallop fragments in EXACT normalized locations across the whole strip. Continuous coordinated material and lighting, smooth sculpted organic surfaces, upper-left highlights, deep plum shadows. Keep all exterior black empty spaces transparent alpha. No new structures or platforms, no borders or text. This is a shallow floor support band beneath an existing top surface, not a standalone scene."
+}

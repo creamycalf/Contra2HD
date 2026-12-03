@@ -1,0 +1,23 @@
+{
+  "columns": 2,
+  "rows": 1,
+  "tile": 141,
+  "chrPattern": [
+    {
+      "tile": 141,
+      "signature": "33333333322112233221122332211223322112233221122303211230003113000033330003211230321221233121121331211213321221230321123000333300"
+    }
+  ],
+  "frames": [
+    {
+      "cell": 0,
+      "palette": 0
+    },
+    {
+      "cell": 1,
+      "palette": 1
+    }
+  ],
+  "source": "Original HUD OAM tile 8d, blue/red player palettes; display follows original OAM, not inferred life count.",
+  "image": "/hdpack/hud/medals-v1.png"
+}

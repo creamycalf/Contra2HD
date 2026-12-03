@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 1,
+  "name": "alpha-panel-218",
+  "reference": "output/production-3-alpha-review/panel-218.png",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-33842d01-1977-4300-bfd8-d622aff13640.png",
+  "prompt": "ONE square registered 2.5D game architecture sprite on fully transparent background. Follow reference1 geometry exactly at same position and scale. Material reference2: warm ivory concrete and dark charcoal worn concrete. The reference1 depicts an ivory wall with a diagonal OPEN AIR CHANNEL crossing from upper-left to lower-right; channel is a TRANSPARENT CUT THROUGH the wall, not a dark recess. Wide ivory upper-right solid area begins at x25% y0 and covers rest of top and right edge; large ivory lower-left solid begins y47% at left and runs to bottom. Charcoal stepped solid inner edge runs alongside channel. Two small pairs of hanging ivory posts project down into open channel at x34..47% y25..41% and x84..97% y50..66%, matching reference. THE CHANNEL MUST BE 100% TRANSPARENT ALPHA ZERO, plus the upper-left corner void. Draw absolutely nothing inside the original black shapes. No background, no shadows cast into air, no haze/gradient/grey fill, no simulated checkerboard. Only ivory/charcoal/white shapes of original exist as opaque materials. Preserve every grey solid segment; grey is opaque charcoal. Keep full-edge registration, no padding. Realistic fine plaster grain, subtle chipped edges and upper-left highlights, no exaggerated deep cracks or new architecture. Output clean transparent RGBA cutout, 1:1."
+}

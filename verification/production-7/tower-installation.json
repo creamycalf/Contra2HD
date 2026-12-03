@@ -1,0 +1,27 @@
+{
+  "status": "INSTALLED-PARTIAL-ART-IMPROVEMENT",
+  "assets": [
+    {
+      "id": "stage-1-tower-storey-v5",
+      "source": "output/production-7/continuous/tower-storey-v5.png",
+      "image": "/hdpack/scenes/world/stage-1-tower-storey-v5.png",
+      "w": 1729,
+      "h": 910,
+      "sha256": "da417b54dfa36b9bdfc4485be10abb372b4998d768976c6ffe7d72b4924ea667"
+    },
+    {
+      "id": "stage-1-tower-supports-v5",
+      "source": "output/production-7/continuous/tower-supports-v5.png",
+      "image": "/hdpack/scenes/world/stage-1-tower-supports-v5.png",
+      "w": 1774,
+      "h": 887,
+      "sha256": "7c33b46954c95ef5d5af291ac9da9b1685f4fe87b081b28917df9c92fabe99d5"
+    }
+  ],
+  "manifestBeforeSha256": "061c14f5beffe40e9e125c4a6a9eb6f403c81ec82258030f152a150f884b1727",
+  "manifestAfterSha256": "627545e2b8d7c13ba0644cf66fcc1fda93d28db5160dafb7a68587daf6e63b08",
+  "visualReview": "Tower-only candidate frames2600/2721/2800/3000 inspected. Straight columns, aligned roof/porch/feet; previous left gray fragments absent at2721. Existing adjacent ground remains low density and unaccepted; deck/ramp candidates deliberately excluded.",
+  "scope": "Only first tower storey/support static scene material; no gameplay or collision changes. Not whole-stage/whole-game art acceptance, not final delivery, not widescreen combat.",
+  "tool": "built-in image_gen",
+  "prompts": "output/production-7/continuous/prompts.json"
+}

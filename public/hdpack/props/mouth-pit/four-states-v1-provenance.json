@@ -1,0 +1,12 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22c1c-ea79-7de0-a4a1-176054be403f/exec-e969df27-4d02-4d33-b3ff-29bedbe7adfb.png",
+  "reference": "output/production-6/mouth-pit/native-five-states.png",
+  "design": "Four separate original organic tooth-ring opening states with transparent outer margins and opaque dark throats. Exact original full64x64 CHR/palette footprints select states, native enemy5d and original address anchors required. Closed states only restore authored floor.",
+  "evidence": [
+    "output/production-6/mouth-pit/evidence.json",
+    "output/production-6/mouth-pit/cleared-evidence.json",
+    "output/production-6/mouth-pit/floor-sources.json"
+  ],
+  "scope": "Installed visual replacement. Original collision, timing, damage and actors unchanged."
+}

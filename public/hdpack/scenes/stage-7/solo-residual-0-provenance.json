@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "stage": 7,
+  "page": 0,
+  "name": "solo-residual-0",
+  "reference": "output/production-3-solo-residual-audit/stage-7/palette-0.png",
+  "prompt": "Use case: style-transfer. Create a square transparent RGBA production background atlas for Super C HD remaster using supplied native CHR reference. Exactly 4 columns and 4 rows, no gutters, no grid lines. Preserve exact silhouette position, size and cell boundaries of every fragment; don't recenter or change scale. Dark emerald-green bulbous alien roots and segmented hollow organic pods in most cells, scattered fragments separated by large transparent voids. Orange-red thick twisted fleshy vine columns appear only where orange reference shows them (row2 col3 diagonal, row4 col1/3/4 vertical). No purple anywhere, no new glowing orbs, no added floor or framing. Rich sculpted realistic 2.5D detail with consistent upper-left light, deeply dark green material and subtle lime highlights, sinewy orange/red roots. Retain exact original geometry and transparent empty regions. All occupied material opaque, holes transparent. No pixelated surfaces; create new HD art. No text, labels, characters, borders or extra scenery.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-1ba0e6fc-622f-4eeb-88e1-55df4d33b7a4.png"
+}

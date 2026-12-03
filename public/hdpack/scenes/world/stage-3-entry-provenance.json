@@ -1,0 +1,107 @@
+{
+  "status": "internal-candidate-awaiting-native-validation",
+  "prompt": "Production continuous foreground environment for Super C AREA3 jungle, first512 native pixels of route, aspect512:240 wide. Reference1 is exact original512x240 background map; reference2 shows original player footing and side-view camera (omit all actors/UI); reference3 shows approved realistic next-generation2.5D material quality ONLY, do not copy its buildings. Create one coherent tropical forest edge and uninterrupted ground plane, replacing the visibly disconnected trunks/crowns of old modular art. This is a game environment plate with genuine RGBA transparency in air gaps so a separately rendered distant rainforest shows through.\nExact native vertical bands: palm crowns and foliage occupy y0..80; slender upright trunks connect those SAME crowns all the way down to rooted bases at y156..168. Every crown must have a continuous connected trunk and every trunk must meet soil; no floating stumps or leaves detached from their own trunk. Vary palm spacing and overlapping clusters naturally, coherent continuous grove across512 width, dense but readable gaps between trunks. Main horizontal combat walking strip spans y160..192 across the ENTIRE width. The original standing player's feet rest around y180, so keep a flat clear muddy/leaf-strewn route at that height, no raised roots, rocks or bushes blocking the silhouettes. Rear ferns/grass merge into roots near y156..168; front ground y192..240 continues as opaque mossy soil, wet leaves, short grass and exposed small roots to bottom edge, not a floating platform, cliff, canyon, ledge or hole. Ground never slopes or steps. Tree trunks are backdrop scenery, not obstacles. Tiny gun/machine shape aroundx392 in reference1 is an independently animated native turret: OMIT it entirely, leave ordinary continuous grass/soil at its position.\nStrict side-scrolling orthographic 2.5D view, shallow view of ground surface only as original, no vanishing-point path, no isometric tilt. Realistic wet palm bark with intact smooth silhouettes, natural green fronds with detailed fine leaflets, dense layered canopy; desaturated deep green/olive foliage, cool storm-filtered upper-left light, damp military-horror jungle mood, restrained physically based highlights, high quality AAA realism. Trees consistent size and grounded, no truncated vertical columns, no repeated identical tree stickers. All ground fullyopaque. All gaps between tree silhouettes and above foliage transparent, no sky, mountain, distant forest or flat color background baked in; only foliage/trunks/rooted soil foreground. No characters, humans, weapons, enemies, bullets, crates, new stairs/platforms, HUD, text, labels, particle effects, fog sheets or lightning baked in. Output one complete wide continuous plate with crisp silhouettes and original route geometry, highest available detail.",
+  "references": [
+    "../whole-level-maps/physical-art-reference/stage-3-entry.png",
+    "stage-3-ground/native-21500.png",
+    "../../public/art-direction/v2/stage1-unified.png"
+  ],
+  "generatedSource": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-ad64a260-c062-4eb3-abcc-77252c9ca963.png",
+  "scope": "Continuous rooted palm grove with clear original feet plane near180, all foliage joins its own trunks; dynamic grass-covered gun excluded. Full third stage still pending.",
+  "actualSize": [
+    1832,
+    859
+  ],
+  "installed": "public/hdpack/scenes/world/stage-3-entry-candidate.png",
+  "mesh": {
+    "source": [
+      [
+        0,
+        0
+      ],
+      [
+        1832,
+        0
+      ],
+      [
+        0,
+        635
+      ],
+      [
+        1832,
+        635
+      ],
+      [
+        0,
+        680
+      ],
+      [
+        1832,
+        680
+      ],
+      [
+        0,
+        725
+      ],
+      [
+        1832,
+        725
+      ],
+      [
+        0,
+        859
+      ],
+      [
+        1832,
+        859
+      ]
+    ],
+    "target": [
+      [
+        0,
+        0
+      ],
+      [
+        512,
+        0
+      ],
+      [
+        0,
+        160
+      ],
+      [
+        512,
+        160
+      ],
+      [
+        0,
+        180
+      ],
+      [
+        512,
+        180
+      ],
+      [
+        0,
+        192
+      ],
+      [
+        512,
+        192
+      ],
+      [
+        0,
+        240
+      ],
+      [
+        512,
+        240
+      ]
+    ]
+  },
+  "preserveModules": [],
+  "wind": {
+    "rootY": 156,
+    "amplitude": 1.1
+  }
+}

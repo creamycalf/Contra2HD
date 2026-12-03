@@ -1,0 +1,88 @@
+{
+  "status": "internal-candidate-awaiting-native-validation",
+  "tool": "built-in imagegen",
+  "prompt": "Create a continuous photoreal next-generation2.5D side-view jungle cliff foreground plate, true transparent air. Reference1 is native832x240 map: its upper y0..159 is OPEN AIR; a straight short-grass surface starts at y160 and rock face fills y176..240. Last few rightmost original pixels were not observed, continue the same plain cliff to right edge for cropping. Reference2 contains the accepted adjoining cliff at its RIGHT HALF: extend that EXACT realistic grey-olive fractured stone, damp short moss grass, little fine hanging root threads, material scale and cool storm light. Output a single complete long cliff strip across the ENTIRE width, not a tile sheet. Geometry MUST remain flat and uniform: top of walkable lawn at 2/3 image height, short grass/soil band160..176/240, opaque vertical rough rock face176..240 extending completely to BOTTOM edge. No transparency or black holes inside rock. Above y160/240 everything transparent, no trees, distant landscape, sky or haze baked in. NO concrete deck or forest from left half of reference2. No extra ledges, holes, large rocks protruding above surface, slopes, buildings, ramps, platforms, characters, monsters, guns, fire or debris. This is intact mother artwork later segmented ONLY by original native collapsing-platform state: do not pre-break or animate it in the image. Natural nonrepeating fractured layers across whole strip, continuous coherent grass line with subtle microdetail, realistic next-generation material, not pixel art or low-poly blocks. Preferred landscape2496x720; maintain native832:240 composition, do not center a floating rock island. Ground from160/240 down solid all the way to canvas bottom.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-61ff7941-15ff-4cfd-b3b5-f8fa078d25a4.png",
+  "nativeReference": "output/whole-level-maps/physical-art-reference/stage-3-cliff-east.png",
+  "world": {
+    "x": 4288,
+    "y": 0,
+    "w": 832,
+    "h": 240
+  },
+  "actualSize": [
+    2172,
+    724
+  ],
+  "installed": "public/hdpack/scenes/world/stage-3-cliff-east.png",
+  "mesh": {
+    "source": [
+      [
+        0,
+        0
+      ],
+      [
+        2172,
+        0
+      ],
+      [
+        0,
+        495
+      ],
+      [
+        2172,
+        495
+      ],
+      [
+        0,
+        540
+      ],
+      [
+        2172,
+        540
+      ],
+      [
+        0,
+        724
+      ],
+      [
+        2172,
+        724
+      ]
+    ],
+    "target": [
+      [
+        0,
+        0
+      ],
+      [
+        832,
+        0
+      ],
+      [
+        0,
+        160
+      ],
+      [
+        832,
+        160
+      ],
+      [
+        0,
+        176
+      ],
+      [
+        832,
+        176
+      ],
+      [
+        0,
+        240
+      ],
+      [
+        832,
+        240
+      ]
+    ]
+  }
+}

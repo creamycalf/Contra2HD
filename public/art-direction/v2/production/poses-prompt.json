@@ -1,0 +1,7 @@
+{
+  "tool": "built-in image_gen",
+  "reference": "p1-run.png",
+  "output": "p1-poses.png",
+  "prompt": "Generate a transparent 2x2 sprite sheet of this SAME blue-bandana commando, exact same face, blue trousers, dark sleeveless tactical top, brown boots, proportions, rifle, sculpted realistic 2.5D material and upper-left warm lighting. Four equal square cells, strict side view facing RIGHT. Top-left: stationary standing aiming rifle horizontally right, legs firmly planted. Top-right: lying fully PRONE flat on stomach aiming rifle right, not crouching or kneeling. Bottom-left: airborne tucked somersault pose, knees tucked to chest and rifle secured close, full figure compact, head upper right. Bottom-right: standing aiming rifle straight vertically UP. SAME physical head/body scale in all four cells, do NOT enlarge the prone or tucked poses to fill the cell. Each figure stays entirely in own cell with transparent margin. Top-left and bottom-right boots at about 90 percent cell height. Prone body at bottom of cell, tucked pose centered. No ground, shadows, backdrop, text, numbering, cell borders, muzzle flashes or HUD. This is an extension of the provided running sheet, not a redesign.",
+  "status": "four pose samples; anchors and animation transitions require further art QA"
+}

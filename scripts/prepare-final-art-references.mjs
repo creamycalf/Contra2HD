@@ -1,0 +1,5 @@
+import fs from 'node:fs';import zlib from 'node:zlib';import {encodePng} from './png-utils.mjs';
+const out='output/production-6/final-art';fs.mkdirSync(out,{recursive:true});
+function read(p){const b=fs.readFileSync(p),w=b.readUInt32BE(16),h=b.readUInt32BE(20),parts=[];for(let o=8;o<b.length;){const n=b.readUInt32BE(o);if(b.toString('ascii',o+4,o+8)==='IDAT')parts.push(b.subarray(o+8,o+8+n));o+=n+12;}const raw=zlib.inflateSync(Buffer.concat(parts)),pixels=Buffer.alloc(w*h*4);for(let y=0;y<h;y++){if(raw[y*(w*4+1)]!==0)throw Error('Only original export inputs supported');raw.copy(pixels,y*w*4,y*(w*4+1)+1,(y+1)*(w*4+1));}return{w,h,pixels};}
+for(const [stage,id,x,y,w,h] of [[6,'bone-full-middle',0,1376,256,848],[7,'nest-entry',0,0,256,1568],[7,'nest-exit',0,2112,256,1248],[8,'final-nest-west',768,0,1536,960],[8,'final-nest-east',2240,0,1536,960],[1,'base-upper',1728,0,1856,960]]){const im=read(`output/whole-level-maps/physical-solo/stage-${stage}-observed.png`),data=Buffer.alloc(w*h*4);for(let row=0;row<h;row++)im.pixels.copy(data,row*w*4,((y+row)*im.w+x)*4,((y+row)*im.w+x+w)*4);fs.writeFileSync(`${out}/${id}-native.png`,encodePng(w,h,data));}
+

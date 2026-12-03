@@ -1,0 +1,18 @@
+{
+  "tool": "built-in image_gen",
+  "reference": "../stage1-unified.png; ../stage1-environment.png",
+  "assets": [
+    {
+      "file": "p1-run.png",
+      "prompt": "Using the approved complete Super C HD scene as the STYLE AND CHARACTER IDENTITY REFERENCE, generate a production sprite sheet of ONLY its BLUE player commando. Eight sequential frames of one continuous RUN-RIGHT WHILE AIMING RIFLE RIGHT loop, ordered left to right across top row then bottom row. Strict 4 columns x 2 rows of equal cells on a genuinely transparent background. Each full-body commando centered in his cell, same head size, body proportions, gun, blue bandana with tails, dark sleeveless tactical shirt, muscular bare arms, blue combat trousers and brown boots throughout. All facing right in the same orthographic side view, rifle held horizontally steadily at chest height; only coherent cyclic running leg/arm/body bounce changes: contact, down, passing, up, opposite contact, down, passing, up. Match the small blue hero in the reference, realistic sculpted 2.5D game render with warm upper-left light and cool restrained shadows, not anime, not pixel art. All boots use the same baseline per row, identical scale in every frame, enough transparent padding around rifle and head, no shadows on ground, no floor, no backdrop, no numbers, no text, no grids, no HUD, no muzzle flashes. High quality clear readable silhouettes. This is eight animation frames of one SAME character, not eight designs or poses with different weapons."
+    },
+    {
+      "file": "stage1-foreground.png",
+      "prompt": "Precise background-extraction edit: turn this approved Super C HD environment into ONE full-canvas transparent FOREGROUND SCENERY LAYER. Keep the identical image aspect ratio, framing, coordinates and exact size of every nearest large concrete pillar, rust-red steel scaffold, large broken masonry piece, foreground rubble, continuous walkway and front concrete wall. Remove ONLY the sky and the distant hazy military hangars, distant antennas, smoke and far-background buildings visible through gaps between foreground objects; those areas become genuinely transparent alpha. The large foreground ruins and entire ground/wall at the bottom must remain fully intact with the same design, no rearrangement or resizing. Preserve fine edges and rusty beams; do not fill gaps black. No new objects, characters, weapons, bullets, UI, text, padding or border. Do not regenerate a different scene: isolate the foreground of this exact reference. This will be composited over independently moving distant scenery."
+    },
+    {
+      "file": "stage1-far.png",
+      "prompt": "Create the FAR BACKGROUND plate for this approved Super C HD first-stage scene. Use the input as an exact color, lighting, weather and distant military-industrial setting reference. Remove ALL nearest rust-red steel scaffolds, all large foreground concrete pillars, rubble, walkway and front wall, revealing uninterrupted far environment behind them. Retain the dusk blue-gray sky, subtle orange horizon at original height, distant hangars and antenna towers, small smoke plumes and atmospheric haze. Fill hidden areas coherently. Full-canvas opaque image with the same near-square 256:240 aspect ratio and camera; distant facilities in the upper-middle through lower half, lower area fades into dark blue-gray haze. No foreground structures, playable surfaces, characters, UI, bullets, text, border or new prominent landmarks. Low contrast, realistic 2.5D game environment, matching the approved scene so the isolated foreground can be composited back on top. Background architecture must remain much smaller and softer than foreground."
+    }
+  ]
+}

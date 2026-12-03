@@ -1,0 +1,15 @@
+{
+  "status": "internal-six-state-candidate-awaiting-validation",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22264-8307-77f2-ae18-647e41567bbf/exec-8145da4d-8148-4b39-bdc3-3f8ce7c9e296.png",
+  "output": "metal-turret-v1.png",
+  "prompt": "Production photorealistic PBR2.5D SIDE VIEW popup armored turret action atlas, exact3columns2rows, equal square32x32nativecells, overall3:2canvas. Image1 EXACT original geometry/states, image2 green steel rooftop material/style only. Six states left-to-right/top-bottom: destroyed left-facing turret (low broken base only); half-raised left-facing turret; fullyraised left-facing turret; halfraised right-facing turret; fullyraised right-facing turret; destroyed right-facing turret. This is a metal-covered turret rising from rooftop: distinctive flat rectangular horizontal armored canopy/hood on top, side vertical support with circular pivot detail, small SINGLE horizontal barrel at side, low rectangular mounting rail at base. Match every original silhouette, canopyheight and single barrel direction; full vs half rising is true emergence, not scale-down. Same mechanicalmodel mirrored between left/right with consistent materials/proportions/light. Dark armygreen armored hood with rusty edges, black gunmetal pivot/brackets, steel details matching roof environment. Remove original white blocky pixel style: realistic scratches/bolts/bevelededges and subtle roughness. No gold/beige/bone/toy look, no pixels/dither/outline. No roof/terrain/rock/background/characters/bullets/fire baked into atlas. Transparent air, solid machinery opaquealpha255, narrowedge antialias. Eachstate stays within owncell with2%margin; all mountingrails align samebaseline, no bleed. Exact original occupiednativeheights for destroyed16, half24, full32. No text/labels/gridlines/glows/haze/shadows on background. Six isolatedstates only.",
+  "grid": [
+    3,
+    2
+  ],
+  "review": [
+    "Original left3 states independently observed; right3 decoded-only.",
+    "Fixed native per-state bounds and backdrop restoration must be checked."
+  ],
+  "installed": "public/hdpack/props/metal-roof-turret/six-states-v1.png"
+}

@@ -1,0 +1,7 @@
+{
+  "stage": 1,
+  "name": "environment-02",
+  "source": "C:/Users/lxx/.codex/generated_images/01a211b7-5db5-7c20-864c-1860ede3c7a8/exec-ec63851b-4e1f-4d95-8a07-b2498078cc0c.png",
+  "prompt": "Edit this existing Super C HD environment atlas to provide genuine transparent cutouts. EXACT 4 columns by 4 rows, 16 equal square cells, preserve each cell's complete original composition and geometry and registration. Reference 1 is the current HD texture and style; reference 2 is authoritative native layout. Preserve wall and walkway surfaces, red rusted steel supports, concrete bevels and their exact slopes. Remove ONLY the open sky/empty space between structures to full alpha transparency; preserve small dark recessed windows and material crevices. The two sky-only cloud cells should contain only delicate isolated sunset cloud wisps on transparency, no rectangular black fill. Fine realistic 2.5D surface detail, coherent upper-left illumination. Smooth chipped edges rather than pixel stair-steps, without changing the extent or placing new platforms. No grid, text, gutters, frames, characters or background. Output square atlas.",
+  "generator": "image_gen"
+}

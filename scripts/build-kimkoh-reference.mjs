@@ -1,0 +1,5 @@
+import fs from 'node:fs';import {renderNativeBoss} from './lib/boss-reference.mjs';
+// Native level 8 screen 22 and final-boss IRQ CHR banks $70/$72.
+const l=JSON.parse(fs.readFileSync('public/hdpack/native/levels.json')).levels[7],mods=JSON.parse(fs.readFileSync('output/scene-production-observed/stage-8/modules.json')).modules,rom=fs.readFileSync('public/roms/superc.nes'),screen=l.screens.find(s=>s.id===22),p={columns:18,rows:16,indices:[],signatures:[],palettes:[]};
+for(let y=8;y<24;y++)for(let x=14;x<32;x++){const m=l.modules[screen.tiles[(y>>2)*8+(x>>2)]],i=y%4*4+x%4,t=m.chrTiles[i],o=131088+(t<128?112:114)*1024+(t%128)*16;p.indices.push(t);p.signatures.push(Array.from({length:64},(_,q)=>((rom[o+(q>>3)]>>(7-q%8))&1)|(((rom[o+(q>>3)+8]>>(7-q%8))&1)<<1)).join(''));p.palettes.push(mods.find(a=>a.id===m.id).palettes[i]);}
+fs.mkdirSync('output/boss-references/stage-8',{recursive:true});fs.writeFileSync('output/boss-references/stage-8/body-0.json',JSON.stringify(p));renderNativeBoss('output/boss-references/stage-8/body-0.png',p,6);

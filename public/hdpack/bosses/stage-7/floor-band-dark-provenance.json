@@ -1,0 +1,10 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-65722efa-4847-4987-af90-a2c6639982f9.png",
+  "prompt": "Use case: lighting-weather. Create the dark damage-flash variant of the SECOND supplied image's thin horizontal stone ground strip, for Super C HD stage-seven native boss. FIRST image is authoritative original palette state: entirely black native floor. Preserve exact straight horizontal band silhouette and proportions from image2 (very long thin rectangle, about 48:1), position centered vertically on wide transparent canvas. Change only material illumination: near-black charcoal rock, extremely dim fine stone detail, no visible green moss or bright highlight. Solid strip opaque, all padding around it genuine transparent alpha. No glow, no scenery, no text, no extra objects, no soft transparency inside the strip. Actual newly rendered HD material, smooth straight boundaries.",
+  "references": [
+    "output/boss-references/stage-7/floor-band-dark.png",
+    "public/hdpack/bosses/stage-7/floor-band-v1.png"
+  ],
+  "reference": "output/boss-references/stage-7/floor-band-dark.png"
+}

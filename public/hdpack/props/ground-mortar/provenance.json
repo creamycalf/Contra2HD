@@ -1,0 +1,12 @@
+{
+  "status": "internal-candidate-awaiting-native-validation",
+  "tool": "built-in imagegen",
+  "prompt": "Production realistic next-generation 2.5D game prop atlas on TRUE transparent RGBA. Reference1 shows the original side-view ground mortar's THREE complete poses; reference2 sets accepted damp jungle materials and lighting. Layout exactly THREE EQUAL VERTICAL COLUMNS in one horizontal row, three full isolated objects, generous transparent padding, no captions or gridlines. Left: original resting mortar, one tall cylindrical short artillery tube angled steeply up-left about60degrees, held by the original triangular braced side frame on a compact rectangular ground base. Middle: SAME IDENTICAL mortar in recoil, barrel slides slightly down/right along its own axis, frame/base fixed, as original. Right: destroyed version collapsed to low bent broken base and small jagged metal debris, no upright barrel, no explosion, smoke or particles. Keep original recognizable outline, frame corners and proportions, one barrel only, no giant artillery wheels, no extra gunner. Side view with subtle top depth, no isometric camera. Detailed scratched warm gray military steel, realistic heavy metal, worn bolts, light damp corrosion and a little attached moss, cool diffuse jungle lighting, physically based shading, cinematic realistic quality, not plastic/toy or pixel art. Reference green trees and grass are scenery and MUST BE REMOVED: no forest or grass rectangle, no dirt slab, no background at all outside metal. All three stages grounded on same thin base, no floating barrel, no disconnected pieces in intact/recoil state. Atlas1536x1024 with three512x1024 equal cells; complete objects uncropped.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-b6a3e0ec-df1d-4024-b644-bdad457e3ab2.png",
+  "reference": "output/whole-map-redesign/ground-mortar/native-three-poses.png",
+  "actualSize": [
+    1536,
+    1024
+  ],
+  "installed": "public/hdpack/props/ground-mortar/body-states-v1.png"
+}

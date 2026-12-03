@@ -1,0 +1,94 @@
+import './style.css';
+import { NesCore, type NesButtonName } from './emu/NesCore';
+import { NATIVE_ROM_SHA256 } from './emu/NativeSceneReader';
+import { NativeMenuDriver } from './emu/NativeMenuDriver';
+import { TrialAssist } from './emu/TrialAssist';
+import { NativeHdRenderer, type RenderMode } from './render/NativeHdRenderer';
+import { nativeRenderResolution } from './render/NativeRenderResolution';
+const $=<T extends HTMLElement>(id:string)=>document.getElementById(id) as T;
+const canvas=$<HTMLCanvasElement>('game-canvas'),overlay=$('start-overlay'),start=$<HTMLButtonElement>('btn-start-game'),start2=$<HTMLButtonElement>('btn-start-2p');
+const status=$('asset-status'),pause=$<HTMLButtonElement>('btn-pause'),audio=$<HTMLButtonElement>('btn-audio'),debug=$('debug-panel'),debugOutput=$('debug-output');
+const nes=new NesCore(),renderer=new NativeHdRenderer(canvas,nes);
+const sceneButton=$<HTMLButtonElement>('btn-scenes');
+const stageSelect=$<HTMLSelectElement>('trial-stage'),stageEnter=$<HTMLButtonElement>('btn-stage-enter');
+const brightness=$<HTMLInputElement>('scene-brightness');
+function applyBrightness(){canvas.style.filter=renderer.mode==='hd'?`brightness(${Number(brightness.value)/100})`:'none';$('scene-brightness-value').textContent=brightness.value+'%';}
+brightness.oninput=applyBrightness;
+stageEnter.onclick=()=>{if(ready&&!booting)void boot(players);};
+sceneButton.onclick=()=>{renderer.worldScenes.enabled=!renderer.worldScenes.enabled;sceneButton.textContent=renderer.worldScenes.enabled?'新版场景：开':'新版场景：关';renderer.render();};
+let ready=false,running=false,paused=false,booting=false,players:1|2=1,frame=0,acc=0,last=0;
+let rom:ArrayBuffer,verified=false;
+const sources=new Map<string,{player:1|2;button:NesButtonName}>();
+const p1:Record<string,NesButtonName>={KeyW:'UP',ArrowUp:'UP',KeyS:'DOWN',ArrowDown:'DOWN',KeyA:'LEFT',ArrowLeft:'LEFT',KeyD:'RIGHT',ArrowRight:'RIGHT',KeyJ:'B',KeyZ:'B',KeyK:'A',KeyX:'A',Enter:'START',ShiftLeft:'SELECT'};
+const p2:Record<string,NesButtonName>={KeyT:'UP',KeyG:'DOWN',KeyF:'LEFT',KeyH:'RIGHT',KeyN:'B',KeyM:'A',KeyR:'START',ShiftRight:'SELECT'};
+function input(source:string,player:1|2,button:NesButtonName,down:boolean){
+ if(down){if(!running||booting||paused)return;sources.set(source,{player,button});nes.buttonDown(player,button);}
+ else {sources.delete(source);if(![...sources.values()].some(v=>v.player===player&&v.button===button))nes.buttonUp(player,button);}
+}
+function release(){for(const {player,button}of sources.values())nes.buttonUp(player,button);sources.clear();document.querySelectorAll('.t-btn.pressed').forEach(e=>e.classList.remove('pressed'));}
+function mode(value:RenderMode){renderer.mode=value;applyBrightness();document.querySelectorAll<HTMLButtonElement>('.mode-btn').forEach(b=>b.classList.toggle('active',b.dataset.mode===value));renderer.render();}
+document.querySelectorAll<HTMLButtonElement>('.mode-btn').forEach(b=>b.onclick=()=>mode(b.dataset.mode as RenderMode));
+mode('hd');
+window.addEventListener('keydown',e=>{
+ if(e.target instanceof HTMLInputElement||e.target instanceof HTMLSelectElement)return;
+ if(e.code==='Digit1')mode('hd');if(e.code==='Digit2')mode('split');if(e.code==='Digit3')mode('classic');
+ const button=p1[e.code]||p2[e.code];if(button){e.preventDefault();input(e.code,p1[e.code]?1:2,button,true);}
+});
+window.addEventListener('keyup',e=>{const button=p1[e.code]||p2[e.code];if(button){e.preventDefault();input(e.code,p1[e.code]?1:2,button,false);}});
+window.addEventListener('blur',release);document.addEventListener('visibilitychange',()=>{if(document.hidden){release();acc=0;}});
+for(const el of document.querySelectorAll<HTMLButtonElement>('.t-btn')){
+ const button=el.dataset.key as NesButtonName;if(!button)continue;
+ el.onpointerdown=e=>{e.preventDefault();el.setPointerCapture(e.pointerId);el.classList.add('pressed');input('touch:'+e.pointerId,1,button,true);};
+ const up=(e:PointerEvent)=>{e.preventDefault();el.classList.remove('pressed');input('touch:'+e.pointerId,1,button,false);};
+ el.onpointerup=up;el.onpointercancel=up;
+}
+$('btn-touch-toggle').onclick=()=>$('touch-controls').classList.toggle('hidden');
+if(matchMedia('(pointer:coarse)').matches)$('touch-controls').classList.remove('hidden');
+$('btn-debug').onclick=()=>debug.classList.toggle('hidden');$('btn-close-debug').onclick=()=>debug.classList.add('hidden');
+audio.onclick=()=>{nes.initAudio();audio.textContent=nes.toggleMute()?'🔇 静音':'🔊 声音';};
+pause.onclick=()=>{paused=!paused;release();acc=0;pause.textContent=paused?'▶ 继续':'⏸ 暂停';};
+$('btn-reset').onclick=()=>{if(ready&&!booting)void boot(players);};
+async function load(buffer:ArrayBuffer){
+ rom=buffer;const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',buffer))].map(x=>x.toString(16).padStart(2,'0')).join('');
+ verified=hash===NATIVE_ROM_SHA256;nes.loadRomBuffer(buffer);nes.nativeScene.verified=verified;
+}
+// This trial explicitly offers the user's requested stage/life RAM aids.
+async function boot(count:1|2){
+ if(!ready||booting)return;booting=true;players=count;running=false;paused=false;release();start.disabled=start2.disabled=true;
+ const muted=nes.muted;nes.muted=true;nes.loadRomBuffer(rom);nes.nativeScene.verified=verified;stageEnter.disabled=true;
+ try{
+  const menu=new NativeMenuDriver(count),assist=new TrialAssist(Number(stageSelect.value));let frames=0;
+  for(let i=0;i<(verified?2000:45);i++){
+   if(verified){assist.beforeFrame(nes.getRam());const next=menu.next(nes.getRam());nes.buttonUp(1,'START');nes.buttonUp(1,'SELECT');if(next.done){assist.finish(nes.getRam(),count);break;}if(next.button)nes.buttonDown(1,next.button);}
+   nes.stepFrame();
+   frames++;
+   if(i%130===0){status.textContent='正在进入'+(count===2?'双人':'单人')+'游戏…';await new Promise<void>(r=>requestAnimationFrame(()=>r()));}
+  }
+  if(verified){const scene=nes.nativeScene.scene;if(scene?.gameRoutine!==4||scene.levelRoutine!==3||scene.playerCount!==count)throw Error('原版菜单未进入预期模式');}
+  frame=frames;acc=0;last=performance.now();running=true;overlay.classList.add('hidden');pause.textContent='⏸ 暂停';render();
+ }catch(error){status.textContent=String(error);overlay.classList.remove('hidden');}
+ finally{nes.muted=muted;booting=false;start.disabled=start2.disabled=false;stageEnter.disabled=false;}
+}
+start.onclick=()=>{nes.initAudio();void boot(1);};start2.onclick=()=>{nes.initAudio();void boot(2);};
+$<HTMLInputElement>('rom-input').onchange=async e=>{const file=(e.target as HTMLInputElement).files?.[0];if(!file)return;release();running=false;await load(await file.arrayBuffer());overlay.classList.remove('hidden');status.textContent=verified?renderer.status:'此 ROM 使用原版显示；尚未建立高清映射';};
+function render(){
+ const bounds=canvas.getBoundingClientRect(),size=nativeRenderResolution(bounds.width,bounds.height,window.devicePixelRatio);
+ if(canvas.width!==size.width||canvas.height!==size.height){canvas.width=size.width;canvas.height=size.height;}
+ canvas.dataset.renderScale=String(size.scale);
+ renderer.render();const s=nes.nativeScene.scene;
+ status.textContent=verified?renderer.status:'当前 ROM 使用原版显示';
+ canvas.dataset.p1Jump=String(nes.getRam()[0xae]);canvas.dataset.p1State=String(s?.players[0].state??0);
+ const ram=nes.getRam(),life=(p:number)=>ram[0xca+p]?0:ram[0x53+p]+1;
+ canvas.dataset.p1Lives=String(life(0));canvas.dataset.p2Lives=String(life(1));
+ $('trial-lives').textContent=running?`1P ${life(0)} 命${players===2?' · 2P '+life(1)+' 命':''}`:'99命 · 八关全开';
+ canvas.dataset.frame=String(frame);canvas.dataset.replaced=String(renderer.replacedCount);canvas.dataset.stage=String((s?.stage??0)+1);
+ canvas.dataset.players=String(s?.playerCount??0);canvas.dataset.p1Code=String(s?.players[0].code??0);canvas.dataset.p1X=String(s?.players[0].x??0);canvas.dataset.p1Y=String(s?.players[0].y??0);
+ if(!debug.classList.contains('hidden'))debugOutput.textContent=JSON.stringify({frame,mode:renderer.mode,romVerified:verified,stage:s?s.stage+1:null,view:s?.overhead?'overhead':'side',nativeRoutine:s?.levelRoutine,replaced:renderer.replacedCount,players:s?.players,enemies:s?.enemies.filter(e=>e.visible)},null,2);
+}
+function tick(now:number){const delta=Math.min(50,now-last);last=now;if(running&&!paused&&!booting&&!document.hidden){acc+=delta;let stepped=false;while(acc>=1000/60){nes.stepFrame();frame++;acc-=1000/60;stepped=true;}if(stepped)render();}requestAnimationFrame(tick);}
+new ResizeObserver(()=>{if(ready)render();}).observe(canvas);
+window.addEventListener('resize',()=>{if(ready)render();});
+start.disabled=start2.disabled=true;
+void(async()=>{try{const response=await fetch('/roms/superc.nes');if(!response.ok)throw Error('ROM 加载失败');await load(await response.arrayBuffer());await renderer.assetsReady;await renderer.worldScenes.load(nes,true);sceneButton.disabled=false;stageEnter.disabled=false;ready=true;start.disabled=start2.disabled=false;status.textContent=renderer.status;requestAnimationFrame(tick);}catch(error){status.textContent=String(error);}})();
+
+

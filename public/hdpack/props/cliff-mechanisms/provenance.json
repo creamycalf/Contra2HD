@@ -1,0 +1,16 @@
+{
+  "status": "internal-runtime-candidate-awaiting-verification",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22264-8307-77f2-ae18-647e41567bbf/exec-1d0a7fb2-8ce5-4fab-98a3-03677b6c7db1.png",
+  "output": "props-atlas-v1.png",
+  "prompt": "Use case: precise-object-edit. Edit target: original ROM background object atlas, EXACT 6 columns x3 rows, 18 equal square cells, read left to right top to bottom. Transform into realistic next-gen 2.5D SIDE VIEW game object states. Preserve center, uniform size, circular outer ring, square cut-corner mounting frame and pose of each cell. Row1+Row2 are SAME rotating gun at 12 consecutive angles: straight down, down-left-steep, down-left-shallow, left, up-left-shallow, up-left-steep, straight up, up-right-steep, up-right-shallow, right, down-right-shallow, down-right-steep. Match the visible original barrel direction EXACTLY per cell. Gun has one round central rotor and one single short barrel projecting radially; same detailed mechanical identity every frame. Bottom row cells: destroyed hollow housing, weapon box closed cross hatch, slightly open diamond hatch, partly open round hatch, wider open red inner cavity, fully open hollow dark cavity. Original beige/white is worn cold gray metal and ceramic armor, black gaps remain genuine dark recesses. Deep charcoal steel, scratched matte gunmetal, worn gray ceramic mounting rim, subtle moss in bottom crevices to fit wet mountain cliff. NO bone anatomy or gold plastic, no floor/background/stone blocks/characters/muzzle flashes/projectiles. Every object contained strictly inside its own equal square cell with small 3% transparent margin. Transparent background and inter-cell gaps, no border/gridlines/text/labels. High-resolution ~2304x1152, entire atlas has exact2:1 aspect. Render all18 states with consistent scale, lighting and material. Primary purpose is complete original direction/state mapping rather than loosely inspired objects.",
+  "reference": "prop-reference.png",
+  "grid": [
+    6,
+    3
+  ],
+  "review": [
+    "Visually inspected all 12 muzzle directions and 6 lower states; actual runtime matching/edges still pending.",
+    "Direction7..12 have decoded ROM templates but no live independent pose evidence yet."
+  ],
+  "installed": "public/hdpack/props/cliff-mechanisms/states-v1.png"
+}

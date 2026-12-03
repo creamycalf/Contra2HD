@@ -1,0 +1,9 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Edit the reference background into a cohesive photorealistic next-generation 2.5D game environment depth plate: ominous tropical jungle before a violent thunderstorm. Preserve the reference's exact broad layered geography and composition: distant mountain ridge at upper third, many separated rainforest canopy planes below, distant palm silhouettes, deep humid air. Replace the sunny golden sky and sunbeams with massive low charcoal-blue storm clouds; cold dim skylight, wet muted olive foliage, slate teal distance, heavy blue-grey mist between layers. Horror atmosphere comes from oppressive scale, darkness in the recesses, approaching storm and subtle silvery cold rim-light, not monsters or props. Keep enough midtone separation to read the rainforest clearly behind gameplay: do not crush everything to black, do not use an overall flat color filter. Realistic cinematic material and depth, fine distant leaf detail, physically believable atmospheric perspective. No bright permanent lightning bolt in this base image; lightning is a separate animation layer. No rain streaks baked across the whole image, no sun rays, no sunset glow, no moon. Every tree is far away and noninteractive; no foreground trunks, soil, platforms or walkable ground. No buildings, characters, weapons, UI, text, logos or borders. Single seamless full-frame opaque landscape, preferred 1536x1024, same 3:2 framing. This is a depth background only, not a playable map.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-9e629f22-9d2a-4eaf-a1f9-3b68abce8f2c.png",
+  "reference": "public/hdpack/scenes/depth/stage-3-far-v1.png",
+  "output": "output/whole-map-redesign/stage-3-storm-depth-v2.png",
+  "status": "installed-awaiting-runtime-validation",
+  "installed": "public/hdpack/scenes/depth/stage-3-far-storm-v2.png"
+}

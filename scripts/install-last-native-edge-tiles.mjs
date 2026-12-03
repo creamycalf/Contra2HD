@@ -1,0 +1,5 @@
+import fs from 'node:fs';
+const dir='public/hdpack/scenes/material-edges',ref='output/production-3-material-edges/last-tiles',job=JSON.parse(fs.readFileSync('output/production-3-material-edges/last-tiles-fix-pending.json')),source='C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-b1aa8ec6-8a40-4a72-a3ac-3956cc59dc7e.png';
+const atlas=JSON.parse(fs.readFileSync(ref+'.json'));for(const f of atlas.frames)f.trimPadding=true;
+fs.copyFileSync(source,`${dir}/last-tiles-v1.png`);fs.writeFileSync(`${dir}/last-tiles.json`,JSON.stringify(atlas,null,2));fs.writeFileSync(`${dir}/last-tiles-provenance.json`,JSON.stringify({generator:'image_gen',...job,source,reference:ref+'.png',normalization:'Runtime crops external alpha padding only; all four native occupied bounds span their whole 8x8 cell.'},null,2));
+const mf='public/hdpack/scenes/manifest.json',m=JSON.parse(fs.readFileSync(mf)),entry={source:'/hdpack/scenes/material-edges/last-tiles.json',image:'/hdpack/scenes/material-edges/last-tiles-v1.png'};if(!m.fragmentPages.some(p=>p.source===entry.source))m.fragmentPages.push(entry);fs.writeFileSync(mf,JSON.stringify(m,null,2));

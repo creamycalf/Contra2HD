@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 6,
+  "page": 5,
+  "prompt": "Use case: style-transfer. Exact production 4x4 atlas, source reference gives precise sixteen module cells. Overhead alien fortress, bone white organic arches and porous bone honeycomb, dark grey recesses, red blue green fleshy tendril floor. Convert pixels to realistic detailed 2.5D preserving material silhouettes and boundaries at exactly same positions, including all diagonal cuts and holes. All colored material is opaque, including dark grey recessed material. Only black empty spaces remain real alpha. No fade, mist, padding, added lines or actors, no texts. Match previous ivory bone textures. ",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-ae4d2d5e-c9ec-4d21-b162-87bbac8c785c.png",
+  "reference": "output/production-3-residual-audit/stage-6/palette-5.png"
+}

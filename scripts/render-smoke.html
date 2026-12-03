@@ -1,0 +1,60 @@
+<!doctype html><html><meta charset="utf-8"><title>Eight-stage render smoke test</title>
+<style>body{background:#141922;color:white;font:16px sans-serif}main{display:grid;grid-template-columns:repeat(4,384px);gap:8px}canvas{width:384px;height:270px}pre{white-space:pre-wrap}</style>
+<pre id="result">RUNNING</pre><main id="frames"></main>
+<script type="module">
+import { HdRenderer } from '/src/render/HdRenderer.ts';
+const result = document.querySelector('#result');
+try {
+  const canvas = document.createElement('canvas'); canvas.width = 1024; canvas.height = 720;
+  const renderer = new HdRenderer(canvas); await renderer.assetsReady;
+  const assert = (ok, msg) => { if (!ok) throw Error(msg); };
+  assert(renderer.heroP2Sprites.length === 4 && renderer.heroTopdownSprites.length === 4 && renderer.itemsFxSprites.length === 4, 'Global sprite sheets incomplete');
+  assert(renderer.titleBg && renderer.endingBg && renderer.portraitP1 && renderer.portraitP2, 'Global paintings incomplete');
+  const cluster = (id,x,y,width,height,kind) => ({id,x,y,width,height,cx:x+width/2,cy:y+height/2,palette:0,flipH:false,spriteCount:6,kind});
+  const player = cluster(1,70,168,20,32,'player');
+  const player2 = cluster(4,42,168,20,32,'player2');
+  const enemy = cluster(2,135,164,24,36,'enemy');
+  const boss = cluster(3,190,95,55,60,'boss');
+  const capsule = { ...cluster(5,90,64,20,16,'pickup'), pickupKind: 'capsule' };
+  const badge = { ...cluster(6,115,176,16,16,'pickup'), pickupKind: 'badge' };
+  const fb = new Uint32Array(256*240).fill(0xff000000);
+  for(let y=144;y<152;y++)for(let x=16;x<88;x++)fb[y*256+x]=0xff778899;
+  for(let y=192;y<240;y++)for(let x=0;x<256;x++)fb[y*256+x]=0xff778899;
+  const idleInput = {up:false,down:false,left:false,right:false,fire:false,jump:false};
+  const state = {stage:0,inGameplay:true,isEnding:false,scrollX:0,scrollY:0,totalScrollX:0,livesP1:3,livesP2:3,p2Active:true,weaponP1:'R',weaponRaw:0,oamCount:28,p1FacingLeft:false,p1AimAngle:0,p1Input:idleInput,p1Crouching:false,p1Running:false,p2FacingLeft:false,p2AimAngle:0,p2Input:idleInput,p2Crouching:false,p2Running:false,playerCluster:player,player2Cluster:player2,pickupClusters:[capsule,badge],clusters:[player,player2,enemy,boss,capsule,badge],enemyClusters:[enemy],bossCluster:boss,bulletClusters:[],destroyedEvents:[]};
+  const ctx=canvas.getContext('2d'), draw=ctx.drawImage.bind(ctx); let calls=[];
+  ctx.drawImage=(...args)=>{calls.push(args);draw(...args)};
+  const checks=[];
+  for(let stage=0;stage<8;stage++){
+    const a=renderer.stageAssets[stage];
+    assert(a.bg && a.tiles.length===4 && a.enemies.length===4, `Stage ${stage+1} cache incomplete`);
+    calls=[]; renderer.render(fb,0xff000000,{...state,stage});
+    assert(calls.some(c=>c[0]===a.bg), `Stage ${stage+1} background not drawn`);
+    assert(calls.some(c=>c[0]===a.enemies[3].canvas), `Stage ${stage+1} boss not drawn`);
+    const topdown=stage===1||stage===5;
+    assert(calls.some(c=>c[0]===(topdown?renderer.heroTopdownSprites[0]:renderer.heroSprites[0]).canvas), `Stage ${stage+1} P1 hero frame wrong`);
+    assert(calls.some(c=>c[0]===(topdown?renderer.heroTopdownSprites[2]:renderer.heroP2Sprites[0]).canvas), `Stage ${stage+1} P2 hero frame wrong`);
+    assert(calls.some(c=>c[0]===renderer.itemsFxSprites[0].canvas)&&calls.some(c=>c[0]===renderer.itemsFxSprites[1].canvas), `Stage ${stage+1} pickups not drawn`);
+    if(!topdown){
+      assert(calls.some(c=>c[0]===a.tiles[1].canvas && c[2]===432), `Stage ${stage+1} platform top not aligned`);
+      assert(calls.some(c=>c[0]===a.tiles[0].canvas), `Stage ${stage+1} ground missing`);
+      assert(calls.some(c=>c[0]===a.tiles[2].canvas)&&calls.some(c=>c[0]===a.tiles[3].canvas), `Stage ${stage+1} decoration missing`);
+    } else {
+      calls=[]; renderer.render(fb,0xff000000,{...state,stage,scrollY:4});
+      const bg=calls.filter(c=>c[0]===a.bg);
+      assert(bg.length===2 && bg.every(c=>c[1]===0) && bg[1][2]>0, `Stage ${stage+1} vertical scrolling wrong`);
+    }
+    const card=document.createElement('div'); card.textContent=`STAGE ${stage+1}${topdown?' · TOP DOWN':''}`;
+    const preview=document.createElement('canvas');preview.width=1024;preview.height=720;preview.getContext('2d').drawImage(canvas,0,0);card.append(preview);document.querySelector('#frames').append(card);
+    checks.push(`Stage ${stage+1}: background / terrain / hero / enemies / boss PASS`);
+  }
+  calls=[];renderer.render(fb,0xff000000,{...state,destroyedEvents:[{x:120,y:120,radius:25,isBoss:false}]});
+  assert(calls.some(c=>c[0]===renderer.itemsFxSprites[2].canvas),'Volumetric explosion not drawn');
+  calls=[];renderer.render(fb,0xff000000,{...state,stage:7,inGameplay:false,isEnding:true});
+  assert(calls.some(c=>c[0]===renderer.endingBg),'Ending screen background not drawn');
+  renderer.mode='classic';renderer.render(fb,0xff000000,state);
+  renderer.mode='split';renderer.render(fb,0xff000000,state);
+  result.textContent='PASS: 8/8 stages; P1+P2; pickups; ending; explosion; classic/split\n'+checks.join('\n');
+  document.body.dataset.result='pass';
+} catch(e) { result.textContent='FAIL: '+e.stack;document.body.dataset.result='fail'; }
+</script></html>

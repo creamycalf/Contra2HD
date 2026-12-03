@@ -1,0 +1,6 @@
+{
+  "generator": "image_gen",
+  "name": "teal",
+  "prompt": "Transparent game environment atlas for Super C stage8. EXACT 6 columns and 3 rows, eighteen equal square cells, 2:1 total aspect. Recreate every cell of the native reference individually in identical normalized position and silhouette. Fine interlocking spiral/ribbed alien fibers, partial strands and curl fragments; the few vivid magenta chitin platforms stay exactly at original locations. ALL black empty areas fully transparent, not filled. No grids, borders, gutters, characters, text, extra material or new platforms. Detailed 2.5D physically shaded organic chitin with consistent upper-left light. Preserve empty cells and disconnected tiny fragments. Keep original geometry and subdued thin fiber width; no invented full squares. Match the reference colors. Fibrous strands are subdued deep teal-green with emerald highlights; vivid magenta platform pieces unchanged.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a211b7-5db5-7c20-864c-1860ede3c7a8/exec-1be87e63-f976-4461-91b5-216a93ec58b8.png"
+}

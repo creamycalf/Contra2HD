@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-25",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: style-transfer. Production transparent 4x4 game sprite atlas for a faithful Super C HD remaster. The attached image is exact native geometry and frame order. Recreate each occupied equal cell as detailed realistic 2.5D game art, not pixel art or a filter. Preserve exact pose, orientation, count, proportions, silhouette, and per-frame differences. One separate subject per occupied cell. Square canvas divided invisibly into 4 equal columns and 4 equal rows. Keep each complete object inside its cell with transparent padding. Consistent upper-left soft light and crisp natural materials, readable at small size. No background, floor, text, numbers, grid, border, extra props or cast shadows. Real transparency, including all empty cells. 13 occupied cells. First ten: separate exact animation frames of glossy purple poisonous droplet/gel moving and splashing, keep each source shape and direction, smooth liquid meniscus with violet pink glints, no excessive surrounding glow. Row3col3/4 and row4col1: three precise animation poses of the same small purple alien spider/insect with thin curved jointed legs, dark chitin, magenta highlighted abdomen. Last three cells empty.",
+  "reference": "output/verified-enemy-references/toxins-spider.png",
+  "image": "toxins-spider-v1.png",
+  "scope": "Native CHR verified production sprites. Complete live gameplay verification pending."
+}

@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 4,
+  "page": 2,
+  "prompt": "Use case: style-transfer. Production4x4 game scene atlas, sixteen independent source modules. Native reference exact silhouette, geometry and placement authority. Dark blue ribbed industrial conduits, green metal platform boundaries, navy blue/grey honeycomb lattice, tiny red warning lamps, mechanical blue circular pieces. Detailed realistic 2.5D metal. Keep exact extent of every colored material and negative space in each cell, no padding, no invented connectors. Black gaps fully transparent, colored material fully opaque including dark shades. No grid lines, actors, text, floor or mist. Keep small red marks at original coordinates.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-b7d2c41e-108b-4296-abfb-99e3e8e304da.png",
+  "reference": "output/production-3-residual-audit/stage-4/palette-2.png"
+}

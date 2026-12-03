@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "stage": 5,
+  "page": 1,
+  "count": 16,
+  "style": "Side-view grey rock caves, cream bone and stone circular nodes, moss green fringe, disconnected rock fragments.",
+  "prompt": "Realistic high-definition 2.5D game environment atlas, exact square 4 columns by 4 rows, equal cells, no gutters. Native reference is authoritative. Recreate EVERY cell individually, preserving exact normalized silhouettes, geometry, holes, fragments and registration. Smooth detailed natural/material surfaces with coherent upper-left light, no pixel blocks. All black exterior/empty regions fully transparent alpha, retain dark material recesses. No new structures, characters, text, borders or background. Side-view grey rock caves, cream bone and stone circular nodes, moss green fringe, disconnected rock fragments. First 16 cells occupied; remaining cells completely transparent.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a211b7-5db5-7c20-864c-1860ede3c7a8/exec-efeee3e2-0720-4427-8ad2-2d3901af80d4.png"
+}

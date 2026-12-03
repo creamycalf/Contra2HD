@@ -1,0 +1,6 @@
+import fs from 'node:fs';import {encodePng} from './png-utils.mjs';
+const root='output/whole-map-redesign/stage-5-cliff',modules=JSON.parse(fs.readFileSync('output/scene-production-observed/stage-5/modules.json')).modules;
+const poses=[[72,68],[73,68],[74,68],[75,68],[76,68],[0,69],[79,77],[80,77],[81,77],[82,77],[83,77],[0,78]];
+const frames=poses.map(([top,bottom],id)=>({id,top,bottom,columns:4,rows:8,signatures:[...modules[top].signatures,...modules[bottom].signatures],palettes:[...modules[top].palettes,...modules[bottom].palettes],evidence:'decoded-original-ROM-patterns; runtime must match all64 visible rows'}));
+const w=6*128,h=2*256,rgba=Buffer.alloc(w*h*4);for(const f of frames){const cx=f.id%6*128,cy=Math.floor(f.id/6)*256;for(let y=0;y<64;y++)for(let x=0;x<32;x++){const i=Math.floor(y/8)*4+Math.floor(x/8),v=Number(f.signatures[i][y%8*8+x%8]),c=f.palettes[i][v];for(let dy=0;dy<4;dy++)for(let dx=0;dx<4;dx++){const o=((cy+y*4+dy)*w+cx+x*4+dx)*4;rgba[o]=c&255;rgba[o+1]=c>>8&255;rgba[o+2]=c>>16&255;rgba[o+3]=v?255:0;}}}
+fs.writeFileSync(`${root}/ground-gun-reference.png`,encodePng(w,h,rgba));fs.writeFileSync(`${root}/ground-gun-templates.json`,JSON.stringify({scope:'bank3 gray turret original activation/aim/destruction table, paired bank9 modules. Artwork must omit terrain behind gun and base.',frames},null,2));console.log({frames:frames.length});

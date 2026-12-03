@@ -1,0 +1,6 @@
+{
+  "generator": "image_gen",
+  "key": "chandelier-arms",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a20cca-16ff-7483-9e8a-fca8a7f10621\\exec-ae212999-d3da-4099-8529-0f3d58c9805c.png",
+  "prompt": "Create a 2-column 1-row transparent component atlas for the laser chandelier boss. FIRST native reference is exact registration: left cell a complete narrow vertical emitter tube, right cell the short broken socket remaining at the TOP after that same emitter is destroyed, with the lower three quarters empty. SECOND reference is approved entire chandelier: duplicate its forest-green metal emitter tube, ivory-white core, end caps and small bolts exactly. Same scale in both cells; broken socket is NOT enlarged to fill its cell. Keep the full tube centered vertically as first reference, and the broken socket at same top location. Exact clear separation, equal cells. No cell borders, no lettering, no glow outside physical tube, smoke, fog, floor or background; all empty areas alpha zero. Realistic 2.5D side view, matching approved material and lighting."
+}

@@ -1,0 +1,13 @@
+import fs from 'node:fs';import {importTs} from './lib/import-ts.mjs';const {registrationTriangles}=await importTs('src/render/NativeSceneRegistration.ts');
+const root='public/hdpack/scenes/world',id='stage-5-roof-west',pairs=[];
+const add=(sx,sy,tx,ty)=>{if(!pairs.some(p=>p[0][0]===sx&&p[0][1]===sy||p[1][0]===tx&&p[1][1]===ty))pairs.push([[sx,sy],[tx,ty]]);};
+const line=(a,b,c,d,n=16)=>{for(let i=0;i<=n;i++)add(a[0]+(b[0]-a[0])*i/n,a[1]+(b[1]-a[1])*i/n,c[0]+(d[0]-c[0])*i/n,c[1]+(d[1]-c[1])*i/n);};
+for(const[sx,tx]of[[0,0],[394,256],[1586,1024]]){add(sx,0,tx,0);add(sx,990,tx,640);}
+line([394,272],[894,272],[256,176],[576,176]);line([894,400],[1044,400],[576,256],[672,256]);line([1044,546],[1244,546],[672,352],[800,352]);line([1244,696],[1490,696],[800,448],[960,448]);line([1490,816],[1586,816],[960,528],[1024,528]);
+// Keep step risers vertical; no new geometry in emulator.
+line([894,272],[894,398],[576,176],[576,256],8);line([1044,400],[1044,544],[672,256],[672,352],8);line([1244,546],[1244,694],[800,352],[800,448],8);line([1490,696],[1490,814],[960,448],[960,528],8);
+const mesh={source:pairs.map(p=>p[0]),target:pairs.map(p=>p[1])},cross=(a,b,c)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]);for(const t of registrationTriangles(mesh.source))if(cross(...t.map(i=>mesh.target[i]))<=0)throw Error('Folded roof mesh');
+const all=['solo','coop'].flatMap(mode=>JSON.parse(fs.readFileSync(`output/whole-level-maps/live-${mode}/stage-5-variants.json`))).filter(v=>{const[x,y]=v.cell.split(',').map(Number);return x>=1&&x<=4&&y<=3;}),sources=[...new Map(all.map(v=>[JSON.stringify(v),v])).values()];
+fs.copyFileSync('output/whole-map-redesign/stage-5-cliff/roof-west-v1.png',`${root}/${id}-v1.png`);fs.writeFileSync(`${root}/${id}-sources.json`,JSON.stringify({method:'Independent original local-cell evidence.',sources}));
+const m=JSON.parse(fs.readFileSync(`${root}/manifest.json`));m.regions=m.regions.filter(r=>r.id!==id);m.regions.push({id,stage:5,image:`/hdpack/scenes/world/${id}-v1.png`,source:`/hdpack/scenes/world/${id}-sources.json`,coordinateSpace:'native-camera',clip:{x:256,y:0,w:768,h:640},registration:{x:0,y:0,w:1024,h:640},mesh,preserveModules:Array.from({length:18},(_,i)=>i+1)});m.enabled=false;fs.writeFileSync(`${root}/manifest.json`,JSON.stringify(m,null,2));
+const path='output/whole-map-redesign/stage-5-cliff/roof-west-job.json',job=JSON.parse(fs.readFileSync(path));Object.assign(job,{status:'internal-mesh-candidate-art-review-required',mesh,clip:{x:256,y:0,w:768,h:640}});fs.writeFileSync(path,JSON.stringify(job,null,2));fs.writeFileSync(`${root}/${id}-provenance.json`,JSON.stringify(job,null,2));console.log({id,landmarks:pairs.length,sources:sources.length});

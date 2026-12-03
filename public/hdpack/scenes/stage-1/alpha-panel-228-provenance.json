@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 1,
+  "name": "alpha-panel-228",
+  "reference": "output/production-3-alpha-review/panel-228.png",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-05cf7ae5-767d-4d45-a93c-dca58325a44a.png",
+  "prompt": "ONE square production game architecture cutout sprite, exact registration/geometry of reference1. Reference2 only material style. Original beige=fully opaque warm ivory concrete; grey=fully opaque charcoal concrete; white=solid highlighted trim. BLACK=fully transparent OPEN AIR, absolutely no drawing in those black regions. Not dark recesses: these are cut-through air holes. No soft background gradient, haze, shadows outside solid shapes, checkerboard or glass. Fine realistic 2.5D concrete grain and subtle upper-left lighting, no extra architecture, no inset margin, occupy full canvas boundaries exactly as original. Ivory wall with a stepped diagonal transparent air channel running upper-left to lower-left. The huge right-hand ivory wall is SOLID uninterrupted except for the original tiny notches on left edge, fill to right and top/bottom boundaries. Leftmost vertical charcoal bar with ivory trim. The original black channel through the middle-left must be completely transparent. Charcoal steps beside it are opaque. Preserve exact reference geometry and every ivory/grey occupied portion."
+}

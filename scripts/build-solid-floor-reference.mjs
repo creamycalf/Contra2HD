@@ -1,0 +1,4 @@
+import fs from 'node:fs';import {encodePng} from './png-utils.mjs';
+const source=JSON.parse(fs.readFileSync('output/production-3-residual-audit/stage-6/palette-0.json')),frames=[0,1,2,3,4,5,8,9].map((i,cell)=>({...source.frames[i],cell})),w=1024,h=512,rgba=Buffer.alloc(w*h*4);
+for(const f of frames)for(let y=0;y<32;y++)for(let x=0;x<32;x++){const t=(y>>3)*4+(x>>3),v=+f.signatures[t][y%8*8+x%8],c=f.palettes[t][v];for(let dy=0;dy<8;dy++)for(let dx=0;dx<8;dx++){const i=((Math.floor(f.cell/4)*256+y*8+dy)*w+f.cell%4*256+x*8+dx)*4;rgba[i]=c&255;rgba[i+1]=c>>8&255;rgba[i+2]=c>>16&255;rgba[i+3]=255;}}
+fs.writeFileSync('output/production-3-residual-audit/stage-6/floor-solid.png',encodePng(w,h,rgba));fs.writeFileSync('output/production-3-residual-audit/stage-6/floor-solid.json',JSON.stringify({columns:4,rows:2,frames},null,2));

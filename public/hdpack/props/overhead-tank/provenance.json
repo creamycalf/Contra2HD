@@ -1,0 +1,22 @@
+{
+  "status": "internal-candidate-awaiting-native-state-validation",
+  "prompt": "Production game sprite sheet for Super C AREA 2 stationary armored tank body, realistic next-generation 2.5D. References1,2,3 are the exact original background-only body poses: 1=three lower cannons extended; 2=same tank with three lower cannons retracted by a small amount; 3=destroyed body with the entire upper raised turret/cockpit blasted away and a blackened crater in its place. Reference4 sets the surrounding realistic material/light quality only. Preserve the distinctive tank identity, front-facing downward gun orientation, footprint, asymmetrical projecting armored shapes and visible two side tracked/ribbed mechanisms of the originals. No living gunner/person: original gunner is rendered separately.\nEXACT sheet layout: one column, three equal rows, no borders or labels. Each cell has native aspect128:80, full sheet aspect128:240 portrait. All three are the same camera, identical scale and chassis alignment. Relative to each128x80 cell, the actual vehicle silhouette occupies approximately x16..112 and y0..64, center atx64; clear transparent side margin of16 each and16 transparent pixels below; upper raised part of intact tank may touch y0 as in originals. Keep crisp native pose geometry with richer realistic detail. Row1 matches reference1 intact tank with extended three short barrels at lower center. Row2 matches reference2 same intact chassis/turret with only barrel extension reduced. Row3 matches reference3: flattened broad tank wreck, no raised upper turret, tank armor top begins near y10, central blasted hull opening near x64,y30 with twisted charred METAL edges, damaged tread/grille housings still connected to one full vehicle. The hole is an opaque dark recessed scorched vehicle interior, NOT transparent and NOT concrete. No wall panels, broken masonry, buildings, stone rubble, architectural windows or loose disconnected parts.\nRealistic worn warm-gray/off-white armor steel over dark gunmetal, brushed metal lower treads, riveted armor, vent grilles, subtle chipped paint, oily grime, controlled highlights from soft upper left. True physical next-gen PBR game asset, overhead orthographic with the original shallow projected front faces. Do not make a conventional modern tank with long single turret gun; this original has a bulky central raised housing, ribbed side assemblies, THREE short forward cannons. Transparent background and internal alpha only outside the actual vehicle silhouette; preserve solid opaque metal and dark crater. No olive floor baked into cells, no checkerboard painting, no lighting rectangle, no explosions, no smoke, no particles, no flames, no UI, text or numbers. Highest resolution, all three full-width tanks, same exact scale. This is one continuous complete vehicle per row, not a sheet of little material patches.",
+  "references": [
+    "native-0.png",
+    "native-1.png",
+    "native-2.png",
+    "../stage-2-olive-lower-candidate.png"
+  ],
+  "scope": "Whole original body states, gunner excluded. Native source pose references from independent power-on capture.",
+  "generatedSource": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-4836666a-b216-497c-aa46-d1c1d1e263aa.png",
+  "installed": "public/hdpack/props/overhead-tank/body-states-v1.png",
+  "states": [
+    "extended",
+    "retracted",
+    "destroyed"
+  ],
+  "notes": [
+    "Runtime isolates whole alpha silhouette in each row and places at native body footprint. No texture fragments or recolored native pixels.",
+    "Wreck hole is opaque scorched metal. Separate gunner, bullets, explosions remain native actors."
+  ]
+}

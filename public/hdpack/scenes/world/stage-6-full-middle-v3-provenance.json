@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22c1c-ea79-7de0-a4a1-176054be403f/exec-cc75f028-1632-4802-af6a-bc8a26af47c5.png",
+  "reference": "output/production-6/final-art/bone-full-middle-native.png",
+  "design": "Continuous top-down ash-bone nest floor with olive conduits restricted to the original side structures. Original registration x0 y1376 width256 height848; bottom64px authored overlap. No gameplay objects baked in.",
+  "evidence": "output/production-6/stage6-middle/report.json",
+  "scope": "Installed continuous foreground; four recorded next-input diagnostics passed. Full original-input temporal audit pending."
+}

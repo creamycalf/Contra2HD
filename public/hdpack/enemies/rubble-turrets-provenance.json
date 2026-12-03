@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-25",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: style-transfer. Production transparent 4x4 game sprite atlas for a faithful Super C HD remaster. The attached image is exact native geometry and frame order. Recreate each occupied equal cell as detailed realistic 2.5D game art, not pixel art or a filter. Preserve exact pose, orientation, count, proportions, silhouette, and per-frame differences. One separate subject per occupied cell. Square canvas divided invisibly into 4 equal columns and 4 equal rows. Keep each complete object inside its cell with transparent padding. Consistent upper-left soft light and crisp natural materials, readable at small size. No background, floor, text, numbers, grid, border, extra props or cast shadows. Real transparency, including all empty cells. 12 occupied cells. First eight: different native orientations of purple alien rock/rubble, rough jagged obsidian-purple stone with subtle magenta highlights, exact individual silhouettes. Row3 all4: three violet and green wall-mounted circular turret aperture stages (bright central core, opened dark hole, opened dark hole with moving white arc) then one teal/gold opened turret stage. Keep same outer circular machinery design, exact opening and bright segments per reference. Last row empty.",
+  "reference": "output/verified-enemy-references/rubble-turrets.png",
+  "image": "rubble-turrets-v1.png",
+  "scope": "Native CHR verified production sprites. Complete live gameplay verification pending."
+}

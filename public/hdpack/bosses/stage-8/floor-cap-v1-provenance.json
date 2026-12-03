@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22c1c-ea79-7de0-a4a1-176054be403f/exec-0b39b4e4-72ae-4b81-b11c-58426af02db6.png",
+  "reference": "output/production-6/final-arena/native-floor-cap.png",
+  "design": "Original continuous rough plum/aubergine chitin with restrained lilac ridge reflections, dark oxblood joints. Purple native theme retained, chrome-magenta toy sheen removed. Original structure/aperture placement retained; no collision, AI, timing or camera writes.",
+  "permission": "Original IRQ13 submits only displayed rows195..200, CHRfineY2..7. Exact full32-column per-scanline index/signature/palette/fineXY evidence; no invented phase0 or shifted standing height.",
+  "evidence": "output/production-6/final-arena/verification/report.json",
+  "acceptance": "Three diagnostic next-input samples: stage7floor regression, stage8solo/coop ceiling5760pixels and floor8880pixels including1440cap pixels. WrongCHR, palette, phase, absentFinalBoss, sprite/border, stable/read-only passed. Full transitions and final visual acceptance still separate."
+}

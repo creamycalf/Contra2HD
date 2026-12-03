@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 4,
+  "page": 0,
+  "prompt": "Use case: style-transfer. Exact 4x4 game environment atlas. Convert the attached original reference to detailed realistic HD 2.5D materials. Side-view industrial tunnel: dark blue ribbed conduits, small mechanical hubs, grey-blue honeycomb metal and green platform edges. Thin blue forms are pipes with black negative space. Preserve all sixteen cell positions, silhouette extents, holes and material boundaries exactly, each cell occupies a quarter width and height. No padding, no border lines, no actors, text or extra objects. Dark colored surfaces stay solid. Native transparent gaps remain true alpha. Smooth materials without pixel edges. Use consistent lighting. Do not turn separate cells into one new scene.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-355d0ca0-32a1-47d1-8267-afe7947419be.png",
+  "reference": "output/production-3-residual-audit/stage-4/palette-0.png"
+}

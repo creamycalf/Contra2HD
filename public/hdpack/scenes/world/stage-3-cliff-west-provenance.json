@@ -1,0 +1,196 @@
+{
+  "status": "internal-candidate-awaiting-native-validation",
+  "tool": "built-in imagegen",
+  "prompt": "Create a realistic next-generation2.5D continuous foreground environment plate with TRUE transparent air, for the EXACT original side-view map in reference1, native1024x240. Reference2 provides the accepted adjoining jungle's palette, rooted palms, ground style and light. IMPORTANT original map geometry: leftmost x0..128 has final tall jungle palms, forest soil/walking lane y160..192 and foreground soil to224; the forest ends here. From x128..224 there is a narrow grass-covered rock ledge whose top is y176 and underside y192, with TRANSPARENT deep air below it. From x224..544 is a large flat military concrete deck: horizontal top lip at y184, thin worn metal coping down to192, solid vertical concrete front face fromy192 ALL THE WAY to bottom240; no transparency through this concrete slab. From x544 to1024 there is continuous grassy rocky cliff: top lawn at y160, thin earthy/grass top160..176, coarse natural grey-olive cliff rock face from176 tobottom240. All solid earth/rock/concrete is fully opaque. Everything ABOVE these surfaces (except original final palms atleft0..128) is fully transparent for an independent distant jungle/valley. Do not add trees in the open air over the concrete or rocky part. Do not add handrails, ladders, roofs, ramps, steps, obstacles, pits or characters. Grass-cliff part starts raised24pixels above concrete: preserve that vertical step exactly, not a slope. Original soldier and robot boss are separate: no actors/weapons/UI. First64pixels continue the final64 of reference2, same vegetation and ground color. Bridge is worn wet military concrete with believable thickness, fine chipped edges and rust on thin coping, not a plain grey rectangle; cliff is realistic layered fractured jungle stone with short wet grass, moss and root threads, no repeated modules, photoreal PBR roughness. No giant boulders protruding into playable surface, top remains straight and readable. Unified cool storm-filtered light, ominous deserted military ravine, restrained deep contact shadows. One complete panoramic continuous map plate, no panels/tiling/text. Native positions given as fractions of1024x240 must be followed closely. Preferred wide3072x720, crisp complete silhouette, transparency only in open air.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-2d07b35f-a08d-4762-970d-8430c5ea8ed9.png",
+  "nativeReference": "output/whole-level-maps/physical-art-reference/stage-3-cliff-west.png",
+  "world": {
+    "x": 3328,
+    "y": 0,
+    "w": 1024,
+    "h": 240
+  },
+  "notes": [
+    "Source ground ends near y680 before image bottom724; registration must place opaque ground beyond native232. Native ledge128..224, concrete224..544 and cliff544 onward require independent edge landmarks.",
+    "Collapsed terrain must remain under independent native earthquake ownership; static image does not authorize old floor."
+  ],
+  "actualSize": [
+    2172,
+    724
+  ],
+  "installed": "public/hdpack/scenes/world/stage-3-cliff-west.png",
+  "mesh": {
+    "source": [
+      [
+        0,
+        0
+      ],
+      [
+        2172,
+        0
+      ],
+      [
+        0,
+        724
+      ],
+      [
+        2172,
+        724
+      ],
+      [
+        0,
+        680
+      ],
+      [
+        2172,
+        680
+      ],
+      [
+        0,
+        500
+      ],
+      [
+        240,
+        500
+      ],
+      [
+        280,
+        500
+      ],
+      [
+        455,
+        514
+      ],
+      [
+        426,
+        565
+      ],
+      [
+        426,
+        680
+      ],
+      [
+        290,
+        565
+      ],
+      [
+        290,
+        680
+      ],
+      [
+        0,
+        520
+      ],
+      [
+        0,
+        550
+      ],
+      [
+        1126,
+        468
+      ],
+      [
+        2172,
+        468
+      ],
+      [
+        1126,
+        514
+      ],
+      [
+        2172,
+        510
+      ],
+      [
+        1126,
+        680
+      ]
+    ],
+    "target": [
+      [
+        0,
+        0
+      ],
+      [
+        1024,
+        0
+      ],
+      [
+        0,
+        256
+      ],
+      [
+        1024,
+        256
+      ],
+      [
+        0,
+        240
+      ],
+      [
+        1024,
+        240
+      ],
+      [
+        0,
+        160
+      ],
+      [
+        110,
+        160
+      ],
+      [
+        128,
+        176
+      ],
+      [
+        224,
+        184
+      ],
+      [
+        200,
+        200
+      ],
+      [
+        192,
+        240
+      ],
+      [
+        144,
+        192
+      ],
+      [
+        144,
+        240
+      ],
+      [
+        0,
+        180
+      ],
+      [
+        0,
+        192
+      ],
+      [
+        544,
+        160
+      ],
+      [
+        1024,
+        160
+      ],
+      [
+        544,
+        184
+      ],
+      [
+        1024,
+        176
+      ],
+      [
+        544,
+        240
+      ]
+    ]
+  }
+}

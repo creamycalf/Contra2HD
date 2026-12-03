@@ -1,0 +1,12 @@
+{
+  "generator": "image_gen",
+  "page": 2,
+  "reference": "output/production-3-material-edges/page-2",
+  "prompt": "Use case: style-transfer. Faithful Super C HD production environment edge-material atlas. Input image is exact native CHR geometry reference. Create a wide 2:1 rectangular RGBA atlas with EXACTLY 2 columns and 4 rows, eight equal wide cells (each cell has 4:1 aspect). No gutters, no drawn grid, no margins. Mixed material slices: top-left industrial grey/ivory wall, top-right same wall at its left edge meeting a dark olive military platform floor at right; next two rows mostly near-black olive green platform floor with partial grey/beige industrial edges; bottom row olive mossy rock cliff texture, left mostly empty upper part. Preserve exact olive tones and thin highlights. Transform the reference pixel materials into detailed realistic 2.5D sculpted art with consistent upper-left lighting. Keep every cell's original silhouette, placement, proportions, hue, occupied material and void boundaries. These are cropped horizontal strips of complete environment modules, not framed icons. Do not recenter, enlarge or rearrange their partial contents. Original transparent/black voids must remain actual transparent alpha; occupied material including dark shadows must remain opaque. No extra geometry, text, labels, figures, background scenes, borders or new framing. Fine nonpixel textures; no traced pixel staircase surfaces. Align all connection points exactly to the reference.\nCORRECTION PRIORITY: Image1 is the native geometry reference. Image2 is the first HD draft to correct. Keep texture style but conform silhouettes to image1; material must occupy the same proportions of each cell. Do not turn dark material into transparent holes. Do not enlarge negative spaces or thin solid structures. In row3 left restore all the grey/ivory partial edge from image1. In row3 right restore the narrow grey/ivory corner at bottom-right exactly. In row4 left restore the tiny olive/yellow rock tip at the bottom-right edge of that cell; do not leave it empty.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-633a35dd-cb73-4446-bda5-8d50ba4c1aff.png",
+  "excludeCells": [
+    4,
+    5,
+    6
+  ]
+}

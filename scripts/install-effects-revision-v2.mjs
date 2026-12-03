@@ -1,0 +1,2 @@
+import fs from 'node:fs';
+for(const file of ['public/hdpack/actors/manifest.json','public/hdpack/effects/manifest.json']){const p=JSON.parse(fs.readFileSync(file));const backup='output/production-6/mouth-pit/'+file.split('/').at(-2)+'-manifest-before-effects.json';if(!fs.existsSync(backup))fs.copyFileSync(file,backup);for(const page of p.pages)if(page.image==='/hdpack/effects/effects-02-11-v1.png')page.image='/hdpack/effects/effects-02-11-v2.png';fs.writeFileSync(file,JSON.stringify(p,null,2));}

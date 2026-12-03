@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "stage": 1,
+  "page": 0,
+  "name": "solo-residual-0",
+  "reference": "output/production-3-solo-residual-audit/stage-1/palette-0.png",
+  "prompt": "Use case: style-transfer. Production game background material atlas for faithful Super C HD remaster. Input image is native CHR reference with precisely registered geometry, not final style. Produce one square RGBA atlas arranged in exactly 4 columns x4 rows, no gutters and no drawn grid. Every cell occupies exactly one quarter width/height. White, salmon-orange and magenta cloud banks, thin irregular horizontal clouds and sloping cloud undersides, with small dark red industrial building strips in row4 columns2/3. Match all cloud positions exactly; each tile has large transparent voids; these are clouds not lava or terrain. Use soft volumetric storm clouds with glowing sunset underside in the specified native palette, finely detailed 2.5D realism. Replace blocky pixel texture with polished detailed HD 2.5D hand-sculpted realistic materials, consistent top-left lighting, while preserving original silhouette positions, geometry, scale, colors, voids, and edge connection points in each of the sixteen cells. No padding/recentering individual shapes. Black/transparent empty reference areas MUST be transparent alpha, not black fill or checkerboard. Empty cells remain empty. All occupied solid material is opaque including internal dark shadows. No extra geometry, no inset frames, no characters, text, HUD, labels, borders or decoration. Do not smooth/upscale the pixel image; actually create detailed new artwork matching its shapes.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-98f77adf-2dee-4e18-b113-1c1bdd345637.png"
+}

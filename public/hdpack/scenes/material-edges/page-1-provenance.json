@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "page": 1,
+  "reference": "output/production-3-material-edges/page-1",
+  "prompt": "Use case: style-transfer. Faithful Super C HD production environment edge-material atlas. Input image is exact native CHR geometry reference. Create a wide 2:1 rectangular RGBA atlas with EXACTLY 2 columns and 4 rows, eight equal wide cells (each cell has 4:1 aspect). No gutters, no drawn grid, no margins. Grey and ivory concrete wall slices, one narrow vertical metal beam at far left, partial rectangular window edges, sloping diagonal seam patterns. These are thin crops of larger concrete panels; no new independent decorative panels or boxes. Retain occupied full grey surfaces. Transform the reference pixel materials into detailed realistic 2.5D sculpted art with consistent upper-left lighting. Keep every cell's original silhouette, placement, proportions, hue, occupied material and void boundaries. These are cropped horizontal strips of complete environment modules, not framed icons. Do not recenter, enlarge or rearrange their partial contents. Original transparent/black voids must remain actual transparent alpha; occupied material including dark shadows must remain opaque. No extra geometry, text, labels, figures, background scenes, borders or new framing. Fine nonpixel textures; no traced pixel staircase surfaces. Align all connection points exactly to the reference.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-fd128421-50b2-41e6-88ce-6065d134d97d.png",
+  "excludeCells": []
+}

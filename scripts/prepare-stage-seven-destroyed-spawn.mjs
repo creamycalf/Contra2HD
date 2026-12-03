@@ -1,0 +1,5 @@
+import fs from 'node:fs';
+const p='output/production-6/stage7-throat/candidate-manifest.json',m=JSON.parse(fs.readFileSync(p));m.regions=m.regions.filter(r=>!r.id.endsWith('-destroyed-spawn'));
+const sources=JSON.parse(fs.readFileSync('output/production-6/final-art/stage7-destroyed-spawn-sources.json')).sources;fs.writeFileSync('public/hdpack/scenes/world/stage-7-destroyed-spawn-sources.json',JSON.stringify({method:'Original bank4 spider_spawn_supertile_tbl explicitly maps native modules6e/6f/70 to37 on destruction. Exact actual CHR/palette from independently replayed solo/coop.',sources}));
+for(const r of m.regions.filter(r=>r.stage===7))m.regions.push({...r,id:r.id+'-destroyed-spawn',source:'/hdpack/scenes/world/stage-7-destroyed-spawn-sources.json',moduleOverrides:{110:55,111:55,112:55},damagePatterns:undefined,nativeBackdropBelowThreshold:false,blendTop:undefined});
+fs.writeFileSync(p,JSON.stringify(m,null,2));console.log({sources:sources.length,regions:m.regions.filter(r=>r.stage===7).length});

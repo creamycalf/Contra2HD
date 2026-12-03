@@ -1,0 +1,11 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22c1c-ea79-7de0-a4a1-176054be403f/exec-3b5a6165-b356-4531-8435-69561f442d81.png",
+  "references": [
+    "output/boss-references/stage-5/krypto-0.png",
+    "output/boss-references/stage-5/krypto-1.png",
+    "public/hdpack/bosses/stage-5/three-port-states-v1.png"
+  ],
+  "design": "Original surface/anatomical revision within fixed native poses. Five complete body states retain exact3x2cell mapping, launch port three states retain three sac centers. Layered eroded ash-ivory plates, dark tendon bridges, embedded matte skull cavities and muted oxblood seams. Warm structural key, cool edge bounce. Whole-body initial grey matte required two alpha cleanup generations; final sampled corner0/emptycell1 alpha.",
+  "scope": "Candidate artwork and cleanup; simulated state/phase bindings unchanged, visual acceptance pending."
+}

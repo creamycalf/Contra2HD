@@ -1,0 +1,7 @@
+{
+  "prompt": "Precise pose correction of this 2x2 turret atlas. KEEP top-left cardinal cross turret and bottom-right broken turret COMPLETELY unchanged. Keep identical material, central hubs, circular diameter, lighting, cell alignment and transparency. Correct ONLY the rotation of the inner four-spoke cross on the TOP-RIGHT and BOTTOM-LEFT intact turrets. They are currently both at45 degrees, which is wrong. TOP-RIGHT four spokes must point toward clock positions 1 o'clock, 4 o'clock, 7 o'clock, 10 o'clock (30,120,210,300 degrees clockwise from vertical), making two steep diagonal arms and two shallow arms. BOTTOM-LEFT four spokes must point toward 2 o'clock, 5 o'clock, 8 o'clock, 11 o'clock (60,150,240,330 degrees clockwise from vertical), visibly the opposite slope. These are two distinct oblique cross poses 30 degrees apart, NOT two identical X crosses at45degrees. Rebuild armor quadrant boundaries to follow each cross, circular outer frame stays fixed and front-on. No other changes, no text, no clocks or diagrams drawn, real RGBA transparent background.",
+  "tool": "built-in image_gen",
+  "source": "exec-f85d0a74-b72d-4914-b842-8d54939936ba.png",
+  "status": "internal-candidate-awaiting-native-four-state-verification",
+  "installed": "public/hdpack/props/shaft-rotating-gun/body-states-v2.png"
+}

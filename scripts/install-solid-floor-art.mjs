@@ -1,0 +1,5 @@
+import fs from 'node:fs';
+const root='public/hdpack/scenes/stage-6',job=JSON.parse(fs.readFileSync('output/production-3-residual-audit/floor-solid-job.json')),atlas=JSON.parse(fs.readFileSync('output/production-3-residual-audit/stage-6/floor-solid.json')),pack=JSON.parse(fs.readFileSync(`${root}/modules.json`));
+for(const f of atlas.frames)f.aliases=pack.modules.filter(m=>JSON.stringify([m.signatures,m.palettes])===JSON.stringify([f.signatures,f.palettes])).map(m=>m.id);
+fs.copyFileSync(job.path,`${root}/floor-solid-v1.png`);fs.writeFileSync(`${root}/floor-solid.json`,JSON.stringify(atlas,null,2));fs.writeFileSync(`${root}/floor-solid-provenance.json`,JSON.stringify(job,null,2));
+const file='public/hdpack/scenes/manifest.json',manifest=JSON.parse(fs.readFileSync(file)),stage=manifest.stages.find(s=>s.stage===6);stage.pages=stage.pages.filter(p=>!p.source.endsWith('/floor-solid.json'));stage.pages.push({source:'/hdpack/scenes/stage-6/floor-solid.json',image:'/hdpack/scenes/stage-6/floor-solid-v1.png'});fs.writeFileSync(file,JSON.stringify(manifest,null,2));

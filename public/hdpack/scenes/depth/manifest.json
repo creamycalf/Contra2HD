@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "status": "Decorative depth planes only; native foreground remains; not complete HD stages",
+  "planes": [
+    {
+      "stage": 1,
+      "image": "/hdpack/scenes/depth/stage-1-far-warm-v2.png",
+      "view": "side",
+      "provenance": "image_gen original relit depth plate. Source exec-d7eab667-4e12-4980-8abc-6b8fa16db23a. Same-frame power-on checks output/production-6/stage1-lighting/report.json. Full stage art acceptance pending."
+    },
+    {
+      "stage": 2,
+      "image": "/hdpack/scenes/depth/stage-2-far-v1.png",
+      "view": "overhead",
+      "method": "Built-in image_gen",
+      "prompt": "Use case: stylized-concept. Edit/extract from the referenced Super C gameplay image a new ENVIRONMENT DEPTH BACKDROP ONLY for stage 2. The native screenshot is the verified theme and viewing-angle reference, not a composition to copy; the second image is the approved 2.5D material style. strict orthographic top-down looking into a deep military base understructure, desaturated dark steel blue ventilation machinery and recessed conduits far below the play surface, atmospheric depth through soft shadows, NO horizon, NO sky, NO walkable floor or stairs. Generate a wide 1536x1024 production bitmap; use consistent detailed physically shaded 2.5D materials, restrained contrast, readable deep spatial layers. This image is ONLY distant noninteractive scenery to be revealed behind native terrain. All structures are distant and visually subdued. No characters, enemies, bosses, projectiles, weapons, pickups, UI, text, logos, black borders, gameplay geometry or standing surfaces. No baked foreground shadows. The complete image must be usable as a single nonrepeating depth plane with modest camera crop travel. Do not reproduce the screenshot HUD or pixel art.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a20cca-16ff-7483-9e8a-fca8a7f10621\\exec-8fe3d83e-8b06-426b-ac92-0ad7b0d48c61.png"
+    },
+    {
+      "stage": 3,
+      "image": "/hdpack/scenes/depth/stage-3-far-storm-v2.png",
+      "view": "side",
+      "method": "Built-in image_gen",
+      "prompt": "Edit the reference background into a cohesive photorealistic next-generation 2.5D game environment depth plate: ominous tropical jungle before a violent thunderstorm. Preserve the reference's exact broad layered geography and composition: distant mountain ridge at upper third, many separated rainforest canopy planes below, distant palm silhouettes, deep humid air. Replace the sunny golden sky and sunbeams with massive low charcoal-blue storm clouds; cold dim skylight, wet muted olive foliage, slate teal distance, heavy blue-grey mist between layers. Horror atmosphere comes from oppressive scale, darkness in the recesses, approaching storm and subtle silvery cold rim-light, not monsters or props. Keep enough midtone separation to read the rainforest clearly behind gameplay: do not crush everything to black, do not use an overall flat color filter. Realistic cinematic material and depth, fine distant leaf detail, physically believable atmospheric perspective. No bright permanent lightning bolt in this base image; lightning is a separate animation layer. No rain streaks baked across the whole image, no sun rays, no sunset glow, no moon. Every tree is far away and noninteractive; no foreground trunks, soil, platforms or walkable ground. No buildings, characters, weapons, UI, text, logos or borders. Single seamless full-frame opaque landscape, preferred 1536x1024, same 3:2 framing. This is a depth background only, not a playable map.",
+      "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-9e629f22-9d2a-4eaf-a1f9-3b68abce8f2c.png"
+    },
+    {
+      "stage": 4,
+      "image": "/hdpack/scenes/depth/stage-4-far-horror-v2.png",
+      "view": "side",
+      "method": "Built-in image_gen",
+      "prompt": "Edit this full industrial machinery depth backdrop into photoreal next-generation survival-horror military-base atmosphere. Preserve broad architecture/composition: huge distant turbines left and right, structural columns, overhead pipes, deeply recessed machinery walls, all noninteractive distant structures. Replace flat bright cyan haze with layered charcoal/slate grey shadow, very restrained desaturated cold teal only in deeper distance, realistic wet blackened steel and fine condensation on pipes. Several SMALL dim warm amber service lamps and occasional low red emergency lamps give scale, localized pools of light, no omnipresent glow. Strong spatial depth from shadow and thin mist between machinery layers, ominous abandoned underground power station, rich physically based material detail without losing silhouette clarity. Keep enough readable midtones, do not crush the whole image to black. No new foreground platforms, floors, rails or obstacles, no characters or monsters, no text/HUD/logo/borders. No lightning bolt or electrical sparks baked into this base; animated arcs will be separate. No screen-wide rain or smoke overlay. Same opaque full-frame 1536x1024 landscape composition, cinematic but restrained, no teal color wash.",
+      "source": "exec-637b76b2-f525-47b7-bf6b-15912eccc09c.png"
+    },
+    {
+      "stage": 5,
+      "image": "/hdpack/scenes/depth/stage-5-far-v1.png",
+      "view": "side",
+      "method": "Built-in image_gen",
+      "prompt": "Use case: stylized-concept. Edit/extract from the referenced Super C gameplay image a new ENVIRONMENT DEPTH BACKDROP ONLY for stage 5. The native screenshot is the verified theme and viewing-angle reference, not a composition to copy; the second image is the approved 2.5D material style. orthographic side view of a deep mountain ravine: distant layered crags, dark blue-violet shadow and atmospheric mist behind the green rocky cliff gameplay; no foreground rock or ledges. Generate a wide 1536x1024 production bitmap; use consistent detailed physically shaded 2.5D materials, restrained contrast, readable deep spatial layers. This image is ONLY distant noninteractive scenery to be revealed behind native terrain. All structures are distant and visually subdued. No characters, enemies, bosses, projectiles, weapons, pickups, UI, text, logos, black borders, gameplay geometry or standing surfaces. No baked foreground shadows. The complete image must be usable as a single nonrepeating depth plane with modest camera crop travel. Do not reproduce the screenshot HUD or pixel art.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a20cca-16ff-7483-9e8a-fca8a7f10621\\exec-df045094-e698-4fbb-b2cb-516296ffa166.png"
+    },
+    {
+      "stage": 6,
+      "image": "/hdpack/scenes/depth/stage-6-far-horror-v2.png",
+      "view": "overhead",
+      "method": "Built-in image_gen",
+      "prompt": "Use case: lighting-weather and precise environment edit. Image 1 is the EXISTING production stage-six distant backdrop to revise. Image 2 is the verified original full NES stage-six map, THEME AND STRICT TOP-DOWN CAMERA REFERENCE ONLY; do not copy map geography into the backdrop. Create a production survival-horror environment DEPTH PLANE ONLY. A strict orthographic downward view into a vast alien biomechanical understructure FAR BELOW the playable bone bridge. Preserve the recessed ribbed cavity motif, but replace the uniform green luminous wash and repetitive glowing teeth with wet charcoal-black chitin, ivory fossil ribs partly swallowed by dark olive sinew, thin translucent vascular membranes, a few dried split empty cocoon husks tucked inside deep wall cavities, dangling mucus strands far below, tiny muted sickly amber-green light trapped behind membranes. Three clear depth tiers with selective specular condensation and very thin local mist. Ominous biological infestation, realistic next-generation PBR detail, subdued local contrast, enough readable midtones; no black crush and no flat green fog overlay. All structures are beneath the gameplay plane, no standing surfaces or foreground bridge, no horizontal horizon, no side-view perspective. No people, creatures, active eggs, enemies, bosses, weapons, projectiles, pickups, HUD, text or logos. No new gameplay obstacles. No theatrical lightning or bloom. 1536x1024 opaque production image, fill full frame, preserve a bounded nonrepeating background suitable for modest camera crop motion.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a22264-8307-77f2-ae18-647e41567bbf\\exec-abf00fb4-310a-4f05-a2cd-dd8de49e9159.png",
+      "provenance": "output/whole-map-redesign/late-stage-horror/jobs.json"
+    },
+    {
+      "stage": 7,
+      "image": "/hdpack/scenes/depth/stage-7-far-horror-v2.png",
+      "view": "side",
+      "method": "Built-in image_gen",
+      "prompt": "Use case: lighting-weather and precise environment edit. Image 1 is the EXISTING stage-seven production distant backdrop to revise. Image 2 is the verified full original NES stage-seven map: theme and SIDE-VIEW vertical descent reference only, not geography to bake into background. Make a photoreal next-generation survival-horror DISTANT BACKGROUND ONLY for descending through a huge alien hive shaft. Preserve towering indigo chitin ribs and deep recesses but eliminate the flat bright blue fog wash and decorative identical loops. Strong blackened wet chitin foreground-depth ribs along lateral recesses, deeper fossil-bone supports partly fused to sinew, many tall shrivelled EMPTY translucent cocoon sacs recessed far behind the play plane, torn membranes and sparse hanging viscous threads. A few sealed distant sacs have very faint abstract dark organic shapes behind membrane, no identifiable enemy or humanoid. Depth comes from overlapping structures, dark occlusion and thin localized haze; sparse desaturated cold-blue rim light and tiny dirty amber subsurface patches reveal material, no glowing neon or blue floodlight. Oppressive claustrophobic biological horror, asymmetrical believable forms, rich midtone detail, no black crush. Orthographic side view, no horizon, no foreground ledges, floors, platforms or fake routes; every feature clearly recessed far behind gameplay. No characters, enemies, active gameplay eggs, boss, weapons, bullets, pickups, HUD, text, logos or borders. No baked lightning or moving effects. 1536x1024 opaque full-frame nonrepeating production image.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a22264-8307-77f2-ae18-647e41567bbf\\exec-5b87ce3b-9a81-429d-a393-1e3776cbcebf.png",
+      "provenance": "output/whole-map-redesign/late-stage-horror/jobs.json"
+    },
+    {
+      "stage": 8,
+      "image": "/hdpack/scenes/depth/stage-8-far-horror-v2.png",
+      "view": "side",
+      "method": "Built-in image_gen",
+      "prompt": "Use case: lighting-weather and precise environment edit. Image 1 is EXISTING stage-eight distant production backdrop to revise. Image 2 is verified original full NES stage-eight map: biomechanical theme and SIDE-VIEW reference only, never bake its playable geography into background. Render a photoreal next-generation survival-horror DEPTH BACKGROUND ONLY, deep inside a colossal alien organism that has grown through an abandoned biomechanical core. Preserve recognizable skull-like architectural supports, huge recessed circular sockets and dark purple machine conduits, but make them unequal, aged and partly fused into thick maroon sinew, damp cartilage and glossy black chitin. Thin stretched membranes, clustered vascular bundles, wrinkled contracting-looking tissue contours, condensation and dark organic resin in lower distant recesses. Mechanical purple should be desaturated gunmetal with bruised violet highlights; living tissue has very restrained low ember-red subsurface illumination at several deep anchor points. A clear hierarchy of three recessed depth tiers. Strong oppressive scale and biological horror, not fantasy cathedral or shiny purple toy machinery; localized thin vapor only, no uniform magenta haze. Maintain readable dark midtones and clear material surfaces without bright highlights competing with bullets. All architecture recessed FAR BEHIND gameplay plane. No foreground floors, ledges, platforms, path-like beams, central boss body, heart-shaped boss, characters, creatures, enemies, weapons, eggs, projectiles, pickups, HUD, text, logos or borders. No lightning, fire or destruction baked in. Orthographic side view, 1536x1024 opaque full-frame production bitmap, bounded nonrepeating background for modest crop travel.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a22264-8307-77f2-ae18-647e41567bbf\\exec-05d3ac28-bcf2-4823-9844-eb7b59f11562.png",
+      "provenance": "output/whole-map-redesign/late-stage-horror/jobs.json"
+    }
+  ]
+}

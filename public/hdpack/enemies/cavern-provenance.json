@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-25",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: style-transfer. Production transparent 4x4 game sprite atlas for a faithful Super C HD remaster. The attached image is the exact native pose/layout reference. Recreate each occupied equal cell as detailed realistic 2.5D game art, not pixel art or a filter. Keep the exact reference object count, order, orientation, proportions, silhouette, internal negative spaces and per-frame differences. One isolated subject per occupied cell, no cross-cell elements. Square atlas, 4 equal columns and 4 equal rows. Maintain transparent padding around each object so the complete silhouette fits each cell. Consistent warm upper-left key light, soft cool rim light, crisp natural materials readable at small game size. No background, floor, labels, text, grid, border, watermark or cast shadows. Truly transparent background and empty cells. 9 occupied cells. Row1 four rotation frames of the same purple alien cavern boulder with mint green crystalline glints and jagged rocky silhouette. Row2 col1-2 two pulsing frames of red organic poisonous insect gel, glossy viscous blob with central bright highlight; do not turn into literal stars. Row2col3/4 and row3col1 three exact changing orientations of a crimson alien skull with ivory bony cheek ridges, deep dark eye sockets and fangs. The other seven cells empty.",
+  "reference": "output/verified-enemy-references/cavern.png",
+  "image": "cavern-v1.png",
+  "scope": "Native CHR verified production sprites. Complete live gameplay verification pending."
+}

@@ -1,0 +1,21 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import ts from 'typescript';
+const source=fs.readFileSync('src/render/ExactPatchMatcher.ts','utf8');
+const js=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.ES2022,target:ts.ScriptTarget.ES2022}}).outputText;
+const {findPatch}=await import('data:text/javascript;base64,'+Buffer.from(js).toString('base64'));
+const patch={width:2,height:2,pixels:[1,2,3,4]};
+const frame=new Uint32Array(36);frame.set([1,2],15);frame.set([3,4],21);
+const before=frame.slice();
+assert.deepEqual(findPatch(frame,6,6,patch),[{x:3,y:2}]);
+assert.deepEqual(frame,before,'Matching must not mutate ROM output');
+frame[22]=9;assert.deepEqual(findPatch(frame,6,6,patch),[],'Occlusion must preserve original pixels');
+assert.deepEqual(findPatch(new Uint32Array(36),6,6,{width:2,height:2,pixels:[0,0,0,0]}),[]);
+const reference=JSON.parse(fs.readFileSync('output/original-reference/stage1-start.json','utf8'));
+const ground=JSON.parse(fs.readFileSync('public/hdpack/reference/stage1-ground.json','utf8'));
+const real=Uint32Array.from(reference.pixels); const matches=findPatch(real,256,240,ground);
+assert(matches.some(m=>m.x===64&&m.y===192));
+// Translate the complete scene 3 pixels. Detection must follow actual screen coordinates.
+const shifted=new Uint32Array(256*240);for(let y=0;y<240;y++)for(let x=3;x<256;x++)shifted[y*256+x]=real[y*256+x-3];
+assert(findPatch(shifted,256,240,ground).some(m=>m.x===67&&m.y===192));
+console.log('PASS: exact match, occlusion, ambiguous patch rejection, non-mutation, real-ROM reference, scrolling translation. Matches:',matches);

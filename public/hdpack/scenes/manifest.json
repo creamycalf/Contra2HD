@@ -1,0 +1,791 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "stage": 1,
+      "source": "/hdpack/scenes/stage-1/modules.json",
+      "pages": [
+        {
+          "image": "/hdpack/scenes/stage-1/environment-00-v2.png",
+          "source": "/hdpack/scenes/stage-1/environment-00.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-01-v2.png",
+          "source": "/hdpack/scenes/stage-1/environment-01.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-02-v2.png",
+          "source": "/hdpack/scenes/stage-1/environment-02.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-03-v2.png",
+          "source": "/hdpack/scenes/stage-1/environment-03.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-04-v2.png",
+          "source": "/hdpack/scenes/stage-1/environment-04.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-05-v2.png",
+          "source": "/hdpack/scenes/stage-1/environment-05.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-06-v2.png",
+          "source": "/hdpack/scenes/stage-1/environment-06.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-07-v2.png",
+          "source": "/hdpack/scenes/stage-1/environment-07.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-08-v3.png",
+          "source": "/hdpack/scenes/stage-1/environment-08.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-09-v2.png",
+          "source": "/hdpack/scenes/stage-1/environment-09.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-10-v1.png",
+          "source": "/hdpack/scenes/stage-1/environment-10.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-11-v1.png",
+          "source": "/hdpack/scenes/stage-1/environment-11.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-12-v1.png",
+          "source": "/hdpack/scenes/stage-1/environment-12.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-13-v1.png",
+          "source": "/hdpack/scenes/stage-1/environment-13.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-1/environment-14-v1.png",
+          "source": "/hdpack/scenes/stage-1/environment-14.json"
+        },
+        {
+          "source": "/hdpack/scenes/stage-1/missing-00.json",
+          "image": "/hdpack/scenes/stage-1/missing-00-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-1/residual-0.json",
+          "image": "/hdpack/scenes/stage-1/residual-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-1/residual-1.json",
+          "image": "/hdpack/scenes/stage-1/residual-1-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-1/residual-2.json",
+          "image": "/hdpack/scenes/stage-1/residual-2-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-1/solo-residual-0.json",
+          "image": "/hdpack/scenes/stage-1/solo-residual-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-1/solo-boundary.json",
+          "image": "/hdpack/scenes/stage-1/solo-boundary-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-1/alpha-repair-partial.json",
+          "image": "/hdpack/scenes/stage-1/alpha-repair-partial-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-1/alpha-panel-218.json",
+          "image": "/hdpack/scenes/stage-1/alpha-panel-218-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-1/alpha-panel-11.json",
+          "image": "/hdpack/scenes/stage-1/alpha-panel-11-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-1/alpha-panel-224.json",
+          "image": "/hdpack/scenes/stage-1/alpha-panel-224-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-1/alpha-panel-228.json",
+          "image": "/hdpack/scenes/stage-1/alpha-panel-228-v1.png"
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "source": "/hdpack/scenes/stage-2/modules.json",
+      "pages": [
+        {
+          "image": "/hdpack/scenes/stage-2/environment-00-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-00.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-2/environment-01-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-01.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-2/environment-02-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-02.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-2/environment-03-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-03.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-2/environment-04-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-04.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-2/environment-05-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-05.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-2/environment-06-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-06.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-2/environment-07-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-07.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-2/environment-08-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-08.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-2/environment-09-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-09.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-2/environment-10-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-10.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-2/environment-11-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-11.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-2/environment-12-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-12.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-2/environment-13-v2.png",
+          "source": "/hdpack/scenes/stage-2/environment-13.json"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/missing-00.json",
+          "image": "/hdpack/scenes/stage-2/missing-00-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/missing-01.json",
+          "image": "/hdpack/scenes/stage-2/missing-01-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/palette-observed-0.json",
+          "image": "/hdpack/scenes/stage-2/palette-observed-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/palette-observed-1.json",
+          "image": "/hdpack/scenes/stage-2/palette-observed-1-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/palette-observed-2.json",
+          "image": "/hdpack/scenes/stage-2/palette-observed-2-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/residual-0.json",
+          "image": "/hdpack/scenes/stage-2/residual-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/residual-1.json",
+          "image": "/hdpack/scenes/stage-2/residual-1-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/residual-2.json",
+          "image": "/hdpack/scenes/stage-2/residual-2-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/residual-3.json",
+          "image": "/hdpack/scenes/stage-2/residual-3-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/residual-5.json",
+          "image": "/hdpack/scenes/stage-2/residual-5-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/residual-4.json",
+          "image": "/hdpack/scenes/stage-2/residual-4-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/panel-20064.json",
+          "image": "/hdpack/scenes/stage-2/panel-20064-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/panel-20065.json",
+          "image": "/hdpack/scenes/stage-2/panel-20065-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/solo-boundary.json",
+          "image": "/hdpack/scenes/stage-2/solo-boundary-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/continuous-corridor.json",
+          "image": "/hdpack/scenes/stage-2/continuous-corridor-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-2/alpha-repair.json",
+          "image": "/hdpack/scenes/stage-2/alpha-repair-v1.png"
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "source": "/hdpack/scenes/stage-3/modules.json",
+      "pages": [
+        {
+          "image": "/hdpack/scenes/stage-3/environment-00-v1.png",
+          "source": "/hdpack/scenes/stage-3/environment-00.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-3/environment-01-v1.png",
+          "source": "/hdpack/scenes/stage-3/environment-01.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-3/environment-02-v1.png",
+          "source": "/hdpack/scenes/stage-3/environment-02.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-3/environment-03-v1.png",
+          "source": "/hdpack/scenes/stage-3/environment-03.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-3/environment-04-v1.png",
+          "source": "/hdpack/scenes/stage-3/environment-04.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-3/environment-05-v1.png",
+          "source": "/hdpack/scenes/stage-3/environment-05.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-3/environment-06-v1.png",
+          "source": "/hdpack/scenes/stage-3/environment-06.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-3/environment-07-v1.png",
+          "source": "/hdpack/scenes/stage-3/environment-07.json"
+        },
+        {
+          "source": "/hdpack/scenes/stage-3/missing-00.json",
+          "image": "/hdpack/scenes/stage-3/missing-00-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-3/residual-0.json",
+          "image": "/hdpack/scenes/stage-3/residual-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-3/residual-1.json",
+          "image": "/hdpack/scenes/stage-3/residual-1-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-3/residual-2.json",
+          "image": "/hdpack/scenes/stage-3/residual-2-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-3/solo-boundary.json",
+          "image": "/hdpack/scenes/stage-3/solo-boundary-v1.png"
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "source": "/hdpack/scenes/stage-4/modules.json",
+      "pages": [
+        {
+          "image": "/hdpack/scenes/stage-4/environment-00-v1.png",
+          "source": "/hdpack/scenes/stage-4/environment-00.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-4/environment-01-v1.png",
+          "source": "/hdpack/scenes/stage-4/environment-01.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-4/environment-02-v1.png",
+          "source": "/hdpack/scenes/stage-4/environment-02.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-4/environment-03-v1.png",
+          "source": "/hdpack/scenes/stage-4/environment-03.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-4/environment-04-v1.png",
+          "source": "/hdpack/scenes/stage-4/environment-04.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-4/environment-05-v1.png",
+          "source": "/hdpack/scenes/stage-4/environment-05.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-4/environment-06-v1.png",
+          "source": "/hdpack/scenes/stage-4/environment-06.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-4/environment-07-v1.png",
+          "source": "/hdpack/scenes/stage-4/environment-07.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-4/environment-08-v1.png",
+          "source": "/hdpack/scenes/stage-4/environment-08.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-4/environment-09-v1.png",
+          "source": "/hdpack/scenes/stage-4/environment-09.json"
+        },
+        {
+          "source": "/hdpack/scenes/stage-4/missing-00.json",
+          "image": "/hdpack/scenes/stage-4/missing-00-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-4/missing-01.json",
+          "image": "/hdpack/scenes/stage-4/missing-01-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-4/residual-0.json",
+          "image": "/hdpack/scenes/stage-4/residual-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-4/residual-1.json",
+          "image": "/hdpack/scenes/stage-4/residual-1-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-4/residual-2.json",
+          "image": "/hdpack/scenes/stage-4/residual-2-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-4/residual-3.json",
+          "image": "/hdpack/scenes/stage-4/residual-3-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-4/residual-4.json",
+          "image": "/hdpack/scenes/stage-4/residual-4-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-4/residual-5.json",
+          "image": "/hdpack/scenes/stage-4/residual-5-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-4/solo-boundary.json",
+          "image": "/hdpack/scenes/stage-4/solo-boundary-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-4/alpha-repair.json",
+          "image": "/hdpack/scenes/stage-4/alpha-repair-v1.png"
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "source": "/hdpack/scenes/stage-5/modules.json",
+      "pages": [
+        {
+          "image": "/hdpack/scenes/stage-5/environment-00-v1.png",
+          "source": "/hdpack/scenes/stage-5/environment-00.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-5/environment-01-v1.png",
+          "source": "/hdpack/scenes/stage-5/environment-01.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-5/environment-02-v1.png",
+          "source": "/hdpack/scenes/stage-5/environment-02.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-5/environment-03-v1.png",
+          "source": "/hdpack/scenes/stage-5/environment-03.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-5/environment-04-v1.png",
+          "source": "/hdpack/scenes/stage-5/environment-04.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-5/environment-05-v1.png",
+          "source": "/hdpack/scenes/stage-5/environment-05.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-5/environment-06-v1.png",
+          "source": "/hdpack/scenes/stage-5/environment-06.json"
+        },
+        {
+          "source": "/hdpack/scenes/stage-5/missing-00.json",
+          "image": "/hdpack/scenes/stage-5/missing-00-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-5/missing-01.json",
+          "image": "/hdpack/scenes/stage-5/missing-01-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-5/missing-02.json",
+          "image": "/hdpack/scenes/stage-5/missing-02-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-5/residual-0.json",
+          "image": "/hdpack/scenes/stage-5/residual-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-5/residual-1.json",
+          "image": "/hdpack/scenes/stage-5/residual-1-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-5/residual-2.json",
+          "image": "/hdpack/scenes/stage-5/residual-2-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-5/residual-3.json",
+          "image": "/hdpack/scenes/stage-5/residual-3-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-5/solo-residual-0.json",
+          "image": "/hdpack/scenes/stage-5/solo-residual-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-5/continuous-0.json",
+          "image": "/hdpack/scenes/stage-5/continuous-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-5/continuous-1.json",
+          "image": "/hdpack/scenes/stage-5/continuous-1-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-5/continuous-2.json",
+          "image": "/hdpack/scenes/stage-5/continuous-2-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-5/continuous-3.json",
+          "image": "/hdpack/scenes/stage-5/continuous-3-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-5/continuous-corrections.json",
+          "image": "/hdpack/scenes/stage-5/continuous-corrections-v1.png"
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "source": "/hdpack/scenes/stage-6/modules.json",
+      "pages": [
+        {
+          "image": "/hdpack/scenes/stage-6/environment-00-v1.png",
+          "source": "/hdpack/scenes/stage-6/environment-00.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-6/environment-01-v1.png",
+          "source": "/hdpack/scenes/stage-6/environment-01.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-6/environment-02-v1.png",
+          "source": "/hdpack/scenes/stage-6/environment-02.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-6/environment-03-v1.png",
+          "source": "/hdpack/scenes/stage-6/environment-03.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-6/environment-04-v1.png",
+          "source": "/hdpack/scenes/stage-6/environment-04.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-6/environment-05-v1.png",
+          "source": "/hdpack/scenes/stage-6/environment-05.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-6/environment-06-v1.png",
+          "source": "/hdpack/scenes/stage-6/environment-06.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-6/environment-07-v1.png",
+          "source": "/hdpack/scenes/stage-6/environment-07.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-6/environment-08-v1.png",
+          "source": "/hdpack/scenes/stage-6/environment-08.json"
+        },
+        {
+          "source": "/hdpack/scenes/stage-6/missing-00.json",
+          "image": "/hdpack/scenes/stage-6/missing-00-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-6/residual-0.json",
+          "image": "/hdpack/scenes/stage-6/residual-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-6/residual-1.json",
+          "image": "/hdpack/scenes/stage-6/residual-1-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-6/floor-solid.json",
+          "image": "/hdpack/scenes/stage-6/floor-solid-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-6/residual-2.json",
+          "image": "/hdpack/scenes/stage-6/residual-2-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-6/residual-3.json",
+          "image": "/hdpack/scenes/stage-6/residual-3-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-6/residual-4.json",
+          "image": "/hdpack/scenes/stage-6/residual-4-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-6/residual-5.json",
+          "image": "/hdpack/scenes/stage-6/residual-5-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-6/residual-6.json",
+          "image": "/hdpack/scenes/stage-6/residual-6-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-6/solo-residual-0.json",
+          "image": "/hdpack/scenes/stage-6/solo-residual-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-6/continuous-floor-variants.json",
+          "image": "/hdpack/scenes/stage-6/continuous-floor-variants-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-6/continuous-bones.json",
+          "image": "/hdpack/scenes/stage-6/continuous-bones-v1.png"
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "source": "/hdpack/scenes/stage-7/modules.json",
+      "pages": [
+        {
+          "image": "/hdpack/scenes/stage-7/environment-00-v1.png",
+          "source": "/hdpack/scenes/stage-7/environment-00.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-7/environment-01-v1.png",
+          "source": "/hdpack/scenes/stage-7/environment-01.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-7/environment-02-v1.png",
+          "source": "/hdpack/scenes/stage-7/environment-02.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-7/environment-03-v1.png",
+          "source": "/hdpack/scenes/stage-7/environment-03.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-7/environment-04-v1.png",
+          "source": "/hdpack/scenes/stage-7/environment-04.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-7/environment-05-v1.png",
+          "source": "/hdpack/scenes/stage-7/environment-05.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-7/environment-06-v1.png",
+          "source": "/hdpack/scenes/stage-7/environment-06.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-7/environment-07-v1.png",
+          "source": "/hdpack/scenes/stage-7/environment-07.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-7/environment-08-v1.png",
+          "source": "/hdpack/scenes/stage-7/environment-08.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-7/environment-09-v1.png",
+          "source": "/hdpack/scenes/stage-7/environment-09.json"
+        },
+        {
+          "source": "/hdpack/scenes/stage-7/missing-00.json",
+          "image": "/hdpack/scenes/stage-7/missing-00-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-7/missing-01.json",
+          "image": "/hdpack/scenes/stage-7/missing-01-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-7/residual-0.json",
+          "image": "/hdpack/scenes/stage-7/residual-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-7/residual-1.json",
+          "image": "/hdpack/scenes/stage-7/residual-1-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-7/residual-2.json",
+          "image": "/hdpack/scenes/stage-7/residual-2-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-7/remaining-0.json",
+          "image": "/hdpack/scenes/stage-7/remaining-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-7/remaining-1.json",
+          "image": "/hdpack/scenes/stage-7/remaining-1-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-7/remaining-2.json",
+          "image": "/hdpack/scenes/stage-7/remaining-2-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-7/solo-residual-0.json",
+          "image": "/hdpack/scenes/stage-7/solo-residual-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-7/solo-boundary.json",
+          "image": "/hdpack/scenes/stage-7/solo-boundary-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-7/continuous-pod.json",
+          "image": "/hdpack/scenes/stage-7/continuous-pod-v1.png"
+        }
+      ]
+    },
+    {
+      "stage": 8,
+      "source": "/hdpack/scenes/stage-8/modules.json",
+      "pages": [
+        {
+          "image": "/hdpack/scenes/stage-8/environment-00-v1.png",
+          "source": "/hdpack/scenes/stage-8/environment-00.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-8/environment-01-v1.png",
+          "source": "/hdpack/scenes/stage-8/environment-01.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-8/environment-02-v1.png",
+          "source": "/hdpack/scenes/stage-8/environment-02.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-8/environment-03-v1.png",
+          "source": "/hdpack/scenes/stage-8/environment-03.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-8/environment-04-v1.png",
+          "source": "/hdpack/scenes/stage-8/environment-04.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-8/environment-05-v1.png",
+          "source": "/hdpack/scenes/stage-8/environment-05.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-8/environment-06-v1.png",
+          "source": "/hdpack/scenes/stage-8/environment-06.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-8/environment-07-v1.png",
+          "source": "/hdpack/scenes/stage-8/environment-07.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-8/environment-08-v1.png",
+          "source": "/hdpack/scenes/stage-8/environment-08.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-8/environment-09-v1.png",
+          "source": "/hdpack/scenes/stage-8/environment-09.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-8/environment-10-v1.png",
+          "source": "/hdpack/scenes/stage-8/environment-10.json"
+        },
+        {
+          "image": "/hdpack/scenes/stage-8/environment-11-v1.png",
+          "source": "/hdpack/scenes/stage-8/environment-11.json"
+        },
+        {
+          "source": "/hdpack/scenes/stage-8/variant-purple.json",
+          "image": "/hdpack/scenes/stage-8/variant-purple-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-8/variant-teal.json",
+          "image": "/hdpack/scenes/stage-8/variant-teal-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-8/missing-00.json",
+          "image": "/hdpack/scenes/stage-8/missing-00-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-8/missing-01.json",
+          "image": "/hdpack/scenes/stage-8/missing-01-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-8/missing-02.json",
+          "image": "/hdpack/scenes/stage-8/missing-02-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-8/arena.json",
+          "image": "/hdpack/scenes/stage-8/arena-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-8/residual-0.json",
+          "image": "/hdpack/scenes/stage-8/residual-0-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-8/residual-1.json",
+          "image": "/hdpack/scenes/stage-8/residual-1-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-8/residual-2.json",
+          "image": "/hdpack/scenes/stage-8/residual-2-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-8/residual-3.json",
+          "image": "/hdpack/scenes/stage-8/residual-3-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-8/residual-4.json",
+          "image": "/hdpack/scenes/stage-8/residual-4-v1.png"
+        },
+        {
+          "source": "/hdpack/scenes/stage-8/solo-boundary.json",
+          "image": "/hdpack/scenes/stage-8/solo-boundary-v1.png"
+        }
+      ]
+    }
+  ],
+  "fragmentPages": [
+    {
+      "source": "/hdpack/scenes/material-edges/page-0.json",
+      "image": "/hdpack/scenes/material-edges/page-0-v1.png"
+    },
+    {
+      "source": "/hdpack/scenes/material-edges/page-1.json",
+      "image": "/hdpack/scenes/material-edges/page-1-v1.png"
+    },
+    {
+      "source": "/hdpack/scenes/material-edges/page-2.json",
+      "image": "/hdpack/scenes/material-edges/page-2-v1.png"
+    },
+    {
+      "source": "/hdpack/scenes/material-edges/page-3.json",
+      "image": "/hdpack/scenes/material-edges/page-3-v1.png"
+    },
+    {
+      "source": "/hdpack/scenes/material-edges/page-4.json",
+      "image": "/hdpack/scenes/material-edges/page-4-v1.png"
+    },
+    {
+      "source": "/hdpack/scenes/material-edges/page-5.json",
+      "image": "/hdpack/scenes/material-edges/page-5-v1.png"
+    },
+    {
+      "source": "/hdpack/scenes/material-edges/page-6.json",
+      "image": "/hdpack/scenes/material-edges/page-6-v1.png"
+    },
+    {
+      "source": "/hdpack/scenes/material-edges/page-7.json",
+      "image": "/hdpack/scenes/material-edges/page-7-v1.png"
+    },
+    {
+      "source": "/hdpack/scenes/material-edges/last-tiles.json",
+      "image": "/hdpack/scenes/material-edges/last-tiles-v1.png"
+    }
+  ]
+}

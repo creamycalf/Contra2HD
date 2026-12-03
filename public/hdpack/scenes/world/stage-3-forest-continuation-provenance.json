@@ -1,0 +1,104 @@
+{
+  "status": "internal-candidate-awaiting-native-validation",
+  "tool": "built-in imagegen",
+  "prompt": "Generate a continuous wide panoramic next-generation 2.5D side-scrolling jungle environment layer, true transparent RGBA. First input is exact original map geometry for a contiguous world region 1024 units wide and 240 high. Second input is the accepted forest art immediately preceding this region. Extend that SAME forest species, trunk size relative to world height, realistic damp bark, moss, palm fronds, cool diffuse light and earthy flat path. Make one continuous unified artwork, NOT tiles/collage/panels. Match composition of original: tree canopy occupies y0..80 of240, tall rooted trunks to y160; all trees physically join roots and understory. Walkable flat dirt lane y160..192 with character-foot baseline y180; dense foreground bank y192..240 extending solidly to bottom, no invented gaps, no ramps or obstacles. Approximately 30 slender palm trunks distributed across this four-screen span with coherent overlapping crowns, subtly varied heights; no giant central tree replacing the original layout. Preserve full-height trees from crown to ground. Leftmost 64/1024 width should continue the final64/512 width of second reference, matching ground height and color, canopy density, trunk spacing. Understory behind lane, thinner atmospheric foliage distant, leave true transparent sky gaps/negative space between separated trunks for separate far forest. Continuous earth opaque throughout y160..240. No soldiers, weapons, cannons, enemy bodies, pickups, text or HUD: white cannon at right of original reference is a separate moving enemy and MUST be omitted. No pasted grass rectangles. Photoreal PBR rainforest with readable depth; grounded realistic material, not cartoon/toy/plastic. No baked lightning flash, no baked particles, no baked rain streaks. Preferred ultra-wide canvas 3072x720; preserve panoramic proportions and map composition.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-a9e33eac-f02d-4015-bc88-03d7c76c6b47.png",
+  "nativeReference": "output/whole-level-maps/physical-art-reference/stage-3-forest-continuation.png",
+  "world": {
+    "x": 448,
+    "y": 0,
+    "w": 1024,
+    "h": 240
+  },
+  "actualSize": [
+    2172,
+    724
+  ],
+  "installed": "public/hdpack/scenes/world/stage-3-forest-continuation.png",
+  "mesh": {
+    "source": [
+      [
+        0,
+        0
+      ],
+      [
+        2172,
+        0
+      ],
+      [
+        0,
+        550
+      ],
+      [
+        2172,
+        550
+      ],
+      [
+        0,
+        585
+      ],
+      [
+        2172,
+        585
+      ],
+      [
+        0,
+        607
+      ],
+      [
+        2172,
+        607
+      ],
+      [
+        0,
+        724
+      ],
+      [
+        2172,
+        724
+      ]
+    ],
+    "target": [
+      [
+        0,
+        0
+      ],
+      [
+        1024,
+        0
+      ],
+      [
+        0,
+        160
+      ],
+      [
+        1024,
+        160
+      ],
+      [
+        0,
+        180
+      ],
+      [
+        1024,
+        180
+      ],
+      [
+        0,
+        192
+      ],
+      [
+        1024,
+        192
+      ],
+      [
+        0,
+        240
+      ],
+      [
+        1024,
+        240
+      ]
+    ]
+  }
+}

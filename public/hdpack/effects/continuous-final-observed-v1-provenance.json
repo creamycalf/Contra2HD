@@ -1,0 +1,11 @@
+{
+  "reference": "page-0.png",
+  "prompt": "Remaster the attached native sprite reference into a transparent RGBA realistic 2.5D sprite atlas. Exact 4x4 equal cell grid, only the FIRST TWO cells of the first row occupied; all other fourteen cells fully empty transparent. First cell: a compact blue-teal and ivory-gold winged S weapon badge with a crisp central S, wings extending symmetrically to both sides, matching native silhouette and extent. Second cell: the exact compact BLUE alien ladybug creature seen from above/oblique right-facing in the source; cobalt blue armored rounded shell, pale ivory spotted patches, small curled limbs, dark navy recesses, no generic red ladybug, no new wings or antennae beyond the reference silhouette. Preserve its irregular compact oval shape and the small right-pointing protrusion. Detailed sculpted chitin and glossy metal, soft coherent lighting, clean antialiased edges, same occupied bounds and center as reference. No pixels or dithering, no shadow outside silhouette, no backdrop, no labels, no grid, no checkerboard, no other objects. All empty areas are true alpha.",
+  "status": "installed",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-0ea3ad02-854b-459f-86c2-828cf7bda67a.png",
+  "revision": {
+    "source": "exec-33f17d9e-e1ff-4414-af40-56453a2e7d53.png",
+    "prompt": "Remove the unwanted white/gray background and every cast shadow/halo around the two sprites in the attached atlas. Keep exactly the existing two objects unchanged in their current first and second cells: the S wing badge and blue ivory-spotted alien bug. Every pixel outside their tight physical silhouettes must be fully transparent, including ALL of the upper-left corner and the space above/between the sprites. Do not move, resize, redraw, recolor, add, or remove any part of the two objects. Preserve a 4x4 equal-cell atlas with only the first two cells occupied and all other cells completely transparent. No background tint, no ground, no feathered shadow.",
+    "reason": "Initial image has white/gray background outside sprites; not installed."
+  }
+}

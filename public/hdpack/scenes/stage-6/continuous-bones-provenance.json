@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "stage": 6,
+  "page": 0,
+  "name": "continuous-bones",
+  "reference": "output/production-3-continuous-bone-materials/bones.png",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-ecd6ec6b-c513-4b30-aa4b-08b283d82899.png",
+  "prompt": "Create a production 2.5D game environment atlas exactly FOUR columns by TWO rows, no margins, no grid lines, no borders, no text. Image 1 is the exact layout and silhouette authority: seven square bone architecture pieces, last bottom-right cell empty transparent. Image 2 is the existing aged bone material style only; do not copy its colored flesh, glowing eyes or extra objects. Re-render every occupied region of image 1 as detailed smooth organic fossil bone, warm aged ivory, porous grey socket recesses, shallow chips and subtle polished highlights. Preserve the precise location of each circular hole, half arch, diagonal bridge and edge connector, and the grey shadow shapes; keep the dark recessed portions appropriately grey. All black empty gaps in image 1 must be actual alpha transparency, not opaque black panels. Keep the solid bone opaque to its exact curving contour with no fading or haze. Shapes intentionally continue off their square cell edges: no padding, no cutout margin. Retain the large hole in the second-row first two cells, small black sockets in the first row; do not add eyes, gems, colored tissue, lights, vines, floor or background. Use HD smooth curved forms, no pixel blocks, square staircases or voxel styling. Top-down orthographic game material, matched scale and lighting across all cells, transparent PNG, 2:1 overall aspect."
+}

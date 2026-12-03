@@ -1,0 +1,13 @@
+{
+  "generator": "image_gen",
+  "prompt": "Use case: style-transfer. Exact 4x4 production pickup and projectile sprite atlas, only top row four cells used, remaining12 cells entirely transparent. Reference is actual original sprites. Cell1 green winged falcon power-up emblem with pale pink highlights, no letter. Cell2 vivid blue winged power-up emblem with clearly formed uppercase F. Cell3 cyan blue circular projectile ring with two pale yellow rectangular highlights at top and bottom, hollow transparent center. Cell4 cyan winged power-up emblem with uppercase L and pale gold wing highlights. Realistic polished 2.5D arcade military item rendering, smooth detailed contours. Preserve native silhouettes, compact proportions, direction, positioning and colors; one centered complete item per top-row cell with clear padding. Real transparent background, no floor, shadow or labels outside emblems.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-32c7c1f3-0427-456b-a84c-b4281ce783d2.png",
+  "reference": "output/production-3-actors/solo.png",
+  "previous": {
+    "generator": "image_gen",
+    "prompt": "Use case: style-transfer. Exact 4x4 production pickup and projectile sprite atlas, only top row four cells used, remaining12 cells entirely transparent. Reference is actual original sprites. Cell1 green winged falcon power-up emblem with pale pink highlights, no letter. Cell2 vivid blue winged power-up emblem with clearly formed uppercase F. Cell3 cyan blue circular projectile ring with two pale yellow rectangular highlights at top and bottom, hollow transparent center. Cell4 cyan winged power-up emblem with uppercase L and pale gold wing highlights. Realistic polished 2.5D arcade military item rendering, smooth detailed contours. Preserve native silhouettes, compact proportions, direction, positioning and colors; one centered complete item per top-row cell with clear padding. Real transparent background, no floor, shadow or labels outside emblems.",
+    "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-83ab864c-39a1-49f9-a37b-3c8a06fc155d.png",
+    "reference": "output/production-3-actors/solo.png"
+  },
+  "editPrompt": "Remove ALL white/grey background and ALL drop shadows from this sprite atlas, including inside the hollow blue ring. Keep the four colored objects exactly unchanged and in the same top-row four cells. Only the solid colored emblem/ring bodies remain, hard clean transparent cutout alpha everywhere else. No pale halo or haze. Remaining bottom twelve cells fully transparent."
+}

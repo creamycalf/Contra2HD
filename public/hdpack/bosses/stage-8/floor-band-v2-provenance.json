@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22c1c-ea79-7de0-a4a1-176054be403f/exec-adccad93-8ec7-4de0-8fc8-7ca55715d6b8.png",
+  "reference": "output/boss-references/stage-8/floor-band.png",
+  "design": "Original continuous rough plum/aubergine chitin with restrained lilac ridge reflections, dark oxblood joints. Purple native theme retained, chrome-magenta toy sheen removed. Original structure/aperture placement retained; no collision, AI, timing or camera writes.",
+  "permission": "Original full256x32support geometry, complete native CHR/palette matching.",
+  "evidence": "output/production-6/final-arena/verification/report.json",
+  "acceptance": "Three diagnostic next-input samples: stage7floor regression, stage8solo/coop ceiling5760pixels and floor8880pixels including1440cap pixels. WrongCHR, palette, phase, absentFinalBoss, sprite/border, stable/read-only passed. Full transitions and final visual acceptance still separate."
+}

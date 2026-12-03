@@ -1,0 +1,6 @@
+{
+  "generator": "image_gen",
+  "prompt": "Production horizontal ground trim texture for a realistic 2.5D alien bone cavern. Reference is an exact flat strip 256 units wide and 8 units tall: aspect ratio 32:1. It is completely filled with opaque dark charcoal stone and a subtle irregular emerald green moss pattern. Create one continuous perfectly straight rectangular strip with that extremely thin 32:1 ratio, centered on a generous truly transparent canvas. Keep all four edges straight, no fraying, no bumps. Subtle realistic stone granularity and dark green organic mineral/moss speckles, matching original subdued grey/green colors. No skulls, no bones, no plants sticking out, no objects, no shadows or glow outside strip. Flat front view; consistent texture along entire width, seamless left/right edges. Every point INSIDE rectangle opaque, ONLY outside rectangle transparent. No text or grid.",
+  "reference": "output/boss-references/stage-7/floor-band.png",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-29c085c0-5558-46ea-a49f-bb3880dfcb09.png"
+}

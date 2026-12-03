@@ -1,0 +1,12 @@
+{
+  "status": "internal-all12-candidates-with-separate-initial-correction",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22264-8307-77f2-ae18-647e41567bbf/exec-7708e06f-f734-445d-bd68-dfd1b3a538db.png",
+  "output": "ground-gun-v2.png",
+  "prompt": "Create actual photorealistic PBR 3D rendered game turret atlas, NOT PIXEL ART, NOT UPSCALED SPRITES. Image1 only provides exact turret silhouettes/actions, ignore pixel style and grass/stone. Image2 provides desired realistic metallic material and detail ONLY, do not use wall-gun geometry. Atlas6columns2rows, equal tall portrait cells32:64 shape overall3:2. Each cell machinery anchored at native y32 with turret gun above native y32, native y40..64 fully transparent. Wide low mounting rail at native y32..36, no rocks/grass/ground, no background haze/shadows/glows. All parts fit within own cell. Top row left-facing turret: low emerging state height12native, halfway state height22, full state height32 pointingLEFT, full stateUPLEFT30degrees, full stateUPLEFT60degrees, destroyed state only broken mounting rail. Bottom row RIGHT facing mirrored version low emerging height12, halfway height22, fullRIGHT, fullUPRIGHT30, fullUPRIGHT60, destroyed broken rail. Same distinctive angled armored wedge body on small motorized rectangular track, round pivot disk, single short barrel. Original ROM geometry reference image1 authoritative for silhouette and angle, shade with realistic scratched cold gray steel, rough dark gunmetal, high detail bevels/bolts/panels like image2. NO circular enclosed wall housing. Cold diffuse lighting, physically realistic material at high resolution2304x1536 or similar3:2. Fully transparent air and all intercell space, solid machinery opaque, only fine antialias edge, no checkerboard. Do not copy square pixel edges, dot dithering or thick black outline from reference. No text labels, scenery, characters, effects. Keep original per-state mechanical identity.",
+  "review": [
+    "States0/6 low activation missing visible short angled barrel, reject those until corrected.",
+    "Use native fixed positions for each partial-rise state; never stretch cropped partial-height artwork to full height.",
+    "Background alpha and runtime base restoration still require verification."
+  ],
+  "installed": "public/hdpack/props/cliff-ground-guns/states-v2.png"
+}

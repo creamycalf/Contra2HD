@@ -1,0 +1,6 @@
+import fs from 'node:fs';import jsnes from 'jsnes';
+const mode=process.argv[2]||'solo',dir=process.argv[3]||`output/production-3-${mode}-continuous`,report=JSON.parse(fs.readFileSync(`${dir}/report.json`)),wanted=new Map(report.gaps.map(g=>[g.frame,`stage-${g.stage}-frame-${g.frame}`]));
+const frames=fs.readFileSync(report.input,'utf8').split(/\r?\n/).filter(l=>l.startsWith('|')).map(l=>l.split('|').slice(2,4).map(p=>[...p].reduce((m,c,i)=>m|(c!=='.'&&c!==' '?1<<(7-i):0),0)));
+const n=new jsnes.NES({onFrame:()=>{},onAudioSample:()=>{}});n.loadROM(fs.readFileSync('public/roms/superc.nes','binary'));
+for(let f=0;f<report.rendered;f++){const name=wanted.get(f+1);if(name)fs.writeFileSync(`${dir}/${name}.previous.state.json`,JSON.stringify(n.toJSON()));for(let p=1;p<=2;p++)for(let b=0;b<8;b++)n[frames[f][p-1]&(1<<b)?'buttonDown':'buttonUp'](p,b);n.frame();if(name)fs.writeFileSync(`${dir}/${name}.state.json`,JSON.stringify(n.toJSON()));}
+fs.writeFileSync(`${dir}/state-recovery.json`,JSON.stringify({method:'Independent power-on replay of the identical movie. Serialize each exact requested frame synchronously before advancing, repairing shallow toJSON array references in early continuous audit evidence. Includes frames beyond the screenshot saving cap.',through:report.rendered,states:wanted.size},null,2));console.log({through:report.rendered,states:wanted.size});

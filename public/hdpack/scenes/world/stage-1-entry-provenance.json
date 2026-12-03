@@ -1,0 +1,29 @@
+{
+  "method": "Built-in image_gen",
+  "status": "internal-registration-candidate-not-production-approved",
+  "worldBounds": {
+    "x": 0,
+    "y": 512,
+    "w": 1024,
+    "h": 512
+  },
+  "references": [
+    "output/whole-level-maps/art-reference/stage-1-entry.png",
+    "output/whole-level-maps/art-reference/stage-1-canonical.png",
+    "public/art-direction/v2/stage1-unified.png"
+  ],
+  "prompt": "Use case: style-transfer. Asset type: transparent production foreground environment layer for a faithful realistic next-generation 2.5D remaster of Super C. Image 1 is the PRECISE REGISTRATION AND GEOMETRY TARGET, a 1024x512 continuous four-screen terrain region; image 2 is the entire first-level ROM map for overall architectural continuity only; image 3 is the approved realistic weathered-concrete/rusted-red-steel material and lighting reference only. Render image 1 as one single coherent physically shaded scene, not a sprite sheet and not a collage. Output 2048x1024 with actual transparent background, preserving the target 2:1 aspect ratio and every foreground shape at exactly twice its original coordinates. Camera remains orthographic side-scroller with the original small visible top facets, not isometric. Static foreground ONLY: weathered dense concrete wall below, old reinforcing columns and rusted steel framework behind the walkway, edge chips, tiny bolts, dark recessed utility windows, restrained blue paint scuffs. Consistent overcast cool key light and restrained amber edge light across the whole width, convincing material roughness, 3D surface depth, no cartoon. Exact critical registration at input coordinates: walkway top is y416 from x0 to x800 except the existing recessed notch around x528..640; rising slope starts at x800,y416 and reaches x1024,y304. Preserve the original visible pit/notch floor and diagonal walls exactly as reference; do not fill, bridge, deepen or move it. Preserve the stepped small rear walls above the final slope, the existing tall fractured columns and skeletal girders at their original coordinates, and the lower facade all the way to the bottom edge. Do not add new standing surfaces, steps, rails or rubble above the original collision surface. All concrete interior areas must remain fully opaque including the gray facade; only windows/gaps that are empty in the source may be transparent. REMOVE the helicopter, rope, all purple/yellow pixel clouds and lightning; these are separate animated scenery, not part of this foreground. Keep all sky and space between structural beams truly transparent. No haze, shadow rectangle, opaque background, checkerboard, sky, characters, enemies, weapons, bullets, HUD, UI, text, labels or border. Do not crop, recenter, resize or simplify the terrain arrangement. It is a continuous environment authored from the full map, not a generic concept illustration.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-7d93a877-76e2-48fb-a78f-2b39fc90d1da.png",
+  "registration": {
+    "x": 0,
+    "y": 508,
+    "w": 1024,
+    "h": 512
+  },
+  "notes": [
+    "Original flat walkway source-layout y920 corresponds to physical world y872. Source map cell height256 is not camera wrap240. Internal image placement y508 preserves previously verified entry contact.",
+    "Exact source identities authorize the mask independently from the physical camera.",
+    "Need exact platform/pit/slope edge and scroll-seam review before enabling."
+  ],
+  "coordinateSpace": "native-camera"
+}

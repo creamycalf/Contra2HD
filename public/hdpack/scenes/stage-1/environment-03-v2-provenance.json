@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 1,
+  "page": 3,
+  "version": 2,
+  "path": "C:/Users/lxx/.codex/generated_images/01a211b7-5db5-7c20-864c-1860ede3c7a8/exec-9cbb607c-f9a3-4085-bef7-a41eb5cf64cb.png",
+  "prompt": "Edit the existing Super C HD atlas (reference 1) to genuine alpha-transparent cutouts; reference 2 is authoritative native geometry. EXACT square 4x4 atlas, sixteen equal cells with identical normalized placement and order, no gutters. Preserve concrete ruined columns, walls, ramps, stairs, girders, red steel beams and all contact surfaces exactly where they are. Remove open black sky between structures completely to transparent alpha, retaining small dark recesses on materials. Cloud fragments keep wispy warm dusk colors and original extent with transparent surroundings; never opaque black rectangular plates. Upgrade pixel staircase edges to fine natural chipped contours while preserving overall native silhouettes, camera and geometry. Consistent upper-left lighting, weathered realistic 2.5D surfaces, no new geometry, characters, labels or frame. Important: art must register at all 25%,50%,75% cell boundaries."
+}

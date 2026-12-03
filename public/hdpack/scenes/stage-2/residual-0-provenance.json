@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 2,
+  "page": 0,
+  "prompt": "Use case: style-transfer. Exact production 4x4 scene-module atlas. Authoritative native reference attached. Convert all 16 cells to realistic high-definition 2.5D material rendering. Overhead military base: olive green floor, grey/cream concrete edges, navy metal grating and orange mechanical part. Keep EXACT grid, cell placements, shapes, diagonal edges, holes, material boundaries, repeated motifs and extents. Do not add cell padding, new structures, props, creatures, actors, UI or text. Smooth finely detailed organic/material forms instead of pixels. Preserve black transparent spaces as true alpha; dark colored material is opaque, never confuse dark green/red/blue with emptiness. Adjacent corresponding edges align. No checkerboard baked in. Faithful silhouettes and original design, modern detailed lighting.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-c9b7dd96-8bb3-488e-82cf-45fd1e08c9a3.png",
+  "reference": "output/production-3-residual-audit/stage-2/palette-0.png"
+}

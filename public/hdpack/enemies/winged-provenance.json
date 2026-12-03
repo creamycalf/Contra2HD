@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-25",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: style-transfer. Production transparent 4x4 game sprite atlas for a faithful Super C HD remaster. The attached image is the exact native pose/layout reference. Recreate each occupied equal cell as detailed realistic 2.5D game art, not pixel art or a filter. Keep the exact reference object count, order, orientation, proportions, silhouette, internal negative spaces and per-frame differences. One isolated subject per occupied cell, no cross-cell elements. Square atlas, 4 equal columns and 4 equal rows. Maintain transparent padding around each object so the complete silhouette fits each cell. Consistent warm upper-left key light, soft cool rim light, crisp natural materials readable at small game size. No background, floor, labels, text, grid, border, watermark or cast shadows. Truly transparent background and empty cells. 8 occupied cells in first two rows only. Red armored military flying soldiers and jet-pack troops. Follow each exact native pose: side-facing stride/hover with bent legs, compact airborne poses, rear backpack view in row2col1, both wing-like arms raised up in row2col2, row2col3/4 side-facing troops firing a shoulder weapon left. Believable human anatomy, red cloth, dark harness, armored boots, brushed gunmetal guns and jet equipment. Keep exact firing directions, torso lean, arm positions and leg poses; all remaining cells empty.",
+  "reference": "output/verified-enemy-references/winged.png",
+  "image": "winged-v1.png",
+  "scope": "Native CHR verified production sprites. Complete live gameplay verification pending."
+}

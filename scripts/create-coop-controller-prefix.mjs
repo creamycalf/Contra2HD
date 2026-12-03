@@ -1,0 +1,6 @@
+import fs from 'node:fs';import jsnes from 'jsnes';import {importTs} from './lib/import-ts.mjs';
+const {NativeMenuDriver}=await importTs('src/emu/NativeMenuDriver.ts'),n=new jsnes.NES({onFrame:()=>{},onAudioSample:()=>{}}),menu=new NativeMenuDriver(2),frames=[];n.loadROM(fs.readFileSync('public/roms/superc.nes','binary'));
+function step(pads){frames.push(pads);for(let p=1;p<=2;p++)for(let b=0;b<8;b++)n[pads[p-1]&(1<<b)?'buttonDown':'buttonUp'](p,b);n.frame();}
+for(let f=0;f<2000;f++){let next=menu.next(n.cpu.mem);if(next.done)break;step([next.button==='START'?8:next.button==='SELECT'?4:0,0]);}
+for(let f=0;f<160;f++){let r=n.cpu.mem;step([2,(r[0x54d]<r[0x54c]?128:r[0x54d]>r[0x54c]?64:0)|2]);if(f>50&&r[0x54d]===r[0x54c]&&r[0x533]===r[0x532]&&r[0xae]===0&&r[0xaf]===0)break;}
+const names='RLDUTSBA',out='output/controller-validation/coop-start.fm2';fs.writeFileSync(out,'version 3\nport0 1\nport1 1\nport2 0\npalFlag 0\nfourscore 0\ncomment Native 2-player menu; controller-only alignment for shared route planning\n'+frames.map(p=>'|0|'+p.map(m=>[...names].map((c,i)=>m&(1<<(7-i))?c:'.').join('')).join('|')+'||').join('\n')+'\n');console.log({file:out,frames:frames.length,players:n.cpu.mem[0x20]+1,lives:n.cpu.mem.slice(0x53,0x55),x:n.cpu.mem.slice(0x54c,0x54e),y:n.cpu.mem.slice(0x532,0x534)});

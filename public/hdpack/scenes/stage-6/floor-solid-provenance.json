@@ -1,0 +1,6 @@
+{
+  "generator": "image_gen",
+  "prompt": "Use case: style-transfer. EXACT production atlas 4 columns by 2 rows, eight square seamless organic floor materials. Top row four red alien tendon swirl patterns, bottom row four cobalt blue alien tendon swirl patterns, follow each attached native pattern exactly. Realistic 2.5D detailed glossy sinewy tissue. Full flat opaque floor texture in EVERY pixel. The native black between tendrils is dark opaque recessed tissue, not holes. No alpha, no empty space, no smoke, no fading edges, no vignette, no lines between cells, no labels, no perspective. Each cell stretches exactly to all four edges, repeatable light and relief. 2:1 wide image, all 8 cells same size.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-95376927-803e-49ee-83fc-1f247e6b575e.png",
+  "reference": "output/production-3-residual-audit/stage-6/floor-solid.png"
+}

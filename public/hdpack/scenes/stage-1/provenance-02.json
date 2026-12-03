@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-25",
+  "tool": "built-in image_gen",
+  "prompt": "Production HD 2.5D Super C stage 1 environment atlas. Image 1 is exact layout/edit target: sixteen equal 4x4 cells, edge-to-edge square atlas. Image 2 is material reference only. Preserve all geometry coordinates, source silhouettes, slopes, ledge heights, holes and exact cell boundaries of image 1. Convert pale/gray source ground to warm pale concrete slabs and charcoal battered wall faces, tiny recessed vent holes, subdued blue military paint. Convert red lines/beams into realistic oxidized red steel girders with small rivets and inset dark gray cross braces, same width and orientation as source; no thickening of beams. Broken concrete column in top right retains exact outline, rendered detailed 2.5D. Purple/orange low decorative silhouettes in row1 col1 and row2 col3 become dim distant violet sunset haze, not flames. Keep all empty source black areas black. No added figures, text, gridlines, margins, gutters or borders. No loose props, padding, card layout, drop shadows outside source shapes. Orthographic side view with subtle consistent upper-left light. Detailed bitmap textures, never pixel art. Generate opaque atlas, square 4x4 cells, dimensions1024x1024, match existing atlas materials for seamless joining.",
+  "source": "output/scene-atlas-references/stage-1-page-02.png",
+  "image": "environment-02-v1.png",
+  "scope": "Scene production modules; slope material alignment requires gameplay inspection before final acceptance."
+}

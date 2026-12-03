@@ -1,0 +1,951 @@
+{
+  "source": {
+    "url": "https://github.com/vermiceli/nes-super-c",
+    "commit": "be6ccce97a73ce1ea0d3ebace85e22fca01e4ed9",
+    "dataBytes": 4516,
+    "fileOffset": 49685,
+    "playerTableFileOffset": 53055,
+    "relocatedPlayerTable": 0
+  },
+  "types": [
+    {
+      "code": 0,
+      "id": "00",
+      "name": "Weapon Item",
+      "spriteCodes": [
+        12,
+        8,
+        11,
+        9,
+        10,
+        13,
+        14
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 1,
+      "id": "01",
+      "name": "Flying Capsule",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 2,
+      "id": "02",
+      "name": "Bullet",
+      "spriteCodes": [
+        2,
+        5,
+        6
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 3,
+      "id": "03",
+      "name": "Soldier",
+      "spriteCodes": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        34
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 4,
+      "id": "04",
+      "name": "Pill Box Sensor",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 5,
+      "id": "05",
+      "name": "Grenade Thrower",
+      "spriteCodes": [
+        39,
+        40
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 6,
+      "id": "06",
+      "name": "Grenade",
+      "spriteCodes": [
+        48,
+        47,
+        46,
+        45,
+        44,
+        43,
+        42,
+        41
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 7,
+      "id": "07",
+      "name": "Sandbag Sniper",
+      "spriteCodes": [
+        38
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 9,
+      "id": "09",
+      "name": "Sniper",
+      "spriteCodes": [
+        35,
+        36,
+        37
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 10,
+      "id": "0a",
+      "name": "Rotating Gun",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 11,
+      "id": "0b",
+      "name": "Gray Turret",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 12,
+      "id": "0c",
+      "name": "Enemy Explosion Animation",
+      "spriteCodes": [
+        2,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 13,
+      "id": "0d",
+      "name": "Door",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 14,
+      "id": "0e",
+      "name": "Overhead Level Bullet",
+      "spriteCodes": [
+        2,
+        5
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 15,
+      "id": "0f",
+      "name": "Grenade Generator",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 16,
+      "id": "10",
+      "name": "Soldier Generator",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 32,
+      "id": "20",
+      "name": "Wall Cannon",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 33,
+      "id": "21",
+      "name": "Helicopter Core",
+      "spriteCodes": [
+        167
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 34,
+      "id": "22",
+      "name": "Helicopter Turret",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 35,
+      "id": "23",
+      "name": "Helicopter Bay",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 36,
+      "id": "24",
+      "name": "Alien Ladybug",
+      "spriteCodes": [
+        124,
+        125,
+        122,
+        123,
+        120,
+        121,
+        126,
+        127,
+        128,
+        129
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 37,
+      "id": "25",
+      "name": "Rack-Mounted Turret",
+      "spriteCodes": [
+        100,
+        101
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 38,
+      "id": "26",
+      "name": "Hiding Sniper",
+      "spriteCodes": [
+        89,
+        90,
+        91,
+        35
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 39,
+      "id": "27",
+      "name": "Raised Grass-Covered Turret",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 40,
+      "id": "28",
+      "name": "Cannon Turret",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 41,
+      "id": "29",
+      "name": "Mortar Round",
+      "spriteCodes": [
+        58
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 42,
+      "id": "2a",
+      "name": "Red Bubble",
+      "spriteCodes": [
+        168,
+        169
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 43,
+      "id": "2b",
+      "name": "Boss Red Poisonous Insect Gel",
+      "spriteCodes": [
+        170,
+        171
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 44,
+      "id": "2c",
+      "name": "Collapsible Ceiling",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 45,
+      "id": "2d",
+      "name": "Falling Ceiling Tile",
+      "spriteCodes": [
+        98
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 46,
+      "id": "2e",
+      "name": "Overhead Tank Soldier",
+      "spriteCodes": [
+        81,
+        82,
+        83
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 47,
+      "id": "2f",
+      "name": "Falling Rock",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 48,
+      "id": "30",
+      "name": "Overhead Tank Soldier Bullet",
+      "spriteCodes": [
+        2,
+        6
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 49,
+      "id": "31",
+      "name": "Spinning Bubbles",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 50,
+      "id": "32",
+      "name": "Raised Metal-Covered Turret",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 51,
+      "id": "33",
+      "name": "Turret Metal Bullet",
+      "spriteCodes": [
+        6
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 52,
+      "id": "34",
+      "name": "Jet Pack Soldier",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 53,
+      "id": "35",
+      "name": "Red Poisonous Insect Gel",
+      "spriteCodes": [
+        115,
+        116
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 54,
+      "id": "36",
+      "name": "Tank Boss Electrode",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 55,
+      "id": "37",
+      "name": "Blue Poisonous Insect Gel",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 56,
+      "id": "38",
+      "name": "Unknown",
+      "spriteCodes": [
+        6
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 57,
+      "id": "39",
+      "name": "Elevator",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 58,
+      "id": "3a",
+      "name": "Robot Spider Bullet",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 59,
+      "id": "3b",
+      "name": "Manooki",
+      "spriteCodes": [
+        144,
+        145
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 60,
+      "id": "3c",
+      "name": "Manooki Projectile",
+      "spriteCodes": [
+        146,
+        147
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 61,
+      "id": "3d",
+      "name": "Eggron",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 62,
+      "id": "3e",
+      "name": "Bugger",
+      "spriteCodes": [
+        158,
+        159,
+        160
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 63,
+      "id": "3f",
+      "name": "Earthquake",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 64,
+      "id": "40",
+      "name": "Winged Soldier",
+      "spriteCodes": [
+        110,
+        109,
+        108,
+        107,
+        106,
+        103,
+        105,
+        104,
+        102
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 65,
+      "id": "41",
+      "name": "Winged Soldier Generator",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 66,
+      "id": "42",
+      "name": "Laser Chandelier",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 67,
+      "id": "43",
+      "name": "Chandelier Arm",
+      "spriteCodes": [
+        99
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 68,
+      "id": "44",
+      "name": "Chandelier Arm Laser",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 69,
+      "id": "45",
+      "name": "Wadder",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 70,
+      "id": "46",
+      "name": "Red Poisonous Insect Gel",
+      "spriteCodes": [
+        170,
+        171
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 71,
+      "id": "47",
+      "name": "Jameera",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 72,
+      "id": "48",
+      "name": "Jameera Projectile",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 73,
+      "id": "49",
+      "name": "Stomping Ceiling",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 75,
+      "id": "4b",
+      "name": "Fortress Wall Core",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 78,
+      "id": "4e",
+      "name": "Robot Spider",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 80,
+      "id": "50",
+      "name": "Fortress Wall Turret",
+      "spriteCodes": [
+        181,
+        180,
+        182,
+        183
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 81,
+      "id": "51",
+      "name": "Temple of Terror Skull",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 82,
+      "id": "52",
+      "name": "Temple of Terror Core",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 83,
+      "id": "53",
+      "name": "Temple of Terror Acid Drop Generator",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 84,
+      "id": "54",
+      "name": "Temple of Terror Fire Ring Projectile",
+      "spriteCodes": [
+        161,
+        162,
+        163,
+        164
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 85,
+      "id": "55",
+      "name": "Temple of Terror Poisonous Insect Gel",
+      "spriteCodes": [
+        165,
+        166
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 86,
+      "id": "56",
+      "name": "Temple of Terror Poison Drop",
+      "spriteCodes": [
+        148,
+        149,
+        150,
+        151,
+        154,
+        155,
+        156,
+        152,
+        153,
+        157
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 88,
+      "id": "58",
+      "name": "Storage Room Soldier Generator",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 89,
+      "id": "59",
+      "name": "Krypto-Crustacean",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 90,
+      "id": "5a",
+      "name": "Alien Skull",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 91,
+      "id": "5b",
+      "name": "Rotating Turret",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 92,
+      "id": "5c",
+      "name": "Stationary Red Soldier",
+      "spriteCodes": [
+        71,
+        65,
+        62,
+        68,
+        72
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 93,
+      "id": "5d",
+      "name": "Mouth Pit",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 94,
+      "id": "5e",
+      "name": "Mouth Pit Generator",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 95,
+      "id": "5f",
+      "name": "Big Faced One-Eyed Monster",
+      "spriteCodes": [
+        132,
+        133,
+        134,
+        135,
+        136
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 96,
+      "id": "60",
+      "name": "Baby Alien Ladybug",
+      "spriteCodes": [
+        130,
+        131
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 97,
+      "id": "61",
+      "name": "Boss Screen Baby Alien Ladybug",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 98,
+      "id": "62",
+      "name": "Intro Helicopter",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 99,
+      "id": "63",
+      "name": "Overhead Soldier",
+      "spriteCodes": [
+        69,
+        70,
+        71,
+        63,
+        64,
+        65,
+        60,
+        61,
+        62,
+        66,
+        67,
+        68,
+        72,
+        73,
+        74
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 100,
+      "id": "64",
+      "name": "Suspicious Face",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 101,
+      "id": "65",
+      "name": "Jagger Froid",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 102,
+      "id": "66",
+      "name": "Alien Serpent",
+      "spriteCodes": [
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 104,
+      "id": "68",
+      "name": "Jagger Froid Projectile",
+      "spriteCodes": [
+        143
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 105,
+      "id": "69",
+      "name": "Tank Boss",
+      "spriteCodes": [
+        78,
+        79,
+        80
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 106,
+      "id": "6a",
+      "name": "Tank Gunner",
+      "spriteCodes": [
+        76,
+        75,
+        77
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 107,
+      "id": "6b",
+      "name": "Bubbles",
+      "spriteCodes": [
+        94
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 108,
+      "id": "6c",
+      "name": "Ceiling Vent",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 109,
+      "id": "6d",
+      "name": "Kimkoh",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 110,
+      "id": "6e",
+      "name": "Falling Rubble",
+      "spriteCodes": [
+        179,
+        178,
+        177,
+        176,
+        175,
+        174,
+        173,
+        172
+      ],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 111,
+      "id": "6f",
+      "name": "Background Storm",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 112,
+      "id": "70",
+      "name": "Suspicious Face Arm",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    },
+    {
+      "code": 113,
+      "id": "71",
+      "name": "Area 6 Tile Swapper",
+      "spriteCodes": [],
+      "status": "art-pending",
+      "backgroundParts": "must-review-native-tile-routines"
+    }
+  ]
+}

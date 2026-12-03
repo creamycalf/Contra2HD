@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "prompt": "Use case: precise-object-edit. Correct ONLY the TOP-RIGHT and BOTTOM-LEFT cells of image1, keeping TOP-LEFT rock and BOTTOM-RIGHT ribs unchanged. Image2 is native geometry reference. The two bone cells are NOT cutout narrow bones: each is an almost FULL SQUARE of OPAQUE dark grey bone/stone surface with an ivory diagonal raised highlight across it. Fill all the large transparent regions currently above and below their diagonal highlight with opaque textured GREY bone surface. In each corrected square, approximately 90% of the area MUST be opaque. Top-right only leave these tiny original corner notches transparent: top row's rightmost 25% for first12.5% height, leftmost12.5% at y75%-87.5%, and bottom-left50% in bottom12.5% height. Bottom-left is the horizontal mirror. Do not leave any other transparent hole inside either square. Keep the ivory diagonal ridge, broad grey shaded material around it extending to cell edges. This is a 2x2 tightly packed game texture atlas with no grid/no borders, real alpha only in specified corner notches and the preexisting rock/rib voids. Restore solid material, not a thin object floating on transparency.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-b1aa8ec6-8a40-4a72-a3ac-3956cc59dc7e.png",
+  "reference": "output/production-3-material-edges/last-tiles.png",
+  "rejection": "Native grey bone surfaces were wrongly treated as empty; cells1/2 must be almost-full opaque textures.",
+  "normalization": "Runtime crops external alpha padding only; all four native occupied bounds span their whole 8x8 cell."
+}

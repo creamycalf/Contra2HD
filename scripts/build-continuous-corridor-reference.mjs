@@ -1,0 +1,4 @@
+import fs from 'node:fs';import {encodePng} from './png-utils.mjs';
+const dir='output/production-3-continuous-materials-solo-stage-2',frames=JSON.parse(fs.readFileSync(`${dir}/report.json`)).missing.slice(0,9).map((f,cell)=>({...f,cell})),pixels=Buffer.alloc(960*960*4);
+for(const f of frames)for(let y=0;y<32;y++)for(let x=0;x<32;x++){const t=(y>>3)*4+(x>>3),v=+f.signatures[t][y%8*8+x%8];if(!v)continue;const color=f.palettes[t][v];for(let dy=0;dy<10;dy++)for(let dx=0;dx<10;dx++){const i=((Math.floor(f.cell/3)*320+y*10+dy)*960+f.cell%3*320+x*10+dx)*4;pixels[i]=color&255;pixels[i+1]=color>>8&255;pixels[i+2]=color>>16&255;pixels[i+3]=255;}}
+fs.writeFileSync(`${dir}/corridor.png`,encodePng(960,960,pixels));fs.writeFileSync(`${dir}/corridor.json`,JSON.stringify({columns:3,rows:3,frames},null,2));

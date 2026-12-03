@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 1,
+  "page": 2,
+  "prompt": "Use case: style-transfer. Production 4x4 transparent game atlas with exactly FIVE occupied cells: first row four cells, second row only first cell, all remaining cells empty. Use reference exact geometry and silhouettes. Convert pale beige and grey industrial wall/slope fragments into realistic lightly weathered painted concrete and metal, subtle fine detail, restrained ivory color. Preserve every existing vertical and diagonal edge, gap, stripe and ledge exactly. Do NOT add support beams, rivets, holes, cracks, diagonal braces or complete structures. In row1 col3 only the thin vertical pale line at left and thin horizontal bar at bottom are material; its broad black center stays transparent. Row2 col1 is mostly solid pale flat panel with the precise existing angular gaps. No new objects, no shadows outside material, no ground. Flat source-aligned view, smooth 2.5D shading within existing shapes. All black areas are true alpha transparency, pale and grey material fully opaque. No margins, text or grid.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-66e682f7-2dbd-4cee-81a6-d91c95196735.png",
+  "reference": "output/production-3-residual-audit/stage-1/palette-2.png"
+}

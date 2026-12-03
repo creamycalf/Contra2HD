@@ -1,0 +1,144 @@
+{
+  "status": "internal-candidate-awaiting-native-validation",
+  "tool": "built-in imagegen",
+  "prompt": "Production continuous next-generation realistic 2.5D jungle panorama, true RGBA transparent air gaps. Reference1 is exact original 1024x240 physical map for next contiguous four-screen region. Reference2 is the accepted adjoining western wetlands art: use identical palm species/scale/density, wet bark, dark olive understory, muddy path, cool diffuse lighting, water material and camera. Exact map geometry: one continuous pond enters from the LEFT EDGE, spans local x0..544, top y156, bottom y224; right end rounds between x512..544. From x544 to1024 there is uninterrupted flat forest path, main path band y160..192 with footsteps at180, opaque foreground moss soil192..240. Original pond does NOT span whole width: right47% is LAND. Forest palms stand behind entire region, crowns y0..80, upright connected trunks rooted near y156..164, approximately30 slender palms across panoramic width. SAME continuous jungle theme as reference2; no new geography, no buildings or rocks. Pool deep green-blue muted tropical water with tiny realistic ripples and soft dark vertical frond reflections, wet thin muddy bank; no giant foamy waves, waterfall, bridge or stepping stones. Left edge must visually connect to right edge of reference2 with pond and forest at same height. Opaque soil and water, true transparency only in air gaps above/between trees for separate depth layer. No characters, enemies, weapons, HUD, text, labels or frames. NO disconnected tree crowns/trunks, no flat-green patch squares, no collage/panels. Detailed AAA photoreal materials, subtle horror jungle mood, readable character combat space, no baked lightning/particles or fog sheet. Prefer ultra-wide3072x720, complete map composition preserved.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-0e403c19-4724-427c-920f-e5e11e487848.png",
+  "nativeReference": "output/whole-level-maps/physical-art-reference/stage-3-water-east.png",
+  "world": {
+    "x": 2368,
+    "y": 0,
+    "w": 1024,
+    "h": 240
+  },
+  "actualSize": [
+    2172,
+    724
+  ],
+  "installed": "public/hdpack/scenes/world/stage-3-water-east.png",
+  "mesh": {
+    "source": [
+      [
+        0,
+        0
+      ],
+      [
+        2172,
+        0
+      ],
+      [
+        0,
+        724
+      ],
+      [
+        2172,
+        724
+      ],
+      [
+        0,
+        516
+      ],
+      [
+        1000,
+        516
+      ],
+      [
+        1110,
+        580
+      ],
+      [
+        1000,
+        650
+      ],
+      [
+        0,
+        650
+      ],
+      [
+        1200,
+        550
+      ],
+      [
+        1200,
+        585
+      ],
+      [
+        1200,
+        607
+      ],
+      [
+        2172,
+        550
+      ],
+      [
+        2172,
+        585
+      ],
+      [
+        2172,
+        607
+      ]
+    ],
+    "target": [
+      [
+        0,
+        0
+      ],
+      [
+        1024,
+        0
+      ],
+      [
+        0,
+        240
+      ],
+      [
+        1024,
+        240
+      ],
+      [
+        0,
+        156
+      ],
+      [
+        512,
+        156
+      ],
+      [
+        544,
+        190
+      ],
+      [
+        512,
+        224
+      ],
+      [
+        0,
+        224
+      ],
+      [
+        584,
+        160
+      ],
+      [
+        584,
+        180
+      ],
+      [
+        584,
+        192
+      ],
+      [
+        1024,
+        160
+      ],
+      [
+        1024,
+        180
+      ],
+      [
+        1024,
+        192
+      ]
+    ]
+  }
+}

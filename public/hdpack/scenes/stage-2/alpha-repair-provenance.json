@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 2,
+  "name": "alpha-repair",
+  "reference": "output/production-3-alpha-review/stage-2.png",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-a8ce4e07-fa73-4dc0-a9a2-46b268b1d40c.png",
+  "prompt": "Production game material atlas, genuine transparent RGBA. First reference is AUTHORITATIVE native geometry. Second reference is style only. Every colored area in reference1 is solid and must be opaque; only its black empty areas are transparent. Keep exact cell placement, scale, native silhouettes, diagonal positions and edge contacts. No inset padding, no cell borders/gutters, no invented beams or holes. Render realistic worn 2.5D architecture with subtle upper-left highlights. Output exactly TWO equal square cells side-by-side, 2:1 aspect ratio. Stage2 ivory concrete and dark charcoal steel. LEFT CELL: a large SOLID charcoal-grey wedge fills the left side from full height at x0 to about53% width at bottom, stepping diagonally inward towards x34% at top; two narrow horizontal charcoal strips at bottom extend to53%. Right upper corner has small broken ivory concrete with exposed dark industrial metal. RIGHT CELL: another large SOLID charcoal-grey wedge occupying x0..28% width (diagonal widens downward), with a broken ivory concrete wall on right third to half, exposed dark metal chunks along its ragged left boundary. Empty middle between them. DO NOT OMIT THE LARGE GREY WEDGES. Grey is opaque material, not transparent background. Reference2 contains correct ivory+charcoal metal material style, no blue or green panels needed. Dark charcoal wedge should match the wall shadow plane while showing realistic subtle fine metal grain. Keep both wedges fully opaque."
+}

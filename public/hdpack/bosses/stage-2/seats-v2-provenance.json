@@ -1,0 +1,10 @@
+{
+  "generator": "image_gen",
+  "source": "C:/Users/lxx/.codex/generated_images/01a22c1c-ea79-7de0-a4a1-176054be403f/exec-5393731c-4263-4570-8e10-830b17cfd485.png",
+  "references": [
+    "output/boss-references/stage-2/seats.png",
+    "public/hdpack/bosses/stage-2/seats-v1.png"
+  ],
+  "design": "Original material revision of existing engineering footprint. Steel-grey broad armor, parkerized recesses, restrained brushed wear, olive louvers, rubber tracks and ceramic details. Upper-left industrial key with warm bounce. Exact intact/destroyed seat shapes and native ownership retained. No new weapons or altered hitboxes.",
+  "scope": "Candidate material revision; real gameplay and visual acceptance pending."
+}

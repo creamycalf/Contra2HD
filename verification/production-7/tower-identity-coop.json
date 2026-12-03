@@ -1,0 +1,133 @@
+{
+  "mode": "coop",
+  "manifestPath": "output/production-7/continuous/tower-only-candidate.json",
+  "expectedCount": 2,
+  "status": "PASS",
+  "scope": "Continuous static scene material regions isolated, including exact authorized native decoration sources; not the backgroundEmpty-only restoration path. Independent original power-on replay at three in-view frames. Each region must have positive hits; wrong CHR index/pattern and palette slot/colors must change zero bytes. Not complete art/campaign/production acceptance.",
+  "results": [
+    {
+      "frame": 2810,
+      "changed": 33120,
+      "unstable": 0,
+      "spriteDamage": 0,
+      "borderDamage": 0,
+      "nonemptyReplaced": 12354,
+      "regionHits": [
+        {
+          "id": "stage-1-tower-storey-v5",
+          "changed": 18216
+        },
+        {
+          "id": "stage-1-tower-supports-v5",
+          "changed": 14904
+        }
+      ],
+      "negatives": [
+        {
+          "kind": "CHR-index",
+          "changedBytes": 0,
+          "rejectedSources": 0
+        },
+        {
+          "kind": "CHR-pattern",
+          "changedBytes": 0,
+          "rejectedSources": 16
+        },
+        {
+          "kind": "palette-slot",
+          "changedBytes": 0,
+          "rejectedSources": 16
+        },
+        {
+          "kind": "palette-colors",
+          "changedBytes": 0,
+          "rejectedSources": 16
+        }
+      ],
+      "readOnly": true
+    },
+    {
+      "frame": 2811,
+      "changed": 33280,
+      "unstable": 0,
+      "spriteDamage": 0,
+      "borderDamage": 0,
+      "nonemptyReplaced": 12402,
+      "regionHits": [
+        {
+          "id": "stage-1-tower-storey-v5",
+          "changed": 18304
+        },
+        {
+          "id": "stage-1-tower-supports-v5",
+          "changed": 14976
+        }
+      ],
+      "negatives": [
+        {
+          "kind": "CHR-index",
+          "changedBytes": 0,
+          "rejectedSources": 0
+        },
+        {
+          "kind": "CHR-pattern",
+          "changedBytes": 0,
+          "rejectedSources": 16
+        },
+        {
+          "kind": "palette-slot",
+          "changedBytes": 0,
+          "rejectedSources": 16
+        },
+        {
+          "kind": "palette-colors",
+          "changedBytes": 0,
+          "rejectedSources": 16
+        }
+      ],
+      "readOnly": true
+    },
+    {
+      "frame": 2812,
+      "changed": 33440,
+      "unstable": 0,
+      "spriteDamage": 0,
+      "borderDamage": 0,
+      "nonemptyReplaced": 12426,
+      "regionHits": [
+        {
+          "id": "stage-1-tower-storey-v5",
+          "changed": 18392
+        },
+        {
+          "id": "stage-1-tower-supports-v5",
+          "changed": 15048
+        }
+      ],
+      "negatives": [
+        {
+          "kind": "CHR-index",
+          "changedBytes": 0,
+          "rejectedSources": 0
+        },
+        {
+          "kind": "CHR-pattern",
+          "changedBytes": 0,
+          "rejectedSources": 16
+        },
+        {
+          "kind": "palette-slot",
+          "changedBytes": 0,
+          "rejectedSources": 16
+        },
+        {
+          "kind": "palette-colors",
+          "changedBytes": 0,
+          "rejectedSources": 16
+        }
+      ],
+      "readOnly": true
+    }
+  ],
+  "errors": []
+}

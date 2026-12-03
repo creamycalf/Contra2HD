@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "stage": 5,
+  "page": 0,
+  "name": "solo-residual-0",
+  "reference": "output/production-3-solo-residual-audit/stage-5/palette-0.png",
+  "prompt": "Use case: style-transfer. Production game background material atlas for faithful Super C HD remaster. Input image is native CHR reference with precisely registered geometry, not final style. Produce one square RGBA atlas arranged in exactly 4 columns x4 rows, no gutters and no drawn grid. Every cell occupies exactly one quarter width/height. Row1: blue-purple luminous organic spot, two ivory rocky alien circular sockets one dark red one ivory center, and grey/ivory rocky ledge. Remaining populated cells: continuous amethyst purple jagged volcanic rock formations, steep diagonal edge fragments and full rock interiors, plus ivory ledge in row3 column3. Preserve purple hue, all exact silhouettes, large transparent voids and each individual cell location. Realistic shaded alien rock, crisp sculpted facets. Replace blocky pixel texture with polished detailed HD 2.5D hand-sculpted realistic materials, consistent top-left lighting, while preserving original silhouette positions, geometry, scale, colors, voids, and edge connection points in each of the sixteen cells. No padding/recentering individual shapes. Black/transparent empty reference areas MUST be transparent alpha, not black fill or checkerboard. Empty cells remain empty. All occupied solid material is opaque including internal dark shadows. No extra geometry, no inset frames, no characters, text, HUD, labels, borders or decoration. Do not smooth/upscale the pixel image; actually create detailed new artwork matching its shapes.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-81a5cf49-93a1-47c8-a501-3be07774d67a.png"
+}

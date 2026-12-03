@@ -1,0 +1,14 @@
+{
+  "generator": "image_gen",
+  "stage": 5,
+  "page": 3,
+  "name": "continuous-3",
+  "reference": "output/production-3-continuous-materials-solo-stage-5/page-3.png",
+  "prompt": "Production game environment atlas, exactly 4 columns by 4 rows, sixteen edge-to-edge square cells with no gutters, border, text or grid lines. Image 1 is the authoritative native layout: preserve every cell's silhouette, geometry, orientation, object counts and color placement, including partial shapes cut at cell boundaries. Image 2 is ONLY the HD bone cannon style reference. Render smooth, detailed 2.5D aged ivory bone architecture and organic circular wall cannon sockets. The large off-white round centers are closed bony cannon balls, NOT eyeballs: no iris or pupil. Keep the narrow cannon stalk in the precise direction and position shown in each cell. The red ring/cavity colors in image 1 are native light states: reproduce their dark burgundy, burnt red or brighter orange-red differences accurately within the recessed socket; do not recolor all sockets the same. Grey regions are opaque recessed shaded bone, not gaps. If the native cell contains an open red damaged cavity instead of a bone ball, preserve that damaged state with no new ball or stalk. Organic bone surface with consistent scale, soft highlights, fine pores, all materials opaque; genuine alpha only in the external black gaps/open arches. NO haze, faded edges, extra holes, gems, ornaments, enlarged weapons, pixel blocks or voxel staircases. Do not invent missing portions in partial boundary cells. Square overall sheet. Only first 13 cells are occupied: keep the last three transparent. In row 2 preserve the dark green industrial metal wall panels, olive trim and slanted black void, with their exact silhouette. Row 3/4 partial bone lintels and arches must remain exactly cropped. ",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-20e5a2ef-67cf-4f38-9efe-462a17da9c6d.png",
+  "excludeCells": [
+    8,
+    10,
+    12
+  ]
+}

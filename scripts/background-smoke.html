@@ -1,0 +1,32 @@
+<!doctype html><html><meta charset="utf-8"><style>body{background:#10151b;color:#fff;font:16px system-ui;margin:24px}canvas{width:768px;height:720px}#result{max-width:1000px}</style><h1>第一关 · 暮色军事废墟 · 分层背景接入</h1><p id="result">RUNNING</p><canvas width="1024" height="960"></canvas><script type="module">
+import {FaithfulHdRenderer} from '/src/render/FaithfulHdRenderer.ts';
+import {findPatch} from '/src/render/ExactPatchMatcher.ts';
+const renderer=new FaithfulHdRenderer(document.querySelector('canvas'));
+try{
+ await renderer.assetsReady;
+ const data=await fetch('/output/original-reference/stage1-background-frame.json').then(r=>r.json());
+ const frame=Uint32Array.from(data.pixels,p=>(p|0xff000000)>>>0),mask=Uint8Array.from(data.mask),state={stage:0,scrollX:data.scrollX};
+ const pack=await fetch('/hdpack/faithful-pack.json').then(r=>r.json()),cutouts=[];
+ for(const p of pack.entries.filter(p=>p.cutout)){const ref=await fetch(p.reference).then(r=>r.json());for(const m of findPatch(frame,256,240,ref))cutouts.push({...m,width:ref.width,height:ref.height});}
+ renderer.render(frame,0,state);
+ const ctx=document.querySelector('canvas').getContext('2d'),before=ctx.getImageData(0,0,1024,960).data;
+ renderer.render(frame,0,state,mask);
+ if(renderer.backgroundPixels<1000)throw Error('Background not visible');
+ const after=ctx.getImageData(0,0,1024,960).data;let changes=0;
+ for(let y=0;y<960;y++)for(let x=0;x<1024;x++){const i=(y*1024+x)*4;if(before[i]!==after[i]||before[i+1]!==after[i+1]||before[i+2]!==after[i+2]){changes++;if(!mask[Math.floor(y/4)*256+Math.floor(x/4)]&&!cutouts.some(r=>x/4>=r.x&&x/4<r.x+r.width&&y/4>=r.y&&y/4<r.y+r.height))throw Error('Unmapped foreground changed');}}
+ if(changes<10000)throw Error('Backdrop missing');
+ renderer.render(frame,0,{...state,scrollX:(state.scrollX+12)%256},mask);
+ const scrolled=ctx.getImageData(0,0,1024,960).data;
+ if(!scrolled.some((v,i)=>v!==after[i]))throw Error('No parallax');
+ renderer.render(frame,0,{...state,stage:1},mask);
+ if(renderer.backgroundPixels!==0)throw Error('Stage leakage');
+ renderer.mode='classic';renderer.render(frame,0,state,mask);
+ renderer.mode='hd';renderer.render(frame,0,state,mask);
+ const mid=new Image();mid.src='/hdpack/generated/stage1-mid-ruins.png';await mid.decode();
+ const ac=document.createElement('canvas');ac.width=mid.width;ac.height=mid.height;const ax=ac.getContext('2d');ax.drawImage(mid,0,0);
+ if(ax.getImageData(0,0,1,1).data[3]!==0)throw Error('Midground lacks transparency');
+ document.querySelector('#result').textContent=`PASS · ${changes} changed pixels within PPU transparency or verified cutout regions; foreground/HUD protected; parallax moves; other stage excluded; midground alpha verified. Characters and most foreground art are still original assets.`;
+}catch(e){document.querySelector('#result').textContent='FAIL '+e.stack;}
+</script></html>
+
+

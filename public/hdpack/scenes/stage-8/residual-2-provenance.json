@@ -1,0 +1,8 @@
+{
+  "generator": "image_gen",
+  "stage": 8,
+  "page": 2,
+  "prompt": "Use case: style-transfer. A precisely registered 4x4 equal-cell game environment atlas. Native reference is exact geometry and silhouette authority, including all partial cropped shapes. Transform purple alien structures into detailed smooth realistic 2.5D biomechanical chitin in deep amethyst, violet and magenta highlights: diagonal ribbed rails, curved skeletal arches, thin web supports, organic cavities and small recessed nodes. Preserve every occupied source shape, void, angle, width and placement. Keep exact per-cell registration and no margins, grid lines or new pieces. Black source regions are truly transparent alpha, dark purple source material remains opaque. No actors, no text, no fog, no ground, no invented objects, no blue/green colors. Subtle same upper-left light across all cells. Empty cells remain empty.",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a215bb-10e2-7351-a9bc-857ed0ccb282\\exec-3f43cb4f-e5f4-444b-8024-69c783c54f5c.png",
+  "reference": "output/production-3-residual-audit/stage-8/palette-2.png"
+}

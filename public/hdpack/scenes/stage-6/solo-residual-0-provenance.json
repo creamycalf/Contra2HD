@@ -1,0 +1,9 @@
+{
+  "generator": "image_gen",
+  "stage": 6,
+  "page": 0,
+  "name": "solo-residual-0",
+  "reference": "output/production-3-solo-residual-audit/stage-6/palette-0.png",
+  "prompt": "Use case: style-transfer. Production game background material atlas for faithful Super C HD remaster. Input image is native CHR reference with precisely registered geometry, not final style. Produce one square RGBA atlas arranged in exactly 4 columns x4 rows, no gutters and no drawn grid. Every cell occupies exactly one quarter width/height. Weathered grey and ivory biomechanical skull bone texture with dark red fleshy tooth-lined mouths, several partial open mouth poses in first two rows, base bone texture row3 col1, and paired ivory side-facing skulls with red eye sockets row3 columns2/3. Exact original positions and partial shapes; not entire new skulls in every cell. Realistic detailed 2.5D aged bone, muted grey, ivory and dark red only. Replace blocky pixel texture with polished detailed HD 2.5D hand-sculpted realistic materials, consistent top-left lighting, while preserving original silhouette positions, geometry, scale, colors, voids, and edge connection points in each of the sixteen cells. No padding/recentering individual shapes. Black/transparent empty reference areas MUST be transparent alpha, not black fill or checkerboard. Empty cells remain empty. All occupied solid material is opaque including internal dark shadows. No extra geometry, no inset frames, no characters, text, HUD, labels, borders or decoration. Do not smooth/upscale the pixel image; actually create detailed new artwork matching its shapes.",
+  "path": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-9e3509c6-46d4-45e9-8f97-36ee78a5eed0.png"
+}

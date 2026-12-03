@@ -1,0 +1,6 @@
+{
+  "generator": "image_gen",
+  "key": "fortress-hull-v2",
+  "path": "C:\\Users\\lxx\\.codex\\generated_images\\01a20cca-16ff-7483-9e8a-fca8a7f10621\\exec-0ef010b3-0614-4533-a420-205971ae7185.png",
+  "prompt": "Edit this approved fortress wall game asset for component layering. Keep the entire outer armored wall, all eight large bolts, blue conduits, side columns, plinth, exact canvas size, geometry and pixels outside the CENTRAL BLACK DIAMOND recess unchanged. Inside that central diamond remove the entire round red reactor, the four ivory cardinal brackets, the four diagonal bolts, and ALL eight orange indicator lights. Replace them with a continuous solid dark charcoal recessed metal backing matching surrounding recess. The mechanical core is rendered separately at runtime, so this image must have an EMPTY dark diamond center with no machinery or light remaining there. Do not make a transparent hole: dark backing must be opaque. Only outer background is transparent. No new details or objects, no glow or fog."
+}

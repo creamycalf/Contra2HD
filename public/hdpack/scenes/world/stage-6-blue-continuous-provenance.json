@@ -1,0 +1,20 @@
+{
+  "status": "internal-candidate-three-points-no-legacy-strips-full-scrolling-art-review-pending",
+  "source": "C:/Users/lxx/.codex/generated_images/01a226c5-e545-79b1-af6b-89e5a042a7d5/exec-2c380020-fd5a-462b-b73e-f028a0693ade.png",
+  "prompt": "Production continuous stage6 environment. Image1 exact original NES overhead layout world0,688,256,752: completely continuous solid floor, ivory bone side conduits at x8..48 and208..248, broad open walkable floor center; bottom64 has a small transition to the existing gray bone floor. Rebuild as ONE unified realistic next-gen orthographic TOP DOWN scene, not side view. Full opaque RGB image, no transparency anywhere. Portrait same aspect256:752, detailed ~768x2256. ALL center floor is solid and opaque; black recesses are only dark shading, never holes. Natural broad sinew and cartilage sheets form directional organic flow across many old tiles, NO repeated skull wallpaper or tile grid, NO blue spaghetti spirals. Upper28% muted dark burgundy tissue, merging organically to slate teal-gray-blue tissue lower72%, no hard straight color seam. Side walls: purposeful pale rough bone ribs and larger ossified growths, recessed dark pores and sparse amber wet reflections, distinct material thickness. Maintain original inner wall edges and floor width, no added obstacles. Horror through translucent-looking but actually OPAQUE fibrous membranes, scarred cartilage, occasional asymmetrical enclosed bone forms, no new monsters or animate mouths. LIGHTING: clearly brighter exposed floor, broad soft neutral overhead light with subtle warm rim, readable midtones and local contact shadows; reserve deep blacks for narrow creases. Do not bury surfaces in dark fog. Contemporary high-budget sci-fi horror material, rough bone vs satin flesh, restrained small wet highlights, not plastic, no neon. Large/medium/small form hierarchy, no uniform pebble noise. No actors, bullets, UI, text, guns, egg objects, beams, haze overlay, horizon or perspective. Preserve complete original geometry and repeat-free continuous composition. Asset must be fully opaque including all dark crevices; black outside native x8..248 margins okay because runtime border is protected.",
+  "reference": "stage6-blue-reference.png",
+  "output": "stage6-blue-continuous-v1.png",
+  "scope": "Real built-in imagegen whole continuous world688..1440, not local RGB/tile replacement; geometry and seam review pending.",
+  "sourceAudit": "stage6-complete-sources.json",
+  "validation": "blue-complete-sources/verification.json",
+  "review": [
+    "First candidate screenshot57100 had severe original blue/wall strips: FAIL, preserved.",
+    "Exact same frame after complete native evidence merger shows continuous floor and bone walls without those strips.",
+    "Full level not complete; region edges, neighboring materials, monsters and bullets remain under review."
+  ],
+  "actualSize": [
+    731,
+    2151
+  ],
+  "alpha": "RGB fully opaque"
+}

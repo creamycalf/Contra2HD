@@ -1,0 +1,10 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Generate one physically realistic next-generation game VFX animation sprite sheet of small falling rock chips, soil crumbs and a very sparse thin dust puff, matching the damp grey-olive fractured jungle stone in the reference. EXACTLY FOUR equal columns and TWO equal rows, eight chronological frames left-to-right top-to-bottom. Preferred2048x1024, each cell square. Genuine transparent RGBA everywhere except visible fragments and semi-transparent dust. Each frame contains the SAME small collection of about eight irregular sharp grey stone flakes and brown earth crumbs, shedding from a narrow fracture at the center, under cool storm light. Frame1 a few chips separating near upper-middle; 2 loosened tiny fragments;3 spreading slightly down;4 lower with faint dust;5 fragments descending;6 spreading and fading;7 a few falling specks;8 very faint last specks. Conservative realistic small-scale motion. Use the full cell as fixed animation registration, fragments remain within x20..80percent and y15..85percent with fully clear margins all around. Fine varied stone texture and subtle physically plausible highlights, NOT an explosion, no flames, sparks, smoke ball, large boulders, rock wall, landscape, grass platform, body, weapons, cartoon shards, black rectangular backing, labels or gridlines. The reference is material guidance only, do not reproduce its intact cliff. Entire effect should read as a short restrained sprinkle from an existing collapsing ledge, not a new obstacle or physical falling block. Preserve consistent cool grey olive-brown materials across all eight cells; no neon or brightly glowing particles.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-508ca583-a319-4e5a-900f-9cadfbd2b37b.png",
+  "reference": "output/whole-map-redesign/stage-3-cliff-east.png",
+  "output": "output/whole-map-redesign/jungle-rupture-debris-eight-frames-v1.png",
+  "columns": 4,
+  "rows": 2,
+  "status": "generated-awaiting-integration"
+}

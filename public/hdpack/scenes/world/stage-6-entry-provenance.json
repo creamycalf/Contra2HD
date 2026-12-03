@@ -1,0 +1,154 @@
+{
+  "status": "internal-candidate-awaiting-native-overlay-review",
+  "target": "output/whole-map-redesign/stage-6-physical-entry-candidate.png",
+  "measurement": {
+    "nativeContour": [
+      [
+        128,
+        0
+      ],
+      [
+        104,
+        32
+      ],
+      [
+        104,
+        96
+      ],
+      [
+        128,
+        120
+      ],
+      [
+        152,
+        96
+      ],
+      [
+        152,
+        32
+      ]
+    ],
+    "source": "Original actually displayed alpha/pattern runs in physical-art-reference/stage-6-entry.png; not inferred collision."
+  },
+  "prompt": "Edit reference1, the realistic biomechanical floor texture. Reference2 is the exact original256x480 native geometry. Correct ONLY the central dark hole in the UPPER part. Previous interpretation as a long open slot was wrong. The exact original hole is a vertically elongated HEXAGON / LOZENGE with pointed top and bottom and a broad straight middle, surrounded by a serrated bony rim.\nUse these precise native coordinates within the256x480 reference rectangle for the dark hole contour, in order: (128,0), (104,32), (104,96), (128,120), (152,96), (152,32), then back to(128,0). Thus at the very top edge there is ONLY a narrow point at horizontal center; the dark cavity widens below it, has its maximum width48/256 between y32 and96, and closes to a sharp lower point at exactly y120/480=25% of image height. Keep a narrow irregular bony tooth rim around this contour. It is NOT an open broad vertical slot reaching the top edge, and NOT a short13%-height hole. Fill all displaced parts of the old hole with seamlessly matching calcified skull-relief floor.\nFor a916x1717 output, equivalent contour points are approximately(458,0),(372,114),(372,343),(458,429),(544,343),(544,114). Preserve the ENTIRE outer floor outline, narrowing central path, both lateral rib structures, materials, scale, lights, exact composition and dimensions. Do not move or repaint anything outside the upper central hole neighborhood. Do not add obstacles, characters, detached skulls, text, UI or transparency. Realistic next-generation PBR overhead game texture, fully opaque image.",
+  "generatedSource": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-5d140410-3574-4fd4-a42a-072df771360c.png",
+  "firstRejectedSource": "C:/Users/lxx/.codex/generated_images/01a215bb-10e2-7351-a9bc-857ed0ccb282/exec-96d5b3c0-a19e-48b5-9b6b-16d00696802b.png",
+  "actualSize": [
+    916,
+    1716
+  ],
+  "mesh": {
+    "source": [
+      [
+        0,
+        0
+      ],
+      [
+        916,
+        0
+      ],
+      [
+        916,
+        1716
+      ],
+      [
+        0,
+        1716
+      ],
+      [
+        458,
+        0
+      ],
+      [
+        372,
+        114
+      ],
+      [
+        544,
+        114
+      ],
+      [
+        372,
+        300
+      ],
+      [
+        544,
+        300
+      ],
+      [
+        458,
+        385
+      ],
+      [
+        0,
+        600
+      ],
+      [
+        458,
+        600
+      ],
+      [
+        916,
+        600
+      ]
+    ],
+    "target": [
+      [
+        0,
+        0
+      ],
+      [
+        256,
+        0
+      ],
+      [
+        256,
+        480
+      ],
+      [
+        0,
+        480
+      ],
+      [
+        128,
+        0
+      ],
+      [
+        104,
+        32
+      ],
+      [
+        152,
+        32
+      ],
+      [
+        104,
+        96
+      ],
+      [
+        152,
+        96
+      ],
+      [
+        128,
+        120
+      ],
+      [
+        0,
+        168
+      ],
+      [
+        128,
+        168
+      ],
+      [
+        256,
+        168
+      ]
+    ]
+  },
+  "notes": [
+    "Native central hole spans about120 pixels, not64. The13%-height correction was rejected after native overlay. Exact lozenge edit and landmark registration replace it.",
+    "Outer contour and path width require native overlay check. Manifest disabled."
+  ]
+}

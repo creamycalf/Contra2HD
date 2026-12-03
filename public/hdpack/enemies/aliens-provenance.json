@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-25",
+  "tool": "built-in image_gen",
+  "prompt": "Use case: style-transfer. Production transparent 4x4 game sprite atlas for a faithful Super C HD remaster. The attached image is exact native geometry and frame order. Recreate each occupied equal cell as detailed realistic 2.5D game art, not pixel art or a filter. Preserve exact pose, orientation, count, proportions, silhouette, and per-frame differences. One separate subject per occupied cell. Square canvas divided invisibly into 4 equal columns and 4 equal rows. Keep each complete object inside its cell with transparent padding. Consistent upper-left soft light and crisp natural materials, readable at small size. No background, floor, text, numbers, grid, border, extra props or cast shadows. Real transparency, including all empty cells. 15 occupied cells. First nine cells: same cobalt blue chitinous alien ladybug/beetle with cream segmented shell nodules, thin pointed legs and angular mandibles, shown in nine exact native orientations and limb poses. Row3 col2 and3: two small red armored baby beetles. Row3 col4 and row4 col1-3: four exact rotations of the same red and ivory mechanical-organic one-eyed alien mask, circular central eye and bony cheek/mandible ridges. Keep separate creature families and exact orientations. Row4col4 empty. Biomechanical game monster design, no humanoid legs added to bugs.",
+  "reference": "output/verified-enemy-references/aliens.png",
+  "image": "aliens-v1.png",
+  "scope": "Native CHR verified production sprites. Complete live gameplay verification pending."
+}
