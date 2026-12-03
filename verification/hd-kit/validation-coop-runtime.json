@@ -1,0 +1,1753 @@
+{
+  "status": "pass",
+  "mode": "coop",
+  "samples": 46,
+  "compared": 6174,
+  "mismatches": 29,
+  "runtimeCompared": 8372,
+  "runtimeMismatches": 0,
+  "staticStatus": "fail",
+  "failures": [
+    {
+      "frame": 1561,
+      "x": 192,
+      "y": 64,
+      "wx": 1184,
+      "wy": 688,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        224,
+        112
+      ],
+      "chr": 49,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1117,
+      "lastWrite": {
+        "frame": 1540,
+        "pc": 47636,
+        "value": 17,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        3,
+        2
+      ],
+      "ppuRow": {
+        "coarseY": 22,
+        "fineY": 0
+      }
+    },
+    {
+      "frame": 1561,
+      "x": 208,
+      "y": 64,
+      "wx": 1200,
+      "wy": 688,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        224,
+        112
+      ],
+      "chr": 0,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1117,
+      "lastWrite": {
+        "frame": 1540,
+        "pc": 47636,
+        "value": 17,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        3,
+        2
+      ],
+      "ppuRow": {
+        "coarseY": 22,
+        "fineY": 0
+      }
+    },
+    {
+      "frame": 1561,
+      "x": 224,
+      "y": 64,
+      "wx": 1216,
+      "wy": 688,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        224,
+        112
+      ],
+      "chr": 47,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1118,
+      "lastWrite": {
+        "frame": 1540,
+        "pc": 47642,
+        "value": 16,
+        "instruction": [
+          153,
+          1,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        3,
+        2
+      ],
+      "ppuRow": {
+        "coarseY": 22,
+        "fineY": 0
+      }
+    },
+    {
+      "frame": 1681,
+      "x": 80,
+      "y": 80,
+      "wx": 1192,
+      "wy": 688,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        88,
+        96
+      ],
+      "chr": 0,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1117,
+      "lastWrite": {
+        "frame": 1540,
+        "pc": 47636,
+        "value": 17,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        4,
+        2
+      ],
+      "ppuRow": {
+        "coarseY": 22,
+        "fineY": 0
+      }
+    },
+    {
+      "frame": 1681,
+      "x": 96,
+      "y": 80,
+      "wx": 1208,
+      "wy": 688,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        88,
+        96
+      ],
+      "chr": 0,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1117,
+      "lastWrite": {
+        "frame": 1540,
+        "pc": 47636,
+        "value": 17,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        4,
+        2
+      ],
+      "ppuRow": {
+        "coarseY": 22,
+        "fineY": 0
+      }
+    },
+    {
+      "frame": 1681,
+      "x": 112,
+      "y": 80,
+      "wx": 1224,
+      "wy": 688,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        88,
+        96
+      ],
+      "chr": 48,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1118,
+      "lastWrite": {
+        "frame": 1540,
+        "pc": 47642,
+        "value": 16,
+        "instruction": [
+          153,
+          1,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        4,
+        2
+      ],
+      "ppuRow": {
+        "coarseY": 22,
+        "fineY": 0
+      }
+    },
+    {
+      "frame": 4081,
+      "x": 208,
+      "y": 48,
+      "wx": 2947,
+      "wy": 333,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        179,
+        29
+      ],
+      "chr": 158,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1188,
+      "lastWrite": {
+        "frame": 4073,
+        "pc": 47636,
+        "value": 17,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        10,
+        1
+      ],
+      "ppuRow": {
+        "coarseY": 9,
+        "fineY": 5
+      }
+    },
+    {
+      "frame": 4081,
+      "x": 224,
+      "y": 48,
+      "wx": 2963,
+      "wy": 333,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        179,
+        29
+      ],
+      "chr": 158,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1188,
+      "lastWrite": {
+        "frame": 4073,
+        "pc": 47636,
+        "value": 17,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        10,
+        1
+      ],
+      "ppuRow": {
+        "coarseY": 9,
+        "fineY": 5
+      }
+    },
+    {
+      "frame": 4201,
+      "x": 128,
+      "y": 80,
+      "wx": 2956,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        12,
+        224
+      ],
+      "chr": 0,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1188,
+      "lastWrite": {
+        "frame": 4073,
+        "pc": 47636,
+        "value": 17,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        11,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 8,
+        "fineY": 0
+      }
+    },
+    {
+      "frame": 4201,
+      "x": 144,
+      "y": 80,
+      "wx": 2972,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        12,
+        224
+      ],
+      "chr": 0,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1188,
+      "lastWrite": {
+        "frame": 4073,
+        "pc": 47636,
+        "value": 17,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        11,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 8,
+        "fineY": 0
+      }
+    },
+    {
+      "frame": 4201,
+      "x": 160,
+      "y": 80,
+      "wx": 2988,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        12,
+        224
+      ],
+      "chr": 48,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1189,
+      "lastWrite": {
+        "frame": 4073,
+        "pc": 47642,
+        "value": 16,
+        "instruction": [
+          153,
+          1,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        11,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 8,
+        "fineY": 0
+      }
+    },
+    {
+      "frame": 4321,
+      "x": 80,
+      "y": 80,
+      "wx": 2948,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        52,
+        224
+      ],
+      "chr": 49,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1188,
+      "lastWrite": {
+        "frame": 4073,
+        "pc": 47636,
+        "value": 17,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        11,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 8,
+        "fineY": 0
+      }
+    },
+    {
+      "frame": 4321,
+      "x": 96,
+      "y": 80,
+      "wx": 2964,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        52,
+        224
+      ],
+      "chr": 0,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1188,
+      "lastWrite": {
+        "frame": 4073,
+        "pc": 47636,
+        "value": 17,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        11,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 8,
+        "fineY": 0
+      }
+    },
+    {
+      "frame": 4321,
+      "x": 112,
+      "y": 80,
+      "wx": 2980,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        52,
+        224
+      ],
+      "chr": 47,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1189,
+      "lastWrite": {
+        "frame": 4073,
+        "pc": 47642,
+        "value": 16,
+        "instruction": [
+          153,
+          1,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        11,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 8,
+        "fineY": 0
+      }
+    },
+    {
+      "frame": 4441,
+      "x": 16,
+      "y": 80,
+      "wx": 2988,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1,
+      "irq": false,
+      "scroll": [
+        156,
+        224
+      ],
+      "chr": 48,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "soldier-generator-override",
+      "phase": 0,
+      "shifted": 0,
+      "address": 1189,
+      "lastWrite": {
+        "frame": 4073,
+        "pc": 47642,
+        "value": 16,
+        "instruction": [
+          153,
+          1,
+          4
+        ]
+      },
+      "irqType": 0,
+      "scanlines": [
+        255,
+        255
+      ],
+      "mapCounters": [
+        11,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 8,
+        "fineY": 0
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 16,
+      "y": 176,
+      "wx": 3088,
+      "wy": 415,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 247,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1104,
+      "lastWrite": {
+        "frame": 4128,
+        "pc": 60492,
+        "value": 34,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 19,
+        "fineY": 7
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 32,
+      "y": 176,
+      "wx": 3104,
+      "wy": 415,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 247,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1105,
+      "lastWrite": {
+        "frame": 4160,
+        "pc": 60492,
+        "value": 34,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 19,
+        "fineY": 7
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 48,
+      "y": 176,
+      "wx": 3120,
+      "wy": 415,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 101,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1105,
+      "lastWrite": {
+        "frame": 4160,
+        "pc": 60492,
+        "value": 34,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 19,
+        "fineY": 7
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 144,
+      "y": 176,
+      "wx": 3216,
+      "wy": 415,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 247,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1108,
+      "lastWrite": {
+        "frame": 4383,
+        "pc": 60492,
+        "value": 2,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 19,
+        "fineY": 7
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 160,
+      "y": 176,
+      "wx": 3232,
+      "wy": 415,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 247,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1109,
+      "lastWrite": {
+        "frame": 4415,
+        "pc": 60492,
+        "value": 34,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 19,
+        "fineY": 7
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 176,
+      "y": 176,
+      "wx": 3248,
+      "wy": 415,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 247,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1109,
+      "lastWrite": {
+        "frame": 4415,
+        "pc": 60492,
+        "value": 34,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 19,
+        "fineY": 7
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 192,
+      "y": 176,
+      "wx": 3264,
+      "wy": 415,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 247,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1110,
+      "lastWrite": {
+        "frame": 4447,
+        "pc": 60492,
+        "value": 34,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 19,
+        "fineY": 7
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 208,
+      "y": 176,
+      "wx": 3280,
+      "wy": 415,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 247,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1110,
+      "lastWrite": {
+        "frame": 4447,
+        "pc": 60492,
+        "value": 34,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 19,
+        "fineY": 7
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 224,
+      "y": 176,
+      "wx": 3296,
+      "wy": 415,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 223,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1111,
+      "lastWrite": {
+        "frame": 4479,
+        "pc": 60492,
+        "value": 34,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 19,
+        "fineY": 7
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 64,
+      "y": 208,
+      "wx": 3136,
+      "wy": 447,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 163,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1122,
+      "lastWrite": {
+        "frame": 4303,
+        "pc": 60492,
+        "value": 34,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 23,
+        "fineY": 7
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 80,
+      "y": 208,
+      "wx": 3152,
+      "wy": 447,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 106,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1122,
+      "lastWrite": {
+        "frame": 4303,
+        "pc": 60492,
+        "value": 34,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 23,
+        "fineY": 7
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 96,
+      "y": 208,
+      "wx": 3168,
+      "wy": 447,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 6,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1123,
+      "lastWrite": {
+        "frame": 4351,
+        "pc": 60492,
+        "value": 34,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 23,
+        "fineY": 7
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 112,
+      "y": 208,
+      "wx": 3184,
+      "wy": 447,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 107,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1123,
+      "lastWrite": {
+        "frame": 4351,
+        "pc": 60492,
+        "value": 34,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 23,
+        "fineY": 7
+      }
+    },
+    {
+      "frame": 4561,
+      "x": 128,
+      "y": 208,
+      "wx": 3200,
+      "wy": 447,
+      "expected": 0,
+      "actual": 2,
+      "irq": true,
+      "scroll": [
+        0,
+        224
+      ],
+      "chr": 7,
+      "thresholds": [
+        160,
+        160,
+        248,
+        248,
+        248,
+        248,
+        250,
+        252,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255,
+        255
+      ],
+      "classification": "display-collision-phase",
+      "phase": 1,
+      "shifted": 2,
+      "address": 1124,
+      "lastWrite": {
+        "frame": 4383,
+        "pc": 60492,
+        "value": 34,
+        "instruction": [
+          153,
+          0,
+          4
+        ]
+      },
+      "irqType": 1,
+      "scanlines": [
+        162,
+        255
+      ],
+      "mapCounters": [
+        12,
+        0
+      ],
+      "ppuRow": {
+        "coarseY": 23,
+        "fineY": 7
+      }
+    }
+  ],
+  "scope": "Independent original power-on input, stage1. Runtime mode compares DMA collision reads against isolated original ROM CPU. Static differences remain failures; no state injection, no slope or visible foot certification."
+}

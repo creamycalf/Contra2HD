@@ -59,3 +59,9 @@
 - 候选：递归追踪260份JSON，仍为999绑定/320图片，审计结论与初次一致；verification/hd-kit/inventory-summary.json。
 - 已安装：已知样本检查脚本，deck-v5未接受、旧地形密度失败、tower-v5密度通过但完整验收缺证据；verification/hd-kit/known-assets.json。
 - 候选：工具接口及限制见docs/HD_KIT.md，不能把alpha边界检测称为内部伪棋盘格完整检测。
+
+## T1 运行时寻址接续
+- 已安装：只读 NativeCollisionReader，6720组边界输入与独立原ROM CPU例程一致；verification/hd-kit/native-collision-oracle.json。
+- 候选：原始开机输入第1关单人17108点、双人8372点，运行时读取与原ROM例程零差异。证据为verification/hd-kit/validation-{solo,coop}-runtime.json。
+- 否定：静态遮罩仍有单人44、双人29差异；全部归因于士兵生成器覆写（16/15点）和Boss显示/碰撞1像素相位（28/14点）。保留旧失败报告。
+- 候选：运行时读取可供T2原型使用；显示轮廓、脚底与斜坡待验证。Boss相位区保留原图，tower-v5不动。

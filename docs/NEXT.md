@@ -1,12 +1,12 @@
 # 下一步
 日期：2026-12-03
-已安装：第0步补提交21ecb2b；T0文档整理beb86bb。
-候选：T1工具与999绑定审计83dfe9c；六项检查9例正反例及build通过。
-否定：第1关静态遮罩两轮运行核对失败（52→44差异/12068点）。
-候选：T2两轮8张材质3f00858，混凝土、边沿带和两种钢材通过；未安装。
-下一项：先解决T1碰撞覆写与240行/IRQ同步（详见BLOCKERS），再完成T2渲染接入。
-素材路径：assets/candidates/stage-1-materials；不要重复生图，精细混凝土已用完两轮。
-之后：T2固定帧单双人截图/录屏、开关开关两种流程；T3第一关收尾，再第2~8关。
-未开始：T3及第2~8关整体重制；宽屏等待魂1STATUS标“已安装”。
-报告：verification/hd-kit；用户查看：docs/REVIEW_QUEUE.md。
-队列：docs/CODEX_全天任务_魂2_2026-12-03.md。
+已安装：第0步、T0；T1 art-gate和只读运行时碰撞寻址器。
+候选：原ROM CPU核对6720边界例、单人17108/双人8372运行点零差异。
+否定：静态遮罩仍44/29点差异；生成器覆写16/15点、Boss相位28/14点已全部定位。
+证据：verification/hd-kit/validation-{solo,coop}-runtime.json、native-collision-oracle.json。
+下一项：T2默认关闭terrain=v2原型，复用已有通过材质，依据运行时碰撞裁切。
+候选：Boss相位、未知对象保留原图，tower-v5不动；脚底偏差0仍待实测。
+之后：2600/2721/2800/3000单双人截图、录屏及开关流程；T3，再第2~8关。
+素材：assets/candidates/stage-1-materials；不要重复生图。
+阻塞：tower-v5历史8px；静态遮罩不能整图直接渲染。
+队列：docs/CODEX_全天任务_魂2_2026-12-03.md；看图队列docs/REVIEW_QUEUE.md。

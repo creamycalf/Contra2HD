@@ -13,6 +13,9 @@ node tools/hd-kit/extract-mask.mjs 1
 node tools/hd-kit/extract-mask.mjs --all
 node tools/hd-kit/landing-contours.mjs
 node tools/hd-kit/validate-mask.mjs solo
+node tools/hd-kit/test-native-collision.mjs
+node tools/hd-kit/validate-mask.mjs solo --runtime --trace
+node tools/hd-kit/validate-mask.mjs coop --runtime --trace
 ```
 
 依赖本地 public/roms/superc.nes、public/hdpack/native/levels.json 和 output/native-reference/stage-N.state.json。
@@ -22,6 +25,8 @@ ROM哈希必须与levels.json匹配，入口状态的关卡编号必须正确。
 这些图是256行逻辑布局的碰撞码分区；尚不等于240行镜头坐标下可直接裁材质的连续地面。
 landing-contours通过独立诊断CPU执行ROM例程，不修改实际运行游戏；输出原始阶梯落脚曲线，尚未合成为平滑地形轮廓。
 运行核对当前明确失败，重复命令会返回非零，不应删除失败报告或改预期值使其通过。
+
+--runtime核对DMA碰撞读取与独立原ROM CPU例程，保留staticStatus及静态差异。运行时pass只指寻址一致。--trace记录最后写入和显示相位，输出独立文件。单/双人静态差异为生成器覆写16/15点、显示相位28/14点。NativeCollisionReader处理一次8位ADC回绕，不能用任意次数的%240替代ROM。
 
 ## art-gate
 

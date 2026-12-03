@@ -1,0 +1,6 @@
+{
+  "status": "pass",
+  "checked": 6720,
+  "routineAddress": 47808,
+  "scope": "Independent original ROM CPU vs read-only collision address reader; scroll, mirroring, IRQ boundaries, FF sentinel and ADC overflow."
+}
