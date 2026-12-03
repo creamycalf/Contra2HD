@@ -1,0 +1,190 @@
+{
+  "status": "fail",
+  "mode": "solo",
+  "samples": 94,
+  "compared": 12068,
+  "mismatches": 52,
+  "failures": [
+    {
+      "frame": 1561,
+      "x": 128,
+      "y": 80,
+      "wx": 1184,
+      "wy": 688,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 1561,
+      "x": 144,
+      "y": 80,
+      "wx": 1200,
+      "wy": 688,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 1561,
+      "x": 160,
+      "y": 80,
+      "wx": 1216,
+      "wy": 688,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 1681,
+      "x": 16,
+      "y": 80,
+      "wx": 1192,
+      "wy": 688,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 1681,
+      "x": 32,
+      "y": 80,
+      "wx": 1208,
+      "wy": 688,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 1681,
+      "x": 48,
+      "y": 80,
+      "wx": 1224,
+      "wy": 688,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 7921,
+      "x": 224,
+      "y": 32,
+      "wx": 2959,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 8041,
+      "x": 96,
+      "y": 80,
+      "wx": 2951,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 8041,
+      "x": 112,
+      "y": 80,
+      "wx": 2967,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 8041,
+      "x": 128,
+      "y": 80,
+      "wx": 2983,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 8161,
+      "x": 96,
+      "y": 80,
+      "wx": 2959,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 8161,
+      "x": 112,
+      "y": 80,
+      "wx": 2975,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 8161,
+      "x": 128,
+      "y": 80,
+      "wx": 2991,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 8281,
+      "x": 32,
+      "y": 80,
+      "wx": 2959,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 8281,
+      "x": 48,
+      "y": 80,
+      "wx": 2975,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 8281,
+      "x": 64,
+      "y": 80,
+      "wx": 2991,
+      "wy": 320,
+      "expected": 0,
+      "actual": 1
+    },
+    {
+      "frame": 8761,
+      "x": 16,
+      "y": 192,
+      "wx": 3088,
+      "wy": 431,
+      "expected": 2,
+      "actual": 0
+    },
+    {
+      "frame": 8761,
+      "x": 32,
+      "y": 192,
+      "wx": 3104,
+      "wy": 431,
+      "expected": 2,
+      "actual": 0
+    },
+    {
+      "frame": 8761,
+      "x": 48,
+      "y": 192,
+      "wx": 3120,
+      "wy": 431,
+      "expected": 2,
+      "actual": 0
+    },
+    {
+      "frame": 8761,
+      "x": 144,
+      "y": 192,
+      "wx": 3216,
+      "wy": 431,
+      "expected": 2,
+      "actual": 0
+    }
+  ],
+  "scope": "Independent original power-on input, stage1, source-matched displayed rows, raw collision codes only; no state injection, no slope landing contour certification."
+}
