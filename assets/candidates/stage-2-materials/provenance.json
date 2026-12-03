@@ -1,0 +1,48 @@
+{
+  "status": "候选",
+  "round": 1,
+  "tool": "built-in image_gen",
+  "reference": "output/production-8/scene-review/stage-2-frame-15000-native.png",
+  "assets": [
+    {
+      "id": "olive-metal",
+      "prompt": "Use case: stylized-concept. Asset: seamless material swatch ONLY for an orthographic top-down Super C military facility. Generate a detailed physically shaded opaque square 2048x2048 bitmap: dark desaturated olive green military base painted metal floor material with fine authentic wear, even subtle grain; not complete floor panels. Uniform diffuse illumination, detailed fine texture, no perspective, no complete objects, no walls, no platform geometry, no cast shadows, no vignette, no edge darkening, no grid, no text, no logos, no characters. Opposite edges should match perfectly in color and grain; identical edge brightness, no seams when tiled. Muted readable middle tones mean luminance60..190. The edge-band only requires horizontal continuity; all others require continuity both horizontally and vertically. Material will repeat every128 original game pixels; do not enlarge low-resolution art. Native reference is dark olive military base surface. Return one actual image, not a collage.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-c4ea86bf-79af-4b8f-a7de-0bbeb37daf45.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-materials\\olive-metal.png"
+    },
+    {
+      "id": "blue-steel",
+      "prompt": "Use case: stylized-concept. Asset: seamless material swatch ONLY for an orthographic top-down Super C military facility. Generate a detailed physically shaded opaque square 2048x2048 bitmap: cool neutral grey blue brushed industrial steel material, fine machining grain, subtle restrained wear. Uniform diffuse illumination, detailed fine texture, no perspective, no complete objects, no walls, no platform geometry, no cast shadows, no vignette, no edge darkening, no grid, no text, no logos, no characters. Opposite edges should match perfectly in color and grain; identical edge brightness, no seams when tiled. Muted readable middle tones mean luminance60..190. The edge-band only requires horizontal continuity; all others require continuity both horizontally and vertically. Material will repeat every128 original game pixels; do not enlarge low-resolution art. Native reference is dark olive military base surface. Return one actual image, not a collage.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-d41eb201-9378-4969-b403-863702d4a666.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-materials\\blue-steel.png"
+    },
+    {
+      "id": "rust-metal",
+      "prompt": "Use case: stylized-concept. Asset: seamless material swatch ONLY for an orthographic top-down Super C military facility. Generate a detailed physically shaded opaque square 2048x2048 bitmap: muted red brown iron oxide painted industrial metal, tiny scratches, uniform restrained patina. Uniform diffuse illumination, detailed fine texture, no perspective, no complete objects, no walls, no platform geometry, no cast shadows, no vignette, no edge darkening, no grid, no text, no logos, no characters. Opposite edges should match perfectly in color and grain; identical edge brightness, no seams when tiled. Muted readable middle tones mean luminance60..190. The edge-band only requires horizontal continuity; all others require continuity both horizontally and vertically. Material will repeat every128 original game pixels; do not enlarge low-resolution art. Native reference is dark olive military base surface. Return one actual image, not a collage.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-23652c5e-e1f6-4812-9f38-e0de7a151528.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-materials\\rust-metal.png"
+    },
+    {
+      "id": "edge-band",
+      "prompt": "Use case: stylized-concept. Asset: seamless material swatch ONLY for an orthographic top-down Super C military facility. Generate a detailed physically shaded opaque square 2048x2048 bitmap: straight narrow brushed grey steel lip running horizontally across the upper quarter over uniform muted olive painted steel, seamless along horizontal axis. Uniform diffuse illumination, detailed fine texture, no perspective, no complete objects, no walls, no platform geometry, no cast shadows, no vignette, no edge darkening, no grid, no text, no logos, no characters. Opposite edges should match perfectly in color and grain; identical edge brightness, no seams when tiled. Muted readable middle tones mean luminance60..190. The edge-band only requires horizontal continuity; all others require continuity both horizontally and vertically. Material will repeat every128 original game pixels; do not enlarge low-resolution art. Native reference is dark olive military base surface. Return one actual image, not a collage.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-891071fc-6e86-4542-bd70-d875b5605db2.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-materials\\edge-band.png"
+    }
+  ]
+}

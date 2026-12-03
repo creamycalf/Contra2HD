@@ -1,0 +1,60 @@
+{
+  "assets": [
+    {
+      "id": "olive-metal",
+      "image": "assets\\candidates\\stage-2-materials\\olive-metal.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "tilingAxes": "xy",
+      "toneRange": [
+        60,
+        190
+      ]
+    },
+    {
+      "id": "blue-steel",
+      "image": "assets\\candidates\\stage-2-materials\\blue-steel.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "tilingAxes": "xy",
+      "toneRange": [
+        60,
+        190
+      ]
+    },
+    {
+      "id": "rust-metal",
+      "image": "assets\\candidates\\stage-2-materials\\rust-metal.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "tilingAxes": "xy",
+      "toneRange": [
+        60,
+        190
+      ]
+    },
+    {
+      "id": "edge-band",
+      "image": "assets\\candidates\\stage-2-materials\\edge-band.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "tilingAxes": "x",
+      "toneRange": [
+        60,
+        190
+      ]
+    }
+  ]
+}

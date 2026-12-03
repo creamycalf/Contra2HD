@@ -1,0 +1,60 @@
+{
+  "stage": 2,
+  "frame": 12404,
+  "defaultOff": true,
+  "readOnly": true,
+  "centered": true,
+  "stableUnderHorizontalTravel": true,
+  "legacyResponds": true,
+  "rows": [
+    {
+      "locked": false,
+      "travel": -4096,
+      "x": -217.2771656322891,
+      "y": -86.40000000000009,
+      "w": 2419.2000000000003,
+      "h": 1612.8000000000002
+    },
+    {
+      "locked": false,
+      "travel": 0,
+      "x": -441.60000000000014,
+      "y": -86.40000000000009,
+      "w": 2419.2000000000003,
+      "h": 1612.8000000000002
+    },
+    {
+      "locked": false,
+      "travel": 4096,
+      "x": -665.9228343677112,
+      "y": -86.40000000000009,
+      "w": 2419.2000000000003,
+      "h": 1612.8000000000002
+    },
+    {
+      "locked": true,
+      "travel": -4096,
+      "x": -441.60000000000014,
+      "y": -86.40000000000009,
+      "w": 2419.2000000000003,
+      "h": 1612.8000000000002
+    },
+    {
+      "locked": true,
+      "travel": 0,
+      "x": -441.60000000000014,
+      "y": -86.40000000000009,
+      "w": 2419.2000000000003,
+      "h": 1612.8000000000002
+    },
+    {
+      "locked": true,
+      "travel": 4096,
+      "x": -441.60000000000014,
+      "y": -86.40000000000009,
+      "w": 2419.2000000000003,
+      "h": 1612.8000000000002
+    }
+  ],
+  "scope": "Diagnostic renderer travel only at an original power-on level entry. No RAM/state injection. Separate from full-stage playthrough and art acceptance."
+}

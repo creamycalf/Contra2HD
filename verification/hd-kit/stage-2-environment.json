@@ -1,0 +1,900 @@
+{
+  "status": "候选",
+  "scope": "Original power-on inputs; 120-frame prop observation and fixed image samples; per-frame depth camera observation. Internal world scene enabled. Coverage proves renderer provenance only, never semantic ownership within generated art. Depth luminance is measured without an acceptance threshold. Prop bottom/pivot artwork alignment still needs independent reference.",
+  "legend": {
+    "white": "remaining native sprite, HD actors composited later",
+    "green": "terrain only",
+    "yellow": "terrain and old world scene",
+    "magenta": "world scene outside candidate terrain"
+  },
+  "reports": [
+    {
+      "mode": "solo",
+      "samples": [
+        {
+          "frame": 12600,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 476208,
+            "protectedWrites": 0,
+            "luma": 53.483583867302514,
+            "travelX": 0,
+            "travelY": -36,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -85.94640416740414,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -85.94640416740414,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 12900,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53520,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 630864,
+            "protectedWrites": 0,
+            "luma": 54.1516875228142,
+            "travelX": 0,
+            "travelY": -249,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -83.26397826248409,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -83.26397826248409,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 13200,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 282852,
+            "protectedWrites": 0,
+            "luma": 54.06858473399069,
+            "travelX": 0,
+            "travelY": -549,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -79.49734238865302,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -79.49734238865302,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "tank",
+              "x": 64,
+              "y": -11
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 13500,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 247896,
+            "protectedWrites": 0,
+            "luma": 54.154168819921104,
+            "travelX": 0,
+            "travelY": -578,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -79.13439942481739,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -79.13439942481739,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "tank",
+              "x": 64,
+              "y": 18
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 13800,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 247896,
+            "protectedWrites": 0,
+            "luma": 53.97601256487973,
+            "travelX": 0,
+            "travelY": -578,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -79.13439942481739,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -79.13439942481739,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "tank",
+              "x": 64,
+              "y": 18
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 14100,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 247896,
+            "protectedWrites": 0,
+            "luma": 54.36149662835695,
+            "travelX": 0,
+            "travelY": -578,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -79.13439942481739,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -79.13439942481739,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "tank",
+              "x": 64,
+              "y": 18
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 14400,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53504,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 158616,
+            "protectedWrites": 0,
+            "luma": 49.43386271499199,
+            "travelX": 0,
+            "travelY": -818,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -76.14181361206806,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -76.14181361206806,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "tank",
+              "x": 0,
+              "y": 18
+            },
+            {
+              "id": 1,
+              "kind": "tank",
+              "x": 128,
+              "y": 18
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [
+        {
+          "id": 0,
+          "kind": "tank",
+          "x": 64,
+          "y": -11,
+          "first": 13200,
+          "last": 16440,
+          "samples": 40,
+          "effectivePixels": {
+            "w": 753,
+            "h": 526
+          },
+          "density": 7.84375,
+          "image": "/hdpack/props/overhead-tank/body-states-v1.png",
+          "bounds": {
+            "x": 16,
+            "y": 0,
+            "w": 96,
+            "h": 64
+          }
+        },
+        {
+          "id": 2,
+          "kind": "tank",
+          "x": 64,
+          "y": 49,
+          "first": 14160,
+          "last": 16800,
+          "samples": 11,
+          "effectivePixels": {
+            "w": 753,
+            "h": 429
+          },
+          "density": 7.660714285714286,
+          "image": "/hdpack/props/overhead-tank/body-states-v1.png",
+          "bounds": {
+            "x": 16,
+            "y": 8,
+            "w": 96,
+            "h": 56
+          }
+        },
+        {
+          "id": 1,
+          "kind": "tank",
+          "x": 128,
+          "y": 18,
+          "first": 14400,
+          "last": 16080,
+          "samples": 3,
+          "effectivePixels": {
+            "w": 753,
+            "h": 526
+          },
+          "density": 7.84375,
+          "image": "/hdpack/props/overhead-tank/body-states-v1.png",
+          "bounds": {
+            "x": 16,
+            "y": 0,
+            "w": 96,
+            "h": 64
+          }
+        },
+        {
+          "id": 0,
+          "kind": "turret",
+          "x": 0,
+          "y": 63,
+          "first": 17280,
+          "last": 18360,
+          "samples": 4,
+          "image": "/hdpack/props/overhead-turret/body-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 64,
+            "h": 64
+          },
+          "effectivePixels": {
+            "w": 466,
+            "h": 483
+          },
+          "density": 7.28125
+        },
+        {
+          "id": 3,
+          "kind": "turret",
+          "x": 64,
+          "y": 20,
+          "first": 17400,
+          "last": 17400,
+          "samples": 1,
+          "image": "/hdpack/props/overhead-turret/body-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 64,
+            "h": 64
+          },
+          "effectivePixels": {
+            "w": 465,
+            "h": 484
+          },
+          "density": 7.265625
+        },
+        {
+          "id": 4,
+          "kind": "turret",
+          "x": 64,
+          "y": 119,
+          "first": 17520,
+          "last": 18360,
+          "samples": 3,
+          "image": "/hdpack/props/overhead-turret/body-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 64,
+            "h": 64
+          },
+          "effectivePixels": {
+            "w": 466,
+            "h": 483
+          },
+          "density": 7.28125
+        }
+      ],
+      "terminal": {
+        "frame": 21193,
+        "stage": 3,
+        "parity": true
+      }
+    },
+    {
+      "mode": "coop",
+      "samples": [
+        {
+          "frame": 6900,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 608796,
+            "protectedWrites": 0,
+            "luma": 54.318665535245366,
+            "travelX": 0,
+            "travelY": -164,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -84.33399390825636,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -84.33399390825636,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 7200,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 273636,
+            "protectedWrites": 0,
+            "luma": 54.000183839051815,
+            "travelX": 0,
+            "travelY": -376,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -81.66714246828718,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -81.66714246828718,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 7500,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 247896,
+            "protectedWrites": 0,
+            "luma": 53.96563699851312,
+            "travelX": 0,
+            "travelY": -578,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -79.13439942481739,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -79.13439942481739,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "tank",
+              "x": 64,
+              "y": 18
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 7800,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51328,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 17424,
+            "protectedWrites": 0,
+            "luma": 54.90759690082516,
+            "travelX": 0,
+            "travelY": -734,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -77.18676132938309,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -77.18676132938309,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [
+            {
+              "id": 2,
+              "kind": "tank",
+              "x": 64,
+              "y": 174
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 8100,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 158616,
+            "protectedWrites": 0,
+            "luma": 49.349885283963495,
+            "travelX": 0,
+            "travelY": -818,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -76.14181361206806,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -76.14181361206806,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "tank",
+              "x": 0,
+              "y": 18
+            },
+            {
+              "id": 0,
+              "kind": "tank",
+              "x": 128,
+              "y": 18
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 8400,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 48896,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 532800,
+            "protectedWrites": 0,
+            "luma": 54.23919632047294,
+            "travelX": 0,
+            "travelY": -946,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -74.5554486422701,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -74.5554486422701,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [
+            {
+              "id": 2,
+              "kind": "tank",
+              "x": 0,
+              "y": 146
+            },
+            {
+              "id": 2,
+              "kind": "tank",
+              "x": 128,
+              "y": 146
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 8700,
+          "stage": 2,
+          "overhead": true,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 48896,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 532800,
+            "protectedWrites": 0,
+            "luma": 54.39821677354862,
+            "travelX": 0,
+            "travelY": -946,
+            "candidatePlacement": {
+              "x": -441.60000000000014,
+              "y": -74.5554486422701,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            },
+            "legacyPlacement": {
+              "x": -441.60000000000014,
+              "y": -74.5554486422701,
+              "w": 2419.2000000000003,
+              "h": 1612.8000000000002
+            }
+          },
+          "props": [
+            {
+              "id": 2,
+              "kind": "tank",
+              "x": 0,
+              "y": 146
+            },
+            {
+              "id": 2,
+              "kind": "tank",
+              "x": 128,
+              "y": 146
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [
+        {
+          "id": 0,
+          "kind": "tank",
+          "x": 64,
+          "y": 18,
+          "first": 7440,
+          "last": 8100,
+          "samples": 8,
+          "effectivePixels": {
+            "w": 753,
+            "h": 526
+          },
+          "density": 7.84375,
+          "image": "/hdpack/props/overhead-tank/body-states-v1.png",
+          "bounds": {
+            "x": 16,
+            "y": 0,
+            "w": 96,
+            "h": 64
+          }
+        },
+        {
+          "id": 2,
+          "kind": "tank",
+          "x": 64,
+          "y": 34,
+          "first": 7560,
+          "last": 25800,
+          "samples": 301,
+          "effectivePixels": {
+            "w": 753,
+            "h": 429
+          },
+          "density": 7.660714285714286,
+          "image": "/hdpack/props/overhead-tank/body-states-v1.png",
+          "bounds": {
+            "x": 16,
+            "y": 8,
+            "w": 96,
+            "h": 56
+          }
+        },
+        {
+          "id": 1,
+          "kind": "turret",
+          "x": 0,
+          "y": 40,
+          "first": 26280,
+          "last": 27360,
+          "samples": 3,
+          "image": "/hdpack/props/overhead-turret/body-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 64,
+            "h": 64
+          },
+          "effectivePixels": {
+            "w": 466,
+            "h": 483
+          },
+          "density": 7.28125
+        },
+        {
+          "id": 2,
+          "kind": "turret",
+          "x": 64,
+          "y": -9,
+          "first": 26400,
+          "last": 26400,
+          "samples": 1,
+          "image": "/hdpack/props/overhead-turret/body-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 64,
+            "h": 64
+          },
+          "effectivePixels": {
+            "w": 466,
+            "h": 482
+          },
+          "density": 7.28125
+        },
+        {
+          "id": 0,
+          "kind": "turret",
+          "x": 0,
+          "y": 149,
+          "first": 26520,
+          "last": 27480,
+          "samples": 2,
+          "image": "/hdpack/props/overhead-turret/body-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 64,
+            "h": 64
+          },
+          "effectivePixels": {
+            "w": 466,
+            "h": 483
+          },
+          "density": 7.28125
+        },
+        {
+          "id": 5,
+          "kind": "turret",
+          "x": 64,
+          "y": 21,
+          "first": 26520,
+          "last": 26640,
+          "samples": 2,
+          "image": "/hdpack/props/overhead-turret/body-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 64,
+            "h": 64
+          },
+          "effectivePixels": {
+            "w": 465,
+            "h": 483
+          },
+          "density": 7.265625
+        },
+        {
+          "id": 3,
+          "kind": "turret",
+          "x": 192,
+          "y": 44,
+          "first": 27360,
+          "last": 27360,
+          "samples": 1,
+          "image": "/hdpack/props/overhead-turret/body-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 64,
+            "h": 64
+          },
+          "effectivePixels": {
+            "w": 465,
+            "h": 484
+          },
+          "density": 7.265625
+        },
+        {
+          "id": 4,
+          "kind": "turret",
+          "x": 192,
+          "y": 157,
+          "first": 27480,
+          "last": 27480,
+          "samples": 1,
+          "image": "/hdpack/props/overhead-turret/body-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 64,
+            "h": 64
+          },
+          "effectivePixels": {
+            "w": 466,
+            "h": 483
+          },
+          "density": 7.28125
+        }
+      ],
+      "terminal": {
+        "frame": 29490,
+        "stage": 3,
+        "parity": true
+      }
+    }
+  ]
+}

@@ -7,6 +7,8 @@ interface DepthPlane {stage:number;image:string;view:'side'|'overhead'}
 /** Decorative depth only. Native terrain, sprites and HUD are never removed.
  * Pan over a bounded image once; native frame advancement drives atmosphere. */
 export class NativeDepthRenderer {
+ public overheadLocked=new URLSearchParams(location.search).get('depth')==='v2';
+ public placement:{x:number;y:number;w:number;h:number}|null=null;
  public readyStages:number[]=[];
  public changedPixels=0;
  private planes=new Map<number,{image:HTMLCanvasElement;view:DepthPlane['view']}>();
@@ -51,10 +53,11 @@ export class NativeDepthRenderer {
   c.globalCompositeOperation='destination-in';c.imageSmoothingEnabled=false;c.drawImage(this.mask,0,0,width,height);
   c.globalCompositeOperation='source-over';ctx.drawImage(this.layer,0,0);
  }
- /** Also used beneath fully replaced authored foreground modules. */
- public renderBackdrop(c:CanvasRenderingContext2D,core:NesCore,width:number,height:number):void{
+ /** Read-only camera observation; capture tools can track every native frame
+  * without having to paint a full-resolution scene at that frequency. */
+ public trackCamera(core:NesCore):void{
   const scene=core.nativeScene.scene;if(!scene?.supported)return;
-  const plane=this.planes.get(scene.stage+1);if(!plane||(plane.view==='overhead')!==scene.overhead)return;
+  if(!this.planes.has(scene.stage+1))return;
   const camera=scene.camera,dma=core.nativeScene.dmaCount;
   if(!this.last||this.last.stage!==scene.stage||dma<this.last.dma){this.travelX=0;this.travelY=0;}
   else if(dma!==this.last.dma){
@@ -63,11 +66,18 @@ export class NativeDepthRenderer {
    if(Math.abs(dx)<=16)this.travelX+=dx;if(Math.abs(dy)<=16)this.travelY+=dy;
   }
   this.last={stage:scene.stage,x:camera.x,y:camera.y,dma};
+ }
+ /** Also used beneath fully replaced authored foreground modules. */
+ public renderBackdrop(c:CanvasRenderingContext2D,core:NesCore,width:number,height:number):void{
+  const scene=core.nativeScene.scene;if(!scene?.supported)return;
+  const plane=this.planes.get(scene.stage+1);if(!plane||(plane.view==='overhead')!==scene.overhead)return;
+  this.trackCamera(core);
   const image=plane.image,overscan=plane.view==='overhead'?1.12:1.28;
   const scale=Math.max(width/image.width,height/image.height)*overscan,dw=image.width*scale,dh=image.height*scale;
   const strength=plane.view==='overhead'?0.035:0.16;
-  const x=(width-dw)/2-Math.tanh(this.travelX*strength/256)*(dw-width)/2;
+  const x=(width-dw)/2-(this.overheadLocked&&plane.view==='overhead'?0:Math.tanh(this.travelX*strength/256)*(dw-width)/2);
   const y=(height-dh)/2-Math.tanh(this.travelY*strength/240)*(dh-height)/2;
+  this.placement={x,y,w:dw,h:dh};
   c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';c.drawImage(image,x,y,dw,dh);
   this.lightning.render(c,scene.stage+1,core.nativeScene.atmosphereFrame,x,y,dw,dh);
   this.industrial.render(c,scene.stage+1,core.nativeScene.atmosphereFrame,x,y,dw,dh);

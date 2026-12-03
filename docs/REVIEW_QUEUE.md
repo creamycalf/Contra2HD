@@ -19,3 +19,8 @@
 - 候选：output/stage-1-environment的14组*-hd/native/depth/ownership.png。重点看坡面重影、天空重复、塔楼平台和角色接触；洋红色代表旧场景碰撞外覆盖，不是可删除区域。
 - 否定：旧远景实际显示密度不足6，verification/hd-kit/depth-runtime-density.json列出实际值及同纵横比最低原图尺寸。
 - 候选：隔离背景亮度及保留原生像素保护见stage-1-environment.json；色调与整关锚点仍待审。
+
+## 第2关
+- 候选：output/art-gate/stage-2-materials/comparison.png；四种材质通过，原图在assets/candidates/stage-2-materials；完整提示词provenance.json。
+- 候选：output/stage-2-environment的solo/coop-*-hd.png与*-depthOff.png；当前路线横向相机累计为0，图片相同。看俯视设施风格、背景暗部及坦克/炮塔接触；不添加地平线。
+- 候选：独立渲染横向偏移诊断verification/hd-kit/stage-2-depth-lock.json，开关默认关闭。

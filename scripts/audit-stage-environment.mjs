@@ -14,7 +14,7 @@ try{
  for(const mode of ['solo','coop']){
   const frames=fs.readFileSync(`output/controller-validation/${mode}-eight-stages-fullcredits.fm2`,'utf8').split(/\r?\n/).filter(l=>l.startsWith('|')).map(l=>l.split('|').slice(2,4).map(p=>[...p].reduce((m,c,i)=>m|(c!=='.'&&c!==' '?1<<(7-i):0),0)));
   const page=await browser.newPage({viewport:{width:1536,height:1440}});
-  await page.goto('http://127.0.0.1:5189/?terrain=v2');
+  await page.goto('http://127.0.0.1:5189/?terrain=v2&depth=v2');
   await page.evaluate(async()=>{
    const {NesCore}=await import('/src/emu/NesCore.ts'),{NativeHdRenderer}=await import('/src/render/NativeHdRenderer.ts');
    const core=new NesCore(),baseline=new NesCore(),rom=await(await fetch('/roms/superc.nes')).arrayBuffer();
@@ -30,18 +30,21 @@ try{
     for(let n=0;n<240&&l.frame<frames.length;n++){
      const target=l.frame+1,s=core.nativeScene.scene,active=s?.stage===stage-1&&s.gameRoutine===4;
      const sample=active&&(stage===1?[600,1400,2100,2600,2721,2800,3000].includes(target):(s.levelRoutine===3&&(l.start===null||target-l.start>=300&&l.samples.length<7&&target%300===0)));
-     const observe=sample||(active&&target%30===0);
+     const observe=sample||(active&&target%120===0);
      for(const c of [core,baseline]){c.nativeBackground.enabled=observe;const pad=frames[l.frame];for(let p=1;p<=2;p++)for(let b=0;b<8;b++)c.nes[pad[p-1]&(1<<b)?'buttonDown':'buttonUp'](p,b);c.stepFrame();}l.frame++;
      const now=core.nativeScene.scene;
+     if(now?.stage===stage-1&&now.gameRoutine===4)r.depth.trackCamera(core);
      if(now?.stage===stage-1&&now.gameRoutine===4&&l.start===null)l.start=l.frame;
      if(observe&&now?.stage===stage-1&&now.levelRoutine===3){
       const before=sample?JSON.stringify(core.nes.toJSON()):null;
       r.render();
-      for(const prop of r.worldProps.drawn){const key=`${prop.kind}/${prop.id}`,f=r.worldProps.frames.find(f=>f.id===prop.id&&f.kind===prop.kind);
+      for(const prop of r.worldProps.drawn){const key=`${prop.kind}/${prop.id}`,f=r.worldProps.frames.find(f=>f.id===prop.id&&(f.kind||'tank')===prop.kind&&(f.stage||2)===stage);
        const found=l.seenProps.get(key)||{...prop,first:l.frame,last:l.frame,samples:0,image:f?.image,bounds:f?.bounds,effectivePixels:f?{w:f.bitmap.width,h:f.bitmap.height}:null,density:f?Math.min(f.bitmap.width/f.bounds.w,f.bitmap.height/f.bounds.h):null};found.last=l.frame;found.samples++;l.seenProps.set(key,found);
       }
       if(sample){
        const hd=canvas.toDataURL();r.render();const stable=hd===canvas.toDataURL();
+       const candidatePlacement=r.depth.placement;
+       r.depth.overheadLocked=false;r.render();const depthOff=canvas.toDataURL(),legacyPlacement=r.depth.placement;r.depth.overheadLocked=true;
        const native=document.createElement('canvas');native.width=256;native.height=240;const nc=native.getContext('2d');nc.putImageData(new ImageData(new Uint8ClampedArray(core.frameBuffer.buffer.slice(0)),256,240),0,0);
        const ownership=document.createElement('canvas');ownership.width=256;ownership.height=240;const oc=ownership.getContext('2d'),im=oc.createImageData(256,240);
        const counts={terrain:0,sceneOutsideTerrain:0,intersection:0,sprite:0},tiles=[];
@@ -50,19 +53,20 @@ try{
        for(const row of core.nativeBackground.rows){if(!row||row.y%8!==0||row.y<8||row.y>=232)continue;for(let col=0;col<32;col++){const tile=core.nativeBackground.tiles[row.tiles[col]];tiles.push({x:col*8-row.fineX,y:row.y,chr:row.indices[col],palette:row.palettes[col],signature:tile?.signature});}}
        const dc=document.createElement('canvas');dc.width=1536;dc.height=1440;r.depth.render(dc.getContext('2d'),core,1536,1440);const a=dc.getContext('2d').getImageData(0,0,1536,1440).data;let painted=0,protectedWrites=0,luma=0;
        for(let y=0;y<1440;y++)for(let x=0;x<1536;x++){const i=(y*1536+x)*4;if(!a[i+3])continue;painted++;luma+=.2126*a[i]+.7152*a[i+1]+.0722*a[i+2];const nx=Math.floor(x/6),ny=Math.floor(y/6),pi=ny*256+nx;if(nx<8||nx>=248||ny<8||ny>=232||core.presentation.spriteVisible[pi]||core.presentation.backgroundOpaque[pi]||!core.presentation.backgroundEmpty[pi])protectedWrites++;}
-       const result={frame:l.frame,stage:now.stage+1,overhead:now.overhead,counts,depth:{painted,protectedWrites,luma:painted?luma/painted:null,travelX:r.depth.travelX,travelY:r.depth.travelY},props:r.worldProps.drawn,readOnly:before===JSON.stringify(core.nes.toJSON()),parity:before===JSON.stringify(baseline.nes.toJSON()),stable};
-       l.samples.push(result);captures.push({result,tiles,hd,native:native.toDataURL(),ownership:ownership.toDataURL(),depth:dc.toDataURL()});
+       if(now.overhead&&candidatePlacement&&Math.abs(candidatePlacement.x-(1536-candidatePlacement.w)/2)>.0001)throw Error('Overhead horizontal drift');
+       const result={frame:l.frame,stage:now.stage+1,overhead:now.overhead,counts,depth:{painted,protectedWrites,luma:painted?luma/painted:null,travelX:r.depth.travelX,travelY:r.depth.travelY,candidatePlacement,legacyPlacement},props:r.worldProps.drawn,readOnly:before===JSON.stringify(core.nes.toJSON()),parity:before===JSON.stringify(baseline.nes.toJSON()),stable};
+       l.samples.push(result);captures.push({result,tiles,hd,depthOff,native:native.toDataURL(),ownership:ownership.toDataURL(),depth:dc.toDataURL()});
       }
      }
      if(l.start!==null&&now?.gameRoutine===4&&now.stage===stage){return {done:true,captures,terminal:{frame:l.frame,stage:now.stage+1,parity:JSON.stringify(core.nes.toJSON())===JSON.stringify(baseline.nes.toJSON())},samples:l.samples,props:[...l.seenProps.values()]};}
     }
     return {done:l.frame>=frames.length,captures,frame:l.frame};
    },{frames,stage});
-   for(const capture of chunk.captures){for(const key of ['hd','native','ownership','depth'])fs.writeFileSync(`${out}/${mode}-${capture.result.frame}-${key}.png`,Buffer.from(capture[key].split(',')[1],'base64'));fs.writeFileSync(`${out}/${mode}-${capture.result.frame}-tiles.json`,JSON.stringify(capture.tiles));assert(capture.result.readOnly&&capture.result.parity&&capture.result.stable);assert.equal(capture.result.depth.protectedWrites,0);}
+   for(const capture of chunk.captures){for(const key of ['hd','depthOff','native','ownership','depth'])fs.writeFileSync(`${out}/${mode}-${capture.result.frame}-${key}.png`,Buffer.from(capture[key].split(',')[1],'base64'));fs.writeFileSync(`${out}/${mode}-${capture.result.frame}-tiles.json`,JSON.stringify(capture.tiles));assert(capture.result.readOnly&&capture.result.parity&&capture.result.stable);assert.equal(capture.result.depth.protectedWrites,0);}
    done=chunk.done;
    if(done){assert(chunk.terminal?.stage===stage+1&&chunk.terminal.parity);assert(chunk.samples.length>0);reports.push({mode,samples:chunk.samples,props:chunk.props,terminal:chunk.terminal});console.log(mode,stage,chunk.samples.length,chunk.props.length,chunk.terminal);}
   }
   await page.close();
  }
- fs.writeFileSync(`verification/hd-kit/stage-${stage}-environment.json`,JSON.stringify({status:'候选',scope:'Original power-on inputs; 30-frame prop observation and fixed image samples. Coverage proves renderer provenance only, never semantic ownership within generated art. Depth luminance is measured without an acceptance threshold. Prop bottom/pivot artwork alignment still needs independent reference.',legend:{white:'native sprite',green:'terrain only',yellow:'terrain and old world scene',magenta:'world scene outside candidate terrain'},reports},null,2));
+ fs.writeFileSync(`verification/hd-kit/stage-${stage}-environment.json`,JSON.stringify({status:'候选',scope:'Original power-on inputs; 120-frame prop observation and fixed image samples; per-frame depth camera observation. Internal world scene enabled. Coverage proves renderer provenance only, never semantic ownership within generated art. Depth luminance is measured without an acceptance threshold. Prop bottom/pivot artwork alignment still needs independent reference.',legend:{white:'remaining native sprite, HD actors composited later',green:'terrain only',yellow:'terrain and old world scene',magenta:'world scene outside candidate terrain'},reports},null,2));
 }finally{await browser.close();await server.close();}
