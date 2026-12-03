@@ -18,6 +18,13 @@
             570
           ]
         },
+        "shape": {
+          "status": "fail",
+          "aspect": 5.087301587301587,
+          "nativeAspect": 4,
+          "relativeError": 0.27182539682539675,
+          "maximum": 0.1
+        },
         "alpha": {
           "status": "pass",
           "opaqueBorderFraction": 0,
@@ -62,6 +69,13 @@
             1490,
             701
           ]
+        },
+        "shape": {
+          "status": "fail",
+          "aspect": 2.307101727447217,
+          "nativeAspect": 2,
+          "relativeError": 0.1535508637236085,
+          "maximum": 0.1
         },
         "alpha": {
           "status": "pass",
@@ -109,6 +123,13 @@
             1116,
             818
           ]
+        },
+        "shape": {
+          "status": "pass",
+          "aspect": 2.178173719376392,
+          "nativeAspect": 2,
+          "relativeError": 0.08908685968819596,
+          "maximum": 0.1
         },
         "alpha": {
           "status": "pass",
@@ -158,6 +179,13 @@
             739
           ]
         },
+        "shape": {
+          "status": "fail",
+          "aspect": 2.259141494435612,
+          "nativeAspect": 2,
+          "relativeError": 0.12957074721780604,
+          "maximum": 0.1
+        },
         "alpha": {
           "status": "pass",
           "opaqueBorderFraction": 0,
@@ -205,6 +233,13 @@
             915
           ]
         },
+        "shape": {
+          "status": "fail",
+          "aspect": 1.548335974643423,
+          "nativeAspect": 2,
+          "relativeError": 0.22583201267828845,
+          "maximum": 0.1
+        },
         "alpha": {
           "status": "pass",
           "opaqueBorderFraction": 0,
@@ -240,7 +275,7 @@
       "id": "sprite-15",
       "image": "assets\\candidates\\stage-2-effects\\round-2\\sprite-15.png",
       "sha256": "40b5501709566af8279c3909ec1ac83e9fcad1aa888fd72cc2f0aa2b9c71e9ca",
-      "status": "pass",
+      "status": "fail",
       "checks": {
         "density": {
           "status": "pass",
@@ -252,6 +287,13 @@
             699,
             1076
           ]
+        },
+        "shape": {
+          "status": "fail",
+          "aspect": 0.16331096196868009,
+          "nativeAspect": 0.5,
+          "relativeError": 0.6733780760626398,
+          "maximum": 0.1
         },
         "alpha": {
           "status": "pass",
@@ -279,5 +321,5 @@
       }
     }
   ],
-  "scope": "Six independent checks. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
+  "scope": "Six independent checks plus optional declared native-aspect check. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
 }

@@ -19,7 +19,7 @@ export async function gate(configPath,output='output/art-gate') {
   if(child.status!==0) throw Error(child.stderr||child.stdout||'Python image checks failed');
   const results=JSON.parse(fs.readFileSync(path.join(output,'image-results.json')));
   const report={status:results.every(r=>r.status==='pass')?'pass':'fail',assets:results,
-    scope:'Six independent checks. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry.'};
+    scope:'Six independent checks plus optional declared native-aspect check. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry.'};
   fs.writeFileSync(path.join(output,'report.json'),JSON.stringify(report,null,2));
   console.log(JSON.stringify({assets:results.length,counts:Object.fromEntries(['pass','fail','needs-evidence'].map(s=>[s,results.filter(r=>r.status===s).length])),output}));
   return report;

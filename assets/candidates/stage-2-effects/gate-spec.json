@@ -29,7 +29,8 @@
             -7
           ]
         }
-      ]
+      ],
+      "nativeAspectTolerance": 0.1
     },
     {
       "id": "sprite-16",
@@ -60,7 +61,8 @@
             -3
           ]
         }
-      ]
+      ],
+      "nativeAspectTolerance": 0.1
     },
     {
       "id": "sprite-54",
@@ -106,7 +108,8 @@
             32
           ]
         }
-      ]
+      ],
+      "nativeAspectTolerance": 0.1
     },
     {
       "id": "sprite-55",
@@ -197,7 +200,8 @@
             32
           ]
         }
-      ]
+      ],
+      "nativeAspectTolerance": 0.1
     },
     {
       "id": "sprite-56",
@@ -288,7 +292,8 @@
             32
           ]
         }
-      ]
+      ],
+      "nativeAspectTolerance": 0.1
     },
     {
       "id": "sprite-57",
@@ -379,7 +384,8 @@
             32
           ]
         }
-      ]
+      ],
+      "nativeAspectTolerance": 0.1
     },
     {
       "id": "sprite-58",
@@ -470,7 +476,8 @@
             32
           ]
         }
-      ]
+      ],
+      "nativeAspectTolerance": 0.1
     }
   ]
 }

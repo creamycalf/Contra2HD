@@ -17,6 +17,15 @@ def run(spec):
     if spec.get('localDensity') is not None: density=min(density if density is not None else math.inf,spec['localDensity'])
     if density is None: pending('density','native display bounds missing')
     else: result('density',density>=6,value=density,minimum=6,alphaCrop=box)
+    if 'nativeAspectTolerance' in spec:
+        tolerance=spec['nativeAspectTolerance']
+        if not isinstance(tolerance,(int,float)) or not math.isfinite(tolerance) or tolerance<0:
+            raise ValueError('nativeAspectTolerance must be finite and nonnegative')
+        if not box or not bounds or min(bounds)<=0: pending('shape','native bounds and alpha crop required')
+        else:
+            aspect=(box[2]-box[0])/(box[3]-box[1]); target=bounds[0]/bounds[1]
+            deviation=abs(aspect/target-1)
+            result('shape',deviation<=tolerance,aspect=aspect,nativeAspect=target,relativeError=deviation,maximum=tolerance)
     if spec.get('transparent'):
         border=np.concatenate([a[0,:,3],a[-1,:,3],a[:,0,3],a[:,-1,3]])
         result('alpha',box is not None and bool((a[:,:,3]==0).any()) and float((border>=96).mean())<=.01,

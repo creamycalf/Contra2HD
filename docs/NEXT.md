@@ -8,3 +8,4 @@
 阻塞：旧地形所有权/塔楼8px、全部旧远景密度不足、第2关电极/激光、第4关8种原图。
 证据：verification/hd-kit/stage-5-*；媒体output/stage-5-environment。
 图片音频仅本地，不覆盖正式素材、不推送远端，继续队列。
+已安装：art-gate可选shape检查；第2关13张重审均失败，第6关流程核对仍在运行。

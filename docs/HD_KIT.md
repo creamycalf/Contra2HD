@@ -53,6 +53,7 @@ Python用py，依赖Pillow/numpy。报告report.json包含全部绑定，compari
 - tone：alpha有效区域平均亮度必须在toneRange内；历史关卡未批准范围时不自动判通过。
 - foot：requiresFoot=true必须提供独立footMask；仅适用于透明地面轮廓的同尺寸alpha比较，要求有效列一致、顶边偏差≤1原生像素。不能把整张不透明场景当可站立轮廓。
 - anchors：requiresAnchors=true必须给出独立测量的pixel/native/scale/origin；投影误差≤1原生像素，比例必须有效。
+- shape（可选）：nativeAspectTolerance指定有效alpha裁切与nativeSize的纵横比相对误差阈值。例如0.1表示10%；仅用于明确需要匹配整体轮廓比例的候选。缺参考不猜测，不取代锚点或内部形状检查。第2关激光的中心/密度通过而形状失败由此拒绝。
 
 材质本身无需落脚或枪口锚点，最终合成地形和角色另做相应检查。不得复制图像自身作为落脚参考以证明正式素材通过。
 检查结果是pass/fail/needs-evidence/not-applicable，项目状态仍只用已安装/候选/否定/未开始。
