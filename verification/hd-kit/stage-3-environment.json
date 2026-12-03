@@ -1,0 +1,735 @@
+{
+  "status": "候选",
+  "scope": "Original power-on inputs; 120-frame prop observation and fixed image samples; per-frame depth camera observation. Internal world scene enabled. Coverage proves renderer provenance only, never semantic ownership within generated art. Depth luminance is measured without an acceptance threshold. Prop bottom/pivot artwork alignment still needs independent reference.",
+  "legend": {
+    "white": "remaining native sprite, HD actors composited later",
+    "green": "terrain only",
+    "yellow": "terrain and old world scene",
+    "magenta": "world scene outside candidate terrain"
+  },
+  "reports": [
+    {
+      "mode": "solo",
+      "samples": [
+        {
+          "frame": 21600,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 423360,
+            "protectedWrites": 0,
+            "luma": 68.40863121267918,
+            "travelX": 143,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -669.1662553093524,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -669.1662553093524,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 21900,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 420408,
+            "protectedWrites": 0,
+            "luma": 68.03197132737154,
+            "travelX": 424,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -773.5088479855349,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -773.5088479855349,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 22200,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52672,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 431820,
+            "protectedWrites": 0,
+            "luma": 68.99111457597007,
+            "travelX": 663,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -855.3560789522935,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -855.3560789522935,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 2,
+              "kind": "grass-turret",
+              "x": 137,
+              "y": 160
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 22500,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52632,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 422172,
+            "protectedWrites": 0,
+            "luma": 68.1997282353938,
+            "travelX": 851,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -913.4979351332717,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -913.4979351332717,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 2,
+              "kind": "grass-turret",
+              "x": 77,
+              "y": 160
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 22800,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 414108,
+            "protectedWrites": 0,
+            "luma": 67.7815543191498,
+            "travelX": 1151,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -993.1911255744108,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -993.1911255744108,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 23100,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51712,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 428544,
+            "protectedWrites": 0,
+            "luma": 67.95980154708931,
+            "travelX": 1264,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -1018.9265116909064,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1018.9265116909064,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "ground-mortar",
+              "x": 176,
+              "y": 128
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 23400,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 425844,
+            "protectedWrites": 0,
+            "luma": 70.43521872515123,
+            "travelX": 1475,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -1060.9356103357818,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1060.9356103357818,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [
+        {
+          "id": 2,
+          "kind": "grass-turret",
+          "x": 89,
+          "y": 160,
+          "first": 21720,
+          "last": 22560,
+          "samples": 9,
+          "image": "/hdpack/props/grass-turret/body-states-v1.png",
+          "bounds": {
+            "x": 16,
+            "y": 8,
+            "w": 40,
+            "h": 24
+          },
+          "effectivePixels": {
+            "w": 640,
+            "h": 321
+          },
+          "density": 13.375
+        },
+        {
+          "id": 0,
+          "kind": "ground-mortar",
+          "x": 176,
+          "y": 128,
+          "first": 22920,
+          "last": 23160,
+          "samples": 4,
+          "image": "/hdpack/props/ground-mortar/body-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 18,
+            "w": 32,
+            "h": 46
+          },
+          "effectivePixels": {
+            "w": 478,
+            "h": 645
+          },
+          "density": 14.021739130434783
+        },
+        {
+          "id": 2,
+          "kind": "ground-mortar",
+          "x": 30,
+          "y": 128,
+          "first": 23280,
+          "last": 23280,
+          "samples": 1,
+          "image": "/hdpack/props/ground-mortar/body-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 48,
+            "w": 32,
+            "h": 16
+          },
+          "effectivePixels": {
+            "w": 500,
+            "h": 220
+          },
+          "density": 13.75
+        }
+      ],
+      "terminal": {
+        "frame": 33447,
+        "stage": 4,
+        "parity": true
+      }
+    },
+    {
+      "mode": "coop",
+      "samples": [
+        {
+          "frame": 30000,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53056,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 407952,
+            "protectedWrites": 0,
+            "luma": 68.17516812663115,
+            "travelX": 265,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -715.2396164843344,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -715.2396164843344,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 3,
+              "kind": "grass-turret",
+              "x": 87,
+              "y": 160
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 30300,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 427644,
+            "protectedWrites": 0,
+            "luma": 68.40836421181142,
+            "travelX": 530,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -810.7889725096643,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -810.7889725096643,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 30600,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51968,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 427752,
+            "protectedWrites": 0,
+            "luma": 68.1357248578504,
+            "travelX": 757,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -885.1788567730785,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -885.1788567730785,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 2,
+              "kind": "grass-turret",
+              "x": 171,
+              "y": 160
+            },
+            {
+              "id": 3,
+              "kind": "grass-turret",
+              "x": 43,
+              "y": 160
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 30900,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 426312,
+            "protectedWrites": 0,
+            "luma": 67.68111790095395,
+            "travelX": 1016,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -959.3766886344233,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -959.3766886344233,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 31200,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51712,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 428400,
+            "protectedWrites": 0,
+            "luma": 68.08033100745332,
+            "travelX": 1252,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -1016.303186047625,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1016.303186047625,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "ground-mortar",
+              "x": 188,
+              "y": 128
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 31500,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51712,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 428796,
+            "protectedWrites": 0,
+            "luma": 69.6823450783032,
+            "travelX": 1372,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -1041.3879498408423,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1041.3879498408423,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 2,
+              "kind": "ground-mortar",
+              "x": 68,
+              "y": 128
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 31800,
+          "stage": 3,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 424296,
+            "protectedWrites": 0,
+            "luma": 68.57842645606128,
+            "travelX": 1649,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -1090.0432188287314,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1090.0432188287314,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [
+        {
+          "id": 0,
+          "kind": "grass-turret",
+          "x": 191,
+          "y": 160,
+          "first": 29880,
+          "last": 29880,
+          "samples": 1,
+          "image": "/hdpack/props/grass-turret/body-states-v1.png",
+          "bounds": {
+            "x": 16,
+            "y": 16,
+            "w": 40,
+            "h": 16
+          },
+          "effectivePixels": {
+            "w": 581,
+            "h": 192
+          },
+          "density": 12
+        },
+        {
+          "id": 3,
+          "kind": "grass-turret",
+          "x": 87,
+          "y": 160,
+          "first": 30000,
+          "last": 30840,
+          "samples": 6,
+          "image": "/hdpack/props/grass-turret/body-states-v1.png",
+          "bounds": {
+            "x": 16,
+            "y": 16,
+            "w": 40,
+            "h": 16
+          },
+          "effectivePixels": {
+            "w": 626,
+            "h": 163
+          },
+          "density": 10.1875
+        },
+        {
+          "id": 2,
+          "kind": "grass-turret",
+          "x": 171,
+          "y": 160,
+          "first": 30600,
+          "last": 30600,
+          "samples": 1,
+          "image": "/hdpack/props/grass-turret/body-states-v1.png",
+          "bounds": {
+            "x": 16,
+            "y": 8,
+            "w": 40,
+            "h": 24
+          },
+          "effectivePixels": {
+            "w": 640,
+            "h": 321
+          },
+          "density": 13.375
+        },
+        {
+          "id": 0,
+          "kind": "ground-mortar",
+          "x": 188,
+          "y": 128,
+          "first": 31200,
+          "last": 31320,
+          "samples": 2,
+          "image": "/hdpack/props/ground-mortar/body-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 18,
+            "w": 32,
+            "h": 46
+          },
+          "effectivePixels": {
+            "w": 478,
+            "h": 645
+          },
+          "density": 14.021739130434783
+        },
+        {
+          "id": 2,
+          "kind": "ground-mortar",
+          "x": 128,
+          "y": 128,
+          "first": 31440,
+          "last": 31560,
+          "samples": 3,
+          "image": "/hdpack/props/ground-mortar/body-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 48,
+            "w": 32,
+            "h": 16
+          },
+          "effectivePixels": {
+            "w": 500,
+            "h": 220
+          },
+          "density": 13.75
+        }
+      ],
+      "terminal": {
+        "frame": 39816,
+        "stage": 4,
+        "parity": true
+      }
+    }
+  ]
+}

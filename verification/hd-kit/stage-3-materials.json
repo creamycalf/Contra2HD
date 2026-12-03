@@ -1,0 +1,186 @@
+{
+  "status": "fail",
+  "assets": [
+    {
+      "id": "soil",
+      "image": "assets\\candidates\\stage-3-materials\\soil.png",
+      "sha256": "1cea6d2461fce417cc33e9f2915f15d07e2ed19fdd2d0e1d3788ad415095d8b0",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "fail",
+          "edgeRms": [
+            16.88782887038304,
+            17.718244951087296
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "fail",
+          "meanLuminance": 45.5071797364224,
+          "range": [
+            50,
+            170
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    },
+    {
+      "id": "rock",
+      "image": "assets\\candidates\\stage-3-materials\\rock.png",
+      "sha256": "e729513b6a43cdd9bfbac86ba241c977cff566de22d6aaed40356cc93d06a5b3",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "fail",
+          "edgeRms": [
+            18.664368521667154,
+            20.648338132246973
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 113.43163358058042,
+          "range": [
+            50,
+            170
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    },
+    {
+      "id": "moss",
+      "image": "assets\\candidates\\stage-3-materials\\moss.png",
+      "sha256": "0756fe8f3d7759febf558717bb63bfede16adcc6fc21333b39d71b314fe8eab5",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "fail",
+          "edgeRms": [
+            17.518519478565906,
+            19.31855942965214
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 81.77457752493456,
+          "range": [
+            50,
+            170
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    },
+    {
+      "id": "water",
+      "image": "assets\\candidates\\stage-3-materials\\water.png",
+      "sha256": "56837aeeb465c6b90f51be7fab46bbc44902772b1b4a88c8734ddb1bdd329c0c",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            9.573417309365885,
+            9.429975704437625
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 58.11867097797414,
+          "range": [
+            50,
+            170
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    }
+  ],
+  "scope": "Six independent checks. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
+}

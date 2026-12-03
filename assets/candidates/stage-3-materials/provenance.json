@@ -1,0 +1,47 @@
+{
+  "status": "候选",
+  "round": 1,
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "soil",
+      "prompt": "Use case: stylized-concept. Generate an actual detailed2048x2048 opaque square seamless material swatch for Super C stage3 jungle in high detail physically shaded2.5D rendering: damp tropical jungle dark warm brown fine soil, tiny grains and subtle compressed organic matter. Texture only, no complete environment, no horizon, no platforms, no large cracks, no grid, no distinct objects, no perspective, no leaves silhouettes, no characters. Uniform diffuse front lighting, muted readable midtone mean luminance50..170, no vignette, no gradients, no shadows or bright spots. Opposite four edges must match both color and grain perfectly for seamless tiling. No border, text, watermark or checkerboard. Every pixel is surface texture. Material will tile every128 original pixels; produce real fine detail, not enlarged pixel art.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-60de022d-929c-4a92-8449-1b0aeabb3161.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-3-materials\\soil.png"
+    },
+    {
+      "id": "rock",
+      "prompt": "Use case: stylized-concept. Generate an actual detailed2048x2048 opaque square seamless material swatch for Super C stage3 jungle in high detail physically shaded2.5D rendering: weathered neutral warm grey tropical cliff rock microtexture with shallow irregular pores, subtle mineral grains. Texture only, no complete environment, no horizon, no platforms, no large cracks, no grid, no distinct objects, no perspective, no leaves silhouettes, no characters. Uniform diffuse front lighting, muted readable midtone mean luminance50..170, no vignette, no gradients, no shadows or bright spots. Opposite four edges must match both color and grain perfectly for seamless tiling. No border, text, watermark or checkerboard. Every pixel is surface texture. Material will tile every128 original pixels; produce real fine detail, not enlarged pixel art.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-4461f8a6-3ab3-4ec3-bc54-abfb0610b39f.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-3-materials\\rock.png"
+    },
+    {
+      "id": "moss",
+      "prompt": "Use case: stylized-concept. Generate an actual detailed2048x2048 opaque square seamless material swatch for Super C stage3 jungle in high detail physically shaded2.5D rendering: muted olive moss speckling weathered grey cliff rock, tiny fine plant fibers and rock pores, low contrast. Texture only, no complete environment, no horizon, no platforms, no large cracks, no grid, no distinct objects, no perspective, no leaves silhouettes, no characters. Uniform diffuse front lighting, muted readable midtone mean luminance50..170, no vignette, no gradients, no shadows or bright spots. Opposite four edges must match both color and grain perfectly for seamless tiling. No border, text, watermark or checkerboard. Every pixel is surface texture. Material will tile every128 original pixels; produce real fine detail, not enlarged pixel art.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-0352e73b-5878-40e2-9b61-8c2c25104ff0.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-3-materials\\moss.png"
+    },
+    {
+      "id": "water",
+      "prompt": "Use case: stylized-concept. Generate an actual detailed2048x2048 opaque square seamless material swatch for Super C stage3 jungle in high detail physically shaded2.5D rendering: deep muted blue teal tropical running water seen from directly above, fine soft horizontal flowing ripples and faint surface highlights, no foam balls. Texture only, no complete environment, no horizon, no platforms, no large cracks, no grid, no distinct objects, no perspective, no leaves silhouettes, no characters. Uniform diffuse front lighting, muted readable midtone mean luminance50..170, no vignette, no gradients, no shadows or bright spots. Opposite four edges must match both color and grain perfectly for seamless tiling. No border, text, watermark or checkerboard. Every pixel is surface texture. Material will tile every128 original pixels; produce real fine detail, not enlarged pixel art.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-90f55a67-9c75-4315-8e15-07d139870665.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-3-materials\\water.png"
+    }
+  ]
+}

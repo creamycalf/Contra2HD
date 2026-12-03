@@ -1,0 +1,58 @@
+{
+  "status": "候选",
+  "scope": "Current installed sources; original power-on SOLO inputs to stage 3; effects compared with native sprite/border/pool region protection; original START pause300frames/resume. These checks do not validate full-stage art geometry or source density.",
+  "results": [
+    {
+      "effect": "wind",
+      "exitCode": 0,
+      "report": {
+        "status": "PASS",
+        "scope": "Independent original power-on input to stage 3, followed by original START pause for 300 PPU frames and START resume. Effect differences checked against sprite/border mask; rendering checked read-only.",
+        "playback": {
+          "effects": 29078,
+          "best": {
+            "frame": 21550,
+            "clock": 209,
+            "changed": 29078
+          }
+        },
+        "pause": {
+          "nativePause": true,
+          "pausedPpuFrames": 300,
+          "frozen": true,
+          "renderStable": true,
+          "repeated": true,
+          "resumed": true,
+          "clockBefore": 210,
+          "clockAfter": 220
+        }
+      }
+    },
+    {
+      "effect": "water",
+      "exitCode": 0,
+      "report": {
+        "status": "PASS",
+        "scope": "Independent original power-on input to stage 3, followed by original START pause for 300 PPU frames and START resume. Effect differences checked against sprite/border mask; rendering checked read-only.",
+        "playback": {
+          "effects": 12022,
+          "best": {
+            "frame": 24151,
+            "clock": 2809,
+            "changed": 12022
+          }
+        },
+        "pause": {
+          "nativePause": true,
+          "pausedPpuFrames": 300,
+          "frozen": true,
+          "renderStable": true,
+          "repeated": true,
+          "resumed": true,
+          "clockBefore": 2859,
+          "clockAfter": 2869
+        }
+      }
+    }
+  ]
+}

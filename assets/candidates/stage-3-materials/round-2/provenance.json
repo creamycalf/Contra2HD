@@ -1,0 +1,47 @@
+{
+  "status": "候选",
+  "round": 2,
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "soil",
+      "prompt": "Use case: stylized-concept. Final second round seamless texture-only game material for Super C stage3 jungle: medium brown fine compressed jungle earth, tiny sparse grains only, no pebbles, no holes. Actual physically shaded fine detail at2048 square, opaque canvas, no perspective or scene objects. VERY low amplitude uniform microtexture, opposite edges exactly matched and same neutral brightness. No large cracks, pebbles, strong mottling, seams, rectangular blocks, vignetting or gradient. Absolutely uniform diffuse frontal illumination. Mean luminance80..130 to avoid crushed darks. Do not draw a grid. For edge material only horizontal tiling is necessary; others seamlessly repeat both directions. No ground silhouette, tree, vegetation object, character, text, border, shadow or watermark. Entire canvas usable. Keep opposite-edge grain differences very subtle; the prior attempt failed RMS12 due to rough contrasting edges. Fine material texture, not blur or pixel art.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-99c4064b-6899-4007-a3d2-908811255e56.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-3-materials\\round-2\\soil.png"
+    },
+    {
+      "id": "rock",
+      "prompt": "Use case: stylized-concept. Final second round seamless texture-only game material for Super C stage3 jungle: warm neutral grey fine grain worn cliff stone, shallow subtle pores only, no deep recesses or prominent facets. Actual physically shaded fine detail at2048 square, opaque canvas, no perspective or scene objects. VERY low amplitude uniform microtexture, opposite edges exactly matched and same neutral brightness. No large cracks, pebbles, strong mottling, seams, rectangular blocks, vignetting or gradient. Absolutely uniform diffuse frontal illumination. Mean luminance80..130 to avoid crushed darks. Do not draw a grid. For edge material only horizontal tiling is necessary; others seamlessly repeat both directions. No ground silhouette, tree, vegetation object, character, text, border, shadow or watermark. Entire canvas usable. Keep opposite-edge grain differences very subtle; the prior attempt failed RMS12 due to rough contrasting edges. Fine material texture, not blur or pixel art.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-c629b4b2-5198-463b-a65c-3ce15c78212c.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-3-materials\\round-2\\rock.png"
+    },
+    {
+      "id": "moss",
+      "prompt": "Use case: stylized-concept. Final second round seamless texture-only game material for Super C stage3 jungle: grey stone lightly dusted with small muted olive moss flecks, fine low contrast grain only. Actual physically shaded fine detail at2048 square, opaque canvas, no perspective or scene objects. VERY low amplitude uniform microtexture, opposite edges exactly matched and same neutral brightness. No large cracks, pebbles, strong mottling, seams, rectangular blocks, vignetting or gradient. Absolutely uniform diffuse frontal illumination. Mean luminance80..130 to avoid crushed darks. Do not draw a grid. For edge material only horizontal tiling is necessary; others seamlessly repeat both directions. No ground silhouette, tree, vegetation object, character, text, border, shadow or watermark. Entire canvas usable. Keep opposite-edge grain differences very subtle; the prior attempt failed RMS12 due to rough contrasting edges. Fine material texture, not blur or pixel art.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-dfd8b782-956d-4690-be5a-59dd017c54df.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-3-materials\\round-2\\moss.png"
+    },
+    {
+      "id": "edge",
+      "prompt": "Use case: stylized-concept. Final second round seamless texture-only game material for Super C stage3 jungle: horizontal narrow dark olive moss fringe across upper quarter over medium grey fine rock; uniform straight material swatch, not platform geometry. Actual physically shaded fine detail at2048 square, opaque canvas, no perspective or scene objects. VERY low amplitude uniform microtexture, opposite edges exactly matched and same neutral brightness. No large cracks, pebbles, strong mottling, seams, rectangular blocks, vignetting or gradient. Absolutely uniform diffuse frontal illumination. Mean luminance80..130 to avoid crushed darks. Do not draw a grid. For edge material only horizontal tiling is necessary; others seamlessly repeat both directions. No ground silhouette, tree, vegetation object, character, text, border, shadow or watermark. Entire canvas usable. Keep opposite-edge grain differences very subtle; the prior attempt failed RMS12 due to rough contrasting edges. Fine material texture, not blur or pixel art.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-3c7e4aa8-42b5-4ff3-b207-53a42eaa4b6a.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-3-materials\\round-2\\edge.png"
+    }
+  ]
+}

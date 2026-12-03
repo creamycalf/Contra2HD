@@ -100,3 +100,9 @@ Git素材策略：图片/音频仅本地保留，不再提交。508张图片已�
 - 候选：逐帧单双人合并115绑定，源图8项低密度；verification/hd-kit/stage-2-runtime-art.json。
 - 否定：电极两轮共10张锚点失败，第二轮偏差2.03~6.04；激光两张六项检查虽通过但比例明显偏离原框，不接入。
 - 候选：13张生图原图及提示词assets/candidates/stage-2-effects，精选测量verification/hd-kit/stage-2-effects*；现有解析激光保持，未覆盖正式图。
+
+## 第3关独立环境子项
+- 候选：单双人14组环境图只读/稳定/保护通过，原始终点33447/39816帧到第4关，独立核心一致；verification/hd-kit/stage-3-environment.json。
+- 候选：现有树叶/水流单人当前检查通过，暂停300帧冻结/恢复，verification/hd-kit/stage-3-dynamics.json；整关美术未终验。
+- 候选：两轮8张材质，water及第二轮soil/rock/moss通过，真实密度9.797，assets/candidates/stage-3-materials。
+- 否定：第二轮边沿横接缝RMS13.837>12，不再生成；旧整图分层和远景3.333密度仍阻塞地面/整关终验。

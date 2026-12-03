@@ -28,3 +28,8 @@
 ## 第2关角色与效果
 - 否定：output/art-gate/stage-2-effects/comparison.png与stage-2-effects-round-2/comparison.png。看两端杆和火花位置：两轮电极均锚点失败；激光中心检查通过但形状比例失败，不接入。
 - 候选：完整提示词与原图assets/candidates/stage-2-effects/provenance.json及round-2/provenance.json；内置image_gen两轮，正式素材保留。
+
+## 第3关
+- 候选：output/stage-3-environment的14组同帧原图/高清/背景，及output/stage-3-dynamics/wind/wind-active.png、water/water-active.png。看树林地面接触、水岸、角色遮挡；动态暂停/恢复证据verification/hd-kit/stage-3-dynamics.json。
+- 候选：output/art-gate/stage-3-materials/comparison.png及stage-3-materials-round-2/comparison.png；选首轮water、第二轮soil/rock/moss，密度9.797。
+- 否定：第二轮edge接缝失败，其他首轮失败原因见六项检查；提示词与来源assets/candidates/stage-3-materials/provenance.json和round-2/provenance.json，内置image_gen，原图仅本地。

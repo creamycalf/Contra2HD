@@ -1,0 +1,56 @@
+{
+  "assets": [
+    {
+      "id": "soil",
+      "image": "assets\\candidates\\stage-3-materials\\soil.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        50,
+        170
+      ]
+    },
+    {
+      "id": "rock",
+      "image": "assets\\candidates\\stage-3-materials\\rock.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        50,
+        170
+      ]
+    },
+    {
+      "id": "moss",
+      "image": "assets\\candidates\\stage-3-materials\\moss.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        50,
+        170
+      ]
+    },
+    {
+      "id": "water",
+      "image": "assets\\candidates\\stage-3-materials\\water.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        50,
+        170
+      ]
+    }
+  ]
+}
