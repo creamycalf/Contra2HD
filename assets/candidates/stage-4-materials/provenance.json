@@ -1,0 +1,20 @@
+{
+  "status": "候选",
+  "method": "Reuse original generated material files without resizing. Source prompts and actual generation are in stage-1-materials and stage-2-materials provenance; no new image calls.",
+  "repeatNative": 128,
+  "scope": "Material making range50..170, not final stage atmosphere approval.",
+  "assets": [
+    {
+      "id": "grey-steel",
+      "image": "assets/candidates/stage-2-materials/blue-steel.png"
+    },
+    {
+      "id": "red-steel",
+      "image": "assets/candidates/stage-1-materials/steel.png"
+    },
+    {
+      "id": "steel-edge",
+      "image": "assets/candidates/stage-1-materials/round-2/edge-band.png"
+    }
+  ]
+}

@@ -1,0 +1,1546 @@
+{
+  "status": "候选",
+  "scope": "Original power-on inputs; 120-frame prop observation and fixed image samples; per-frame depth camera observation. Internal world scene enabled. Coverage proves renderer provenance only, never semantic ownership within generated art. Depth luminance is measured without an acceptance threshold. Prop bottom/pivot artwork alignment still needs independent reference.",
+  "legend": {
+    "white": "remaining native sprite, HD actors composited later",
+    "green": "terrain only",
+    "yellow": "terrain and old world scene",
+    "magenta": "world scene outside candidate terrain"
+  },
+  "reports": [
+    {
+      "mode": "solo",
+      "samples": [
+        {
+          "frame": 33600,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1207008,
+            "protectedWrites": 0,
+            "luma": 37.8429182051756,
+            "travelX": 0,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 34080,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1207008,
+            "protectedWrites": 0,
+            "luma": 37.302878531569,
+            "travelX": 322,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -736.405295319068,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -736.405295319068,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 34440,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1214424,
+            "protectedWrites": 0,
+            "luma": 36.74567709796766,
+            "travelX": 495,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -798.6391477047126,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -798.6391477047126,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 34680,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51200,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1219572,
+            "protectedWrites": 0,
+            "luma": 37.26168381295605,
+            "travelX": 735,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -878.3306847889088,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -878.3306847889088,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 81,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 97,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 113,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 129,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 145,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 161,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 177,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 193,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 209,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 225,
+              "y": 16
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 34920,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51200,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1146420,
+            "protectedWrites": 0,
+            "luma": 34.76851302151366,
+            "travelX": 768,
+            "travelY": -37,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -196.62820831211107,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -196.62820831211107,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 35280,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51712,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 982620,
+            "protectedWrites": 0,
+            "luma": 35.53942296727685,
+            "travelX": 768,
+            "travelY": -290,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -163.1024598535927,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -163.1024598535927,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "shaft-rotating-gun",
+              "x": 32,
+              "y": 114
+            },
+            {
+              "id": 2,
+              "kind": "shaft-rotating-gun",
+              "x": 160,
+              "y": 114
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 35520,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51712,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 803052,
+            "protectedWrites": 0,
+            "luma": 36.61173343970659,
+            "travelX": 768,
+            "travelY": -488,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -138.23281432638248,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -138.23281432638248,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "shaft-rotating-gun",
+              "x": 128,
+              "y": 8
+            },
+            {
+              "id": 1,
+              "kind": "shaft-rotating-gun",
+              "x": 64,
+              "y": 40
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 36600,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 50976,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1096308,
+            "protectedWrites": 0,
+            "luma": 35.48463527642513,
+            "travelX": 768,
+            "travelY": -881,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -95.1602393736652,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -95.1602393736652,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 36720,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53568,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 976536,
+            "protectedWrites": 0,
+            "luma": 34.03590134919721,
+            "travelX": 768,
+            "travelY": -963,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -87.44202608866571,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -87.44202608866571,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 37680,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51712,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1069884,
+            "protectedWrites": 0,
+            "luma": 34.97008287747932,
+            "travelX": 768,
+            "travelY": -1203,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -67.50507533551763,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -67.50507533551763,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "shaft-rotating-gun",
+              "x": 64,
+              "y": 67
+            },
+            {
+              "id": 2,
+              "kind": "shaft-rotating-gun",
+              "x": 160,
+              "y": 67
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 38760,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1092060,
+            "protectedWrites": 0,
+            "luma": 35.70501282139481,
+            "travelX": 768,
+            "travelY": -1558,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -44.884022396646515,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -44.884022396646515,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 39480,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 48224,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1247364,
+            "protectedWrites": 0,
+            "luma": 34.80491072800895,
+            "travelX": 768,
+            "travelY": -1708,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -37.504729975637986,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -37.504729975637986,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 40440,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51712,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1329192,
+            "protectedWrites": 0,
+            "luma": 34.42953690016838,
+            "travelX": 768,
+            "travelY": -1948,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -27.945888682140605,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -27.945888682140605,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 1,
+              "kind": "shaft-rotating-gun",
+              "x": 192,
+              "y": 124
+            },
+            {
+              "id": 2,
+              "kind": "shaft-rotating-gun",
+              "x": 32,
+              "y": 124
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 41400,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1199952,
+            "protectedWrites": 0,
+            "luma": 35.309899823977,
+            "travelX": 768,
+            "travelY": -2188,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -20.685505023515248,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -20.685505023515248,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 42360,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1018764,
+            "protectedWrites": 0,
+            "luma": 34.70557029195446,
+            "travelX": 768,
+            "travelY": -2428,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -15.234800393758036,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -15.234800393758036,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 43320,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 0,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1419912,
+            "protectedWrites": 0,
+            "luma": 34.739234046499305,
+            "travelX": 768,
+            "travelY": -2680,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -11.005814831035593,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -11.005814831035593,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [
+        {
+          "id": 0,
+          "kind": "collapsible-ceiling",
+          "x": 201,
+          "y": 16,
+          "first": 34560,
+          "last": 36360,
+          "samples": 45,
+          "image": "/hdpack/props/collapsible-ceiling/coupler-v2.png",
+          "bounds": {
+            "x": 0,
+            "y": 1,
+            "w": 16,
+            "h": 14
+          },
+          "effectivePixels": {
+            "w": 1071,
+            "h": 968
+          },
+          "density": 66.9375
+        },
+        {
+          "id": 0,
+          "kind": "shaft-rotating-gun",
+          "x": 160,
+          "y": 53,
+          "first": 35160,
+          "last": 40320,
+          "samples": 22,
+          "image": "/hdpack/props/shaft-rotating-gun/body-states-v2.png",
+          "bounds": {
+            "x": 1,
+            "y": 1,
+            "w": 30,
+            "h": 30
+          },
+          "effectivePixels": {
+            "w": 481,
+            "h": 482
+          },
+          "density": 16.033333333333335
+        },
+        {
+          "id": 2,
+          "kind": "shaft-rotating-gun",
+          "x": 32,
+          "y": 53,
+          "first": 35160,
+          "last": 40800,
+          "samples": 12,
+          "image": "/hdpack/props/shaft-rotating-gun/body-states-v2.png",
+          "bounds": {
+            "x": 1,
+            "y": 1,
+            "w": 30,
+            "h": 30
+          },
+          "effectivePixels": {
+            "w": 475,
+            "h": 471
+          },
+          "density": 15.7
+        },
+        {
+          "id": 1,
+          "kind": "shaft-rotating-gun",
+          "x": 32,
+          "y": 195,
+          "first": 35400,
+          "last": 40800,
+          "samples": 10,
+          "image": "/hdpack/props/shaft-rotating-gun/body-states-v2.png",
+          "bounds": {
+            "x": 1,
+            "y": 1,
+            "w": 30,
+            "h": 30
+          },
+          "effectivePixels": {
+            "w": 471,
+            "h": 472
+          },
+          "density": 15.7
+        }
+      ],
+      "terminal": {
+        "frame": 47301,
+        "stage": 5,
+        "parity": true
+      }
+    },
+    {
+      "mode": "coop",
+      "samples": [
+        {
+          "frame": 40080,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1209312,
+            "protectedWrites": 0,
+            "luma": 37.65616100658797,
+            "travelX": 2,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -615.1679996000004,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -615.1679996000004,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 40320,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1213632,
+            "protectedWrites": 0,
+            "luma": 37.15539876603123,
+            "travelX": 242,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -706.6258004653523,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -706.6258004653523,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 40680,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1216800,
+            "protectedWrites": 0,
+            "luma": 36.684257912728576,
+            "travelX": 529,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -810.4441377022391,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -810.4441377022391,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 41040,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51200,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1173924,
+            "protectedWrites": 0,
+            "luma": 37.692093783952,
+            "travelX": 768,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 48,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 64,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 80,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 96,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 112,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 128,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 144,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 160,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 176,
+              "y": 16
+            },
+            {
+              "id": 0,
+              "kind": "collapsible-ceiling",
+              "x": 192,
+              "y": 16
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 41280,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51200,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1232820,
+            "protectedWrites": 0,
+            "luma": 36.61920762779062,
+            "travelX": 768,
+            "travelY": -84,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -190.32218661029682,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -190.32218661029682,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 41640,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51712,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 983844,
+            "protectedWrites": 0,
+            "luma": 35.55841866972264,
+            "travelX": 768,
+            "travelY": -292,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -162.84352792264053,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -162.84352792264053,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "shaft-rotating-gun",
+              "x": 32,
+              "y": 116
+            },
+            {
+              "id": 1,
+              "kind": "shaft-rotating-gun",
+              "x": 160,
+              "y": 116
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 41880,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51712,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 837612,
+            "protectedWrites": 0,
+            "luma": 36.464504810615004,
+            "travelX": 768,
+            "travelY": -493,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -137.62784261818666,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -137.62784261818666,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "shaft-rotating-gun",
+              "x": 128,
+              "y": 13
+            },
+            {
+              "id": 1,
+              "kind": "shaft-rotating-gun",
+              "x": 64,
+              "y": 45
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 42720,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 50176,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1195704,
+            "protectedWrites": 0,
+            "luma": 34.76407160988498,
+            "travelX": 768,
+            "travelY": -756,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -107.80416313445477,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -107.80416313445477,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 3,
+              "kind": "shaft-rotating-gun",
+              "x": 128,
+              "y": 100
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 43080,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 48008,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1100016,
+            "protectedWrites": 0,
+            "luma": 35.59180384540322,
+            "travelX": 768,
+            "travelY": -986,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -85.36025824414259,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -85.36025824414259,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 44040,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51712,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1082628,
+            "protectedWrites": 0,
+            "luma": 35.07271830566073,
+            "travelX": 768,
+            "travelY": -1226,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -65.79904551544664,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -65.79904551544664,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 1,
+              "kind": "shaft-rotating-gun",
+              "x": 160,
+              "y": 90
+            },
+            {
+              "id": 3,
+              "kind": "shaft-rotating-gun",
+              "x": 64,
+              "y": 90
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 45000,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 0,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1087416,
+            "protectedWrites": 0,
+            "luma": 35.15337934607546,
+            "travelX": 768,
+            "travelY": -1551,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -45.25765897101189,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -45.25765897101189,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 45480,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52064,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1253196,
+            "protectedWrites": 0,
+            "luma": 35.25693404662039,
+            "travelX": 768,
+            "travelY": -1695,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -38.09851676070426,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -38.09851676070426,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 46440,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 51712,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1308420,
+            "protectedWrites": 0,
+            "luma": 34.592674692224335,
+            "travelX": 768,
+            "travelY": -1935,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -28.400089895983854,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -28.400089895983854,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "shaft-rotating-gun",
+              "x": 192,
+              "y": 111
+            },
+            {
+              "id": 3,
+              "kind": "shaft-rotating-gun",
+              "x": 32,
+              "y": 111
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 47400,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1222848,
+            "protectedWrites": 0,
+            "luma": 34.80164304439129,
+            "travelX": 768,
+            "travelY": -2174,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -21.054907994400736,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -21.054907994400736,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 48360,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1020564,
+            "protectedWrites": 0,
+            "luma": 35.534344288953704,
+            "travelX": 768,
+            "travelY": -2412,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -15.550631393605158,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -15.550631393605158,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 49320,
+          "stage": 4,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 0,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1552104,
+            "protectedWrites": 0,
+            "luma": 34.40194288043276,
+            "travelX": 768,
+            "travelY": -2680,
+            "candidatePlacement": {
+              "x": -888.5720741368503,
+              "y": -11.005814831035593,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -888.5720741368503,
+              "y": -11.005814831035593,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [
+        {
+          "id": 0,
+          "kind": "collapsible-ceiling",
+          "x": 233,
+          "y": 16,
+          "first": 40800,
+          "last": 42600,
+          "samples": 33,
+          "image": "/hdpack/props/collapsible-ceiling/coupler-v2.png",
+          "bounds": {
+            "x": 0,
+            "y": 1,
+            "w": 16,
+            "h": 14
+          },
+          "effectivePixels": {
+            "w": 1071,
+            "h": 968
+          },
+          "density": 66.9375
+        },
+        {
+          "id": 0,
+          "kind": "shaft-rotating-gun",
+          "x": 32,
+          "y": 11,
+          "first": 41400,
+          "last": 46800,
+          "samples": 19,
+          "image": "/hdpack/props/shaft-rotating-gun/body-states-v2.png",
+          "bounds": {
+            "x": 1,
+            "y": 1,
+            "w": 30,
+            "h": 30
+          },
+          "effectivePixels": {
+            "w": 481,
+            "h": 482
+          },
+          "density": 16.033333333333335
+        },
+        {
+          "id": 1,
+          "kind": "shaft-rotating-gun",
+          "x": 160,
+          "y": 116,
+          "first": 41640,
+          "last": 46320,
+          "samples": 13,
+          "image": "/hdpack/props/shaft-rotating-gun/body-states-v2.png",
+          "bounds": {
+            "x": 1,
+            "y": 1,
+            "w": 30,
+            "h": 30
+          },
+          "effectivePixels": {
+            "w": 471,
+            "h": 472
+          },
+          "density": 15.7
+        },
+        {
+          "id": 2,
+          "kind": "shaft-rotating-gun",
+          "x": 128,
+          "y": 69,
+          "first": 42240,
+          "last": 46080,
+          "samples": 4,
+          "image": "/hdpack/props/shaft-rotating-gun/body-states-v2.png",
+          "bounds": {
+            "x": 1,
+            "y": 1,
+            "w": 30,
+            "h": 30
+          },
+          "effectivePixels": {
+            "w": 475,
+            "h": 471
+          },
+          "density": 15.7
+        },
+        {
+          "id": 3,
+          "kind": "shaft-rotating-gun",
+          "x": 128,
+          "y": 64,
+          "first": 42600,
+          "last": 46800,
+          "samples": 8,
+          "image": "/hdpack/props/shaft-rotating-gun/body-states-v2.png",
+          "bounds": {
+            "x": 1,
+            "y": 1,
+            "w": 30,
+            "h": 30
+          },
+          "effectivePixels": {
+            "w": 490,
+            "h": 482
+          },
+          "density": 16.066666666666666
+        }
+      ],
+      "terminal": {
+        "frame": 51301,
+        "stage": 5,
+        "parity": true
+      }
+    }
+  ]
+}

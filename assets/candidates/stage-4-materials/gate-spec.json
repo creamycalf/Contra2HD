@@ -1,0 +1,44 @@
+{
+  "assets": [
+    {
+      "id": "grey-steel",
+      "image": "assets/candidates/stage-2-materials/blue-steel.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        50,
+        170
+      ]
+    },
+    {
+      "id": "red-steel",
+      "image": "assets/candidates/stage-1-materials/steel.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        50,
+        170
+      ]
+    },
+    {
+      "id": "steel-edge",
+      "image": "assets/candidates/stage-1-materials/round-2/edge-band.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "tilingAxes": "x",
+      "toneRange": [
+        50,
+        170
+      ]
+    }
+  ]
+}

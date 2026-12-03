@@ -33,3 +33,8 @@
 - 候选：output/stage-3-environment的14组同帧原图/高清/背景，及output/stage-3-dynamics/wind/wind-active.png、water/water-active.png。看树林地面接触、水岸、角色遮挡；动态暂停/恢复证据verification/hd-kit/stage-3-dynamics.json。
 - 候选：output/art-gate/stage-3-materials/comparison.png及stage-3-materials-round-2/comparison.png；选首轮water、第二轮soil/rock/moss，密度9.797。
 - 否定：第二轮edge接缝失败，其他首轮失败原因见六项检查；提示词与来源assets/candidates/stage-3-materials/provenance.json和round-2/provenance.json，内置image_gen，原图仅本地。
+
+## 第4关
+- 候选：output/stage-4-environment/solo-review.png和coop-review.png，32组沿途截图；重点看电梯落脚、竖井接缝、旋转炮遮挡、暗部亮度。
+- 候选：output/stage-4-industrial/active.png及pauseFirst.png；当前电弧/蒸汽保护、暂停结果见verification/hd-kit/stage-4-industrial.json。
+- 候选：output/art-gate/stage-4-materials/comparison.png，3项复用材质通过，无新增生图。8种原生对象和旧远景密度问题仍未解决。

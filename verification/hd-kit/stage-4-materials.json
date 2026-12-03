@@ -1,0 +1,140 @@
+{
+  "status": "pass",
+  "assets": [
+    {
+      "id": "grey-steel",
+      "image": "assets\\candidates\\stage-2-materials\\blue-steel.png",
+      "sha256": "42366dd25859b0084c1a3d24a854abc47e45d9a39925f0a5d221057ab5a927f2",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            7.510983451472481,
+            8.73118848225141
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 98.10037088016911,
+          "range": [
+            50,
+            170
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    },
+    {
+      "id": "red-steel",
+      "image": "assets\\candidates\\stage-1-materials\\steel.png",
+      "sha256": "47950a8828ec08ce0bc205ce46ad35b60b97c4de0c33d94e501051cb2baaf98f",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            7.062971484311526,
+            6.393480655818999
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 70.03138139134992,
+          "range": [
+            50,
+            170
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    },
+    {
+      "id": "steel-edge",
+      "image": "assets\\candidates\\stage-1-materials\\round-2\\edge-band.png",
+      "sha256": "2269fe8b6b5119c520df781d0892ccfb6efe9a72d144e3f861f641fffb2d9f82",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            10.908958830938891
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 142.61567214438517,
+          "range": [
+            50,
+            170
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    }
+  ],
+  "scope": "Six independent checks. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
+}

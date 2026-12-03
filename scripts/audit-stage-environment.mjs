@@ -21,7 +21,7 @@ try{
    for(const c of [core,baseline]){c.loadRomBuffer(rom);c.muted=true;c.nativeScene.verified=true;}
    document.body.innerHTML='<canvas width="1536" height="1440"></canvas>';document.body.style.margin='0';
    const canvas=document.querySelector('canvas'),r=new NativeHdRenderer(canvas,core);await r.assetsReady;await r.worldScenes.load(core,true);
-   window.env={core,baseline,r,canvas,frame:0,seenProps:new Map(),samples:[],start:null};
+   window.env={core,baseline,r,canvas,frame:0,seenProps:new Map(),samples:[],start:null,sampleSectors:new Set()};
   });
   let done=false;
   while(!done){
@@ -29,7 +29,9 @@ try{
     const l=window.env,{core,baseline,r,canvas}=l;let captures=[];
     for(let n=0;n<240&&l.frame<frames.length;n++){
      const target=l.frame+1,s=core.nativeScene.scene,active=s?.stage===stage-1&&s.gameRoutine===4;
-     const sample=active&&(stage===1?[600,1400,2100,2600,2721,2800,3000].includes(target):(s.levelRoutine===3&&(l.start===null||target-l.start>=300&&l.samples.length<7&&target%300===0)));
+     const ram=core.nativeScene.ram,sector=`${Math.floor((ram[0x63]*256+ram[0xfd])/240)}:${Math.floor((ram[0x82]*240+ram[0xfc])/240)}`;
+     const sample=active&&(stage===1?[600,1400,2100,2600,2721,2800,3000].includes(target):stage>=4?s.levelRoutine===3&&!l.sampleSectors.has(sector)&&l.samples.length<16&&target%120===0:(s.levelRoutine===3&&(l.start===null||target-l.start>=300&&l.samples.length<7&&target%300===0)));
+     if(sample)l.sampleSectors.add(sector);
      const observe=sample||(active&&target%120===0);
      for(const c of [core,baseline]){c.nativeBackground.enabled=observe;const pad=frames[l.frame];for(let p=1;p<=2;p++)for(let b=0;b<8;b++)c.nes[pad[p-1]&(1<<b)?'buttonDown':'buttonUp'](p,b);c.stepFrame();}l.frame++;
      const now=core.nativeScene.scene;

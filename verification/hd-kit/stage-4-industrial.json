@@ -1,0 +1,125 @@
+{
+  "scope": "Independent original power-on, native pause/resume and exact sprite/border masking. Generated eight-exposure industrial short and condensation, anchored in the distant plate.",
+  "status": "PASS",
+  "frame": 35461,
+  "changed": 93,
+  "damage": 0,
+  "stable": true,
+  "readOnly": true,
+  "atlas": [
+    {
+      "index": 0,
+      "occupied": 5007,
+      "edge": 0,
+      "peak": 233
+    },
+    {
+      "index": 1,
+      "occupied": 14117,
+      "edge": 0,
+      "peak": 238
+    },
+    {
+      "index": 2,
+      "occupied": 24084,
+      "edge": 0,
+      "peak": 252
+    },
+    {
+      "index": 3,
+      "occupied": 18044,
+      "edge": 0,
+      "peak": 239
+    },
+    {
+      "index": 4,
+      "occupied": 9355,
+      "edge": 0,
+      "peak": 242
+    },
+    {
+      "index": 5,
+      "occupied": 650,
+      "edge": 0,
+      "peak": 219
+    },
+    {
+      "index": 6,
+      "occupied": 247,
+      "edge": 0,
+      "peak": 154
+    },
+    {
+      "index": 7,
+      "occupied": 4,
+      "edge": 0,
+      "peak": 12
+    },
+    {
+      "index": 8,
+      "occupied": 3592,
+      "edge": 0,
+      "peak": 223
+    },
+    {
+      "index": 9,
+      "occupied": 13843,
+      "edge": 0,
+      "peak": 248
+    },
+    {
+      "index": 10,
+      "occupied": 25082,
+      "edge": 0,
+      "peak": 249
+    },
+    {
+      "index": 11,
+      "occupied": 41794,
+      "edge": 0,
+      "peak": 250
+    },
+    {
+      "index": 12,
+      "occupied": 57302,
+      "edge": 0,
+      "peak": 248
+    },
+    {
+      "index": 13,
+      "occupied": 70853,
+      "edge": 0,
+      "peak": 225
+    },
+    {
+      "index": 14,
+      "occupied": 67751,
+      "edge": 0,
+      "peak": 175
+    },
+    {
+      "index": 15,
+      "occupied": 48795,
+      "edge": 0,
+      "peak": 96
+    }
+  ],
+  "pause": {
+    "clock": 1866,
+    "pausedFrames": 300,
+    "frozen": true,
+    "resumed": true,
+    "initialCamera": {
+      "x": 0,
+      "y": 53,
+      "screenX": 3,
+      "screenY": 10,
+      "vertical": true
+    },
+    "initialTravel": [
+      0,
+      -3
+    ],
+    "pauseFailures": []
+  }
+}
