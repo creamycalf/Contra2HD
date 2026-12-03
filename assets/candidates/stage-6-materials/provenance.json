@@ -1,0 +1,47 @@
+{
+  "status": "候选",
+  "round": 1,
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "shell",
+      "prompt": "Use case: stylized-concept. Actual2048x2048 square seamless opaque material swatch for Super C alien nest, orthographic top-down2.5D physically shaded game art. muted dark slate blue chitin carapace microtexture, fine closely packed subtle organic pores. Texture surface only, no scene, no complete anatomy, no veins shaped like obstacles, no bones as separate objects, no cavities, no large cracks, no platforms or silhouette. Uniform soft diffuse illumination, horror mood from restrained color and fine physical detail, readable midtones mean luminance50..140. Very low amplitude grain at four edges with matching opposite edge colors for exact seamless tiling. No border darkening, vignetting, perspective, cast shadows, gradients, text, checkerboard or watermark. No pixel-art enlargement. Entire image is usable surface; material repeats every128 native pixels. Keep bright highlights restrained, no pale white throat.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-c5ec871c-929d-4a19-a6e4-3379bdb8a32e.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-6-materials\\shell.png"
+    },
+    {
+      "id": "bone",
+      "prompt": "Use case: stylized-concept. Actual2048x2048 square seamless opaque material swatch for Super C alien nest, orthographic top-down2.5D physically shaded game art. weathered cool grey bone microtexture, fine subtle pores and tiny shallow organic channels; NOT bright white. Texture surface only, no scene, no complete anatomy, no veins shaped like obstacles, no bones as separate objects, no cavities, no large cracks, no platforms or silhouette. Uniform soft diffuse illumination, horror mood from restrained color and fine physical detail, readable midtones mean luminance50..140. Very low amplitude grain at four edges with matching opposite edge colors for exact seamless tiling. No border darkening, vignetting, perspective, cast shadows, gradients, text, checkerboard or watermark. No pixel-art enlargement. Entire image is usable surface; material repeats every128 native pixels. Keep bright highlights restrained, no pale white throat.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-7d564c19-80bc-4389-86f3-a4ebf05092e4.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-6-materials\\bone.png"
+    },
+    {
+      "id": "tissue",
+      "prompt": "Use case: stylized-concept. Actual2048x2048 square seamless opaque material swatch for Super C alien nest, orthographic top-down2.5D physically shaded game art. dark desaturated crimson alien fibrous tissue microtexture, small close fine fibers and subtle wet sheen, no recognizable organs. Texture surface only, no scene, no complete anatomy, no veins shaped like obstacles, no bones as separate objects, no cavities, no large cracks, no platforms or silhouette. Uniform soft diffuse illumination, horror mood from restrained color and fine physical detail, readable midtones mean luminance50..140. Very low amplitude grain at four edges with matching opposite edge colors for exact seamless tiling. No border darkening, vignetting, perspective, cast shadows, gradients, text, checkerboard or watermark. No pixel-art enlargement. Entire image is usable surface; material repeats every128 native pixels. Keep bright highlights restrained, no pale white throat.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-2f7b544a-b1dd-44fb-89b5-1771df9e1ea7.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-6-materials\\tissue.png"
+    },
+    {
+      "id": "green",
+      "prompt": "Use case: stylized-concept. Actual2048x2048 square seamless opaque material swatch for Super C alien nest, orthographic top-down2.5D physically shaded game art. dark muted olive green alien biomaterial with fine subtle wet pores and small soft organic grains. Texture surface only, no scene, no complete anatomy, no veins shaped like obstacles, no bones as separate objects, no cavities, no large cracks, no platforms or silhouette. Uniform soft diffuse illumination, horror mood from restrained color and fine physical detail, readable midtones mean luminance50..140. Very low amplitude grain at four edges with matching opposite edge colors for exact seamless tiling. No border darkening, vignetting, perspective, cast shadows, gradients, text, checkerboard or watermark. No pixel-art enlargement. Entire image is usable surface; material repeats every128 native pixels. Keep bright highlights restrained, no pale white throat.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-9726916b-3047-464c-b765-941b4eeb28ea.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-6-materials\\green.png"
+    }
+  ]
+}

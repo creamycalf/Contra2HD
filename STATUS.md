@@ -125,3 +125,9 @@ Git素材策略：图片/音频仅本地保留，不再提交。508张图片已�
 ## art-gate形状补充
 - 已安装：显式nativeAspectTolerance可选shape检查；现有9例工具测试通过，第2关两轮13张重审全部失败，激光比例错误不再留下gate通过歧义。
 - 候选：shape仅比较有效裁切纵横比，内部结构、锚点和视觉仍独立检查；docs/HD_KIT.md。
+
+## 第6关独立子项
+- 候选：23组俯视区段图只读/稳定/保护通过，原始单双人终点62053/68803到第7关，独立核心一致；verification/hd-kit/stage-6-environment.json。
+- 候选：75实际角色绑定，无可见未绑定项，仅code15源闪光低密度；嘴坑3姿态源密度8.292~8.563，锚点未终验。
+- 候选：depth=v2默认关闭；横向居中诊断与生物背景单人暂停300帧冻结/恢复通过，verification/hd-kit/stage-6-depth-lock.json、stage-6-pause.json。
+- 候选：两轮材质6通过，密度9.797，assets/candidates/stage-6-materials；2否定。旧地形分层和远景3.810仍阻塞整关终验。

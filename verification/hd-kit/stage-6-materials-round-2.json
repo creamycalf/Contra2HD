@@ -1,0 +1,186 @@
+{
+  "status": "fail",
+  "assets": [
+    {
+      "id": "brick-red",
+      "image": "assets\\candidates\\stage-6-materials\\round-2\\brick-red.png",
+      "sha256": "878917f1c16d8d0420bdf65047a677f018d07b3c985348522dedf6bdab182e4c",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            9.095310935901733,
+            9.624788984617018
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 78.01449756148745,
+          "range": [
+            40,
+            160
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    },
+    {
+      "id": "muted-coral",
+      "image": "assets\\candidates\\stage-6-materials\\round-2\\muted-coral.png",
+      "sha256": "3d5ed05a6ed07808a7b1694f481123f927955bd3d8546b2f5d79dfa20afadc75",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            8.947770654247947,
+            10.361632931232167
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 107.17468190606644,
+          "range": [
+            40,
+            160
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    },
+    {
+      "id": "warm-ochre-red",
+      "image": "assets\\candidates\\stage-6-materials\\round-2\\warm-ochre-red.png",
+      "sha256": "284a566bea040d63d304de28b9804c5f0826345410c0ffe677f41afde3cde119",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "fail",
+          "edgeRms": [
+            10.082267266723273,
+            12.18829869995653
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 92.53102508451424,
+          "range": [
+            40,
+            160
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    },
+    {
+      "id": "desaturated-rose",
+      "image": "assets\\candidates\\stage-6-materials\\round-2\\desaturated-rose.png",
+      "sha256": "33dacc30732eeccc49d8bdb80af8d2ebcdaed2bafd0583ea7990880af5c5f62c",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            9.443264225597511,
+            10.460156423701008
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 106.5560125442285,
+          "range": [
+            40,
+            160
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    }
+  ],
+  "scope": "Six independent checks. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
+}

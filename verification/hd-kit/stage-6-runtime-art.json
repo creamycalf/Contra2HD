@@ -1,0 +1,5930 @@
+{
+  "status": "候选",
+  "stage": 6,
+  "scope": "Exact selected runtime sprite bindings, original power-on selected-stage input, both modes. Existing gate measurements joined by manifest page/frame identity. Unknown objects remain native. No new asset acceptance.",
+  "reports": [
+    {
+      "mode": "solo",
+      "terminal": 62053,
+      "stage": 7,
+      "observed": 6139,
+      "emptySpriteSamples": 2514,
+      "bindings": [
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code56/cell7",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 56,
+          "cell": 7,
+          "first": 55250,
+          "last": 59291,
+          "count": 570,
+          "types": [
+            "player/type0/code56/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.307692307692308,
+              "minimum": 6,
+              "alphaCrop": [
+                107,
+                25,
+                215,
+                292
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code57/cell8",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 57,
+          "cell": 8,
+          "first": 55258,
+          "last": 59760,
+          "count": 2373,
+          "types": [
+            "player/type0/code57/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.846153846153846,
+              "minimum": 6,
+              "alphaCrop": [
+                106,
+                19,
+                208,
+                283
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code6/cell4",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 6,
+          "cell": 4,
+          "first": 55261,
+          "last": 61386,
+          "count": 19001,
+          "types": [
+            "projectile/type0/code6/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 16,
+              "minimum": 6,
+              "alphaCrop": [
+                103,
+                89,
+                231,
+                218
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code58/cell9",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 58,
+          "cell": 9,
+          "first": 55267,
+          "last": 59304,
+          "count": 560,
+          "types": [
+            "player/type0/code58/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8,
+              "minimum": 6,
+              "alphaCrop": [
+                107,
+                28,
+                211,
+                283
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code4/cell2",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 4,
+          "cell": 2,
+          "first": 55287,
+          "last": 61386,
+          "count": 5037,
+          "types": [
+            "projectile/type0/code4/palette2",
+            "enemy/type14/code4/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 27.25,
+              "minimum": 6,
+              "alphaCrop": [
+                43,
+                60,
+                268,
+                278
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code120/cell0",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 120,
+          "cell": 0,
+          "first": 55350,
+          "last": 59157,
+          "count": 512,
+          "types": [
+            "enemy/type36/code120/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.5,
+              "minimum": 6,
+              "alphaCrop": [
+                20,
+                41,
+                296,
+                272
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code121/cell1",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 121,
+          "cell": 1,
+          "first": 55357,
+          "last": 59164,
+          "count": 408,
+          "types": [
+            "enemy/type36/code121/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.416666666666666,
+              "minimum": 6,
+              "alphaCrop": [
+                20,
+                44,
+                294,
+                272
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code2/cell0",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 2,
+          "cell": 0,
+          "first": 55367,
+          "last": 61370,
+          "count": 783,
+          "types": [
+            "enemy/type36/code2/palette2",
+            "enemy/type14/code2/palette2",
+            "enemy/type93/code2/palette2",
+            "enemy/type95/code2/palette2",
+            "enemy/type96/code2/palette2",
+            "enemy/type1/code2/palette2",
+            "enemy/type12/code2/palette2",
+            "enemy/type97/code2/palette2",
+            "enemy/type100/code2/palette2",
+            "enemy/type104/code2/palette2",
+            "enemy/type102/code2/palette2",
+            "enemy/type101/code2/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.75,
+              "minimum": 6,
+              "alphaCrop": [
+                98,
+                101,
+                240,
+                241
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code15/cell13",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 15,
+          "cell": 13,
+          "first": 55372,
+          "last": 61375,
+          "count": 663,
+          "types": [
+            "enemy/type36/code15/palette2",
+            "enemy/type93/code15/palette2",
+            "enemy/type95/code15/palette2",
+            "enemy/type96/code15/palette2",
+            "enemy/type1/code15/palette2",
+            "enemy/type12/code15/palette2",
+            "enemy/type97/code15/palette2",
+            "enemy/type100/code15/palette2",
+            "enemy/type104/code15/palette2",
+            "enemy/type102/code15/palette2",
+            "enemy/type101/code15/palette2"
+          ],
+          "status": "fail",
+          "checks": {
+            "density": {
+              "status": "fail",
+              "value": 5.375,
+              "minimum": 6,
+              "alphaCrop": [
+                70,
+                50,
+                242,
+                213
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code16/cell14",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 16,
+          "cell": 14,
+          "first": 55377,
+          "last": 61380,
+          "count": 693,
+          "types": [
+            "enemy/type36/code16/palette2",
+            "enemy/type93/code16/palette2",
+            "enemy/type95/code16/palette2",
+            "enemy/type96/code16/palette2",
+            "enemy/type1/code16/palette2",
+            "enemy/type12/code16/palette2",
+            "enemy/type97/code16/palette2",
+            "enemy/type100/code16/palette2",
+            "enemy/type104/code16/palette2",
+            "enemy/type102/code16/palette2",
+            "enemy/type101/code16/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.533333333333333,
+              "minimum": 6,
+              "alphaCrop": [
+                33,
+                15,
+                275,
+                241
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code17/cell15",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 17,
+          "cell": 15,
+          "first": 55382,
+          "last": 61386,
+          "count": 797,
+          "types": [
+            "enemy/type36/code17/palette2",
+            "enemy/type93/code17/palette2",
+            "enemy/type95/code17/palette2",
+            "enemy/type96/code17/palette2",
+            "enemy/type1/code17/palette2",
+            "enemy/type12/code17/palette2",
+            "enemy/type97/code17/palette2",
+            "enemy/type100/code17/palette2",
+            "enemy/type104/code17/palette2",
+            "enemy/type102/code17/palette2",
+            "enemy/type101/code17/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 6.25,
+              "minimum": 6,
+              "alphaCrop": [
+                41,
+                29,
+                261,
+                229
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code52/cell3",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 52,
+          "cell": 3,
+          "first": 55417,
+          "last": 59449,
+          "count": 168,
+          "types": [
+            "player/type0/code52/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.607142857142858,
+              "minimum": 6,
+              "alphaCrop": [
+                78,
+                54,
+                214,
+                295
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code51/cell2",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 51,
+          "cell": 2,
+          "first": 55420,
+          "last": 61128,
+          "count": 889,
+          "types": [
+            "player/type0/code51/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.892857142857142,
+              "minimum": 6,
+              "alphaCrop": [
+                84,
+                54,
+                232,
+                303
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code50/cell1",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 50,
+          "cell": 1,
+          "first": 55429,
+          "last": 59435,
+          "count": 142,
+          "types": [
+            "player/type0/code50/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 9.11111111111111,
+              "minimum": 6,
+              "alphaCrop": [
+                89,
+                47,
+                232,
+                293
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code122/cell2",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 122,
+          "cell": 2,
+          "first": 55530,
+          "last": 59175,
+          "count": 646,
+          "types": [
+            "enemy/type36/code122/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 9.4,
+              "minimum": 6,
+              "alphaCrop": [
+                16,
+                66,
+                294,
+                254
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code123/cell3",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 123,
+          "cell": 3,
+          "first": 55537,
+          "last": 59182,
+          "count": 595,
+          "types": [
+            "enemy/type36/code123/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 10.210526315789474,
+              "minimum": 6,
+              "alphaCrop": [
+                69,
+                10,
+                263,
+                293
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code124/cell4",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 124,
+          "cell": 4,
+          "first": 55583,
+          "last": 58721,
+          "count": 425,
+          "types": [
+            "enemy/type36/code124/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.708333333333334,
+              "minimum": 6,
+              "alphaCrop": [
+                47,
+                13,
+                275,
+                294
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code125/cell5",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 125,
+          "cell": 5,
+          "first": 55588,
+          "last": 58983,
+          "count": 405,
+          "types": [
+            "enemy/type36/code125/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.791666666666666,
+              "minimum": 6,
+              "alphaCrop": [
+                40,
+                13,
+                267,
+                296
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code5/cell3",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 5,
+          "cell": 3,
+          "first": 55830,
+          "last": 59660,
+          "count": 395,
+          "types": [
+            "enemy/type14/code5/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 25.8,
+              "minimum": 6,
+              "alphaCrop": [
+                78,
+                107,
+                207,
+                238
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[16]/code5/cell8",
+          "image": "/hdpack/effects/combat-variants-v2.png",
+          "page": 16,
+          "code": 5,
+          "cell": 8,
+          "first": 55831,
+          "last": 59663,
+          "count": 386,
+          "types": [
+            "enemy/type14/code5/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 24.2,
+              "minimum": 6,
+              "alphaCrop": [
+                93,
+                98,
+                235,
+                219
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[17]/code5/cell9",
+          "image": "/hdpack/effects/combat-variants-v2.png",
+          "page": 17,
+          "code": 5,
+          "cell": 9,
+          "first": 55834,
+          "last": 59668,
+          "count": 395,
+          "types": [
+            "enemy/type14/code5/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 24.2,
+              "minimum": 6,
+              "alphaCrop": [
+                92,
+                98,
+                234,
+                219
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[18]/code5/cell10",
+          "image": "/hdpack/effects/combat-variants-v2.png",
+          "page": 18,
+          "code": 5,
+          "cell": 10,
+          "first": 55842,
+          "last": 59659,
+          "count": 364,
+          "types": [
+            "enemy/type14/code5/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 24.2,
+              "minimum": 6,
+              "alphaCrop": [
+                93,
+                98,
+                233,
+                219
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[15]/code7/cell5",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 15,
+          "code": 7,
+          "cell": 5,
+          "first": 55902,
+          "last": 57233,
+          "count": 393,
+          "types": [
+            "enemy/type1/code7/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.642857142857142,
+              "minimum": 6,
+              "alphaCrop": [
+                41,
+                88,
+                273,
+                209
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code132/cell11",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 132,
+          "cell": 11,
+          "first": 56391,
+          "last": 56631,
+          "count": 76,
+          "types": [
+            "enemy/type95/code132/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.714285714285714,
+              "minimum": 6,
+              "alphaCrop": [
+                35,
+                14,
+                279,
+                298
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code136/cell0",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 136,
+          "cell": 0,
+          "first": 56487,
+          "last": 56695,
+          "count": 98,
+          "types": [
+            "enemy/type95/code136/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.678571428571429,
+              "minimum": 6,
+              "alphaCrop": [
+                35,
+                13,
+                278,
+                293
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code135/cell14",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 135,
+          "cell": 14,
+          "first": 56520,
+          "last": 56711,
+          "count": 96,
+          "types": [
+            "enemy/type95/code135/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.875,
+              "minimum": 6,
+              "alphaCrop": [
+                36,
+                35,
+                290,
+                287
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code134/cell13",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 134,
+          "cell": 13,
+          "first": 56536,
+          "last": 56727,
+          "count": 96,
+          "types": [
+            "enemy/type95/code134/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.428571428571429,
+              "minimum": 6,
+              "alphaCrop": [
+                17,
+                36,
+                295,
+                272
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code133/cell12",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 133,
+          "cell": 12,
+          "first": 56552,
+          "last": 56742,
+          "count": 89,
+          "types": [
+            "enemy/type95/code133/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.78125,
+              "minimum": 6,
+              "alphaCrop": [
+                40,
+                15,
+                289,
+                281
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code130/cell9",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 130,
+          "cell": 9,
+          "first": 56891,
+          "last": 59664,
+          "count": 1962,
+          "types": [
+            "enemy/type96/code130/palette1",
+            "enemy/type97/code130/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 17.3125,
+              "minimum": 6,
+              "alphaCrop": [
+                20,
+                28,
+                297,
+                276
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code131/cell10",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 131,
+          "cell": 10,
+          "first": 56896,
+          "last": 59667,
+          "count": 1869,
+          "types": [
+            "enemy/type96/code131/palette1",
+            "enemy/type97/code131/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 18.133333333333333,
+              "minimum": 6,
+              "alphaCrop": [
+                18,
+                40,
+                290,
+                265
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[37]/code10/cell8",
+          "image": "/hdpack/enemies/observed-mutants-v1.png",
+          "page": 37,
+          "code": 10,
+          "cell": 8,
+          "first": 56981,
+          "last": 57153,
+          "count": 44,
+          "types": [
+            "enemy/type0/code10/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 10.625,
+              "minimum": 6,
+              "alphaCrop": [
+                12,
+                76,
+                301,
+                246
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code10/cell8",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 10,
+          "cell": 8,
+          "first": 56983,
+          "last": 57155,
+          "count": 45,
+          "types": [
+            "enemy/type0/code10/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 9.416666666666666,
+              "minimum": 6,
+              "alphaCrop": [
+                48,
+                42,
+                274,
+                221
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[18]/code10/cell13",
+          "image": "/hdpack/effects/combat-variants-v2.png",
+          "page": 18,
+          "code": 10,
+          "cell": 13,
+          "first": 56985,
+          "last": 57157,
+          "count": 46,
+          "types": [
+            "enemy/type0/code10/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.125,
+              "minimum": 6,
+              "alphaCrop": [
+                13,
+                69,
+                299,
+                247
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[20]/code10/cell3",
+          "image": "/hdpack/effects/solo-observed-v1.png",
+          "page": 20,
+          "code": 10,
+          "cell": 3,
+          "first": 56987,
+          "last": 57159,
+          "count": 44,
+          "types": [
+            "enemy/type0/code10/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 10.6875,
+              "minimum": 6,
+              "alphaCrop": [
+                16,
+                80,
+                290,
+                251
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code9/cell7",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 9,
+          "cell": 7,
+          "first": 57024,
+          "last": 57203,
+          "count": 46,
+          "types": [
+            "enemy/type0/code9/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 9.416666666666666,
+              "minimum": 6,
+              "alphaCrop": [
+                40,
+                57,
+                266,
+                231
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[18]/code9/cell12",
+          "image": "/hdpack/effects/combat-variants-v2.png",
+          "page": 18,
+          "code": 9,
+          "cell": 12,
+          "first": 57025,
+          "last": 57206,
+          "count": 49,
+          "types": [
+            "enemy/type0/code9/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.0625,
+              "minimum": 6,
+              "alphaCrop": [
+                14,
+                70,
+                300,
+                247
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[24]/code9/cell0",
+          "image": "/hdpack/effects/continuous-final-observed-v1.png",
+          "page": 24,
+          "code": 9,
+          "cell": 0,
+          "first": 57027,
+          "last": 57207,
+          "count": 45,
+          "types": [
+            "enemy/type0/code9/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.0625,
+              "minimum": 6,
+              "alphaCrop": [
+                16,
+                72,
+                298,
+                249
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[37]/code9/cell7",
+          "image": "/hdpack/enemies/observed-mutants-v1.png",
+          "page": 37,
+          "code": 9,
+          "cell": 7,
+          "first": 57029,
+          "last": 57201,
+          "count": 44,
+          "types": [
+            "enemy/type0/code9/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 10.6875,
+              "minimum": 6,
+              "alphaCrop": [
+                12,
+                75,
+                301,
+                246
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code14/cell12",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 14,
+          "cell": 12,
+          "first": 57236,
+          "last": 57285,
+          "count": 14,
+          "types": [
+            "enemy/type0/code14/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 9.333333333333334,
+              "minimum": 6,
+              "alphaCrop": [
+                54,
+                47,
+                278,
+                211
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[19]/code14/cell0",
+          "image": "/hdpack/effects/solo-observed-v1.png",
+          "page": 19,
+          "code": 14,
+          "cell": 0,
+          "first": 57238,
+          "last": 57287,
+          "count": 14,
+          "types": [
+            "enemy/type0/code14/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.133333333333333,
+              "minimum": 6,
+              "alphaCrop": [
+                26,
+                80,
+                296,
+                247
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[21]/code14/cell1",
+          "image": "/hdpack/effects/continuous-observed-v1.png",
+          "page": 21,
+          "code": 14,
+          "cell": 1,
+          "first": 57240,
+          "last": 57289,
+          "count": 14,
+          "types": [
+            "enemy/type0/code14/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 10.666666666666666,
+              "minimum": 6,
+              "alphaCrop": [
+                12,
+                79,
+                299,
+                239
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[22]/code14/cell2",
+          "image": "/hdpack/effects/continuous-observed-v1.png",
+          "page": 22,
+          "code": 14,
+          "cell": 2,
+          "first": 57242,
+          "last": 57291,
+          "count": 14,
+          "types": [
+            "enemy/type0/code14/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 10.666666666666666,
+              "minimum": 6,
+              "alphaCrop": [
+                14,
+                79,
+                301,
+                239
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code128/cell7",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 128,
+          "cell": 7,
+          "first": 57349,
+          "last": 57404,
+          "count": 31,
+          "types": [
+            "enemy/type36/code128/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.833333333333334,
+              "minimum": 6,
+              "alphaCrop": [
+                18,
+                39,
+                302,
+                273
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code129/cell8",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 129,
+          "cell": 8,
+          "first": 57356,
+          "last": 57407,
+          "count": 28,
+          "types": [
+            "enemy/type36/code129/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.625,
+              "minimum": 6,
+              "alphaCrop": [
+                19,
+                25,
+                298,
+                271
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[24]/code126/cell1",
+          "image": "/hdpack/effects/continuous-final-observed-v1.png",
+          "page": 24,
+          "code": 126,
+          "cell": 1,
+          "first": 57521,
+          "last": 57552,
+          "count": 16,
+          "types": [
+            "enemy/type36/code126/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 9.75,
+              "minimum": 6,
+              "alphaCrop": [
+                23,
+                60,
+                296,
+                267
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code127/cell6",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 127,
+          "cell": 6,
+          "first": 57528,
+          "last": 57551,
+          "count": 16,
+          "types": [
+            "enemy/type36/code127/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 10.37037037037037,
+              "minimum": 6,
+              "alphaCrop": [
+                61,
+                19,
+                263,
+                299
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code54/cell5",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 54,
+          "cell": 5,
+          "first": 59497,
+          "last": 61386,
+          "count": 1104,
+          "types": [
+            "player/type0/code54/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.222222222222221,
+              "minimum": 6,
+              "alphaCrop": [
+                54,
+                58,
+                226,
+                280
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code55/cell6",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 55,
+          "cell": 6,
+          "first": 59505,
+          "last": 61149,
+          "count": 157,
+          "types": [
+            "player/type0/code55/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.7407407407407405,
+              "minimum": 6,
+              "alphaCrop": [
+                56,
+                58,
+                256,
+                267
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[2]/code48/cell15",
+          "image": "/hdpack/actors/p1-native-21-30-v1.png",
+          "page": 2,
+          "code": 48,
+          "cell": 15,
+          "first": 59569,
+          "last": 59592,
+          "count": 24,
+          "types": [
+            "player/type0/code48/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.964285714285714,
+              "minimum": 6,
+              "alphaCrop": [
+                77,
+                58,
+                208,
+                281
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code53/cell4",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 53,
+          "cell": 4,
+          "first": 60195,
+          "last": 60671,
+          "count": 126,
+          "types": [
+            "player/type0/code53/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.851851851851852,
+              "minimum": 6,
+              "alphaCrop": [
+                57,
+                56,
+                257,
+                268
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code138/cell2",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 138,
+          "cell": 2,
+          "first": 60651,
+          "last": 61038,
+          "count": 124,
+          "types": [
+            "enemy/type102/code138/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.53125,
+              "minimum": 6,
+              "alphaCrop": [
+                17,
+                13,
+                303,
+                286
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code142/cell6",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 142,
+          "cell": 6,
+          "first": 60665,
+          "last": 61126,
+          "count": 2547,
+          "types": [
+            "enemy/type102/code142/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.166666666666666,
+              "minimum": 6,
+              "alphaCrop": [
+                22,
+                19,
+                292,
+                287
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code137/cell1",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 137,
+          "cell": 1,
+          "first": 60666,
+          "last": 61008,
+          "count": 94,
+          "types": [
+            "enemy/type102/code137/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.6875,
+              "minimum": 6,
+              "alphaCrop": [
+                7,
+                17,
+                304,
+                295
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[2]/code45/cell12",
+          "image": "/hdpack/actors/p1-native-21-30-v1.png",
+          "page": 2,
+          "code": 45,
+          "cell": 12,
+          "first": 60770,
+          "last": 60793,
+          "count": 15,
+          "types": [
+            "player/type0/code45/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.892857142857143,
+              "minimum": 6,
+              "alphaCrop": [
+                106,
+                58,
+                219,
+                279
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[2]/code46/cell13",
+          "image": "/hdpack/actors/p1-native-21-30-v1.png",
+          "page": 2,
+          "code": 46,
+          "cell": 13,
+          "first": 60778,
+          "last": 60786,
+          "count": 9,
+          "types": [
+            "player/type0/code46/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.517241379310345,
+              "minimum": 6,
+              "alphaCrop": [
+                102,
+                58,
+                211,
+                276
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code139/cell3",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 139,
+          "cell": 3,
+          "first": 60779,
+          "last": 61080,
+          "count": 121,
+          "types": [
+            "enemy/type102/code139/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.40625,
+              "minimum": 6,
+              "alphaCrop": [
+                26,
+                16,
+                295,
+                294
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code143/cell7",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 143,
+          "cell": 7,
+          "first": 60804,
+          "last": 61126,
+          "count": 99,
+          "types": [
+            "enemy/type104/code143/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 33.75,
+              "minimum": 6,
+              "alphaCrop": [
+                22,
+                17,
+                294,
+                287
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code140/cell4",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 140,
+          "cell": 4,
+          "first": 60822,
+          "last": 61126,
+          "count": 107,
+          "types": [
+            "enemy/type102/code140/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.625,
+              "minimum": 6,
+              "alphaCrop": [
+                20,
+                20,
+                305,
+                296
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code141/cell5",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 141,
+          "cell": 5,
+          "first": 60853,
+          "last": 60882,
+          "count": 30,
+          "types": [
+            "enemy/type102/code141/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.71875,
+              "minimum": 6,
+              "alphaCrop": [
+                14,
+                18,
+                298,
+                297
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        }
+      ],
+      "native": []
+    },
+    {
+      "mode": "coop",
+      "terminal": 68803,
+      "stage": 7,
+      "observed": 6224,
+      "emptySpriteSamples": 3428,
+      "bindings": [
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code57/cell8",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 57,
+          "cell": 8,
+          "first": 61917,
+          "last": 66616,
+          "count": 1695,
+          "types": [
+            "player/type0/code57/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.846153846153846,
+              "minimum": 6,
+              "alphaCrop": [
+                106,
+                19,
+                208,
+                283
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[7]/code53/cell4",
+          "image": "/hdpack/actors/p2-native-31-3d-v1.png",
+          "page": 7,
+          "code": 53,
+          "cell": 4,
+          "first": 61917,
+          "last": 67435,
+          "count": 143,
+          "types": [
+            "player/type1/code53/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.888888888888889,
+              "minimum": 6,
+              "alphaCrop": [
+                55,
+                55,
+                260,
+                268
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[7]/code54/cell5",
+          "image": "/hdpack/actors/p2-native-31-3d-v1.png",
+          "page": 7,
+          "code": 54,
+          "cell": 5,
+          "first": 61925,
+          "last": 68138,
+          "count": 1842,
+          "types": [
+            "player/type1/code54/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.333333333333334,
+              "minimum": 6,
+              "alphaCrop": [
+                53,
+                56,
+                231,
+                281
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[7]/code55/cell6",
+          "image": "/hdpack/actors/p2-native-31-3d-v1.png",
+          "page": 7,
+          "code": 55,
+          "cell": 6,
+          "first": 61934,
+          "last": 67417,
+          "count": 157,
+          "types": [
+            "player/type1/code55/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.851851851851852,
+              "minimum": 6,
+              "alphaCrop": [
+                53,
+                57,
+                260,
+                269
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[7]/code57/cell8",
+          "image": "/hdpack/actors/p2-native-31-3d-v1.png",
+          "page": 7,
+          "code": 57,
+          "cell": 8,
+          "first": 61965,
+          "last": 66616,
+          "count": 1653,
+          "types": [
+            "player/type1/code57/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.076923076923077,
+              "minimum": 6,
+              "alphaCrop": [
+                104,
+                16,
+                209,
+                286
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[7]/code58/cell9",
+          "image": "/hdpack/actors/p2-native-31-3d-v1.png",
+          "page": 7,
+          "code": 58,
+          "cell": 9,
+          "first": 61970,
+          "last": 66620,
+          "count": 723,
+          "types": [
+            "player/type1/code58/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.384615384615385,
+              "minimum": 6,
+              "alphaCrop": [
+                105,
+                26,
+                214,
+                285
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code58/cell9",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 58,
+          "cell": 9,
+          "first": 61973,
+          "last": 66620,
+          "count": 729,
+          "types": [
+            "player/type0/code58/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8,
+              "minimum": 6,
+              "alphaCrop": [
+                107,
+                28,
+                211,
+                283
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code5/cell3",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 5,
+          "cell": 3,
+          "first": 61977,
+          "last": 68138,
+          "count": 10503,
+          "types": [
+            "projectile/type0/code5/palette2",
+            "enemy/type14/code5/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 25.8,
+              "minimum": 6,
+              "alphaCrop": [
+                78,
+                107,
+                207,
+                238
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[7]/code56/cell7",
+          "image": "/hdpack/actors/p2-native-31-3d-v1.png",
+          "page": 7,
+          "code": 56,
+          "cell": 7,
+          "first": 61988,
+          "last": 66607,
+          "count": 720,
+          "types": [
+            "player/type1/code56/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.538461538461538,
+              "minimum": 6,
+              "alphaCrop": [
+                106,
+                23,
+                217,
+                293
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code56/cell7",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 56,
+          "cell": 7,
+          "first": 61991,
+          "last": 66607,
+          "count": 720,
+          "types": [
+            "player/type0/code56/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.307692307692308,
+              "minimum": 6,
+              "alphaCrop": [
+                107,
+                25,
+                215,
+                292
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code4/cell2",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 4,
+          "cell": 2,
+          "first": 62003,
+          "last": 68138,
+          "count": 2881,
+          "types": [
+            "projectile/type0/code4/palette2",
+            "enemy/type14/code4/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 27.25,
+              "minimum": 6,
+              "alphaCrop": [
+                43,
+                60,
+                268,
+                278
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code120/cell0",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 120,
+          "cell": 0,
+          "first": 62041,
+          "last": 65624,
+          "count": 604,
+          "types": [
+            "enemy/type36/code120/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.5,
+              "minimum": 6,
+              "alphaCrop": [
+                20,
+                41,
+                296,
+                272
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code121/cell1",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 121,
+          "cell": 1,
+          "first": 62048,
+          "last": 65619,
+          "count": 547,
+          "types": [
+            "enemy/type36/code121/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.416666666666666,
+              "minimum": 6,
+              "alphaCrop": [
+                20,
+                44,
+                294,
+                272
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code122/cell2",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 122,
+          "cell": 2,
+          "first": 62089,
+          "last": 65590,
+          "count": 613,
+          "types": [
+            "enemy/type36/code122/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 9.4,
+              "minimum": 6,
+              "alphaCrop": [
+                16,
+                66,
+                294,
+                254
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code123/cell3",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 123,
+          "cell": 3,
+          "first": 62097,
+          "last": 65583,
+          "count": 573,
+          "types": [
+            "enemy/type36/code123/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 10.210526315789474,
+              "minimum": 6,
+              "alphaCrop": [
+                69,
+                10,
+                263,
+                293
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code51/cell2",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 51,
+          "cell": 2,
+          "first": 62181,
+          "last": 67868,
+          "count": 645,
+          "types": [
+            "player/type0/code51/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.892857142857142,
+              "minimum": 6,
+              "alphaCrop": [
+                84,
+                54,
+                232,
+                303
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[7]/code51/cell2",
+          "image": "/hdpack/actors/p2-native-31-3d-v1.png",
+          "page": 7,
+          "code": 51,
+          "cell": 2,
+          "first": 62181,
+          "last": 67868,
+          "count": 636,
+          "types": [
+            "player/type1/code51/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 9.071428571428571,
+              "minimum": 6,
+              "alphaCrop": [
+                82,
+                52,
+                235,
+                306
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code129/cell8",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 129,
+          "cell": 8,
+          "first": 62184,
+          "last": 62718,
+          "count": 125,
+          "types": [
+            "enemy/type36/code129/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.625,
+              "minimum": 6,
+              "alphaCrop": [
+                19,
+                25,
+                298,
+                271
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[7]/code52/cell3",
+          "image": "/hdpack/actors/p2-native-31-3d-v1.png",
+          "page": 7,
+          "code": 52,
+          "cell": 3,
+          "first": 62186,
+          "last": 67789,
+          "count": 99,
+          "types": [
+            "player/type1/code52/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.821428571428571,
+              "minimum": 6,
+              "alphaCrop": [
+                76,
+                51,
+                217,
+                298
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code52/cell3",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 52,
+          "cell": 3,
+          "first": 62189,
+          "last": 67789,
+          "count": 90,
+          "types": [
+            "player/type0/code52/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.607142857142858,
+              "minimum": 6,
+              "alphaCrop": [
+                78,
+                54,
+                214,
+                295
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code128/cell7",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 128,
+          "cell": 7,
+          "first": 62190,
+          "last": 62714,
+          "count": 145,
+          "types": [
+            "enemy/type36/code128/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.833333333333334,
+              "minimum": 6,
+              "alphaCrop": [
+                18,
+                39,
+                302,
+                273
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code124/cell4",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 124,
+          "cell": 4,
+          "first": 62195,
+          "last": 65559,
+          "count": 2076,
+          "types": [
+            "enemy/type36/code124/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.708333333333334,
+              "minimum": 6,
+              "alphaCrop": [
+                47,
+                13,
+                275,
+                294
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[7]/code50/cell1",
+          "image": "/hdpack/actors/p2-native-31-3d-v1.png",
+          "page": 7,
+          "code": 50,
+          "cell": 1,
+          "first": 62204,
+          "last": 67399,
+          "count": 81,
+          "types": [
+            "player/type1/code50/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 9.333333333333334,
+              "minimum": 6,
+              "alphaCrop": [
+                86,
+                44,
+                235,
+                296
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code50/cell1",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 50,
+          "cell": 1,
+          "first": 62207,
+          "last": 67399,
+          "count": 81,
+          "types": [
+            "player/type0/code50/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 9.11111111111111,
+              "minimum": 6,
+              "alphaCrop": [
+                89,
+                47,
+                232,
+                293
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code2/cell0",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 2,
+          "cell": 0,
+          "first": 62256,
+          "last": 68122,
+          "count": 744,
+          "types": [
+            "enemy/type14/code2/palette2",
+            "enemy/type93/code2/palette2",
+            "enemy/type36/code2/palette2",
+            "enemy/type95/code2/palette2",
+            "enemy/type96/code2/palette2",
+            "enemy/type1/code2/palette2",
+            "enemy/type12/code2/palette2",
+            "enemy/type13/code2/palette2",
+            "enemy/type97/code2/palette2",
+            "enemy/type100/code2/palette2",
+            "enemy/type104/code2/palette2",
+            "enemy/type102/code2/palette2",
+            "enemy/type101/code2/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.75,
+              "minimum": 6,
+              "alphaCrop": [
+                98,
+                101,
+                240,
+                241
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[16]/code5/cell8",
+          "image": "/hdpack/effects/combat-variants-v2.png",
+          "page": 16,
+          "code": 5,
+          "cell": 8,
+          "first": 62261,
+          "last": 66111,
+          "count": 565,
+          "types": [
+            "enemy/type14/code5/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 24.2,
+              "minimum": 6,
+              "alphaCrop": [
+                93,
+                98,
+                235,
+                219
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[17]/code5/cell9",
+          "image": "/hdpack/effects/combat-variants-v2.png",
+          "page": 17,
+          "code": 5,
+          "cell": 9,
+          "first": 62264,
+          "last": 66115,
+          "count": 584,
+          "types": [
+            "enemy/type14/code5/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 24.2,
+              "minimum": 6,
+              "alphaCrop": [
+                92,
+                98,
+                234,
+                219
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[18]/code5/cell10",
+          "image": "/hdpack/effects/combat-variants-v2.png",
+          "page": 18,
+          "code": 5,
+          "cell": 10,
+          "first": 62272,
+          "last": 66121,
+          "count": 472,
+          "types": [
+            "enemy/type14/code5/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 24.2,
+              "minimum": 6,
+              "alphaCrop": [
+                93,
+                98,
+                233,
+                219
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code125/cell5",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 125,
+          "cell": 5,
+          "first": 62300,
+          "last": 65551,
+          "count": 1833,
+          "types": [
+            "enemy/type36/code125/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.791666666666666,
+              "minimum": 6,
+              "alphaCrop": [
+                40,
+                13,
+                267,
+                296
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[15]/code7/cell5",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 15,
+          "code": 7,
+          "cell": 5,
+          "first": 62598,
+          "last": 63951,
+          "count": 494,
+          "types": [
+            "enemy/type1/code7/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.642857142857142,
+              "minimum": 6,
+              "alphaCrop": [
+                41,
+                88,
+                273,
+                209
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code15/cell13",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 15,
+          "cell": 13,
+          "first": 62692,
+          "last": 68127,
+          "count": 530,
+          "types": [
+            "enemy/type93/code15/palette2",
+            "enemy/type36/code15/palette2",
+            "enemy/type95/code15/palette2",
+            "enemy/type96/code15/palette2",
+            "enemy/type1/code15/palette2",
+            "enemy/type12/code15/palette2",
+            "enemy/type13/code15/palette2",
+            "enemy/type97/code15/palette2",
+            "enemy/type100/code15/palette2",
+            "enemy/type104/code15/palette2",
+            "enemy/type102/code15/palette2",
+            "enemy/type101/code15/palette2"
+          ],
+          "status": "fail",
+          "checks": {
+            "density": {
+              "status": "fail",
+              "value": 5.375,
+              "minimum": 6,
+              "alphaCrop": [
+                70,
+                50,
+                242,
+                213
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code16/cell14",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 16,
+          "cell": 14,
+          "first": 62697,
+          "last": 68132,
+          "count": 530,
+          "types": [
+            "enemy/type93/code16/palette2",
+            "enemy/type36/code16/palette2",
+            "enemy/type95/code16/palette2",
+            "enemy/type96/code16/palette2",
+            "enemy/type1/code16/palette2",
+            "enemy/type12/code16/palette2",
+            "enemy/type13/code16/palette2",
+            "enemy/type97/code16/palette2",
+            "enemy/type100/code16/palette2",
+            "enemy/type104/code16/palette2",
+            "enemy/type102/code16/palette2",
+            "enemy/type101/code16/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.533333333333333,
+              "minimum": 6,
+              "alphaCrop": [
+                33,
+                15,
+                275,
+                241
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code17/cell15",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 17,
+          "cell": 15,
+          "first": 62702,
+          "last": 68138,
+          "count": 638,
+          "types": [
+            "enemy/type93/code17/palette2",
+            "enemy/type36/code17/palette2",
+            "enemy/type95/code17/palette2",
+            "enemy/type96/code17/palette2",
+            "enemy/type1/code17/palette2",
+            "enemy/type12/code17/palette2",
+            "enemy/type13/code17/palette2",
+            "enemy/type97/code17/palette2",
+            "enemy/type100/code17/palette2",
+            "enemy/type104/code17/palette2",
+            "enemy/type102/code17/palette2",
+            "enemy/type101/code17/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 6.25,
+              "minimum": 6,
+              "alphaCrop": [
+                41,
+                29,
+                261,
+                229
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code132/cell11",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 132,
+          "cell": 11,
+          "first": 63085,
+          "last": 63458,
+          "count": 92,
+          "types": [
+            "enemy/type95/code132/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.714285714285714,
+              "minimum": 6,
+              "alphaCrop": [
+                35,
+                14,
+                279,
+                298
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code133/cell12",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 133,
+          "cell": 12,
+          "first": 63110,
+          "last": 63453,
+          "count": 98,
+          "types": [
+            "enemy/type95/code133/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.78125,
+              "minimum": 6,
+              "alphaCrop": [
+                40,
+                15,
+                289,
+                281
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code136/cell0",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 136,
+          "cell": 0,
+          "first": 63181,
+          "last": 63405,
+          "count": 130,
+          "types": [
+            "enemy/type95/code136/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.678571428571429,
+              "minimum": 6,
+              "alphaCrop": [
+                35,
+                13,
+                278,
+                293
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code135/cell14",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 135,
+          "cell": 14,
+          "first": 63230,
+          "last": 63421,
+          "count": 96,
+          "types": [
+            "enemy/type95/code135/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.875,
+              "minimum": 6,
+              "alphaCrop": [
+                36,
+                35,
+                290,
+                287
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code134/cell13",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 134,
+          "cell": 13,
+          "first": 63246,
+          "last": 63437,
+          "count": 96,
+          "types": [
+            "enemy/type95/code134/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.428571428571429,
+              "minimum": 6,
+              "alphaCrop": [
+                17,
+                36,
+                295,
+                272
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[24]/code126/cell1",
+          "image": "/hdpack/effects/continuous-final-observed-v1.png",
+          "page": 24,
+          "code": 126,
+          "cell": 1,
+          "first": 63276,
+          "last": 64104,
+          "count": 64,
+          "types": [
+            "enemy/type36/code126/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 9.75,
+              "minimum": 6,
+              "alphaCrop": [
+                23,
+                60,
+                296,
+                267
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code127/cell6",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 127,
+          "cell": 6,
+          "first": 63283,
+          "last": 64103,
+          "count": 64,
+          "types": [
+            "enemy/type36/code127/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 10.37037037037037,
+              "minimum": 6,
+              "alphaCrop": [
+                61,
+                19,
+                263,
+                299
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code130/cell9",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 130,
+          "cell": 9,
+          "first": 63585,
+          "last": 66120,
+          "count": 1905,
+          "types": [
+            "enemy/type96/code130/palette1",
+            "enemy/type97/code130/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 17.3125,
+              "minimum": 6,
+              "alphaCrop": [
+                20,
+                28,
+                297,
+                276
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[28]/code131/cell10",
+          "image": "/hdpack/enemies/aliens-v1.png",
+          "page": 28,
+          "code": 131,
+          "cell": 10,
+          "first": 63590,
+          "last": 66115,
+          "count": 1821,
+          "types": [
+            "enemy/type96/code131/palette1",
+            "enemy/type97/code131/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 18.133333333333333,
+              "minimum": 6,
+              "alphaCrop": [
+                18,
+                40,
+                290,
+                265
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[20]/code10/cell3",
+          "image": "/hdpack/effects/solo-observed-v1.png",
+          "page": 20,
+          "code": 10,
+          "cell": 3,
+          "first": 63659,
+          "last": 63821,
+          "count": 42,
+          "types": [
+            "enemy/type0/code10/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 10.6875,
+              "minimum": 6,
+              "alphaCrop": [
+                16,
+                80,
+                290,
+                251
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[37]/code10/cell8",
+          "image": "/hdpack/enemies/observed-mutants-v1.png",
+          "page": 37,
+          "code": 10,
+          "cell": 8,
+          "first": 63661,
+          "last": 63823,
+          "count": 42,
+          "types": [
+            "enemy/type0/code10/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 10.625,
+              "minimum": 6,
+              "alphaCrop": [
+                12,
+                76,
+                301,
+                246
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code10/cell8",
+          "image": "/hdpack/effects/effects-02-11-v3.png",
+          "page": 12,
+          "code": 10,
+          "cell": 8,
+          "first": 63663,
+          "last": 63825,
+          "count": 42,
+          "types": [
+            "enemy/type0/code10/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 9.416666666666666,
+              "minimum": 6,
+              "alphaCrop": [
+                48,
+                42,
+                274,
+                221
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[18]/code10/cell13",
+          "image": "/hdpack/effects/combat-variants-v2.png",
+          "page": 18,
+          "code": 10,
+          "cell": 13,
+          "first": 63665,
+          "last": 63826,
+          "count": 42,
+          "types": [
+            "enemy/type0/code10/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.125,
+              "minimum": 6,
+              "alphaCrop": [
+                13,
+                69,
+                299,
+                247
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code55/cell6",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 55,
+          "cell": 6,
+          "first": 64389,
+          "last": 67417,
+          "count": 148,
+          "types": [
+            "player/type0/code55/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.7407407407407405,
+              "minimum": 6,
+              "alphaCrop": [
+                56,
+                58,
+                256,
+                267
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code54/cell5",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 54,
+          "cell": 5,
+          "first": 64390,
+          "last": 68138,
+          "count": 1820,
+          "types": [
+            "player/type0/code54/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.222222222222221,
+              "minimum": 6,
+              "alphaCrop": [
+                54,
+                58,
+                226,
+                280
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[2]/code48/cell15",
+          "image": "/hdpack/actors/p1-native-21-30-v1.png",
+          "page": 2,
+          "code": 48,
+          "cell": 15,
+          "first": 65901,
+          "last": 67240,
+          "count": 99,
+          "types": [
+            "player/type0/code48/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.964285714285714,
+              "minimum": 6,
+              "alphaCrop": [
+                77,
+                58,
+                208,
+                281
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[6]/code48/cell15",
+          "image": "/hdpack/actors/p2-native-21-30-v1.png",
+          "page": 6,
+          "code": 48,
+          "cell": 15,
+          "first": 65901,
+          "last": 67240,
+          "count": 99,
+          "types": [
+            "player/type1/code48/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8,
+              "minimum": 6,
+              "alphaCrop": [
+                77,
+                57,
+                211,
+                281
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code49/cell0",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 49,
+          "cell": 0,
+          "first": 65909,
+          "last": 67244,
+          "count": 27,
+          "types": [
+            "player/type0/code49/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.8125,
+              "minimum": 6,
+              "alphaCrop": [
+                81,
+                47,
+                222,
+                292
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[7]/code49/cell0",
+          "image": "/hdpack/actors/p2-native-31-3d-v1.png",
+          "page": 7,
+          "code": 49,
+          "cell": 0,
+          "first": 65909,
+          "last": 67244,
+          "count": 27,
+          "types": [
+            "player/type1/code49/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 9,
+              "minimum": 6,
+              "alphaCrop": [
+                80,
+                44,
+                224,
+                293
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[3]/code53/cell4",
+          "image": "/hdpack/actors/p1-native-31-3d-v1.png",
+          "page": 3,
+          "code": 53,
+          "cell": 4,
+          "first": 66635,
+          "last": 67435,
+          "count": 126,
+          "types": [
+            "player/type0/code53/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.851851851851852,
+              "minimum": 6,
+              "alphaCrop": [
+                57,
+                56,
+                257,
+                268
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[2]/code47/cell14",
+          "image": "/hdpack/actors/p1-native-21-30-v1.png",
+          "page": 2,
+          "code": 47,
+          "cell": 14,
+          "first": 67103,
+          "last": 67231,
+          "count": 18,
+          "types": [
+            "player/type0/code47/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7,
+              "minimum": 6,
+              "alphaCrop": [
+                72,
+                61,
+                204,
+                264
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[6]/code47/cell14",
+          "image": "/hdpack/actors/p2-native-21-30-v1.png",
+          "page": 6,
+          "code": 47,
+          "cell": 14,
+          "first": 67103,
+          "last": 67231,
+          "count": 18,
+          "types": [
+            "player/type1/code47/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.068965517241379,
+              "minimum": 6,
+              "alphaCrop": [
+                72,
+                60,
+                207,
+                265
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code138/cell2",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 138,
+          "cell": 2,
+          "first": 67104,
+          "last": 67882,
+          "count": 143,
+          "types": [
+            "enemy/type102/code138/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.53125,
+              "minimum": 6,
+              "alphaCrop": [
+                17,
+                13,
+                303,
+                286
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code142/cell6",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 142,
+          "cell": 6,
+          "first": 67118,
+          "last": 67882,
+          "count": 3560,
+          "types": [
+            "enemy/type102/code142/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 11.166666666666666,
+              "minimum": 6,
+              "alphaCrop": [
+                22,
+                19,
+                292,
+                287
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code137/cell1",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 137,
+          "cell": 1,
+          "first": 67119,
+          "last": 67879,
+          "count": 158,
+          "types": [
+            "enemy/type102/code137/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.6875,
+              "minimum": 6,
+              "alphaCrop": [
+                7,
+                17,
+                304,
+                295
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[2]/code45/cell12",
+          "image": "/hdpack/actors/p1-native-21-30-v1.png",
+          "page": 2,
+          "code": 45,
+          "cell": 12,
+          "first": 67149,
+          "last": 67172,
+          "count": 15,
+          "types": [
+            "player/type0/code45/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.892857142857143,
+              "minimum": 6,
+              "alphaCrop": [
+                106,
+                58,
+                219,
+                279
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[6]/code45/cell12",
+          "image": "/hdpack/actors/p2-native-21-30-v1.png",
+          "page": 6,
+          "code": 45,
+          "cell": 12,
+          "first": 67149,
+          "last": 67172,
+          "count": 15,
+          "types": [
+            "player/type1/code45/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8,
+              "minimum": 6,
+              "alphaCrop": [
+                105,
+                56,
+                222,
+                280
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[2]/code46/cell13",
+          "image": "/hdpack/actors/p1-native-21-30-v1.png",
+          "page": 2,
+          "code": 46,
+          "cell": 13,
+          "first": 67157,
+          "last": 67165,
+          "count": 9,
+          "types": [
+            "player/type0/code46/palette0"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.517241379310345,
+              "minimum": 6,
+              "alphaCrop": [
+                102,
+                58,
+                211,
+                276
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[6]/code46/cell13",
+          "image": "/hdpack/actors/p2-native-21-30-v1.png",
+          "page": 6,
+          "code": 46,
+          "cell": 13,
+          "first": 67157,
+          "last": 67165,
+          "count": 9,
+          "types": [
+            "player/type1/code46/palette1"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 7.620689655172414,
+              "minimum": 6,
+              "alphaCrop": [
+                100,
+                56,
+                212,
+                277
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code139/cell3",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 139,
+          "cell": 3,
+          "first": 67231,
+          "last": 67530,
+          "count": 120,
+          "types": [
+            "enemy/type102/code139/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.40625,
+              "minimum": 6,
+              "alphaCrop": [
+                26,
+                16,
+                295,
+                294
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code143/cell7",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 143,
+          "cell": 7,
+          "first": 67255,
+          "last": 67882,
+          "count": 390,
+          "types": [
+            "enemy/type104/code143/palette2"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 33.75,
+              "minimum": 6,
+              "alphaCrop": [
+                22,
+                17,
+                294,
+                287
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code140/cell4",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 140,
+          "cell": 4,
+          "first": 67273,
+          "last": 67663,
+          "count": 129,
+          "types": [
+            "enemy/type102/code140/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.625,
+              "minimum": 6,
+              "alphaCrop": [
+                20,
+                20,
+                305,
+                296
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code141/cell5",
+          "image": "/hdpack/enemies/serpent-manooki-v1.png",
+          "page": 29,
+          "code": 141,
+          "cell": 5,
+          "first": 67303,
+          "last": 67642,
+          "count": 94,
+          "types": [
+            "enemy/type102/code141/palette3"
+          ],
+          "status": "needs-evidence",
+          "checks": {
+            "density": {
+              "status": "pass",
+              "value": 8.71875,
+              "minimum": 6,
+              "alphaCrop": [
+                14,
+                18,
+                298,
+                297
+              ]
+            },
+            "alpha": {
+              "status": "pass",
+              "opaqueBorderFraction": 0,
+              "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+            },
+            "tiling": {
+              "status": "not-applicable"
+            },
+            "tone": {
+              "status": "needs-evidence",
+              "reason": "stage palette/brightness range has not been approved"
+            },
+            "foot": {
+              "status": "not-applicable"
+            },
+            "anchors": {
+              "status": "needs-evidence",
+              "reason": "measured foot/muzzle/anchor landmarks missing"
+            }
+          }
+        }
+      ],
+      "native": []
+    }
+  ],
+  "uniqueBindings": 75,
+  "densityFailures": [
+    {
+      "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code15/cell13",
+      "image": "/hdpack/effects/effects-02-11-v3.png",
+      "page": 12,
+      "code": 15,
+      "cell": 13,
+      "first": 62692,
+      "last": 68127,
+      "count": 530,
+      "types": [
+        "enemy/type93/code15/palette2",
+        "enemy/type36/code15/palette2",
+        "enemy/type95/code15/palette2",
+        "enemy/type96/code15/palette2",
+        "enemy/type1/code15/palette2",
+        "enemy/type12/code15/palette2",
+        "enemy/type13/code15/palette2",
+        "enemy/type97/code15/palette2",
+        "enemy/type100/code15/palette2",
+        "enemy/type104/code15/palette2",
+        "enemy/type102/code15/palette2",
+        "enemy/type101/code15/palette2"
+      ],
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "fail",
+          "value": 5.375,
+          "minimum": 6,
+          "alphaCrop": [
+            70,
+            50,
+            242,
+            213
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "needs-evidence",
+          "reason": "stage palette/brightness range has not been approved"
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "needs-evidence",
+          "reason": "measured foot/muzzle/anchor landmarks missing"
+        }
+      }
+    }
+  ]
+}

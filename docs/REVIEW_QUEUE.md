@@ -42,3 +42,8 @@
 ## 第5关
 - 候选：output/stage-5-environment/solo-review.png与coop-review.png，共29组相机区段截图；重点看悬崖台阶、落脚、伸缩机关、屋顶连接与Boss前。
 - 候选：output/art-gate/stage-5-materials/comparison.png，复用岩石/苔藓/灰钢/红钢，无新增生图。角色/装饰实测清单verification/hd-kit/stage-5-*。
+
+## 第6关
+- 候选：output/stage-6-environment/solo-review.png及coop-review.png，共23组俯视图；看嘴坑锚点、骨面接触与巢穴暗部，无横向视差/地平线。
+- 候选：output/art-gate/stage-6-materials/comparison.png及stage-6-materials-round-2/comparison.png；选shell/bone/green与brick-red/muted-coral/desaturated-rose。
+- 否定：首轮tissue过暗，第二轮warm-ochre-red接缝超限，不再生成。完整提示词与来源assets/candidates/stage-6-materials两份provenance.json，内置image_gen，原图仅本地。

@@ -1,0 +1,47 @@
+{
+  "status": "候选",
+  "round": 2,
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "brick-red",
+      "prompt": "Use case: stylized-concept. Final second round actual2048 square seamlessly tileable opaque alien biomaterial microtexture, no complete organs or scene. Color medium muted brick red, physically shaded fine fibers, restrained shallow wet pores, very low amplitude texture. Crucial: NOT DARK MAROON, NOT BURGUNDY OR BLACK. Desired image average luminance65..100; diffused bright neutral studio light, red should remain clearly readable like medium terracotta in greyscale. Opposite edges identical brightness and fine grain, seamless both axes. No large veins, grooves, crevices, shadows, gradients or vignette; no object outlines, platform shapes, grid, text, watermark, border or checkerboard. Whole canvas is finely detailed surface. For a horror game material, dimness will be handled by lighting later: do not bake darkness into this texture. Real detail, no upscaled pixel art. Material repeats every128 native pixels.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-a37e625e-5bb3-47be-9277-304a322b751e.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-6-materials\\round-2\\brick-red.png"
+    },
+    {
+      "id": "muted-coral",
+      "prompt": "Use case: stylized-concept. Final second round actual2048 square seamlessly tileable opaque alien biomaterial microtexture, no complete organs or scene. Color medium desaturated coral red, physically shaded fine fibers, restrained shallow wet pores, very low amplitude texture. Crucial: NOT DARK MAROON, NOT BURGUNDY OR BLACK. Desired image average luminance65..100; diffused bright neutral studio light, red should remain clearly readable like medium terracotta in greyscale. Opposite edges identical brightness and fine grain, seamless both axes. No large veins, grooves, crevices, shadows, gradients or vignette; no object outlines, platform shapes, grid, text, watermark, border or checkerboard. Whole canvas is finely detailed surface. For a horror game material, dimness will be handled by lighting later: do not bake darkness into this texture. Real detail, no upscaled pixel art. Material repeats every128 native pixels.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-efcdc107-acc0-4a5e-adfd-993e44369a28.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-6-materials\\round-2\\muted-coral.png"
+    },
+    {
+      "id": "warm-ochre-red",
+      "prompt": "Use case: stylized-concept. Final second round actual2048 square seamlessly tileable opaque alien biomaterial microtexture, no complete organs or scene. Color medium warm ochre rust-red, physically shaded fine fibers, restrained shallow wet pores, very low amplitude texture. Crucial: NOT DARK MAROON, NOT BURGUNDY OR BLACK. Desired image average luminance65..100; diffused bright neutral studio light, red should remain clearly readable like medium terracotta in greyscale. Opposite edges identical brightness and fine grain, seamless both axes. No large veins, grooves, crevices, shadows, gradients or vignette; no object outlines, platform shapes, grid, text, watermark, border or checkerboard. Whole canvas is finely detailed surface. For a horror game material, dimness will be handled by lighting later: do not bake darkness into this texture. Real detail, no upscaled pixel art. Material repeats every128 native pixels.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-02f85340-7c27-4913-9550-25ced77ac6de.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-6-materials\\round-2\\warm-ochre-red.png"
+    },
+    {
+      "id": "desaturated-rose",
+      "prompt": "Use case: stylized-concept. Final second round actual2048 square seamlessly tileable opaque alien biomaterial microtexture, no complete organs or scene. Color medium desaturated dusty rose red, physically shaded fine fibers, restrained shallow wet pores, very low amplitude texture. Crucial: NOT DARK MAROON, NOT BURGUNDY OR BLACK. Desired image average luminance65..100; diffused bright neutral studio light, red should remain clearly readable like medium terracotta in greyscale. Opposite edges identical brightness and fine grain, seamless both axes. No large veins, grooves, crevices, shadows, gradients or vignette; no object outlines, platform shapes, grid, text, watermark, border or checkerboard. Whole canvas is finely detailed surface. For a horror game material, dimness will be handled by lighting later: do not bake darkness into this texture. Real detail, no upscaled pixel art. Material repeats every128 native pixels.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-757d1a69-edf3-4224-b881-15500e46f879.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-6-materials\\round-2\\desaturated-rose.png"
+    }
+  ]
+}
