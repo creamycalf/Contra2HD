@@ -1,0 +1,22 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {gate} from './art-gate.mjs';
+
+const installed=JSON.parse(fs.readFileSync('public/hdpack/scenes/world/manifest.json'));
+const candidatesPath='output/production-7/continuous/new-materials.json';
+assert(fs.existsSync(candidatesPath),'Historical deck candidate must be present for this local regression');
+const candidates=JSON.parse(fs.readFileSync(candidatesPath));
+const deck=candidates.regions.find(r=>r.id==='stage-1-tower-deck-v5');
+const tower=installed.regions.find(r=>r.id==='stage-1-tower-storey-v5');
+const old=installed.regions.find(r=>r.id==='stage-1-upper-continuous');
+assert(deck&&tower&&old);
+const assets=[deck,tower,old].map(r=>({id:r.id,image:fs.existsSync('public'+r.image)?'public'+r.image:r.image.replace(/^\//,''),nativeSize:[r.registration.w,r.registration.h],mesh:r.mesh,requiresFoot:true}));
+const root='output/art-gate/known-assets';fs.mkdirSync(root,{recursive:true});
+fs.writeFileSync(`${root}/spec.json`,JSON.stringify({assets},null,2));
+const report=await gate(`${root}/spec.json`,root);
+const [d,t,o]=report.assets;
+assert.notEqual(d.status,'pass');
+assert.equal(o.checks.density.status,'fail');
+assert.equal(t.checks.density.status,'pass');
+assert.notEqual(t.status,'pass','Known tower foot geometry must not be silently accepted');
+console.log('Known deck rejected, old terrain density rejected, tower density passes; full tower acceptance remains blocked by missing foot evidence and known geometry defect.');

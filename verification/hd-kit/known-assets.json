@@ -1,0 +1,117 @@
+{
+  "status": "fail",
+  "assets": [
+    {
+      "id": "stage-1-tower-deck-v5",
+      "image": "output\\production-7\\continuous\\deck-v5.png",
+      "sha256": "58352769097c92774444f35f88bf059627615d2974cc25d3303397cfbdc75099",
+      "status": "needs-evidence",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 11,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            2172,
+            724
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "needs-evidence",
+          "reason": "stage palette/brightness range has not been approved"
+        },
+        "foot": {
+          "status": "needs-evidence",
+          "reason": "independent collision mask and visible surface segmentation required"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    },
+    {
+      "id": "stage-1-tower-storey-v5",
+      "image": "public\\hdpack\\scenes\\world\\stage-1-tower-storey-v5.png",
+      "sha256": "da417b54dfa36b9bdfc4485be10abb372b4998d768976c6ffe7d72b4924ea667",
+      "status": "needs-evidence",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 6.1875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            4,
+            1729,
+            910
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "needs-evidence",
+          "reason": "stage palette/brightness range has not been approved"
+        },
+        "foot": {
+          "status": "needs-evidence",
+          "reason": "independent collision mask and visible surface segmentation required"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    },
+    {
+      "id": "stage-1-upper-continuous",
+      "image": "public\\hdpack\\scenes\\world\\stage-1-upper-continuous-v1.png",
+      "sha256": "5ecc9d8768dc842b45149475e04c52d0b6a319d92dc3e80716b98aa4d134c6a1",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "fail",
+          "value": 0.4947916666666667,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            231,
+            1593,
+            706
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "needs-evidence",
+          "reason": "stage palette/brightness range has not been approved"
+        },
+        "foot": {
+          "status": "needs-evidence",
+          "reason": "independent collision mask and visible surface segmentation required"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    }
+  ],
+  "scope": "Six independent checks. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
+}

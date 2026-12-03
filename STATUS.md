@@ -54,3 +54,8 @@
 - 否定：首轮两张混凝土和边沿带、第二轮细混凝土，接缝RMS超12，不再生成第三轮。
 - 候选：提示词、来源、实际尺寸见素材目录provenance.json、prompts-round-1.json与round-2/provenance.json；内置image_gen生成。
 - 未开始：terrain=v2渲染接入、2600/2721/2800/3000单双人截图、录屏、开关开/关流程检查；受T1阻塞，不将材质通过写成地面完成。
+
+## 最后核对
+- 候选：递归追踪260份JSON，仍为999绑定/320图片，审计结论与初次一致；verification/hd-kit/inventory-summary.json。
+- 已安装：已知样本检查脚本，deck-v5未接受、旧地形密度失败、tower-v5密度通过但完整验收缺证据；verification/hd-kit/known-assets.json。
+- 候选：工具接口及限制见docs/HD_KIT.md，不能把alpha边界检测称为内部伪棋盘格完整检测。
