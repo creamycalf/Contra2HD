@@ -38,7 +38,8 @@
 - 已安装：第0步补齐提交 21ecb2b，卧射保留、第二塔楼未接入。
 - 已安装：T0 文档整理。
 - 候选：T1 工具已建立，静态遮罩核对失败，尚未满足完成标准。
-- 未开始：T2 地形原型、T3 第一关收尾、第2~8关。
+- 候选：T2 材质两轮8张，4张检查通过，渲染原型受T1阻塞。
+- 未开始：T3 第一关收尾、第2~8关。
 
 ## T1 当前审计
 - 已安装：tools/hd-kit/art-gate.mjs，六项检查与9例正反例测试通过；npm run build通过。
@@ -47,3 +48,9 @@
 - 候选：八关原生碰撞编码、材质ID、×6 SVG在 output/masks/stage-N/；这是256行ROM逻辑布局，尚未作为可站立渲染遮罩。
 - 候选：直接执行原ROM $f850 落脚例程，获取16种X偏移、碰撞码1~11的曲线；verification/hd-kit/landing-contours.json。
 - 否定：第1关静态遮罩运行核对两次失败，分别52/12068、44/12068差异；见 docs/BLOCKERS.md。T2接入依赖此问题，先准备独立材质候选。
+
+## T2 材质候选
+- 候选：assets/candidates/stage-1-materials/steel.png，以及round-2/concrete-weathered.png、edge-band.png、steel-alternate.png，检查通过，尚未安装。真实尺寸均1254×1254，计划平铺周期128原生像素时密度9.797；运行时实际周期还须核对。
+- 否定：首轮两张混凝土和边沿带、第二轮细混凝土，接缝RMS超12，不再生成第三轮。
+- 候选：提示词、来源、实际尺寸见素材目录provenance.json、prompts-round-1.json与round-2/provenance.json；内置image_gen生成。
+- 未开始：terrain=v2渲染接入、2600/2721/2800/3000单双人截图、录屏、开关开/关流程检查；受T1阻塞，不将材质通过写成地面完成。

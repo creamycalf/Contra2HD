@@ -1,0 +1,60 @@
+{
+  "assets": [
+    {
+      "id": "concrete-fine",
+      "image": "assets/candidates/stage-1-materials/round-2/concrete-fine.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "tilingAxes": "xy",
+      "toneRange": [
+        60,
+        190
+      ]
+    },
+    {
+      "id": "concrete-weathered",
+      "image": "assets/candidates/stage-1-materials/round-2/concrete-weathered.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "tilingAxes": "xy",
+      "toneRange": [
+        60,
+        190
+      ]
+    },
+    {
+      "id": "edge-band",
+      "image": "assets/candidates/stage-1-materials/round-2/edge-band.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "tilingAxes": "x",
+      "toneRange": [
+        60,
+        190
+      ]
+    },
+    {
+      "id": "steel-alternate",
+      "image": "assets/candidates/stage-1-materials/round-2/steel-alternate.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "tilingAxes": "xy",
+      "toneRange": [
+        60,
+        190
+      ]
+    }
+  ]
+}

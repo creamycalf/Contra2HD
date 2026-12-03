@@ -2,11 +2,18 @@
 import json, math
 from pathlib import Path
 from PIL import Image
-assets=[]; manifests=[]
+assets=[]; manifests=[]; visited=set()
+def read_manifest(p):
+    p=Path(p)
+    if str(p) in visited: return
+    visited.add(str(p)); manifests.append(str(p))
+    visit(json.loads(p.read_text(encoding='utf-8')),str(p),'$')
 def image_path(image):
     return 'public'+image if image.startswith('/hdpack/') else image.lstrip('/')
 def visit(obj, owner, loc):
-    if isinstance(obj,list):
+    if isinstance(obj,str) and obj.startswith('/hdpack/') and obj.endswith('.json'):
+        read_manifest(image_path(obj))
+    elif isinstance(obj,list):
         for i,v in enumerate(obj): visit(v,owner,f'{loc}[{i}]')
     elif isinstance(obj,dict):
         if isinstance(obj.get('image'),str) and obj['image'].startswith('/hdpack/'):
@@ -25,7 +32,7 @@ def visit(obj, owner, loc):
                 assets.append(spec)
         for k,v in obj.items(): visit(v,owner,f'{loc}.{k}')
 for p in sorted(Path('public/hdpack').rglob('manifest.json')):
-    manifests.append(str(p)); visit(json.loads(p.read_text(encoding='utf-8')),str(p),'$')
+    read_manifest(p)
 root=Path('output/art-gate/installed');root.mkdir(parents=True,exist_ok=True)
 (root/'inventory.json').write_text(json.dumps(dict(manifests=manifests,assets=assets),ensure_ascii=False,indent=2),encoding='utf-8')
 print(json.dumps(dict(manifests=len(manifests),bindings=len(assets),images=len(set(a['image'] for a in assets)))))

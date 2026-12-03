@@ -24,7 +24,11 @@ def run(spec):
     else: result('alpha',box is not None,scope='Opaque asset allowed; no alpha-cleanliness claim')
     if spec.get('tileable'):
         rgb=a.astype(float)
-        edges=[float(np.sqrt(np.mean((rgb[:,0]-rgb[:,-1])**2))),float(np.sqrt(np.mean((rgb[0]-rgb[-1])**2)))]
+        axes=spec.get('tilingAxes','xy')
+        if not axes or any(axis not in 'xy' for axis in axes): raise ValueError('tilingAxes must be x, y or xy')
+        edges=[]
+        if 'x' in axes: edges.append(float(np.sqrt(np.mean((rgb[:,0]-rgb[:,-1])**2))))
+        if 'y' in axes: edges.append(float(np.sqrt(np.mean((rgb[0]-rgb[-1])**2))))
         result('tiling',max(edges)<=spec.get('seamTolerance',12),edgeRms=edges,maximum=spec.get('seamTolerance',12))
     else: checks['tiling']=dict(status='not-applicable')
     if 'toneRange' in spec:

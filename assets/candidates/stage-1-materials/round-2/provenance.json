@@ -1,0 +1,53 @@
+{
+  "status": "候选",
+  "assets": [
+    {
+      "id": "concrete-fine",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Generate an actual high detail square seamless 2048x2048 physically shaded game material swatch for Super C stage1 outdoor military base: warm grey fine aggregate concrete, small uniform pores only. Texture only, absolutely no panels, no grid, no mortar joints, no seams, no large cracks, no rectangular blocks, no perspective or scene geometry. Uniform diffuse frontal illumination. All four image edges must have IDENTICAL consistent midtone color, avoid dark outer lines, avoid gradient, avoid vignetting. For concrete fine grain restrained low amplitude and low contrast, tiny detail at native high resolution. Mean luminance90..160, red steel60..110. Opposite edges tile continuously. No words, people, objects, frame, watermark, background or cast shadow. Entire canvas opaque material. This is the second and final generation round; preserve physical material realism while matching left/right and top/bottom edge brightness and grain.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23ba1-4a81-7f70-a85f-4ac02b7ae685\\exec-7e727cd2-abbb-4262-bd70-bb729026c831.png",
+      "image": "assets/candidates/stage-1-materials/round-2/concrete-fine.png",
+      "round": 2,
+      "actualSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "concrete-weathered",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Generate an actual high detail square seamless 2048x2048 physically shaded game material swatch for Super C stage1 outdoor military base: warm grey slightly weathered fine concrete, subtle tiny aggregate and pores. Texture only, absolutely no panels, no grid, no mortar joints, no seams, no large cracks, no rectangular blocks, no perspective or scene geometry. Uniform diffuse frontal illumination. All four image edges must have IDENTICAL consistent midtone color, avoid dark outer lines, avoid gradient, avoid vignetting. For concrete fine grain restrained low amplitude and low contrast, tiny detail at native high resolution. Mean luminance90..160, red steel60..110. Opposite edges tile continuously. No words, people, objects, frame, watermark, background or cast shadow. Entire canvas opaque material. This is the second and final generation round; preserve physical material realism while matching left/right and top/bottom edge brightness and grain.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23ba1-4a81-7f70-a85f-4ac02b7ae685\\exec-b7b6e9a8-6c1a-48ec-b6a9-3d822333a725.png",
+      "image": "assets/candidates/stage-1-materials/round-2/concrete-weathered.png",
+      "round": 2,
+      "actualSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "edge-band",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Generate an actual high detail square seamless 2048x2048 physically shaded game material swatch for Super C stage1 outdoor military base: straight horizontal brushed steel lip in top quarter above plain warm grey fine concrete, exactly uniform along horizontal axis, horizontally tileable edge material swatch. Texture only, absolutely no panels, no grid, no mortar joints, no seams, no large cracks, no rectangular blocks, no perspective or scene geometry. Uniform diffuse frontal illumination. All four image edges must have IDENTICAL consistent midtone color, avoid dark outer lines, avoid gradient, avoid vignetting. For concrete fine grain restrained low amplitude and low contrast, tiny detail at native high resolution. Mean luminance90..160, red steel60..110. Opposite edges tile continuously. No words, people, objects, frame, watermark, background or cast shadow. Entire canvas opaque material. This is the second and final generation round; preserve physical material realism while matching left/right and top/bottom edge brightness and grain.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23ba1-4a81-7f70-a85f-4ac02b7ae685\\exec-f2c46ad2-dc75-4e5f-83c5-f9f5d5ab4544.png",
+      "image": "assets/candidates/stage-1-materials/round-2/edge-band.png",
+      "round": 2,
+      "actualSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "steel-alternate",
+      "tool": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Generate an actual high detail square seamless 2048x2048 physically shaded game material swatch for Super C stage1 outdoor military base: muted red brown painted steel, small uniform fine scratches. Texture only, absolutely no panels, no grid, no mortar joints, no seams, no large cracks, no rectangular blocks, no perspective or scene geometry. Uniform diffuse frontal illumination. All four image edges must have IDENTICAL consistent midtone color, avoid dark outer lines, avoid gradient, avoid vignetting. For concrete fine grain restrained low amplitude and low contrast, tiny detail at native high resolution. Mean luminance90..160, red steel60..110. Opposite edges tile continuously. No words, people, objects, frame, watermark, background or cast shadow. Entire canvas opaque material. This is the second and final generation round; preserve physical material realism while matching left/right and top/bottom edge brightness and grain.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23ba1-4a81-7f70-a85f-4ac02b7ae685\\exec-995cfeef-e495-47b3-ae73-eac4830b34d0.png",
+      "image": "assets/candidates/stage-1-materials/round-2/steel-alternate.png",
+      "round": 2,
+      "actualSize": [
+        1254,
+        1254
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "status": "候选",
+  "assets": [
+    {
+      "id": "concrete-fine",
+      "detail": "Seamlessly tileable warm grey military-base reinforced concrete material, fine aggregate, tiny shallow pores, slight beige cement, subtle wear, no large cracks.",
+      "tool": "built-in image_gen",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23ba1-4a81-7f70-a85f-4ac02b7ae685\\exec-107f13bc-5853-4c04-a22b-6e0d513eb6fb.png",
+      "image": "assets/candidates/stage-1-materials/concrete-fine.png",
+      "requestedSize": [
+        2048,
+        2048
+      ],
+      "nativeRepeatSize": [
+        128,
+        128
+      ],
+      "round": 1,
+      "reference": "output/production-8/scene-review/stage-1-frame-2900-native.png",
+      "actualSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "concrete-weathered",
+      "detail": "Seamlessly tileable weathered warm grey concrete material for outdoor military base, fine chips and pores, restrained small mottling, no dominant crack or individual landmark.",
+      "tool": "built-in image_gen",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23ba1-4a81-7f70-a85f-4ac02b7ae685\\exec-ed1cdef1-87c0-4685-ac9e-c2007bdcb107.png",
+      "image": "assets/candidates/stage-1-materials/concrete-weathered.png",
+      "requestedSize": [
+        2048,
+        2048
+      ],
+      "nativeRepeatSize": [
+        128,
+        128
+      ],
+      "round": 1,
+      "reference": "output/production-8/scene-review/stage-1-frame-2900-native.png",
+      "actualSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "steel",
+      "detail": "Seamlessly tileable muted red-brown painted steel panel material for outdoor military base, very fine scratches, subtle restrained bare metal flecks, evenly distributed wear; no bolts or panel divisions that define collision geometry.",
+      "tool": "built-in image_gen",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23ba1-4a81-7f70-a85f-4ac02b7ae685\\exec-fb285c8b-b2f1-4458-b08d-1108adb73038.png",
+      "image": "assets/candidates/stage-1-materials/steel.png",
+      "requestedSize": [
+        2048,
+        2048
+      ],
+      "nativeRepeatSize": [
+        128,
+        128
+      ],
+      "round": 1,
+      "reference": "output/production-8/scene-review/stage-1-frame-2900-native.png",
+      "actualSize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "id": "edge-band",
+      "detail": "A seamlessly horizontally tileable straight reinforced-concrete and brushed-steel coping material edge band, fills square canvas: horizontal continuous fine metallic lip across top quarter with warm grey fine concrete below, precise straight horizontal material transitions. No perspective or extruded geometry. Left/right match exactly, no vertical seams.",
+      "tool": "built-in image_gen",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23ba1-4a81-7f70-a85f-4ac02b7ae685\\exec-79bed6ae-20d5-4fd2-a033-6aa5fd403978.png",
+      "image": "assets/candidates/stage-1-materials/edge-band.png",
+      "requestedSize": [
+        2048,
+        2048
+      ],
+      "nativeRepeatSize": [
+        128,
+        128
+      ],
+      "round": 1,
+      "reference": "output/production-8/scene-review/stage-1-frame-2900-native.png",
+      "actualSize": [
+        1254,
+        1254
+      ]
+    }
+  ]
+}
