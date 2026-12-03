@@ -24,3 +24,7 @@
 - 候选：output/art-gate/stage-2-materials/comparison.png；四种材质通过，原图在assets/candidates/stage-2-materials；完整提示词provenance.json。
 - 候选：output/stage-2-environment的solo/coop-*-hd.png与*-depthOff.png；当前路线横向相机累计为0，图片相同。看俯视设施风格、背景暗部及坦克/炮塔接触；不添加地平线。
 - 候选：独立渲染横向偏移诊断verification/hd-kit/stage-2-depth-lock.json，开关默认关闭。
+
+## 第2关角色与效果
+- 否定：output/art-gate/stage-2-effects/comparison.png与stage-2-effects-round-2/comparison.png。看两端杆和火花位置：两轮电极均锚点失败；激光中心检查通过但形状比例失败，不接入。
+- 候选：完整提示词与原图assets/candidates/stage-2-effects/provenance.json及round-2/provenance.json；内置image_gen两轮，正式素材保留。

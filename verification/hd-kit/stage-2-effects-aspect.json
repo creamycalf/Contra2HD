@@ -1,0 +1,110 @@
+{
+  "status": "候选",
+  "method": "Alpha crop shape ratio versus unchanged native bounds. Diagnostic tolerance10percent; does not grant acceptance.",
+  "assets": [
+    {
+      "id": "sprite-15",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-15.png",
+      "aspect": 0.6842989084802686,
+      "nativeAspect": 0.5,
+      "relativeError": 0.3685978169605373,
+      "status": "否定"
+    },
+    {
+      "id": "sprite-16",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-16.png",
+      "aspect": 3.1336898395721926,
+      "nativeAspect": 1.0,
+      "relativeError": 2.1336898395721926,
+      "status": "否定"
+    },
+    {
+      "id": "sprite-54",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-54.png",
+      "aspect": 3.371875,
+      "nativeAspect": 4.0,
+      "relativeError": 0.15703124999999996,
+      "status": "否定"
+    },
+    {
+      "id": "sprite-55",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-55.png",
+      "aspect": 1.8123028391167193,
+      "nativeAspect": 2.0,
+      "relativeError": 0.09384858044164035,
+      "status": "候选"
+    },
+    {
+      "id": "sprite-56",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-56.png",
+      "aspect": 1.7626582278481013,
+      "nativeAspect": 2.0,
+      "relativeError": 0.11867088607594933,
+      "status": "否定"
+    },
+    {
+      "id": "sprite-57",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-57.png",
+      "aspect": 1.6986899563318778,
+      "nativeAspect": 2.0,
+      "relativeError": 0.1506550218340611,
+      "status": "否定"
+    },
+    {
+      "id": "sprite-58",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-58.png",
+      "aspect": 1.9297385620915033,
+      "nativeAspect": 2.0,
+      "relativeError": 0.03513071895424835,
+      "status": "候选"
+    },
+    {
+      "id": "sprite-54",
+      "image": "assets\\candidates\\stage-2-effects\\round-2\\sprite-54.png",
+      "aspect": 5.087301587301587,
+      "nativeAspect": 4.0,
+      "relativeError": 0.27182539682539675,
+      "status": "否定"
+    },
+    {
+      "id": "sprite-55",
+      "image": "assets\\candidates\\stage-2-effects\\round-2\\sprite-55.png",
+      "aspect": 2.307101727447217,
+      "nativeAspect": 2.0,
+      "relativeError": 0.1535508637236085,
+      "status": "否定"
+    },
+    {
+      "id": "sprite-56",
+      "image": "assets\\candidates\\stage-2-effects\\round-2\\sprite-56.png",
+      "aspect": 2.178173719376392,
+      "nativeAspect": 2.0,
+      "relativeError": 0.08908685968819596,
+      "status": "候选"
+    },
+    {
+      "id": "sprite-57",
+      "image": "assets\\candidates\\stage-2-effects\\round-2\\sprite-57.png",
+      "aspect": 2.259141494435612,
+      "nativeAspect": 2.0,
+      "relativeError": 0.12957074721780604,
+      "status": "否定"
+    },
+    {
+      "id": "sprite-58",
+      "image": "assets\\candidates\\stage-2-effects\\round-2\\sprite-58.png",
+      "aspect": 1.548335974643423,
+      "nativeAspect": 2.0,
+      "relativeError": 0.22583201267828845,
+      "status": "否定"
+    },
+    {
+      "id": "sprite-15",
+      "image": "assets\\candidates\\stage-2-effects\\round-2\\sprite-15.png",
+      "aspect": 0.16331096196868009,
+      "nativeAspect": 0.5,
+      "relativeError": 0.6733780760626398,
+      "status": "否定"
+    }
+  ]
+}

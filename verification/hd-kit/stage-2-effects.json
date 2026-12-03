@@ -1,0 +1,324 @@
+{
+  "status": "fail",
+  "assets": [
+    {
+      "id": "sprite-15",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-15.png",
+      "sha256": "cf9fbecb240da33a63872e6f9962469b805671e9daeb96bb8164750c4f7a9a0f",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 74.4375,
+          "minimum": 6,
+          "alphaCrop": [
+            170,
+            0,
+            985,
+            1191
+          ]
+        },
+        "alpha": {
+          "status": "fail",
+          "opaqueBorderFraction": 0.08532695374800638,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 166.84548307455884,
+          "range": [
+            120,
+            255
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "sprite-16",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-16.png",
+      "sha256": "d8e79f2f2e917ea1f28a5ebdece5ddef8a506f0c1f75d22d190f98248b22c52e",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 46.75,
+          "minimum": 6,
+          "alphaCrop": [
+            42,
+            443,
+            1214,
+            817
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 151.29930250106653,
+          "range": [
+            120,
+            255
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "sprite-54",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-54.png",
+      "sha256": "a602e93fbd840c49ad7b43cb7802ead5573b55503ae12b59ce70e61501a281ff",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 16.859375,
+          "minimum": 6,
+          "alphaCrop": [
+            88,
+            467,
+            1167,
+            787
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 167.44473557007214,
+          "range": [
+            120,
+            255
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sprite-55",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-55.png",
+      "sha256": "169abc00bfe8bf64df70c9a65799bc1606f35f25cfeab1dfebf05d3b89902b85",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 17.953125,
+          "minimum": 6,
+          "alphaCrop": [
+            53,
+            291,
+            1202,
+            925
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 142.18775777295525,
+          "range": [
+            120,
+            255
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sprite-56",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-56.png",
+      "sha256": "2106469105e4f405279abd76cb9a0d051b1a43afa93a3479b7da264b901a217a",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 17.40625,
+          "minimum": 6,
+          "alphaCrop": [
+            70,
+            232,
+            1184,
+            864
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 143.52344929255543,
+          "range": [
+            120,
+            255
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sprite-57",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-57.png",
+      "sha256": "e425d6f05567f37a7c3c0f1ef60a3c4da177edf87b86bae04661f0206f5fc001",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 18.234375,
+          "minimum": 6,
+          "alphaCrop": [
+            43,
+            235,
+            1210,
+            922
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 170.10332222897028,
+          "range": [
+            120,
+            255
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "sprite-58",
+      "image": "assets\\candidates\\stage-2-effects\\sprite-58.png",
+      "sha256": "9a133e35c6b4fd27dbaaf0cb99a522099ed8844d19c669ac74c2e7f1c5f4d3d3",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 18.453125,
+          "minimum": 6,
+          "alphaCrop": [
+            36,
+            244,
+            1217,
+            856
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 164.98302640587295,
+          "range": [
+            120,
+            255
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    }
+  ],
+  "scope": "Six independent checks. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
+}

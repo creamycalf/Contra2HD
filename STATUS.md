@@ -93,3 +93,8 @@
 - 候选：额外渲染累计±4096横向居中诊断通过，verification/hd-kit/stage-2-depth-lock.json；路线本身横向累计0。
 - 候选：4张材质均1254×1254、密度9.797，通过现有六项配置；assets/candidates/stage-2-materials，未接入正式图。
 - 候选：实测坦克/炮塔并集9姿态密度7.266~7.844，底部锚点待独立参考。第2关远景密度3.810、地形分层和整关美术未通过。
+
+## 第2关角色与弹丸
+- 候选：逐帧单双人合并115绑定，源图8项低密度；verification/hd-kit/stage-2-runtime-art.json。
+- 否定：电极两轮共10张锚点失败，第二轮偏差2.03~6.04；激光两张六项检查虽通过但比例明显偏离原框，不接入。
+- 候选：13张生图原图及提示词assets/candidates/stage-2-effects，精选测量verification/hd-kit/stage-2-effects*；现有解析激光保持，未覆盖正式图。

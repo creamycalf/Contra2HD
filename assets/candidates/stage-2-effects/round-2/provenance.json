@@ -1,0 +1,79 @@
+{
+  "status": "候选",
+  "round": 2,
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "sprite-54",
+      "hex": "54",
+      "prompt": "Use case: sketch-to-render. Precise high resolution game sprite reconstruction, reference is a hard geometry stencil. Recreate the exact reference arrangement in true transparent RGBA, centered with a15% transparent border in requested2048 square image. The two blue electric rods are thin STRAIGHT FLAT rectangular cyan luminous strips at extreme left and right. NO cylindrical housings, NO metal endcaps, NO bases, NO fittings, NO physical machines. Rod thickness and length must match reference proportions exactly. Total visible silhouette width:height4:1. Two vertical luminous strips only, no sparks between them. Each strip is one eighth of silhouette width, extends the complete visible height. Use fine blue-white energy filaments inside those exact shapes, restrained thin cyan rim, no additional glow outside footprint. Large transparent gaps must remain fully empty. Do NOT reinterpret layout or add objects, connecting bars, extra particles, backgrounds, smoke, text, checkerboard or shadows. Alpha0 outside sprite; all image edges transparent. Black in reference means empty. This is final second attempt: geometry accuracy matters more than decoration.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_54.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-9cee2979-4580-4fcf-ae7b-9e3fd995e245.png",
+      "actualSize": [
+        1774,
+        887
+      ],
+      "image": "assets\\candidates\\stage-2-effects\\round-2\\sprite-54.png"
+    },
+    {
+      "id": "sprite-55",
+      "hex": "55",
+      "prompt": "Use case: sketch-to-render. Precise high resolution game sprite reconstruction, reference is a hard geometry stencil. Recreate the exact reference arrangement in true transparent RGBA, centered with a15% transparent border in requested2048 square image. The two blue electric rods are thin STRAIGHT FLAT rectangular cyan luminous strips at extreme left and right. NO cylindrical housings, NO metal endcaps, NO bases, NO fittings, NO physical machines. Rod thickness and length must match reference proportions exactly. Total visible silhouette width:height2:1. Rods occupy the upperhalf only, height16 out of32 native units. Below rods are exactly three tiny distinct spark clusters at original x positions; centers on the original lower spark row, about24 out of32 units from top. Keep sparks SMALL (about8 native units high), do not inflate to clouds. Preserve original discharge phase of reference. Use fine blue-white energy filaments inside those exact shapes, restrained thin cyan rim, no additional glow outside footprint. Large transparent gaps must remain fully empty. Do NOT reinterpret layout or add objects, connecting bars, extra particles, backgrounds, smoke, text, checkerboard or shadows. Alpha0 outside sprite; all image edges transparent. Black in reference means empty. This is final second attempt: geometry accuracy matters more than decoration.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_55.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-48e80a2b-86c6-4258-a4d4-49be9c1bb606.png",
+      "actualSize": [
+        1774,
+        887
+      ],
+      "image": "assets\\candidates\\stage-2-effects\\round-2\\sprite-55.png"
+    },
+    {
+      "id": "sprite-56",
+      "hex": "56",
+      "prompt": "Use case: sketch-to-render. Precise high resolution game sprite reconstruction, reference is a hard geometry stencil. Recreate the exact reference arrangement in true transparent RGBA, centered with a15% transparent border in requested2048 square image. The two blue electric rods are thin STRAIGHT FLAT rectangular cyan luminous strips at extreme left and right. NO cylindrical housings, NO metal endcaps, NO bases, NO fittings, NO physical machines. Rod thickness and length must match reference proportions exactly. Total visible silhouette width:height2:1. Rods occupy the upperhalf only, height16 out of32 native units. Below rods are exactly three tiny distinct spark clusters at original x positions; centers on the original lower spark row, about24 out of32 units from top. Keep sparks SMALL (about8 native units high), do not inflate to clouds. Preserve original discharge phase of reference. Use fine blue-white energy filaments inside those exact shapes, restrained thin cyan rim, no additional glow outside footprint. Large transparent gaps must remain fully empty. Do NOT reinterpret layout or add objects, connecting bars, extra particles, backgrounds, smoke, text, checkerboard or shadows. Alpha0 outside sprite; all image edges transparent. Black in reference means empty. This is final second attempt: geometry accuracy matters more than decoration.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_56.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-f5959493-803b-4f04-bc1a-64a302e2ae93.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-effects\\round-2\\sprite-56.png"
+    },
+    {
+      "id": "sprite-57",
+      "hex": "57",
+      "prompt": "Use case: sketch-to-render. Precise high resolution game sprite reconstruction, reference is a hard geometry stencil. Recreate the exact reference arrangement in true transparent RGBA, centered with a15% transparent border in requested2048 square image. The two blue electric rods are thin STRAIGHT FLAT rectangular cyan luminous strips at extreme left and right. NO cylindrical housings, NO metal endcaps, NO bases, NO fittings, NO physical machines. Rod thickness and length must match reference proportions exactly. Total visible silhouette width:height2:1. Rods occupy the upperhalf only, height16 out of32 native units. Below rods are exactly three tiny distinct spark clusters at original x positions; centers on the original lower spark row, about24 out of32 units from top. Keep sparks SMALL (about8 native units high), do not inflate to clouds. Preserve original discharge phase of reference. Use fine blue-white energy filaments inside those exact shapes, restrained thin cyan rim, no additional glow outside footprint. Large transparent gaps must remain fully empty. Do NOT reinterpret layout or add objects, connecting bars, extra particles, backgrounds, smoke, text, checkerboard or shadows. Alpha0 outside sprite; all image edges transparent. Black in reference means empty. This is final second attempt: geometry accuracy matters more than decoration.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_57.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-a19b704f-a511-4449-b40c-f4460e3a0647.png",
+      "actualSize": [
+        1774,
+        887
+      ],
+      "image": "assets\\candidates\\stage-2-effects\\round-2\\sprite-57.png"
+    },
+    {
+      "id": "sprite-58",
+      "hex": "58",
+      "prompt": "Use case: sketch-to-render. Precise high resolution game sprite reconstruction, reference is a hard geometry stencil. Recreate the exact reference arrangement in true transparent RGBA, centered with a15% transparent border in requested2048 square image. The two blue electric rods are thin STRAIGHT FLAT rectangular cyan luminous strips at extreme left and right. NO cylindrical housings, NO metal endcaps, NO bases, NO fittings, NO physical machines. Rod thickness and length must match reference proportions exactly. Total visible silhouette width:height2:1. Rods occupy the upperhalf only, height16 out of32 native units. Below rods are exactly three tiny distinct spark clusters at original x positions; centers on the original lower spark row, about24 out of32 units from top. Keep sparks SMALL (about8 native units high), do not inflate to clouds. Preserve original discharge phase of reference. Use fine blue-white energy filaments inside those exact shapes, restrained thin cyan rim, no additional glow outside footprint. Large transparent gaps must remain fully empty. Do NOT reinterpret layout or add objects, connecting bars, extra particles, backgrounds, smoke, text, checkerboard or shadows. Alpha0 outside sprite; all image edges transparent. Black in reference means empty. This is final second attempt: geometry accuracy matters more than decoration.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_58.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-e9116c8b-7491-4fa6-b9f7-22054e92a707.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-effects\\round-2\\sprite-58.png"
+    },
+    {
+      "id": "sprite-15",
+      "hex": "15",
+      "prompt": "Use case: sketch-to-render. Generate ONE vertical warm orange-white laser bolt on genuine transparent RGBA. Reference image gives exact compact silhouette width:height1:2. Keep straight and symmetric around both axes. White hot core, fine orange red energized filaments confined to the bolt only. NO smoke, NO fog, NO grey cloud, NO background whatsoever, NO shadow, NO opaque rectangular panel, NO glow extending to canvas edge, NO checkerboard. Entire outside of the isolated beam must have alpha0. Beam centered at canvas center, occupies65% height and roughly32% width including the complete corona. Requested2048 square. Actual detailed luminous energy, do not enlarge pixel art. Maintain original compact beam shape and no extra projectiles.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_15.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-6bc30f07-f1d4-4fb5-a0bc-f0419481c0a7.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-effects\\round-2\\sprite-15.png"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "status": "候选",
+  "round": 1,
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "sprite-15",
+      "hex": "15",
+      "prompt": "Use case: sketch-to-render. Transform the reference tiny Super C laser sprite into a genuinely detailed high resolution transparent 2.5D game effect. Reference establishes exact silhouette and orientation: vertical short energy bolt, twice as tall as wide. One isolated warm orange-red energized laser segment, near-white incandescent core and restrained orange flame corona inside the original footprint. Keep the segment straight, symmetric about the same central axis and centered in a transparent margin. Keep original shape ratio. Render actual fine luminous energy detail, no pixel-art enlargement. No scene, ground, metal gun, characters, text, black background or checkerboard. Real transparent RGBA, all edges transparent. Large high detail 2048 square canvas with original full effect contained centrally; visual footprint occupies about80% of canvas height for vertical and about70% width for horizontal. Do not add separate projectiles or extend the original beam.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_15.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-460e2a7d-998b-43ba-a050-a8d16e618ca1.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-effects\\sprite-15.png"
+    },
+    {
+      "id": "sprite-16",
+      "hex": "16",
+      "prompt": "Use case: sketch-to-render. Transform the reference tiny Super C laser sprite into a genuinely detailed high resolution transparent 2.5D game effect. Reference establishes exact silhouette and orientation: horizontal compact energy bolt, original square display footprint. One isolated warm orange-red energized laser segment, near-white incandescent core and restrained orange flame corona inside the original footprint. Keep the segment straight, symmetric about the same central axis and centered in a transparent margin. Keep original shape ratio. Render actual fine luminous energy detail, no pixel-art enlargement. No scene, ground, metal gun, characters, text, black background or checkerboard. Real transparent RGBA, all edges transparent. Large high detail 2048 square canvas with original full effect contained centrally; visual footprint occupies about80% of canvas height for vertical and about70% width for horizontal. Do not add separate projectiles or extend the original beam.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_16.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-d0fae515-f89a-4600-be03-a5f64c6fa063.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-effects\\sprite-16.png"
+    },
+    {
+      "id": "sprite-54",
+      "hex": "54",
+      "prompt": "Use case: sketch-to-render. Reconstruct this tiny ROM tank-boss electrode effect into actual high resolution transparent 2.5D game art. Preserve EXACT arrangement from reference: two separated parallel vertical blue electric terminals at extreme left and extreme right, a large completely transparent central gap; no electricity bridge or horizontal sparks, only the two terminals, total silhouette4:1 width:height. Blue-white hot electric cores, thin deep cyan halo, physically shaded bright energy details. Match reference geometry and relative component positions strictly. Keep clear transparent space between all disconnected elements. Center entire silhouette in transparent margin filling80% of canvas width, requested real2048 square output. Reference black is EMPTY, replace with true transparency. Do not create a solid bar, bridge, floor, metal structure, backgrounds, shadows, text, extra sparks, new animation phases, checkerboard. All four canvas edges must be transparent. This is one frame; ROM timing is unchanged.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_54.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-408b1134-17a9-4bee-a75b-4899cf830824.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-effects\\sprite-54.png"
+    },
+    {
+      "id": "sprite-55",
+      "hex": "55",
+      "prompt": "Use case: sketch-to-render. Reconstruct this tiny ROM tank-boss electrode effect into actual high resolution transparent 2.5D game art. Preserve EXACT arrangement from reference: two separated parallel vertical blue electric terminals at extreme left and extreme right, a large completely transparent central gap; three small isolated blue-white discharge spark clusters across the LOWER half between terminals, at the exact positions and the same discharge phase as reference; overall silhouette2:1 width:height; terminals occupy the upperhalf. Blue-white hot electric cores, thin deep cyan halo, physically shaded bright energy details. Match reference geometry and relative component positions strictly. Keep clear transparent space between all disconnected elements. Center entire silhouette in transparent margin filling80% of canvas width, requested real2048 square output. Reference black is EMPTY, replace with true transparency. Do not create a solid bar, bridge, floor, metal structure, backgrounds, shadows, text, extra sparks, new animation phases, checkerboard. All four canvas edges must be transparent. This is one frame; ROM timing is unchanged.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_55.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-e97fb2e9-967d-4d59-8da3-87b1cdf429c0.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-effects\\sprite-55.png"
+    },
+    {
+      "id": "sprite-56",
+      "hex": "56",
+      "prompt": "Use case: sketch-to-render. Reconstruct this tiny ROM tank-boss electrode effect into actual high resolution transparent 2.5D game art. Preserve EXACT arrangement from reference: two separated parallel vertical blue electric terminals at extreme left and extreme right, a large completely transparent central gap; three small isolated blue-white discharge spark clusters across the LOWER half between terminals, at the exact positions and the same discharge phase as reference; overall silhouette2:1 width:height; terminals occupy the upperhalf. Blue-white hot electric cores, thin deep cyan halo, physically shaded bright energy details. Match reference geometry and relative component positions strictly. Keep clear transparent space between all disconnected elements. Center entire silhouette in transparent margin filling80% of canvas width, requested real2048 square output. Reference black is EMPTY, replace with true transparency. Do not create a solid bar, bridge, floor, metal structure, backgrounds, shadows, text, extra sparks, new animation phases, checkerboard. All four canvas edges must be transparent. This is one frame; ROM timing is unchanged.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_56.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-89c9fe57-c265-4bf6-b2b1-2225fd955ba9.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-effects\\sprite-56.png"
+    },
+    {
+      "id": "sprite-57",
+      "hex": "57",
+      "prompt": "Use case: sketch-to-render. Reconstruct this tiny ROM tank-boss electrode effect into actual high resolution transparent 2.5D game art. Preserve EXACT arrangement from reference: two separated parallel vertical blue electric terminals at extreme left and extreme right, a large completely transparent central gap; three small isolated blue-white discharge spark clusters across the LOWER half between terminals, at the exact positions and the same discharge phase as reference; overall silhouette2:1 width:height; terminals occupy the upperhalf. Blue-white hot electric cores, thin deep cyan halo, physically shaded bright energy details. Match reference geometry and relative component positions strictly. Keep clear transparent space between all disconnected elements. Center entire silhouette in transparent margin filling80% of canvas width, requested real2048 square output. Reference black is EMPTY, replace with true transparency. Do not create a solid bar, bridge, floor, metal structure, backgrounds, shadows, text, extra sparks, new animation phases, checkerboard. All four canvas edges must be transparent. This is one frame; ROM timing is unchanged.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_57.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-e8ac4ea4-5f1c-4ba5-820c-a3a625b7d7d7.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-effects\\sprite-57.png"
+    },
+    {
+      "id": "sprite-58",
+      "hex": "58",
+      "prompt": "Use case: sketch-to-render. Reconstruct this tiny ROM tank-boss electrode effect into actual high resolution transparent 2.5D game art. Preserve EXACT arrangement from reference: two separated parallel vertical blue electric terminals at extreme left and extreme right, a large completely transparent central gap; three small isolated blue-white discharge spark clusters across the LOWER half between terminals, at the exact positions and the same discharge phase as reference; overall silhouette2:1 width:height; terminals occupy the upperhalf. Blue-white hot electric cores, thin deep cyan halo, physically shaded bright energy details. Match reference geometry and relative component positions strictly. Keep clear transparent space between all disconnected elements. Center entire silhouette in transparent margin filling80% of canvas width, requested real2048 square output. Reference black is EMPTY, replace with true transparency. Do not create a solid bar, bridge, floor, metal structure, backgrounds, shadows, text, extra sparks, new animation phases, checkerboard. All four canvas edges must be transparent. This is one frame; ROM timing is unchanged.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_58.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-5efbe1fa-4235-4f6b-955b-dff65faf804d.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-2-effects\\sprite-58.png"
+    }
+  ]
+}
