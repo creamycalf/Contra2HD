@@ -1,0 +1,230 @@
+{
+  "status": "fail",
+  "assets": [
+    {
+      "id": "manooki-90-a",
+      "image": "assets\\candidates\\stage-7-manooki\\manooki-90-a.png",
+      "sha256": "fce54327c3e13982b53096987032a932f7e313e9af7ad3d77342115e0d6990b7",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 15.935483870967742,
+          "minimum": 6,
+          "alphaCrop": [
+            376,
+            61,
+            870,
+            1200
+          ]
+        },
+        "shape": {
+          "status": "fail",
+          "aspect": 0.43371378402107114,
+          "nativeAspect": 0.484375,
+          "relativeError": 0.10459089750488537,
+          "maximum": 0.1
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 50.3848051432092,
+          "range": [
+            40,
+            190
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "manooki-90-b",
+      "image": "assets\\candidates\\stage-7-manooki\\manooki-90-b.png",
+      "sha256": "973cd9419d8cd2778a0deeb04cb7df1456d7945ad9c248736f6a2d9b13977d79",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 16.548387096774192,
+          "minimum": 6,
+          "alphaCrop": [
+            367,
+            62,
+            880,
+            1199
+          ]
+        },
+        "shape": {
+          "status": "pass",
+          "aspect": 0.45118733509234826,
+          "nativeAspect": 0.484375,
+          "relativeError": 0.06851646948676493,
+          "maximum": 0.1
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 62.251485645205385,
+          "range": [
+            40,
+            190
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "manooki-91-a",
+      "image": "assets\\candidates\\stage-7-manooki\\manooki-91-a.png",
+      "sha256": "6052262d457c23dc1c548191850814b69b1313be0a6b3d487145026ae39e5f37",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 16.129032258064516,
+          "minimum": 6,
+          "alphaCrop": [
+            366,
+            50,
+            866,
+            1207
+          ]
+        },
+        "shape": {
+          "status": "fail",
+          "aspect": 0.43215211754537597,
+          "nativeAspect": 0.484375,
+          "relativeError": 0.107814983132127,
+          "maximum": 0.1
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 52.12793760617375,
+          "range": [
+            40,
+            190
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "manooki-91-b",
+      "image": "assets\\candidates\\stage-7-manooki\\manooki-91-b.png",
+      "sha256": "24d83450b94591ccdf12e3837f67a86afcb8ea0f944b52ce1ab02483eed5b24a",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 15.290322580645162,
+          "minimum": 6,
+          "alphaCrop": [
+            384,
+            71,
+            858,
+            1181
+          ]
+        },
+        "shape": {
+          "status": "fail",
+          "aspect": 0.42702702702702705,
+          "nativeAspect": 0.484375,
+          "relativeError": 0.11839581517000863,
+          "maximum": 0.1
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 60.4526112387447,
+          "range": [
+            40,
+            190
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    }
+  ],
+  "scope": "Six independent checks plus optional declared native-aspect check. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
+}

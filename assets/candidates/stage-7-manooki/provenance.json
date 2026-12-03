@@ -1,0 +1,55 @@
+{
+  "status": "候选",
+  "round": 1,
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "manooki-90-a",
+      "hex": "90",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_90.png",
+      "prompt": "Use case: sketch-to-render. Reference is the exact ROM silhouette and pose stencil for ONE Super C stage7 Manooki alien frame90. Reconstruct that exact creature in finely detailed physically shaded next-generation2.5D game art. Purple plum carapace, small swollen violet nodules, deep fleshy crimson mouth interior, pale sharp small teeth, subtle damp sheen. Match the reference contour and relative placement of mouth, nodules, body and tapering lower appendage EXACTLY. Face the same direction, do not mirror. No extra heads or mouths, do not invent limbs or alter the pose. Keep the narrow tall silhouette aspect31:64 (width about48percent of height) and the exact transparent gaps in the source. Single isolated full creature centered on genuine transparent RGBA canvas, source black is empty. Requested2048 square; visible creature about80percent canvas height, about39percent width. Transparent margin on all four edges; no backdrop, ground, fog, glow, shadow, text, checkerboard or border. Anatomy must remain entirely within original display footprint. Actual fine high resolution detail, not enlarged pixel art. Varianta: restrained deep violet physically shaded chitin. One frame only; no contact sheet or animation layout.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-c28859d5-3ac7-4c06-ab08-403faa5c2444.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-7-manooki\\manooki-90-a.png"
+    },
+    {
+      "id": "manooki-90-b",
+      "hex": "90",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_90.png",
+      "prompt": "Use case: sketch-to-render. Reference is the exact ROM silhouette and pose stencil for ONE Super C stage7 Manooki alien frame90. Reconstruct that exact creature in finely detailed physically shaded next-generation2.5D game art. Purple plum carapace, small swollen violet nodules, deep fleshy crimson mouth interior, pale sharp small teeth, subtle damp sheen. Match the reference contour and relative placement of mouth, nodules, body and tapering lower appendage EXACTLY. Face the same direction, do not mirror. No extra heads or mouths, do not invent limbs or alter the pose. Keep the narrow tall silhouette aspect31:64 (width about48percent of height) and the exact transparent gaps in the source. Single isolated full creature centered on genuine transparent RGBA canvas, source black is empty. Requested2048 square; visible creature about80percent canvas height, about39percent width. Transparent margin on all four edges; no backdrop, ground, fog, glow, shadow, text, checkerboard or border. Anatomy must remain entirely within original display footprint. Actual fine high resolution detail, not enlarged pixel art. Variantb: slightly cooler mauve violet physically shaded chitin, same structure and pose. One frame only; no contact sheet or animation layout.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-daf24aa9-d107-4135-b34a-7ac3c08ed403.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-7-manooki\\manooki-90-b.png"
+    },
+    {
+      "id": "manooki-91-a",
+      "hex": "91",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_91.png",
+      "prompt": "Use case: sketch-to-render. Reference is the exact ROM silhouette and pose stencil for ONE Super C stage7 Manooki alien frame91. Reconstruct that exact creature in finely detailed physically shaded next-generation2.5D game art. Purple plum carapace, small swollen violet nodules, deep fleshy crimson mouth interior, pale sharp small teeth, subtle damp sheen. Match the reference contour and relative placement of mouth, nodules, body and tapering lower appendage EXACTLY. Face the same direction, do not mirror. No extra heads or mouths, do not invent limbs or alter the pose. Keep the narrow tall silhouette aspect31:64 (width about48percent of height) and the exact transparent gaps in the source. Single isolated full creature centered on genuine transparent RGBA canvas, source black is empty. Requested2048 square; visible creature about80percent canvas height, about39percent width. Transparent margin on all four edges; no backdrop, ground, fog, glow, shadow, text, checkerboard or border. Anatomy must remain entirely within original display footprint. Actual fine high resolution detail, not enlarged pixel art. Varianta: restrained deep violet physically shaded chitin. One frame only; no contact sheet or animation layout.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-d6b223f2-b907-4e67-93b5-326735c2a2fb.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-7-manooki\\manooki-91-a.png"
+    },
+    {
+      "id": "manooki-91-b",
+      "hex": "91",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_91.png",
+      "prompt": "Use case: sketch-to-render. Reference is the exact ROM silhouette and pose stencil for ONE Super C stage7 Manooki alien frame91. Reconstruct that exact creature in finely detailed physically shaded next-generation2.5D game art. Purple plum carapace, small swollen violet nodules, deep fleshy crimson mouth interior, pale sharp small teeth, subtle damp sheen. Match the reference contour and relative placement of mouth, nodules, body and tapering lower appendage EXACTLY. Face the same direction, do not mirror. No extra heads or mouths, do not invent limbs or alter the pose. Keep the narrow tall silhouette aspect31:64 (width about48percent of height) and the exact transparent gaps in the source. Single isolated full creature centered on genuine transparent RGBA canvas, source black is empty. Requested2048 square; visible creature about80percent canvas height, about39percent width. Transparent margin on all four edges; no backdrop, ground, fog, glow, shadow, text, checkerboard or border. Anatomy must remain entirely within original display footprint. Actual fine high resolution detail, not enlarged pixel art. Variantb: slightly cooler mauve violet physically shaded chitin, same structure and pose. One frame only; no contact sheet or animation layout.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-ce96a454-4c11-43cb-af1c-93f5971f4d23.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-7-manooki\\manooki-91-b.png"
+    }
+  ]
+}

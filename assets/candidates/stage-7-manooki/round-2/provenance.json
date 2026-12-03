@@ -1,0 +1,59 @@
+{
+  "status": "候选",
+  "round": 2,
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "manooki-90-a",
+      "hex": "90",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_90.png",
+      "generationReference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/output/stage-7-manooki-stencils/sprite-90-stencil.png",
+      "prompt": "Use case: sketch-to-render. FINAL second attempt. Treat the reference as a STRICT silhouette stencil, not a loose inspiration. Repaint its purple nonblack pixels into real high-detail physically shaded alien tissue while keeping the EXACT outer contour and ALL black negative spaces transparent. Black means alpha0. Preserve SAME narrow31:64 width:height and same vertical proportions. Creature consists of upper mouth opening RIGHT in top third, a separate lower mouth opening LEFT in middle third, constricted irregular waist, long narrow tail tapering diagonally in bottom third. Preserve every large contour lobe, empty mouth hole and side opening at its reference position. Do not smooth the overall contour into a generic C or crescent. Do not shrink the lower left mouth or widen the waist. Keep nodules positioned as shown. High-resolution plum violet carapace, dark crimson mouth lining, small ivory teeth inside the ORIGINAL opening, subtle fine wet pores. Restrained deep purple shading. Actual2048 square transparent RGBA image, visible silhouette80percent canvas height and38.75percent width, centered, all edges transparent. No scene, shadow, ground, haze, halo, checkerboard, labels or extra anatomy. No pixel art enlargement: retain the reference silhouette geometry but paint genuinely fine detailed material inside it. Exact layout accuracy is the primary requirement; no artistic pose reinterpretation.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-2f323afa-4635-43f7-a9ea-df6dd9bb5286.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-7-manooki\\round-2\\manooki-90-a.png"
+    },
+    {
+      "id": "manooki-90-b",
+      "hex": "90",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_90.png",
+      "generationReference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/output/stage-7-manooki-stencils/sprite-90-stencil.png",
+      "prompt": "Use case: sketch-to-render. FINAL second attempt. Treat the reference as a STRICT silhouette stencil, not a loose inspiration. Repaint its purple nonblack pixels into real high-detail physically shaded alien tissue while keeping the EXACT outer contour and ALL black negative spaces transparent. Black means alpha0. Preserve SAME narrow31:64 width:height and same vertical proportions. Creature consists of upper mouth opening RIGHT in top third, a separate lower mouth opening LEFT in middle third, constricted irregular waist, long narrow tail tapering diagonally in bottom third. Preserve every large contour lobe, empty mouth hole and side opening at its reference position. Do not smooth the overall contour into a generic C or crescent. Do not shrink the lower left mouth or widen the waist. Keep nodules positioned as shown. High-resolution plum violet carapace, dark crimson mouth lining, small ivory teeth inside the ORIGINAL opening, subtle fine wet pores. Restrained slightly cooler mauve purple shading, identical stencil. Actual2048 square transparent RGBA image, visible silhouette80percent canvas height and38.75percent width, centered, all edges transparent. No scene, shadow, ground, haze, halo, checkerboard, labels or extra anatomy. No pixel art enlargement: retain the reference silhouette geometry but paint genuinely fine detailed material inside it. Exact layout accuracy is the primary requirement; no artistic pose reinterpretation.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-c2efdce2-ddcf-4d38-ab6e-b597cc37bdf8.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-7-manooki\\round-2\\manooki-90-b.png"
+    },
+    {
+      "id": "manooki-91-a",
+      "hex": "91",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_91.png",
+      "generationReference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/output/stage-7-manooki-stencils/sprite-91-stencil.png",
+      "prompt": "Use case: sketch-to-render. FINAL second attempt. Treat the reference as a STRICT silhouette stencil, not a loose inspiration. Repaint its purple nonblack pixels into real high-detail physically shaded alien tissue while keeping the EXACT outer contour and ALL black negative spaces transparent. Black means alpha0. Preserve SAME narrow31:64 width:height and same vertical proportions. Creature consists of upper mouth opening RIGHT in top third, a separate lower mouth opening LEFT in middle third, constricted irregular waist, long narrow tail tapering diagonally in bottom third. Preserve every large contour lobe, empty mouth hole and side opening at its reference position. Do not smooth the overall contour into a generic C or crescent. Do not shrink the lower left mouth or widen the waist. Keep nodules positioned as shown. High-resolution plum violet carapace, dark crimson mouth lining, small ivory teeth inside the ORIGINAL opening, subtle fine wet pores. Restrained deep purple shading. Actual2048 square transparent RGBA image, visible silhouette80percent canvas height and38.75percent width, centered, all edges transparent. No scene, shadow, ground, haze, halo, checkerboard, labels or extra anatomy. No pixel art enlargement: retain the reference silhouette geometry but paint genuinely fine detailed material inside it. Exact layout accuracy is the primary requirement; no artistic pose reinterpretation.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-60fb74e9-fd82-4ff9-80a5-fec22d125e49.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-7-manooki\\round-2\\manooki-91-a.png"
+    },
+    {
+      "id": "manooki-91-b",
+      "hex": "91",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/references/nes-super-c/docs/sprite_library/super_c_sprites/sprite_91.png",
+      "generationReference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/output/stage-7-manooki-stencils/sprite-91-stencil.png",
+      "prompt": "Use case: sketch-to-render. FINAL second attempt. Treat the reference as a STRICT silhouette stencil, not a loose inspiration. Repaint its purple nonblack pixels into real high-detail physically shaded alien tissue while keeping the EXACT outer contour and ALL black negative spaces transparent. Black means alpha0. Preserve SAME narrow31:64 width:height and same vertical proportions. Creature consists of upper mouth opening RIGHT in top third, a separate lower mouth opening LEFT in middle third, constricted irregular waist, long narrow tail tapering diagonally in bottom third. Preserve every large contour lobe, empty mouth hole and side opening at its reference position. Do not smooth the overall contour into a generic C or crescent. Do not shrink the lower left mouth or widen the waist. Keep nodules positioned as shown. High-resolution plum violet carapace, dark crimson mouth lining, small ivory teeth inside the ORIGINAL opening, subtle fine wet pores. Restrained slightly cooler mauve purple shading, identical stencil. Actual2048 square transparent RGBA image, visible silhouette80percent canvas height and38.75percent width, centered, all edges transparent. No scene, shadow, ground, haze, halo, checkerboard, labels or extra anatomy. No pixel art enlargement: retain the reference silhouette geometry but paint genuinely fine detailed material inside it. Exact layout accuracy is the primary requirement; no artistic pose reinterpretation.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-639b7c72-1549-4051-b243-959c70d4495f.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-7-manooki\\round-2\\manooki-91-b.png"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "候选",
+  "method": "Reuse unchanged stage-6 candidate source images and original provenance; no new image calls.",
+  "repeatNative": 128,
+  "assets": [
+    [
+      "shell",
+      "stage-6-materials/shell.png"
+    ],
+    [
+      "bone",
+      "stage-6-materials/bone.png"
+    ],
+    [
+      "green",
+      "stage-6-materials/green.png"
+    ],
+    [
+      "red-tissue",
+      "stage-6-materials/round-2/brick-red.png"
+    ]
+  ]
+}

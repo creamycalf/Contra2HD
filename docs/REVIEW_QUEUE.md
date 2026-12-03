@@ -50,3 +50,8 @@
 
 ## 第4关原图补证
 - 候选：output/stage-4-unbound/code-100-frame-39585.png等8张原图；精确匹配首次未绑定帧。旧支持图案差异与实际签名verification/hd-kit/stage-4-unbound-patterns.json，不按代码强绑。
+
+## 第7关
+- 候选：output/stage-7-environment/solo-review.png和coop-review.png，共26组；看下降段轮廓、巢穴暗部、破坏后空洞和怪物接触。
+- 候选：4种复用材质output/art-gate/stage-7-materials/comparison.png；当前脉动暂停证据verification/hd-kit/stage-7-pause.json。
+- 否定：output/art-gate/stage-7-manooki/comparison.png及stage-7-manooki-round-2/comparison.png，两轮轮廓带失败，不接入。完整提示词与来源assets/candidates/stage-7-manooki两份provenance.json，内置image_gen，原图仅本地。

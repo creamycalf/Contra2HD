@@ -1,0 +1,56 @@
+{
+  "assets": [
+    {
+      "id": "shell",
+      "image": "assets/candidates/stage-6-materials/shell.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        40,
+        160
+      ]
+    },
+    {
+      "id": "bone",
+      "image": "assets/candidates/stage-6-materials/bone.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        40,
+        160
+      ]
+    },
+    {
+      "id": "green",
+      "image": "assets/candidates/stage-6-materials/green.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        40,
+        160
+      ]
+    },
+    {
+      "id": "red-tissue",
+      "image": "assets/candidates/stage-6-materials/round-2/brick-red.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        40,
+        160
+      ]
+    }
+  ]
+}

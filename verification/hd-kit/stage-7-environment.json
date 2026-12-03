@@ -1,0 +1,922 @@
+{
+  "status": "候选",
+  "scope": "Original power-on inputs; 120-frame prop observation and fixed image samples; per-frame depth camera observation. Internal world scene enabled. Coverage proves renderer provenance only, never semantic ownership within generated art. Depth luminance is measured without an acceptance threshold. Prop bottom/pivot artwork alignment still needs independent reference.",
+  "legend": {
+    "white": "remaining native sprite, HD actors composited later",
+    "green": "terrain only",
+    "yellow": "terrain and old world scene",
+    "magenta": "world scene outside candidate terrain"
+  },
+  "reports": [
+    {
+      "mode": "solo",
+      "samples": [
+        {
+          "frame": 62280,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53312,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 517680,
+            "protectedWrites": 0,
+            "luma": 52.00560749710773,
+            "travelX": 0,
+            "travelY": 47,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -207.91473358021335,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -207.91473358021335,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 62400,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52512,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 447048,
+            "protectedWrites": 0,
+            "luma": 53.16979860930065,
+            "travelX": 0,
+            "travelY": 293,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -240.4858883285399,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -240.4858883285399,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 62520,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 340740,
+            "protectedWrites": 0,
+            "luma": 52.296699012247416,
+            "travelX": 0,
+            "travelY": 509,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -267.49942986028805,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -267.49942986028805,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 63240,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 370260,
+            "protectedWrites": 0,
+            "luma": 51.77431156877142,
+            "travelX": 0,
+            "travelY": 721,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -291.6703162748055,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -291.6703162748055,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 64080,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 369972,
+            "protectedWrites": 0,
+            "luma": 53.437968283694346,
+            "travelX": 0,
+            "travelY": 979,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -317.210022232906,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -317.210022232906,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 64440,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 318060,
+            "protectedWrites": 0,
+            "luma": 52.47804444702384,
+            "travelX": 0,
+            "travelY": 1206,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -335.91943830401635,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -335.91943830401635,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 64920,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 975204,
+            "protectedWrites": 0,
+            "luma": 51.59021330709525,
+            "travelX": 0,
+            "travelY": 1450,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -352.24274157084926,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -352.24274157084926,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 66480,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53600,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 461916,
+            "protectedWrites": 0,
+            "luma": 54.14581692015586,
+            "travelX": 0,
+            "travelY": 1694,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -365.0554602639603,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -365.0554602639603,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 70080,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 107028,
+            "protectedWrites": 0,
+            "luma": 56.76230681130701,
+            "travelX": 0,
+            "travelY": 1923,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -374.37460113696477,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -374.37460113696477,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 70680,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52544,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 394884,
+            "protectedWrites": 0,
+            "luma": 51.28911709175476,
+            "travelX": 0,
+            "travelY": 2200,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -382.82623858668137,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -382.82623858668137,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 71400,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 354708,
+            "protectedWrites": 0,
+            "luma": 51.860127792556334,
+            "travelX": 0,
+            "travelY": 2440,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -388.1980193567612,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -388.1980193567612,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 72840,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 508356,
+            "protectedWrites": 0,
+            "luma": 50.23872131171177,
+            "travelX": 0,
+            "travelY": 2648,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -391.72809171817653,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -391.72809171817653,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 73440,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52352,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1111500,
+            "protectedWrites": 0,
+            "luma": 51.690371546997575,
+            "travelX": 0,
+            "travelY": 3104,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -396.87223099642614,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -396.87223099642614,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [],
+      "terminal": {
+        "frame": 78372,
+        "stage": 8,
+        "completed": false,
+        "endingFrames": 0,
+        "parity": true
+      }
+    },
+    {
+      "mode": "coop",
+      "samples": [
+        {
+          "frame": 69000,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53312,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 517680,
+            "protectedWrites": 0,
+            "luma": 51.99840860280947,
+            "travelX": 0,
+            "travelY": 47,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -207.91473358021335,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -207.91473358021335,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 69240,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 488304,
+            "protectedWrites": 0,
+            "luma": 52.65340952172118,
+            "travelX": 0,
+            "travelY": 441,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -259.21974813284754,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -259.21974813284754,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 69360,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 320940,
+            "protectedWrites": 0,
+            "luma": 52.39913145642074,
+            "travelX": 0,
+            "travelY": 557,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -273.19973481245773,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -273.19973481245773,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 69960,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 457812,
+            "protectedWrites": 0,
+            "luma": 52.046443328033796,
+            "travelX": 0,
+            "travelY": 758,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -295.60632059325667,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -295.60632059325667,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 70680,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 358380,
+            "protectedWrites": 0,
+            "luma": 53.41503114641072,
+            "travelX": 0,
+            "travelY": 968,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -316.2136352464796,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -316.2136352464796,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 71040,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 353592,
+            "protectedWrites": 0,
+            "luma": 52.827034843132296,
+            "travelX": 0,
+            "travelY": 1230,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -337.69408676746343,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -337.69408676746343,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 71520,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1052460,
+            "protectedWrites": 0,
+            "luma": 51.565310683156014,
+            "travelX": 0,
+            "travelY": 1444,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -351.8855384268646,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -351.8855384268646,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 72360,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53664,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 841716,
+            "protectedWrites": 0,
+            "luma": 53.335373673879985,
+            "travelX": 0,
+            "travelY": 1682,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -364.4992903223731,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -364.4992903223731,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 73440,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 385920,
+            "protectedWrites": 0,
+            "luma": 53.68872380820651,
+            "travelX": 0,
+            "travelY": 2062,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -378.95787738237414,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -378.95787738237414,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 73800,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52608,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 433152,
+            "protectedWrites": 0,
+            "luma": 51.18813867991045,
+            "travelX": 0,
+            "travelY": 2181,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -382.3305661984893,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -382.3305661984893,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 75480,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52416,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 331128,
+            "protectedWrites": 0,
+            "luma": 51.627800335298986,
+            "travelX": 0,
+            "travelY": 2440,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -388.1980193567612,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -388.1980193567612,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 75960,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53520,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 508356,
+            "protectedWrites": 0,
+            "luma": 50.079387328437356,
+            "travelX": 0,
+            "travelY": 2647,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -391.7132216940935,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -391.7132216940935,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 76560,
+          "stage": 7,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52352,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1111500,
+            "protectedWrites": 0,
+            "luma": 51.53823001607787,
+            "travelX": 0,
+            "travelY": 3104,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -396.87223099642614,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -396.87223099642614,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [],
+      "terminal": {
+        "frame": 79787,
+        "stage": 8,
+        "completed": false,
+        "endingFrames": 0,
+        "parity": true
+      }
+    }
+  ]
+}

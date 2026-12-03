@@ -23,3 +23,6 @@
 
 ## 第4关原生对象
 候选：原始单双人路线各8种可见对象未选中高清绑定：rack turret code100/101及spinning bubbles code92~97，首次实测见verification/hd-kit/stage-4-runtime-art.json。旧support-v3虽有94/95/100/101，但当前实际CHR不匹配，其余代码无该native绑定；需要原始当帧图案和调色板采样后建立独立映射，不按代码猜图。原图保留，整关角色验收未通过，先继续第5关独立项。
+
+## 第7关Manooki
+否定：实际绑定code144/145原图密度4.641/4.609。内置image_gen两轮4+4张，首轮轮廓带偏差4.63~5.80，第二轮以放大原版轮廓作参考后仍1.62~4.06，超过1原生像素；不第三轮、不靠变形修正，不接入。原图及提示词assets/candidates/stage-7-manooki，精选verification/hd-kit/stage-7-manooki*。需要按原版轮廓人工精确绘制/修正的真实高清两帧；第8关可独立继续。
