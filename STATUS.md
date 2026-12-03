@@ -131,3 +131,7 @@ Git素材策略：图片/音频仅本地保留，不再提交。508张图片已�
 - 候选：75实际角色绑定，无可见未绑定项，仅code15源闪光低密度；嘴坑3姿态源密度8.292~8.563，锚点未终验。
 - 候选：depth=v2默认关闭；横向居中诊断与生物背景单人暂停300帧冻结/恢复通过，verification/hd-kit/stage-6-depth-lock.json、stage-6-pause.json。
 - 候选：两轮材质6通过，密度9.797，assets/candidates/stage-6-materials；2否定。旧地形分层和远景3.810仍阻塞整关终验。
+
+## 第4关未绑定补证
+- 候选：精确首次未绑定帧采样复现8种；100/101各3个CHR不匹配、94/95各1个不匹配、92/93/96/97无native绑定。verification/hd-kit/stage-4-unbound-patterns.json及output/stage-4-unbound。
+- 已安装：独立原始输入精确帧采样工具；未安装新素材。较早可匹配相位不能替代首次未绑定帧证据。

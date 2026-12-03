@@ -47,3 +47,6 @@
 - 候选：output/stage-6-environment/solo-review.png及coop-review.png，共23组俯视图；看嘴坑锚点、骨面接触与巢穴暗部，无横向视差/地平线。
 - 候选：output/art-gate/stage-6-materials/comparison.png及stage-6-materials-round-2/comparison.png；选shell/bone/green与brick-red/muted-coral/desaturated-rose。
 - 否定：首轮tissue过暗，第二轮warm-ochre-red接缝超限，不再生成。完整提示词与来源assets/candidates/stage-6-materials两份provenance.json，内置image_gen，原图仅本地。
+
+## 第4关原图补证
+- 候选：output/stage-4-unbound/code-100-frame-39585.png等8张原图；精确匹配首次未绑定帧。旧支持图案差异与实际签名verification/hd-kit/stage-4-unbound-patterns.json，不按代码强绑。
