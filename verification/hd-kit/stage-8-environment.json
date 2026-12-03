@@ -1,0 +1,1668 @@
+{
+  "status": "候选",
+  "scope": "Original power-on inputs; 120-frame prop observation and fixed image samples; per-frame depth camera observation. Internal world scene enabled. Coverage proves renderer provenance only, never semantic ownership within generated art. Depth luminance is measured without an acceptance threshold. Prop bottom/pivot artwork alignment still needs independent reference.",
+  "legend": {
+    "white": "remaining native sprite, HD actors composited later",
+    "green": "terrain only",
+    "yellow": "terrain and old world scene",
+    "magenta": "world scene outside candidate terrain"
+  },
+  "reports": [
+    {
+      "mode": "solo",
+      "romSha256": "c9cb2aab9363775d17e40880487394e019db1b4fae66ba92f0d95a3a690c6ee3",
+      "inputSha256": "9f6b84228033f42b080afef384f7f327b8d1cca9aa89d480a5636f6b274cafe6",
+      "samples": [
+        {
+          "frame": 78600,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 962064,
+            "protectedWrites": 0,
+            "luma": 32.53260798014216,
+            "travelX": 23,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -623.2313917002798,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -623.2313917002798,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 78840,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53504,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1099620,
+            "protectedWrites": 0,
+            "luma": 32.4586908460783,
+            "travelX": 263,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -714.4921516518488,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -714.4921516518488,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 0,
+              "kind": "wadder",
+              "x": 25,
+              "y": 192
+            },
+            {
+              "id": 11,
+              "kind": "wadder",
+              "x": 121,
+              "y": 160
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 79080,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52480,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1028052,
+            "protectedWrites": 0,
+            "luma": 32.09685623179162,
+            "travelX": 497,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -799.3378260772784,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -799.3378260772784,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 1,
+              "kind": "wadder",
+              "x": 207,
+              "y": 32
+            },
+            {
+              "id": 8,
+              "kind": "wadder",
+              "x": 79,
+              "y": 128
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 79440,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52800,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1106820,
+            "protectedWrites": 0,
+            "luma": 31.145668904428536,
+            "travelX": 827,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -906.4148156854296,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -906.4148156854296,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 10,
+              "kind": "wadder",
+              "x": 229,
+              "y": 96
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 79680,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52828,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1463544,
+            "protectedWrites": 0,
+            "luma": 30.21133108368689,
+            "travelX": 958,
+            "travelY": -10,
+            "candidatePlacement": {
+              "x": -943.8163954140641,
+              "y": -200.25601991075717,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -943.8163954140641,
+              "y": -200.25601991075717,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 79800,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53732,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1523412,
+            "protectedWrites": 0,
+            "luma": 30.920257089577465,
+            "travelX": 1073,
+            "travelY": -108,
+            "candidatePlacement": {
+              "x": -974.064142329132,
+              "y": -187.10983036391838,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -974.064142329132,
+              "y": -187.10983036391838,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 10,
+              "kind": "wadder",
+              "x": 175,
+              "y": 108
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 80040,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53504,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1014660,
+            "protectedWrites": 0,
+            "luma": 31.130168985092325,
+            "travelX": 1274,
+            "travelY": -176,
+            "candidatePlacement": {
+              "x": -1021.0929191523685,
+              "y": -178.05355645722238,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1021.0929191523685,
+              "y": -178.05355645722238,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 16,
+              "kind": "wadder",
+              "x": 102,
+              "y": 32
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 80160,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 0,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1067148,
+            "protectedWrites": 0,
+            "luma": 29.687894257187867,
+            "travelX": 1312,
+            "travelY": -255,
+            "candidatePlacement": {
+              "x": -1029.162931100841,
+              "y": -167.65438115244376,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1029.162931100841,
+              "y": -167.65438115244376,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 80400,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1040688,
+            "protectedWrites": 0,
+            "luma": 30.254997478212267,
+            "travelX": 1495,
+            "travelY": -342,
+            "candidatePlacement": {
+              "x": -1064.5261219284469,
+              "y": -156.41545769496406,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1064.5261219284469,
+              "y": -156.41545769496406,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 80880,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53056,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1298448,
+            "protectedWrites": 0,
+            "luma": 29.83670984054118,
+            "travelX": 1614,
+            "travelY": -528,
+            "candidatePlacement": {
+              "x": -1084.566228477482,
+              "y": -133.42935261548894,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1084.566228477482,
+              "y": -133.42935261548894,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 81000,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1327968,
+            "protectedWrites": 0,
+            "luma": 30.487705252244382,
+            "travelX": 1730,
+            "travelY": -480,
+            "candidatePlacement": {
+              "x": -1102.0260444272235,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1102.0260444272235,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 15,
+              "kind": "wadder",
+              "x": 126,
+              "y": 128
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 81600,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1334340,
+            "protectedWrites": 0,
+            "luma": 29.815239317066368,
+            "travelX": 1981,
+            "travelY": -480,
+            "candidatePlacement": {
+              "x": -1133.5188407665596,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1133.5188407665596,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 81960,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1423764,
+            "protectedWrites": 0,
+            "luma": 29.900405294748555,
+            "travelX": 2168,
+            "travelY": -480,
+            "candidatePlacement": {
+              "x": -1152.140265824263,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1152.140265824263,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 82320,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 22808,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 400032,
+            "protectedWrites": 0,
+            "luma": 30.192172302227846,
+            "travelX": 2491,
+            "travelY": -597,
+            "candidatePlacement": {
+              "x": -1176.5223866625186,
+              "y": -125.34754466645941,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1176.5223866625186,
+              "y": -125.34754466645941,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 84240,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 29304,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 856800,
+            "protectedWrites": 0,
+            "luma": 30.961033865514235,
+            "travelX": 3411,
+            "travelY": -562,
+            "candidatePlacement": {
+              "x": -1211.7513337408807,
+              "y": -129.41372566182255,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1211.7513337408807,
+              "y": -129.41372566182255,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 85320,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1332720,
+            "protectedWrites": 0,
+            "luma": 29.330920047965254,
+            "travelX": 4475,
+            "travelY": -480,
+            "candidatePlacement": {
+              "x": -1224.2445276679543,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1224.2445276679543,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [
+        {
+          "id": 1,
+          "kind": "wadder",
+          "x": 145,
+          "y": 192,
+          "first": 78720,
+          "last": 79320,
+          "samples": 4,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 431,
+            "h": 489
+          },
+          "density": 13.46875
+        },
+        {
+          "id": 0,
+          "kind": "wadder",
+          "x": 25,
+          "y": 192,
+          "first": 78840,
+          "last": 78840,
+          "samples": 1,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 406,
+            "h": 490
+          },
+          "density": 12.6875
+        },
+        {
+          "id": 11,
+          "kind": "wadder",
+          "x": 121,
+          "y": 160,
+          "first": 78840,
+          "last": 78840,
+          "samples": 1,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 24,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 431,
+            "h": 489
+          },
+          "density": 13.46875
+        },
+        {
+          "id": 5,
+          "kind": "wadder",
+          "x": 199,
+          "y": 128,
+          "first": 78960,
+          "last": 78960,
+          "samples": 1,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 406,
+            "h": 490
+          },
+          "density": 12.6875
+        },
+        {
+          "id": 8,
+          "kind": "wadder",
+          "x": 79,
+          "y": 128,
+          "first": 79080,
+          "last": 79080,
+          "samples": 1,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 411,
+            "h": 490
+          },
+          "density": 12.84375
+        },
+        {
+          "id": 4,
+          "kind": "wadder",
+          "x": 90,
+          "y": 32,
+          "first": 79320,
+          "last": 79320,
+          "samples": 1,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 408,
+            "h": 489
+          },
+          "density": 12.75
+        },
+        {
+          "id": 10,
+          "kind": "wadder",
+          "x": 229,
+          "y": 96,
+          "first": 79440,
+          "last": 79920,
+          "samples": 3,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 24,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 406,
+            "h": 490
+          },
+          "density": 12.6875
+        },
+        {
+          "id": 15,
+          "kind": "wadder",
+          "x": 194,
+          "y": 1,
+          "first": 79920,
+          "last": 81480,
+          "samples": 5,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 24,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 406,
+            "h": 490
+          },
+          "density": 12.6875
+        },
+        {
+          "id": 16,
+          "kind": "wadder",
+          "x": 102,
+          "y": 32,
+          "first": 80040,
+          "last": 80040,
+          "samples": 1,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 24,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 431,
+            "h": 489
+          },
+          "density": 13.46875
+        },
+        {
+          "id": 17,
+          "kind": "wadder",
+          "x": 13,
+          "y": 128,
+          "first": 81240,
+          "last": 81240,
+          "samples": 1,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 24,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 408,
+            "h": 489
+          },
+          "density": 12.75
+        }
+      ],
+      "terminal": {
+        "frame": 88980,
+        "stage": 1,
+        "completed": true,
+        "endingFrames": 180,
+        "parity": true
+      }
+    },
+    {
+      "mode": "coop",
+      "romSha256": "c9cb2aab9363775d17e40880487394e019db1b4fae66ba92f0d95a3a690c6ee3",
+      "inputSha256": "aad5d3859d9e901790fa792cf63bf12916def328d63a7d76c73f9e7f4a07e941",
+      "samples": [
+        {
+          "frame": 80040,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 953676,
+            "protectedWrites": 0,
+            "luma": 32.21770451476108,
+            "travelX": 0,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -614.4000000000001,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -614.4000000000001,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 80400,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1069740,
+            "protectedWrites": 0,
+            "luma": 31.614413442553936,
+            "travelX": 335,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -741.1926186219325,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -741.1926186219325,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 10,
+              "kind": "wadder",
+              "x": 49,
+              "y": 160
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 80640,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53248,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 961380,
+            "protectedWrites": 0,
+            "luma": 31.467422762686184,
+            "travelX": 559,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -820.7285119005337,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -820.7285119005337,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 1,
+              "kind": "wadder",
+              "x": 145,
+              "y": 32
+            },
+            {
+              "id": 6,
+              "kind": "wadder",
+              "x": 17,
+              "y": 128
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 80880,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52544,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 914436,
+            "protectedWrites": 0,
+            "luma": 31.287647373231053,
+            "travelX": 766,
+            "travelY": 0,
+            "candidatePlacement": {
+              "x": -887.9566655999568,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -887.9566655999568,
+              "y": -201.60000000000002,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 1,
+              "kind": "wadder",
+              "x": 34,
+              "y": 32
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 81240,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53504,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1332144,
+            "protectedWrites": 0,
+            "luma": 31.59282309197486,
+            "travelX": 938,
+            "travelY": -50,
+            "candidatePlacement": {
+              "x": -938.3075084201498,
+              "y": -194.88248778321332,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -938.3075084201498,
+              "y": -194.88248778321332,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 11,
+              "kind": "wadder",
+              "x": 118,
+              "y": 146
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 81360,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1498392,
+            "protectedWrites": 0,
+            "luma": 31.42091658670567,
+            "travelX": 1055,
+            "travelY": -112,
+            "candidatePlacement": {
+              "x": -969.4908382260421,
+              "y": -186.5751114354217,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -969.4908382260421,
+              "y": -186.5751114354217,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 10,
+              "kind": "wadder",
+              "x": 193,
+              "y": 112
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 81600,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 52992,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 917568,
+            "protectedWrites": 0,
+            "luma": 31.733777806759782,
+            "travelX": 1286,
+            "travelY": -197,
+            "candidatePlacement": {
+              "x": -1023.6690492636385,
+              "y": -175.27438487532808,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1023.6690492636385,
+              "y": -175.27438487532808,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 18,
+              "kind": "wadder",
+              "x": 90,
+              "y": 53
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 81720,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1221732,
+            "protectedWrites": 0,
+            "luma": 29.92119446796023,
+            "travelX": 1312,
+            "travelY": -287,
+            "candidatePlacement": {
+              "x": -1029.162931100841,
+              "y": -163.49110478457132,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1029.162931100841,
+              "y": -163.49110478457132,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 15,
+              "kind": "wadder",
+              "x": 64,
+              "y": 143
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 81960,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 0,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1036548,
+            "protectedWrites": 0,
+            "luma": 30.375227448421178,
+            "travelX": 1504,
+            "travelY": -341,
+            "candidatePlacement": {
+              "x": -1066.1205521915103,
+              "y": -156.5431252876192,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1066.1205521915103,
+              "y": -156.5431252876192,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 82320,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53056,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1330380,
+            "protectedWrites": 0,
+            "luma": 30.400534475300127,
+            "travelX": 1545,
+            "travelY": -528,
+            "candidatePlacement": {
+              "x": -1073.2188198008873,
+              "y": -133.42935261548894,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1073.2188198008873,
+              "y": -133.42935261548894,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 82560,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53504,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1356516,
+            "protectedWrites": 0,
+            "luma": 30.397995391111024,
+            "travelX": 1775,
+            "travelY": -480,
+            "candidatePlacement": {
+              "x": -1108.280127319499,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1108.280127319499,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [
+            {
+              "id": 16,
+              "kind": "wadder",
+              "x": 81,
+              "y": 128
+            }
+          ],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 82800,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1377468,
+            "protectedWrites": 0,
+            "luma": 29.489338890570732,
+            "travelX": 2015,
+            "travelY": -480,
+            "candidatePlacement": {
+              "x": -1137.1878677382779,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1137.1878677382779,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 83040,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1404432,
+            "protectedWrites": 0,
+            "luma": 29.647559946874185,
+            "travelX": 2247,
+            "travelY": -480,
+            "candidatePlacement": {
+              "x": -1158.9388249482581,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1158.9388249482581,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 83280,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 20576,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 296640,
+            "protectedWrites": 0,
+            "luma": 29.73943795172441,
+            "travelX": 2471,
+            "travelY": -610,
+            "candidatePlacement": {
+              "x": -1175.2566386270732,
+              "y": -123.85523315926537,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1175.2566386270732,
+              "y": -123.85523315926537,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 84240,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 24304,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 675396,
+            "protectedWrites": 0,
+            "luma": 30.208863171536745,
+            "travelX": 3417,
+            "travelY": -583,
+            "candidatePlacement": {
+              "x": -1211.876966070913,
+              "y": -126.96562293700849,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1211.876966070913,
+              "y": -126.96562293700849,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 85320,
+          "stage": 8,
+          "overhead": false,
+          "counts": {
+            "terrain": 0,
+            "sceneOutsideTerrain": 53760,
+            "intersection": 0,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 1412712,
+            "protectedWrites": 0,
+            "luma": 30.09571309516201,
+            "travelX": 4433,
+            "travelY": -480,
+            "candidatePlacement": {
+              "x": -1223.9999352367763,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            },
+            "legacyPlacement": {
+              "x": -1223.9999352367763,
+              "y": -139.2034046835321,
+              "w": 2764.8,
+              "h": 1843.2
+            }
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [
+        {
+          "id": 0,
+          "kind": "wadder",
+          "x": 178,
+          "y": 192,
+          "first": 80160,
+          "last": 80760,
+          "samples": 2,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 406,
+            "h": 490
+          },
+          "density": 12.6875
+        },
+        {
+          "id": 11,
+          "kind": "wadder",
+          "x": 161,
+          "y": 160,
+          "first": 80280,
+          "last": 81240,
+          "samples": 2,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 24,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 431,
+            "h": 489
+          },
+          "density": 13.46875
+        },
+        {
+          "id": 2,
+          "kind": "wadder",
+          "x": 65,
+          "y": 192,
+          "first": 80280,
+          "last": 80280,
+          "samples": 1,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 408,
+            "h": 489
+          },
+          "density": 12.75
+        },
+        {
+          "id": 10,
+          "kind": "wadder",
+          "x": 49,
+          "y": 160,
+          "first": 80400,
+          "last": 81360,
+          "samples": 4,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 24,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 406,
+            "h": 490
+          },
+          "density": 12.6875
+        },
+        {
+          "id": 5,
+          "kind": "wadder",
+          "x": 125,
+          "y": 128,
+          "first": 80520,
+          "last": 80520,
+          "samples": 1,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 406,
+            "h": 490
+          },
+          "density": 12.6875
+        },
+        {
+          "id": 1,
+          "kind": "wadder",
+          "x": 145,
+          "y": 32,
+          "first": 80640,
+          "last": 80880,
+          "samples": 4,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 431,
+            "h": 489
+          },
+          "density": 13.46875
+        },
+        {
+          "id": 6,
+          "kind": "wadder",
+          "x": 17,
+          "y": 128,
+          "first": 80640,
+          "last": 80640,
+          "samples": 1,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 16,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 431,
+            "h": 489
+          },
+          "density": 13.46875
+        },
+        {
+          "id": 16,
+          "kind": "wadder",
+          "x": 206,
+          "y": 26,
+          "first": 81480,
+          "last": 82560,
+          "samples": 2,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 24,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 431,
+            "h": 489
+          },
+          "density": 13.46875
+        },
+        {
+          "id": 18,
+          "kind": "wadder",
+          "x": 90,
+          "y": 53,
+          "first": 81600,
+          "last": 81600,
+          "samples": 1,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 24,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 411,
+            "h": 490
+          },
+          "density": 12.84375
+        },
+        {
+          "id": 15,
+          "kind": "wadder",
+          "x": 64,
+          "y": 143,
+          "first": 81720,
+          "last": 82440,
+          "samples": 2,
+          "image": "/hdpack/props/wadder/five-states-v1.png",
+          "bounds": {
+            "x": 0,
+            "y": 24,
+            "w": 32,
+            "h": 32
+          },
+          "effectivePixels": {
+            "w": 406,
+            "h": 490
+          },
+          "density": 12.6875
+        }
+      ],
+      "terminal": {
+        "frame": 88250,
+        "stage": 1,
+        "completed": true,
+        "endingFrames": 180,
+        "parity": true
+      }
+    }
+  ]
+}

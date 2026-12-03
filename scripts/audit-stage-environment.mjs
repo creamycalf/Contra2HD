@@ -1,9 +1,12 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
 import {pathToFileURL} from 'node:url';
 import {createServer} from 'vite';
 
 const stage=Number(process.argv[3]||1),out=process.argv[4]||`output/stage-${stage}-environment`;
+const romSha256=crypto.createHash('sha256').update(fs.readFileSync('public/roms/superc.nes')).digest('hex');
+assert.equal(romSha256,JSON.parse(fs.readFileSync('public/hdpack/native/levels.json')).romSha256);
 fs.mkdirSync(out,{recursive:true});
 const {chromium}=await import(pathToFileURL(process.argv[2]).href);
 const server=await createServer({configFile:false,server:{host:'127.0.0.1',port:5189,strictPort:true,hmr:false,watch:{ignored:['**/output/**','**/dist/**']}}});
@@ -12,7 +15,9 @@ const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chr
 const reports=[];
 try{
  for(const mode of ['solo','coop']){
-  const frames=fs.readFileSync(`output/controller-validation/${mode}-eight-stages-fullcredits.fm2`,'utf8').split(/\r?\n/).filter(l=>l.startsWith('|')).map(l=>l.split('|').slice(2,4).map(p=>[...p].reduce((m,c,i)=>m|(c!=='.'&&c!==' '?1<<(7-i):0),0)));
+  const movie=fs.readFileSync(`output/controller-validation/${mode}-eight-stages-fullcredits.fm2`,'utf8');
+  const inputSha256=crypto.createHash('sha256').update(movie).digest('hex');
+  const frames=movie.split(/\r?\n/).filter(l=>l.startsWith('|')).map(l=>l.split('|').slice(2,4).map(p=>[...p].reduce((m,c,i)=>m|(c!=='.'&&c!==' '?1<<(7-i):0),0)));
   const page=await browser.newPage({viewport:{width:1536,height:1440}});
   await page.goto('http://127.0.0.1:5189/?terrain=v2&depth=v2');
   await page.evaluate(async()=>{
@@ -21,12 +26,13 @@ try{
    for(const c of [core,baseline]){c.loadRomBuffer(rom);c.muted=true;c.nativeScene.verified=true;}
    document.body.innerHTML='<canvas width="1536" height="1440"></canvas>';document.body.style.margin='0';
    const canvas=document.querySelector('canvas'),r=new NativeHdRenderer(canvas,core);await r.assetsReady;await r.worldScenes.load(core,true);
-   window.env={core,baseline,r,canvas,frame:0,seenProps:new Map(),samples:[],start:null,sampleSectors:new Set()};
+   window.env={core,baseline,r,canvas,frame:0,seenProps:new Map(),samples:[],start:null,sampleSectors:new Set(),endingFrames:0};
   });
+  await page.evaluate(frames=>{window.env.frames=frames;},frames);
   let done=false;
   while(!done){
-   const chunk=await page.evaluate(({frames,stage})=>{
-    const l=window.env,{core,baseline,r,canvas}=l;let captures=[];
+   const chunk=await page.evaluate(stage=>{
+    const l=window.env,{core,baseline,r,canvas,frames}=l;let captures=[];
     for(let n=0;n<240&&l.frame<frames.length;n++){
      const target=l.frame+1,s=core.nativeScene.scene,active=s?.stage===stage-1&&s.gameRoutine===4;
      const ram=core.nativeScene.ram,sector=`${Math.floor((ram[0x63]*256+ram[0xfd])/240)}:${Math.floor((ram[0x82]*240+ram[0xfc])/240)}`;
@@ -60,15 +66,17 @@ try{
        l.samples.push(result);captures.push({result,tiles,hd,depthOff,native:native.toDataURL(),ownership:ownership.toDataURL(),depth:dc.toDataURL()});
       }
      }
-     if(l.start!==null&&now?.gameRoutine===4&&now.stage===stage){return {done:true,captures,terminal:{frame:l.frame,stage:now.stage+1,parity:JSON.stringify(core.nes.toJSON())===JSON.stringify(baseline.nes.toJSON())},samples:l.samples,props:[...l.seenProps.values()]};}
+     const completed=core.getRam()[0x51]===1;
+     if(stage===8&&now?.gameRoutine===4&&core.getRam()[0x38]===8&&completed)l.endingFrames++;
+     if(l.start!==null&&(stage===8?l.endingFrames>=180:now?.gameRoutine===4&&now.stage===stage)){return {done:true,captures,terminal:{frame:l.frame,stage:now.stage+1,completed,endingFrames:l.endingFrames,parity:JSON.stringify(core.nes.toJSON())===JSON.stringify(baseline.nes.toJSON())},samples:l.samples,props:[...l.seenProps.values()]};}
     }
     return {done:l.frame>=frames.length,captures,frame:l.frame};
-   },{frames,stage});
-   for(const capture of chunk.captures){for(const key of ['hd','depthOff','native','ownership','depth'])fs.writeFileSync(`${out}/${mode}-${capture.result.frame}-${key}.png`,Buffer.from(capture[key].split(',')[1],'base64'));fs.writeFileSync(`${out}/${mode}-${capture.result.frame}-tiles.json`,JSON.stringify(capture.tiles));assert(capture.result.readOnly&&capture.result.parity&&capture.result.stable);assert.equal(capture.result.depth.protectedWrites,0);}
+   },stage);
+   for(const capture of chunk.captures){for(const key of ['hd','depthOff','native','ownership','depth'])fs.writeFileSync(`${out}/${mode}-${capture.result.frame}-${key}.png`,Buffer.from(capture[key].split(',')[1],'base64'));fs.writeFileSync(`${out}/${mode}-${capture.result.frame}-tiles.json`,JSON.stringify(capture.tiles));fs.writeFileSync(`${out}/${mode}-${capture.result.frame}-checks.json`,JSON.stringify(capture.result,null,2));assert(capture.result.readOnly&&capture.result.parity&&capture.result.stable,`${mode} frame${capture.result.frame}: ${JSON.stringify(capture.result)}`);assert.equal(capture.result.depth.protectedWrites,0);}
    done=chunk.done;
-   if(done){assert(chunk.terminal?.stage===stage+1&&chunk.terminal.parity);assert(chunk.samples.length>0);reports.push({mode,samples:chunk.samples,props:chunk.props,terminal:chunk.terminal});console.log(mode,stage,chunk.samples.length,chunk.props.length,chunk.terminal);}
+   if(done){assert(chunk.terminal?.parity&&(stage===8?chunk.terminal.completed&&chunk.terminal.endingFrames>=180:chunk.terminal.stage===stage+1));assert(chunk.samples.length>0);reports.push({mode,romSha256,inputSha256,samples:chunk.samples,props:chunk.props,terminal:chunk.terminal});console.log(mode,stage,chunk.samples.length,chunk.props.length,chunk.terminal);}
   }
   await page.close();
  }
  fs.writeFileSync(`verification/hd-kit/stage-${stage}-environment.json`,JSON.stringify({status:'候选',scope:'Original power-on inputs; 120-frame prop observation and fixed image samples; per-frame depth camera observation. Internal world scene enabled. Coverage proves renderer provenance only, never semantic ownership within generated art. Depth luminance is measured without an acceptance threshold. Prop bottom/pivot artwork alignment still needs independent reference.',legend:{white:'remaining native sprite, HD actors composited later',green:'terrain only',yellow:'terrain and old world scene',magenta:'world scene outside candidate terrain'},reports},null,2));
-}finally{await browser.close();await server.close();}
+}catch(error){fs.writeFileSync(`${out}/failure.json`,JSON.stringify({stage,error:String(error),stack:error.stack},null,2));throw error;}finally{await browser.close();await server.close();}

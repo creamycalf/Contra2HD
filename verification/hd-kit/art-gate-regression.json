@@ -1,0 +1,557 @@
+{
+  "status": "fail",
+  "assets": [
+    {
+      "id": "valid",
+      "image": "output\\art-gate\\regression\\valid.png",
+      "sha256": "edbdd46cb742a842d07ba4296b3c8927465750d495d234bb3b6ce301d4f451d5",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 6,
+          "minimum": 6,
+          "alphaCrop": [
+            12,
+            12,
+            108,
+            108
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            0,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 120,
+          "range": [
+            100,
+            140
+          ]
+        },
+        "foot": {
+          "status": "pass",
+          "deviationNative": 0
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "density",
+      "image": "output\\art-gate\\regression\\valid.png",
+      "sha256": "edbdd46cb742a842d07ba4296b3c8927465750d495d234bb3b6ce301d4f451d5",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "fail",
+          "value": 3,
+          "minimum": 6,
+          "alphaCrop": [
+            12,
+            12,
+            108,
+            108
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            0,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 120,
+          "range": [
+            100,
+            140
+          ]
+        },
+        "foot": {
+          "status": "pass",
+          "deviationNative": 0
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "foot",
+      "image": "output\\art-gate\\regression\\valid.png",
+      "sha256": "edbdd46cb742a842d07ba4296b3c8927465750d495d234bb3b6ce301d4f451d5",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 6,
+          "minimum": 6,
+          "alphaCrop": [
+            12,
+            12,
+            108,
+            108
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            0,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 120,
+          "range": [
+            100,
+            140
+          ]
+        },
+        "foot": {
+          "status": "fail",
+          "deviationNative": 2
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "alpha",
+      "image": "output\\art-gate\\regression\\seam.png",
+      "sha256": "438717a6f9b950478ea615ee8bda0ae5ec0a5ecb032fb4e9f4c59bf250894bdf",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 6.75,
+          "minimum": 6,
+          "alphaCrop": [
+            12,
+            0,
+            120,
+            120
+          ]
+        },
+        "alpha": {
+          "status": "fail",
+          "opaqueBorderFraction": 0.25416666666666665,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "fail",
+          "edgeRms": [
+            172.98843892006195,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 121.73521850899743,
+          "range": [
+            100,
+            140
+          ]
+        },
+        "foot": {
+          "status": "fail",
+          "deviationNative": 0
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "tiling",
+      "image": "output\\art-gate\\regression\\seam.png",
+      "sha256": "438717a6f9b950478ea615ee8bda0ae5ec0a5ecb032fb4e9f4c59bf250894bdf",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 6.75,
+          "minimum": 6,
+          "alphaCrop": [
+            12,
+            0,
+            120,
+            120
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "fail",
+          "edgeRms": [
+            172.98843892006195,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 121.73521850899743,
+          "range": [
+            100,
+            140
+          ]
+        },
+        "foot": {
+          "status": "fail",
+          "deviationNative": 0
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "tone",
+      "image": "output\\art-gate\\regression\\valid.png",
+      "sha256": "edbdd46cb742a842d07ba4296b3c8927465750d495d234bb3b6ce301d4f451d5",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 6,
+          "minimum": 6,
+          "alphaCrop": [
+            12,
+            12,
+            108,
+            108
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            0,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "fail",
+          "meanLuminance": 120,
+          "range": [
+            0,
+            50
+          ]
+        },
+        "foot": {
+          "status": "pass",
+          "deviationNative": 0
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "anchors",
+      "image": "output\\art-gate\\regression\\valid.png",
+      "sha256": "edbdd46cb742a842d07ba4296b3c8927465750d495d234bb3b6ce301d4f451d5",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 6,
+          "minimum": 6,
+          "alphaCrop": [
+            12,
+            12,
+            108,
+            108
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            0,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 120,
+          "range": [
+            100,
+            140
+          ]
+        },
+        "foot": {
+          "status": "pass",
+          "deviationNative": 0
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "missing-foot",
+      "image": "output\\art-gate\\regression\\valid.png",
+      "sha256": "edbdd46cb742a842d07ba4296b3c8927465750d495d234bb3b6ce301d4f451d5",
+      "status": "needs-evidence",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 6,
+          "minimum": 6,
+          "alphaCrop": [
+            12,
+            12,
+            108,
+            108
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            0,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 120,
+          "range": [
+            100,
+            140
+          ]
+        },
+        "foot": {
+          "status": "needs-evidence",
+          "reason": "independent collision mask and visible surface segmentation required"
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "zero-anchor-scale",
+      "image": "output\\art-gate\\regression\\valid.png",
+      "sha256": "edbdd46cb742a842d07ba4296b3c8927465750d495d234bb3b6ce301d4f451d5",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 6,
+          "minimum": 6,
+          "alphaCrop": [
+            12,
+            12,
+            108,
+            108
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            0,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 120,
+          "range": [
+            100,
+            140
+          ]
+        },
+        "foot": {
+          "status": "pass",
+          "deviationNative": 0
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "invalid anchor scale"
+          ]
+        }
+      }
+    },
+    {
+      "id": "shape-match",
+      "image": "output\\art-gate\\regression\\valid.png",
+      "sha256": "edbdd46cb742a842d07ba4296b3c8927465750d495d234bb3b6ce301d4f451d5",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 6,
+          "minimum": 6,
+          "alphaCrop": [
+            12,
+            12,
+            108,
+            108
+          ]
+        },
+        "shape": {
+          "status": "pass",
+          "aspect": 1,
+          "nativeAspect": 1,
+          "relativeError": 0,
+          "maximum": 0.1
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            0,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 120,
+          "range": [
+            100,
+            140
+          ]
+        },
+        "foot": {
+          "status": "pass",
+          "deviationNative": 0
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "shape-stretched",
+      "image": "output\\art-gate\\regression\\valid.png",
+      "sha256": "edbdd46cb742a842d07ba4296b3c8927465750d495d234bb3b6ce301d4f451d5",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 6,
+          "minimum": 6,
+          "alphaCrop": [
+            12,
+            12,
+            108,
+            108
+          ]
+        },
+        "shape": {
+          "status": "fail",
+          "aspect": 1,
+          "nativeAspect": 0.5,
+          "relativeError": 1,
+          "maximum": 0.1
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            0,
+            0
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 120,
+          "range": [
+            100,
+            140
+          ]
+        },
+        "foot": {
+          "status": "pass",
+          "deviationNative": 0
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "invalid-shape-tolerance",
+      "image": "output/art-gate/regression/valid.png",
+      "status": "fail",
+      "error": "nativeAspectTolerance must be finite and nonnegative"
+    }
+  ],
+  "scope": "Six independent checks plus optional declared native-aspect check. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
+}

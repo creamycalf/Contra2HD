@@ -1,0 +1,47 @@
+{
+  "status": "候选",
+  "round": 1,
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "violet-shell",
+      "prompt": "Use case: stylized-concept. Actual2048 square opaque seamless material swatch only, for Super C stage8 purple alien lair high-detail physically shaded2.5D game rendering. muted medium slate violet chitin microtexture, dense tiny shallow pores. Horror organic tactile material, restrained low contrast, not bright white. Important medium readable luminance60..130; no baked darkness, lighting controls atmosphere later. Opposite edges must match grain and color exactly. Fine very low amplitude edge detail to pass seamless tiling, no strong mottling, deep creases or contrasting spots. Uniform diffuse studio illumination across whole image, no gradients, vignette, shadows, perspective, scene, platform silhouettes, ribs or identifiable organs. No characters, text, grid, border or watermark. Every pixel is usable texture. Native repeating size128; no pixel-art enlargement. Do not draw a full environment.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-08c4502f-a565-4b58-8729-2d90814729c1.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-8-materials\\violet-shell.png"
+    },
+    {
+      "id": "purple-tissue",
+      "prompt": "Use case: stylized-concept. Actual2048 square opaque seamless material swatch only, for Super C stage8 purple alien lair high-detail physically shaded2.5D game rendering. medium muted plum purple fibrous biological surface, short soft fine fibers, no large veins. Horror organic tactile material, restrained low contrast, not bright white. Important medium readable luminance60..130; no baked darkness, lighting controls atmosphere later. Opposite edges must match grain and color exactly. Fine very low amplitude edge detail to pass seamless tiling, no strong mottling, deep creases or contrasting spots. Uniform diffuse studio illumination across whole image, no gradients, vignette, shadows, perspective, scene, platform silhouettes, ribs or identifiable organs. No characters, text, grid, border or watermark. Every pixel is usable texture. Native repeating size128; no pixel-art enlargement. Do not draw a full environment.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-9af41791-25ec-4e92-b236-236e6f329cc4.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-8-materials\\purple-tissue.png"
+    },
+    {
+      "id": "grey-bone",
+      "prompt": "Use case: stylized-concept. Actual2048 square opaque seamless material swatch only, for Super C stage8 purple alien lair high-detail physically shaded2.5D game rendering. medium grey violet aged bone microtexture, small shallow pores, no separate bones. Horror organic tactile material, restrained low contrast, not bright white. Important medium readable luminance60..130; no baked darkness, lighting controls atmosphere later. Opposite edges must match grain and color exactly. Fine very low amplitude edge detail to pass seamless tiling, no strong mottling, deep creases or contrasting spots. Uniform diffuse studio illumination across whole image, no gradients, vignette, shadows, perspective, scene, platform silhouettes, ribs or identifiable organs. No characters, text, grid, border or watermark. Every pixel is usable texture. Native repeating size128; no pixel-art enlargement. Do not draw a full environment.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-6b1cd289-7b35-4f72-ade6-dddb0a6cec38.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-8-materials\\grey-bone.png"
+    },
+    {
+      "id": "membrane",
+      "prompt": "Use case: stylized-concept. Actual2048 square opaque seamless material swatch only, for Super C stage8 purple alien lair high-detail physically shaded2.5D game rendering. muted medium dusty mauve egg membrane microtexture, very subtle soft organic grain, no complete egg or round shapes. Horror organic tactile material, restrained low contrast, not bright white. Important medium readable luminance60..130; no baked darkness, lighting controls atmosphere later. Opposite edges must match grain and color exactly. Fine very low amplitude edge detail to pass seamless tiling, no strong mottling, deep creases or contrasting spots. Uniform diffuse studio illumination across whole image, no gradients, vignette, shadows, perspective, scene, platform silhouettes, ribs or identifiable organs. No characters, text, grid, border or watermark. Every pixel is usable texture. Native repeating size128; no pixel-art enlargement. Do not draw a full environment.",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-a94da83a-3d2f-4469-a778-ae90847d546c.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-8-materials\\membrane.png"
+    }
+  ]
+}

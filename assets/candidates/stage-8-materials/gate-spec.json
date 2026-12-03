@@ -1,0 +1,56 @@
+{
+  "assets": [
+    {
+      "id": "violet-shell",
+      "image": "assets\\candidates\\stage-8-materials\\violet-shell.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        40,
+        160
+      ]
+    },
+    {
+      "id": "purple-tissue",
+      "image": "assets\\candidates\\stage-8-materials\\purple-tissue.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        40,
+        160
+      ]
+    },
+    {
+      "id": "grey-bone",
+      "image": "assets\\candidates\\stage-8-materials\\grey-bone.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        40,
+        160
+      ]
+    },
+    {
+      "id": "membrane",
+      "image": "assets\\candidates\\stage-8-materials\\membrane.png",
+      "nativeSize": [
+        128,
+        128
+      ],
+      "tileable": true,
+      "toneRange": [
+        40,
+        160
+      ]
+    }
+  ]
+}

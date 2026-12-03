@@ -1,16 +1,21 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
 import {pathToFileURL} from 'node:url';
 import {createServer} from 'vite';
 const {chromium}=await import(pathToFileURL(process.argv[2]).href);
 const stage=Number(process.argv[3]||1);
+const romSha256=crypto.createHash('sha256').update(fs.readFileSync('public/roms/superc.nes')).digest('hex');
+assert.equal(romSha256,JSON.parse(fs.readFileSync('public/hdpack/native/levels.json')).romSha256);
 const audit=JSON.parse(fs.readFileSync('verification/hd-kit/installed-audit.json'));
 const server=await createServer({configFile:false,server:{host:'127.0.0.1',port:5189,strictPort:true,hmr:false,watch:{ignored:['**/output/**','**/dist/**']}}});
 await server.listen();const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});
 try{
  const reports=[];
  for(const mode of ['solo','coop']){
-  const frames=fs.readFileSync(`output/controller-validation/${mode}-eight-stages-fullcredits.fm2`,'utf8').split(/\r?\n/).filter(l=>l.startsWith('|')).map(l=>l.split('|').slice(2,4).map(p=>[...p].reduce((m,c,i)=>m|(c!=='.'&&c!==' '?1<<(7-i):0),0)));
+  const movie=fs.readFileSync(`output/controller-validation/${mode}-eight-stages-fullcredits.fm2`,'utf8');
+  const inputSha256=crypto.createHash('sha256').update(movie).digest('hex');
+  const frames=movie.split(/\r?\n/).filter(l=>l.startsWith('|')).map(l=>l.split('|').slice(2,4).map(p=>[...p].reduce((m,c,i)=>m|(c!=='.'&&c!==' '?1<<(7-i):0),0)));
   const page=await browser.newPage();await page.goto('http://127.0.0.1:5189/');
   const report=await page.evaluate(async({frames,audit,stage})=>{
    const {NesCore}=await import('/src/emu/NesCore.ts'),{NativeHdRenderer}=await import('/src/render/NativeHdRenderer.ts');
@@ -27,7 +32,7 @@ try{
    const seen=new Map(),native=new Map();let frame=0,observed=0,emptySpriteSamples=0;
    for(;frame<frames.length;frame++){
     core.nativeBackground.enabled=false;const pad=frames[frame];for(let p=1;p<=2;p++)for(let b=0;b<8;b++)core.nes[pad[p-1]&(1<<b)?'buttonDown':'buttonUp'](p,b);core.stepFrame();
-    const scene=core.nativeScene.scene;if(scene?.gameRoutine===4&&scene.stage===stage)break;
+    const scene=core.nativeScene.scene;if(scene?.gameRoutine===4&&(stage===8?core.getRam()[0x38]===8&&core.getRam()[0x51]===1:scene.stage===stage))break;
     if(scene?.gameRoutine!==4||scene.stage!==stage-1||scene.levelRoutine!==3)continue;observed++;
     for(const actor of [...scene.players,...scene.enemies,...scene.projectiles]){
      if(!actor.visible)continue;
@@ -39,8 +44,8 @@ try{
     }
    }
    const bindings=[...seen.values()].map(b=>{const a=audit.assets.find(a=>a.id===b.id);return {...b,status:a?.status||'needs-evidence',checks:a?.checks||null};});
-   return {terminal:frame+1,stage:core.nativeScene.scene.stage+1,observed,emptySpriteSamples,bindings,native:[...native.values()]};
-  },{frames,audit,stage});assert.equal(report.stage,stage+1);reports.push({mode,...report});console.log({stage,mode,bindings:report.bindings.length,native:report.native.length,frames:report.observed});await page.close();
+   return {terminal:frame+1,stage:core.nativeScene.scene.stage+1,completed:core.getRam()[0x51]===1,observed,emptySpriteSamples,bindings,native:[...native.values()]};
+  },{frames,audit,stage});assert(stage===8?report.completed:report.stage===stage+1);reports.push({mode,romSha256,inputSha256,...report});console.log({stage,mode,bindings:report.bindings.length,native:report.native.length,frames:report.observed});await page.close();
  }
  const bindings=new Map();for(const r of reports)for(const b of r.bindings)bindings.set(b.id,b);
  const densityFailures=[...bindings.values()].filter(b=>b.checks?.density?.status==='fail');

@@ -55,3 +55,8 @@
 - 候选：output/stage-7-environment/solo-review.png和coop-review.png，共26组；看下降段轮廓、巢穴暗部、破坏后空洞和怪物接触。
 - 候选：4种复用材质output/art-gate/stage-7-materials/comparison.png；当前脉动暂停证据verification/hd-kit/stage-7-pause.json。
 - 否定：output/art-gate/stage-7-manooki/comparison.png及stage-7-manooki-round-2/comparison.png，两轮轮廓带失败，不接入。完整提示词与来源assets/candidates/stage-7-manooki两份provenance.json，内置image_gen，原图仅本地。
+
+## 第8关
+- 候选：output/stage-8-environment-resume/solo-review.png与coop-review.png，共32组；终点原生结局180帧、完成标记和独立核心一致。原环境目录缺最终报告，不用其替代重跑证据。
+- 否定：solo-81600-hd.png仍可见旧整图平台/骨架明显低清；当前整体美术未终验。
+- 候选：output/art-gate/stage-8-materials/comparison.png，4种紫色材质首轮全通过；完整提示词/来源assets/candidates/stage-8-materials/provenance.json，内置image_gen，图片仅本地。

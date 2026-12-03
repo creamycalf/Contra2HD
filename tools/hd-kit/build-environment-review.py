@@ -3,7 +3,7 @@ import json,sys
 from pathlib import Path
 from PIL import Image,ImageDraw
 
-stage=int(sys.argv[1]); root=Path(f'output/stage-{stage}-environment')
+stage=int(sys.argv[1]); root=Path(sys.argv[2] if len(sys.argv)>2 else f'output/stage-{stage}-environment')
 report=json.loads(Path(f'verification/hd-kit/stage-{stage}-environment.json').read_text(encoding='utf-8'))
 for route in report['reports']:
     mode=route['mode']; samples=route['samples']; sheet=Image.new('RGB',(1024,len(samples)*510),'#17212a');d=ImageDraw.Draw(sheet)

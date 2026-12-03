@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "Three independent original solo power-on replays; real START pauses and resumes each stage. Exact backdrop stability over 300 PPU frames. Does not test music, native enemies or foreground actions.",
+  "results": [
+    {
+      "stage": 8,
+      "target": 78884,
+      "actualStage": 8,
+      "paused": true,
+      "elapsed": 300,
+      "frozen": true,
+      "stable": true,
+      "readOnly": true,
+      "resumed": true,
+      "animationChanged": true
+    }
+  ]
+}
