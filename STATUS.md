@@ -77,3 +77,8 @@
 - 候选：内置image_gen首轮四张闪光，实际均1254×1254。flash-2六项检查通过，密度26.125；其余三张锚点失败，否定。来源及完整提示词在assets/candidates/stage-1-flash/provenance.json。
 - 候选：effects=v2默认关闭，仅追加flash-2原CHR绑定，32×30显示框与ROM计时不变。单双人各4帧确实选中新素材，稳定只读，第1关终点与独立基线一致；verification/hd-kit/stage-1-flash-runtime.json。
 - 未开始：T3整关背景/装饰锚点与亮度终验；T2地形重影仍阻塞整关质量，不写第1关完成。
+
+## T2 像素所有权接续
+- 已安装：逐关环境证据脚本scripts/audit-stage-environment.mjs。
+- 候选：第1关单双人各7组固定帧原图/高清/覆盖/背景，output/stage-1-environment；精选verification/hd-kit/stage-1-environment.json。只读、稳定和第1关终点状态一致。
+- 否定：用碰撞外区域作为删除遮罩。solo-2600旧场景碰撞外覆盖35041像素，混有建筑和旧坡边；继续保留未知装饰和塔楼，不进行整屏清除。

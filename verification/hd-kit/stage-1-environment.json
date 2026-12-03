@@ -1,0 +1,342 @@
+{
+  "status": "候选",
+  "scope": "Original power-on inputs; 30-frame prop observation and fixed image samples. Coverage proves renderer provenance only, never semantic ownership within generated art. Depth luminance is measured without an acceptance threshold. Prop bottom/pivot artwork alignment still needs independent reference.",
+  "legend": {
+    "white": "native sprite",
+    "green": "terrain only",
+    "yellow": "terrain and old world scene",
+    "magenta": "world scene outside candidate terrain"
+  },
+  "reports": [
+    {
+      "mode": "solo",
+      "samples": [
+        {
+          "frame": 600,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 14880,
+            "sceneOutsideTerrain": 38880,
+            "intersection": 14880,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 822132,
+            "protectedWrites": 0,
+            "luma": 137.50620058843847,
+            "travelX": 0,
+            "travelY": 0
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 1400,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 14604,
+            "sceneOutsideTerrain": 38916,
+            "intersection": 14604,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 967716,
+            "protectedWrites": 0,
+            "luma": 134.34199062533276,
+            "travelX": 4,
+            "travelY": -24
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 2100,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 13440,
+            "sceneOutsideTerrain": 40320,
+            "intersection": 13440,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 885672,
+            "protectedWrites": 0,
+            "luma": 130.96771053421523,
+            "travelX": 19,
+            "travelY": -87
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 2600,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 18719,
+            "sceneOutsideTerrain": 35041,
+            "intersection": 18719,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 882144,
+            "protectedWrites": 0,
+            "luma": 135.1602701232838,
+            "travelX": 29,
+            "travelY": -108
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 2721,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 12999,
+            "sceneOutsideTerrain": 40761,
+            "intersection": 12999,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 966600,
+            "protectedWrites": 0,
+            "luma": 135.12136336418777,
+            "travelX": 38,
+            "travelY": -126
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 2800,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 12224,
+            "sceneOutsideTerrain": 41536,
+            "intersection": 12224,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 974052,
+            "protectedWrites": 0,
+            "luma": 133.30229036233587,
+            "travelX": 57,
+            "travelY": -126
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 3000,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 8320,
+            "sceneOutsideTerrain": 33920,
+            "intersection": 8320,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 951156,
+            "protectedWrites": 0,
+            "luma": 135.01389389010058,
+            "travelX": 69,
+            "travelY": -126
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [],
+      "terminal": {
+        "frame": 12256,
+        "stage": 2,
+        "parity": true
+      }
+    },
+    {
+      "mode": "coop",
+      "samples": [
+        {
+          "frame": 600,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 14880,
+            "sceneOutsideTerrain": 38400,
+            "intersection": 14880,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 793980,
+            "protectedWrites": 0,
+            "luma": 137.57471875843194,
+            "travelX": 0,
+            "travelY": 0
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 1400,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 17860,
+            "sceneOutsideTerrain": 35900,
+            "intersection": 17860,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 785412,
+            "protectedWrites": 0,
+            "luma": 136.60863168666972,
+            "travelX": 0,
+            "travelY": -12
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 2100,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 13040,
+            "sceneOutsideTerrain": 40720,
+            "intersection": 13040,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 872172,
+            "protectedWrites": 0,
+            "luma": 133.7361435196492,
+            "travelX": 10,
+            "travelY": -28
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 2600,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 20400,
+            "sceneOutsideTerrain": 33360,
+            "intersection": 20400,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 687564,
+            "protectedWrites": 0,
+            "luma": 139.9724866920464,
+            "travelX": 56,
+            "travelY": -47
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 2721,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 16770,
+            "sceneOutsideTerrain": 36990,
+            "intersection": 16770,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 917532,
+            "protectedWrites": 0,
+            "luma": 135.39791079120272,
+            "travelX": 56,
+            "travelY": -56
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 2800,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 12540,
+            "sceneOutsideTerrain": 41220,
+            "intersection": 12540,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 963792,
+            "protectedWrites": 0,
+            "luma": 134.78270895739294,
+            "travelX": 75,
+            "travelY": -61
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        },
+        {
+          "frame": 3000,
+          "stage": 1,
+          "overhead": false,
+          "counts": {
+            "terrain": 8320,
+            "sceneOutsideTerrain": 33920,
+            "intersection": 8320,
+            "sprite": 0
+          },
+          "depth": {
+            "painted": 948672,
+            "protectedWrites": 0,
+            "luma": 134.53861076279443,
+            "travelX": 75,
+            "travelY": -61
+          },
+          "props": [],
+          "readOnly": true,
+          "parity": true,
+          "stable": true
+        }
+      ],
+      "props": [],
+      "terminal": {
+        "frame": 6502,
+        "stage": 2,
+        "parity": true
+      }
+    }
+  ]
+}
