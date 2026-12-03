@@ -1,4 +1,5 @@
 import { NativeMenuRenderer } from './NativeMenuRenderer';
+import { NativeTerrainRenderer } from './NativeTerrainRenderer';
 import { lightCombatPixels } from './NativeCombatLighting';
 import { createLaserArt } from './NativeLaserArt';
 import { NativeWorldSceneRenderer } from './NativeWorldSceneRenderer';
@@ -27,6 +28,7 @@ export class NativeHdRenderer {
  public combatReadability=true;
  public readonly menu=new NativeMenuRenderer();
  public readonly worldScenes=new NativeWorldSceneRenderer();
+ public readonly terrain=new NativeTerrainRenderer();
  public readonly worldProps=new NativeWorldPropRenderer();
  public readonly fade=new NativeFadeRenderer();
  public readonly ending=new NativeEndingRenderer();
@@ -51,6 +53,7 @@ export class NativeHdRenderer {
   core.presentation.canReplace=actor=>{const art=this.findArt(actor);if(art)this.selected.set(actor,art);return!!art;};
   this.assetsReady=Promise.all([this.load(),this.worldProps.load().catch(error=>console.error(error)),this.worldScenes.load(core).catch(error=>console.error(error)),this.arenaBands.load().catch(error=>console.error(error)),this.ending.load().catch(error=>console.error(error)),this.menu.load().catch(error=>console.error(error)),this.depth.load().catch(error=>console.error(error)),this.scenes.load(core).catch(error=>console.error(error)),this.bosses.load(core).catch(error=>console.error(error)),this.backgroundEffects.load(core).catch(error=>console.error(error)),this.hud.load().catch(error=>console.error(error))]).then(()=>{
    if(this.depth.readyStages.length!==8)this.status+=' · 远景加载不完整';
+   return this.terrain.load(core);
   });
  }
  private key(actor:NativeActor):string{return actor.kind==='enemy'?`enemy:${actor.attr&3}:${actor.code}`:`${actor.kind}:${actor.slot}:${actor.code}`;}
@@ -110,6 +113,7 @@ export class NativeHdRenderer {
    this.depth.render(c,this.core,w,h);
    this.scenes.render(c,this.core,this.depth,w,h);
    this.worldScenes.render(c,this.core,this.depth,w,h);
+   this.terrain.render(c,this.core,w,h);
     this.bosses.render(c,this.core,this.depth,w,h,this.worldScenes);
    this.arenaBands.render(c,this.core,this.depth,w,h);
     this.backgroundEffects.render(c,this.core,w,h,this.depth);

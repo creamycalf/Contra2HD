@@ -1,12 +1,12 @@
 # 下一步
 日期：2026-12-03
-已安装：第0步、T0；T1 art-gate和只读运行时碰撞寻址器。
-候选：原ROM CPU核对6720边界例、单人17108/双人8372运行点零差异。
-否定：静态遮罩仍44/29点差异；生成器覆写16/15点、Boss相位28/14点已全部定位。
-证据：verification/hd-kit/validation-{solo,coop}-runtime.json、native-collision-oracle.json。
-下一项：T2默认关闭terrain=v2原型，复用已有通过材质，依据运行时碰撞裁切。
-候选：Boss相位、未知对象保留原图，tower-v5不动；脚底偏差0仍待实测。
-之后：2600/2721/2800/3000单双人截图、录屏及开关流程；T3，再第2~8关。
-素材：assets/candidates/stage-1-materials；不要重复生图。
-阻塞：tower-v5历史8px；静态遮罩不能整图直接渲染。
-队列：docs/CODEX_全天任务_魂2_2026-12-03.md；看图队列docs/REVIEW_QUEUE.md。
+已安装：T1只读碰撞寻址，原ROM CPU边界6720、单人17108/双人8372点一致。
+候选：T2 terrain=v2默认关闭，混凝土密度9.797，build及材质art-gate通过。
+候选：单双人2600/2721/2800/3000开关截图、3000..3180视频，原始路线第1关终点一致。
+媒体：output/terrain-runtime-review-final；报告verification/hd-kit/terrain-runtime-*.json。
+否定：首轮负坡面截断已修复；次轮仍有旧地形宽条重影，脚底偏差0未通过。
+阻塞：见BLOCKERS；需独立分离旧地形与装饰所有权，不能整屏删图。
+下一项：T3独立角色/弹丸运行绑定审计，按实际选中的素材定位密度不足项。
+之后：旧地形分离、钢材/边沿带合成与地面终验，再第2~8关。
+素材不再生成；tower-v5不动，Boss相位/未知对象保留原图。
+队列：docs/CODEX_全天任务_魂2_2026-12-03.md；评审docs/REVIEW_QUEUE.md。

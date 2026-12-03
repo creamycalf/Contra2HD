@@ -1,0 +1,51 @@
+{
+  "status": "pass",
+  "assets": [
+    {
+      "id": "terrain-runtime-concrete",
+      "image": "public\\hdpack\\candidates\\terrain\\concrete.png",
+      "sha256": "7212d7d07695d3d4703aa683c683220d7b917f6f88f757964cee9245e0c13690",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 9.796875,
+          "minimum": 6,
+          "alphaCrop": [
+            0,
+            0,
+            1254,
+            1254
+          ]
+        },
+        "alpha": {
+          "status": "pass",
+          "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+        },
+        "tiling": {
+          "status": "pass",
+          "edgeRms": [
+            10.713594190488498,
+            10.59984238996906
+          ],
+          "maximum": 12
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 141.79899078139744,
+          "range": [
+            60,
+            190
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "not-applicable"
+        }
+      }
+    }
+  ],
+  "scope": "Six independent checks. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
+}

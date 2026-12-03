@@ -1,0 +1,47 @@
+{
+  "status": "候选",
+  "results": [
+    {
+      "frame": 2600,
+      "pixels": 18719,
+      "readOnly": true,
+      "parity": true,
+      "stable": true,
+      "stage": 1
+    },
+    {
+      "frame": 2721,
+      "pixels": 12999,
+      "readOnly": true,
+      "parity": true,
+      "stable": true,
+      "stage": 1
+    },
+    {
+      "frame": 2800,
+      "pixels": 12224,
+      "readOnly": true,
+      "parity": true,
+      "stable": true,
+      "stage": 1
+    },
+    {
+      "frame": 3000,
+      "pixels": 8320,
+      "readOnly": true,
+      "parity": true,
+      "stable": true,
+      "stage": 1
+    }
+  ],
+  "video": {
+    "start": 3000,
+    "end": 3180
+  },
+  "terminal": {
+    "frame": 12256,
+    "stage": 2,
+    "parity": true
+  },
+  "scope": "Original power-on controller replay, no RAM/state injection. Candidate rendered at fixed targets and video frames3000..3180; first-stage endpoint compared with independent core. Art acceptance pending."
+}
