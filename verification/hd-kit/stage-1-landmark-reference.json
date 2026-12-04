@@ -1,0 +1,56 @@
+{
+  "status": "候选",
+  "scope": "Diagnostic native CHR-alpha crop from original power-on background atlas, not game-art output; x6 nearest-neighbor reference must never be installed as HD. Bottom anchor is a reference rectangle bound, visible material contact must be independently checked.",
+  "source": "output\\whole-level-maps\\physical-solo\\stage-1-observed.png",
+  "sha256": "badae688246ecd26e300be4cc412f3c0b96922fc05d69c9c8ed104ff61f6032c",
+  "items": [
+    {
+      "id": "first-tower-storey",
+      "rect": {
+        "x": 2136,
+        "y": 360,
+        "w": 152,
+        "h": 72
+      },
+      "bottomAnchor": [
+        2212.0,
+        432
+      ],
+      "alphaCrop": [
+        0,
+        0,
+        152,
+        71
+      ],
+      "knownSourcePixels": 10688,
+      "observedUnmatchedPixels": 256,
+      "unobservedPixels": 0,
+      "image": "output\\stage-1-landmark-reference\\first-tower-storey-native.png",
+      "geometrySource": "output/production-8/tower-geometry/geometry-evidence.json"
+    },
+    {
+      "id": "first-tower-supports",
+      "rect": {
+        "x": 2144,
+        "y": 432,
+        "w": 144,
+        "h": 80
+      },
+      "bottomAnchor": [
+        2216.0,
+        512
+      ],
+      "alphaCrop": [
+        0,
+        2,
+        144,
+        80
+      ],
+      "knownSourcePixels": 11520,
+      "observedUnmatchedPixels": 0,
+      "unobservedPixels": 0,
+      "image": "output\\stage-1-landmark-reference\\first-tower-supports-native.png",
+      "geometrySource": "output/production-8/tower-geometry/geometry-evidence.json"
+    }
+  ]
+}
