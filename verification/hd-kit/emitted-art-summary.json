@@ -1,0 +1,241 @@
+{
+  "status": "候选",
+  "method": "Per-stage independent power-on emitted art audits, both modes. Actual retained compositor selections; remaining originals require nonzero visible OAM. Source density is distinct from derived analytic laser output. Asset bytes verified separately by installed-audit-sources.json. Not visual/anchor or whole-stage acceptance.",
+  "reports": [
+    {
+      "stage": 1,
+      "report": "verification\\hd-kit\\stage-1-runtime-art-emitted.json",
+      "uniqueBindings": 122,
+      "nativeVisibleUnbound": {
+        "solo": 0,
+        "coop": 0
+      },
+      "notEmitted": {
+        "solo": 26,
+        "coop": 12
+      },
+      "densityFailures": [
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code15/cell13",
+          "code": 15,
+          "sourceDensity": 5.375
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "report": "verification\\hd-kit\\stage-2-runtime-art-emitted.json",
+      "uniqueBindings": 115,
+      "nativeVisibleUnbound": {
+        "solo": 0,
+        "coop": 0
+      },
+      "notEmitted": {
+        "solo": 101,
+        "coop": 818
+      },
+      "densityFailures": [
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code15/cell13",
+          "code": 15,
+          "sourceDensity": 5.375
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[25]/code85/cell10",
+          "code": 85,
+          "sourceDensity": 4.421875
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[25]/code84/cell9",
+          "code": 84,
+          "sourceDensity": 4.34375
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[25]/code86/cell11",
+          "code": 86,
+          "sourceDensity": 4.421875
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[25]/code87/cell12",
+          "code": 87,
+          "sourceDensity": 4.421875
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[25]/code88/cell13",
+          "code": 88,
+          "sourceDensity": 4.40625
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[13]/code21/cell3",
+          "code": 21,
+          "sourceDensity": 3.5
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[13]/code22/cell4",
+          "code": 22,
+          "sourceDensity": 3.625
+        }
+      ]
+    },
+    {
+      "stage": 3,
+      "report": "verification\\hd-kit\\stage-3-runtime-art-emitted.json",
+      "uniqueBindings": 125,
+      "nativeVisibleUnbound": {
+        "solo": 0,
+        "coop": 0
+      },
+      "notEmitted": {
+        "solo": 0,
+        "coop": 15
+      },
+      "densityFailures": [
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code15/cell13",
+          "code": 15,
+          "sourceDensity": 5.375
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[13]/code21/cell3",
+          "code": 21,
+          "sourceDensity": 3.5
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[13]/code22/cell4",
+          "code": 22,
+          "sourceDensity": 3.625
+        }
+      ]
+    },
+    {
+      "stage": 4,
+      "report": "verification\\hd-kit\\stage-4-runtime-art-emitted.json",
+      "uniqueBindings": 116,
+      "nativeVisibleUnbound": {
+        "solo": 0,
+        "coop": 0
+      },
+      "notEmitted": {
+        "solo": 400,
+        "coop": 376
+      },
+      "densityFailures": [
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code15/cell13",
+          "code": 15,
+          "sourceDensity": 5.375
+        }
+      ]
+    },
+    {
+      "stage": 5,
+      "report": "verification\\hd-kit\\stage-5-runtime-art-emitted.json",
+      "uniqueBindings": 113,
+      "nativeVisibleUnbound": {
+        "solo": 0,
+        "coop": 0
+      },
+      "notEmitted": {
+        "solo": 26,
+        "coop": 56
+      },
+      "densityFailures": [
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code15/cell13",
+          "code": 15,
+          "sourceDensity": 5.375
+        }
+      ]
+    },
+    {
+      "stage": 6,
+      "report": "verification\\hd-kit\\stage-6-runtime-art-emitted.json",
+      "uniqueBindings": 75,
+      "nativeVisibleUnbound": {
+        "solo": 0,
+        "coop": 0
+      },
+      "notEmitted": {
+        "solo": 41,
+        "coop": 12
+      },
+      "densityFailures": [
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code15/cell13",
+          "code": 15,
+          "sourceDensity": 5.375
+        }
+      ]
+    },
+    {
+      "stage": 7,
+      "report": "verification\\hd-kit\\stage-7-runtime-art-emitted.json",
+      "uniqueBindings": 124,
+      "nativeVisibleUnbound": {
+        "solo": 0,
+        "coop": 0
+      },
+      "notEmitted": {
+        "solo": 143,
+        "coop": 19
+      },
+      "densityFailures": [
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code15/cell13",
+          "code": 15,
+          "sourceDensity": 5.375
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code144/cell8",
+          "code": 144,
+          "sourceDensity": 4.640625
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[29]/code145/cell9",
+          "code": 145,
+          "sourceDensity": 4.609375
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[13]/code22/cell4",
+          "code": 22,
+          "sourceDensity": 3.625
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[13]/code21/cell3",
+          "code": 21,
+          "sourceDensity": 3.5
+        }
+      ]
+    },
+    {
+      "stage": 8,
+      "report": "verification\\hd-kit\\stage-8-runtime-art-emitted.json",
+      "uniqueBindings": 118,
+      "nativeVisibleUnbound": {
+        "solo": 0,
+        "coop": 0
+      },
+      "notEmitted": {
+        "solo": 18,
+        "coop": 54
+      },
+      "densityFailures": [
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[12]/code15/cell13",
+          "code": 15,
+          "sourceDensity": 5.375
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[13]/code22/cell4",
+          "code": 22,
+          "sourceDensity": 3.625
+        },
+        {
+          "id": "public\\hdpack\\actors\\manifest.json:$.pages[13]/code21/cell3",
+          "code": 21,
+          "sourceDensity": 3.5
+        }
+      ]
+    }
+  ]
+}
