@@ -1,0 +1,746 @@
+{
+  "status": "候选",
+  "stage": 2,
+  "mode": "solo",
+  "romSha256": "c9cb2aab9363775d17e40880487394e019db1b4fae66ba92f0d95a3a690c6ee3",
+  "inputSha256": "9f6b84228033f42b080afef384f7f327b8d1cca9aa89d480a5636f6b274cafe6",
+  "oracleAddress": 47808,
+  "samples": 68,
+  "compared": 12376,
+  "mismatches": 0,
+  "staticCompared": 12029,
+  "staticMismatches": 890,
+  "histogram": {
+    "0": 9139,
+    "1": 1863,
+    "2": 1374
+  },
+  "terminal": {
+    "frame": 21193,
+    "stage": 3,
+    "completed": false
+  },
+  "failures": [
+    {
+      "kind": "static-disagreement",
+      "frame": 17160,
+      "x": 16,
+      "y": 16,
+      "wx": 16,
+      "wy": 1726,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1112,
+        "localX": 16,
+        "localY": 190,
+        "irq": false
+      },
+      "chr": 154,
+      "ppuLocalY": 190
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17160,
+      "x": 32,
+      "y": 16,
+      "wx": 32,
+      "wy": 1726,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1113,
+        "localX": 32,
+        "localY": 190,
+        "irq": false
+      },
+      "chr": 155,
+      "ppuLocalY": 190
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17280,
+      "x": 16,
+      "y": 64,
+      "wx": 16,
+      "wy": 1665,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1088,
+        "localX": 16,
+        "localY": 129,
+        "irq": false
+      },
+      "chr": 16,
+      "ppuLocalY": 129
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17280,
+      "x": 32,
+      "y": 64,
+      "wx": 32,
+      "wy": 1665,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1089,
+        "localX": 32,
+        "localY": 129,
+        "irq": false
+      },
+      "chr": 16,
+      "ppuLocalY": 129
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17280,
+      "x": 48,
+      "y": 64,
+      "wx": 48,
+      "wy": 1665,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1089,
+        "localX": 48,
+        "localY": 129,
+        "irq": false
+      },
+      "chr": 17,
+      "ppuLocalY": 129
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17280,
+      "x": 48,
+      "y": 80,
+      "wx": 48,
+      "wy": 1681,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1097,
+        "localX": 48,
+        "localY": 145,
+        "irq": false
+      },
+      "chr": 21,
+      "ppuLocalY": 145
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17280,
+      "x": 16,
+      "y": 96,
+      "wx": 16,
+      "wy": 1697,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1104,
+        "localX": 16,
+        "localY": 161,
+        "irq": false
+      },
+      "chr": 22,
+      "ppuLocalY": 161
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17280,
+      "x": 48,
+      "y": 96,
+      "wx": 48,
+      "wy": 1697,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1105,
+        "localX": 48,
+        "localY": 161,
+        "irq": false
+      },
+      "chr": 21,
+      "ppuLocalY": 161
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17280,
+      "x": 16,
+      "y": 112,
+      "wx": 16,
+      "wy": 1713,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1112,
+        "localX": 16,
+        "localY": 177,
+        "irq": false
+      },
+      "chr": 24,
+      "ppuLocalY": 177
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17280,
+      "x": 32,
+      "y": 112,
+      "wx": 32,
+      "wy": 1713,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1113,
+        "localX": 32,
+        "localY": 177,
+        "irq": false
+      },
+      "chr": 25,
+      "ppuLocalY": 177
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 80,
+      "y": 32,
+      "wx": 80,
+      "wy": 1548,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1026,
+        "localX": 80,
+        "localY": 12,
+        "irq": false
+      },
+      "chr": 136,
+      "ppuLocalY": 12
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 96,
+      "y": 32,
+      "wx": 96,
+      "wy": 1548,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1027,
+        "localX": 96,
+        "localY": 12,
+        "irq": false
+      },
+      "chr": 138,
+      "ppuLocalY": 12
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 112,
+      "y": 32,
+      "wx": 112,
+      "wy": 1548,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1027,
+        "localX": 112,
+        "localY": 12,
+        "irq": false
+      },
+      "chr": 21,
+      "ppuLocalY": 12
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 64,
+      "y": 48,
+      "wx": 64,
+      "wy": 1564,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1034,
+        "localX": 64,
+        "localY": 28,
+        "irq": false
+      },
+      "chr": 18,
+      "ppuLocalY": 28
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 112,
+      "y": 48,
+      "wx": 112,
+      "wy": 1564,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1035,
+        "localX": 112,
+        "localY": 28,
+        "irq": false
+      },
+      "chr": 21,
+      "ppuLocalY": 28
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 64,
+      "y": 64,
+      "wx": 64,
+      "wy": 1580,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1042,
+        "localX": 64,
+        "localY": 44,
+        "irq": false
+      },
+      "chr": 18,
+      "ppuLocalY": 44
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 80,
+      "y": 64,
+      "wx": 80,
+      "wy": 1580,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1042,
+        "localX": 80,
+        "localY": 44,
+        "irq": false
+      },
+      "chr": 150,
+      "ppuLocalY": 44
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 96,
+      "y": 64,
+      "wx": 96,
+      "wy": 1580,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1043,
+        "localX": 96,
+        "localY": 44,
+        "irq": false
+      },
+      "chr": 150,
+      "ppuLocalY": 44
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 112,
+      "y": 64,
+      "wx": 112,
+      "wy": 1580,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1043,
+        "localX": 112,
+        "localY": 44,
+        "irq": false
+      },
+      "chr": 151,
+      "ppuLocalY": 44
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 64,
+      "y": 80,
+      "wx": 64,
+      "wy": 1596,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1050,
+        "localX": 64,
+        "localY": 60,
+        "irq": false
+      },
+      "chr": 153,
+      "ppuLocalY": 60
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 80,
+      "y": 80,
+      "wx": 80,
+      "wy": 1596,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1050,
+        "localX": 80,
+        "localY": 60,
+        "irq": false
+      },
+      "chr": 154,
+      "ppuLocalY": 60
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 96,
+      "y": 80,
+      "wx": 96,
+      "wy": 1596,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1051,
+        "localX": 96,
+        "localY": 60,
+        "irq": false
+      },
+      "chr": 155,
+      "ppuLocalY": 60
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 16,
+      "y": 160,
+      "wx": 16,
+      "wy": 1676,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1088,
+        "localX": 16,
+        "localY": 140,
+        "irq": false
+      },
+      "chr": 136,
+      "ppuLocalY": 140
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 32,
+      "y": 160,
+      "wx": 32,
+      "wy": 1676,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1089,
+        "localX": 32,
+        "localY": 140,
+        "irq": false
+      },
+      "chr": 138,
+      "ppuLocalY": 140
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 48,
+      "y": 160,
+      "wx": 48,
+      "wy": 1676,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1089,
+        "localX": 48,
+        "localY": 140,
+        "irq": false
+      },
+      "chr": 21,
+      "ppuLocalY": 140
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 16,
+      "y": 176,
+      "wx": 16,
+      "wy": 1692,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1096,
+        "localX": 16,
+        "localY": 156,
+        "irq": false
+      },
+      "chr": 143,
+      "ppuLocalY": 156
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 48,
+      "y": 176,
+      "wx": 48,
+      "wy": 1692,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1097,
+        "localX": 48,
+        "localY": 156,
+        "irq": false
+      },
+      "chr": 21,
+      "ppuLocalY": 156
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 16,
+      "y": 192,
+      "wx": 16,
+      "wy": 1708,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1104,
+        "localX": 16,
+        "localY": 172,
+        "irq": false
+      },
+      "chr": 150,
+      "ppuLocalY": 172
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 32,
+      "y": 192,
+      "wx": 32,
+      "wy": 1708,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1105,
+        "localX": 32,
+        "localY": 172,
+        "irq": false
+      },
+      "chr": 150,
+      "ppuLocalY": 172
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 48,
+      "y": 192,
+      "wx": 48,
+      "wy": 1708,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1105,
+        "localX": 48,
+        "localY": 172,
+        "irq": false
+      },
+      "chr": 151,
+      "ppuLocalY": 172
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 16,
+      "y": 208,
+      "wx": 16,
+      "wy": 1724,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1112,
+        "localX": 16,
+        "localY": 188,
+        "irq": false
+      },
+      "chr": 154,
+      "ppuLocalY": 188
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17400,
+      "x": 32,
+      "y": 208,
+      "wx": 32,
+      "wy": 1724,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1113,
+        "localX": 32,
+        "localY": 188,
+        "irq": false
+      },
+      "chr": 155,
+      "ppuLocalY": 188
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17520,
+      "x": 80,
+      "y": 128,
+      "wx": 80,
+      "wy": 1545,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1026,
+        "localX": 80,
+        "localY": 9,
+        "irq": false
+      },
+      "chr": 136,
+      "ppuLocalY": 9
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17520,
+      "x": 96,
+      "y": 128,
+      "wx": 96,
+      "wy": 1545,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1027,
+        "localX": 96,
+        "localY": 9,
+        "irq": false
+      },
+      "chr": 138,
+      "ppuLocalY": 9
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17520,
+      "x": 112,
+      "y": 128,
+      "wx": 112,
+      "wy": 1545,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1027,
+        "localX": 112,
+        "localY": 9,
+        "irq": false
+      },
+      "chr": 21,
+      "ppuLocalY": 9
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17520,
+      "x": 64,
+      "y": 144,
+      "wx": 64,
+      "wy": 1561,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1034,
+        "localX": 64,
+        "localY": 25,
+        "irq": false
+      },
+      "chr": 18,
+      "ppuLocalY": 25
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17520,
+      "x": 112,
+      "y": 144,
+      "wx": 112,
+      "wy": 1561,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1035,
+        "localX": 112,
+        "localY": 25,
+        "irq": false
+      },
+      "chr": 21,
+      "ppuLocalY": 25
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17520,
+      "x": 64,
+      "y": 160,
+      "wx": 64,
+      "wy": 1577,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1042,
+        "localX": 64,
+        "localY": 41,
+        "irq": false
+      },
+      "chr": 18,
+      "ppuLocalY": 41
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17520,
+      "x": 80,
+      "y": 160,
+      "wx": 80,
+      "wy": 1577,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1042,
+        "localX": 80,
+        "localY": 41,
+        "irq": false
+      },
+      "chr": 150,
+      "ppuLocalY": 41
+    },
+    {
+      "kind": "static-disagreement",
+      "frame": 17520,
+      "x": 96,
+      "y": 160,
+      "wx": 96,
+      "wy": 1577,
+      "staticCode": 0,
+      "actual": {
+        "code": 1,
+        "address": 1043,
+        "localX": 96,
+        "localY": 41,
+        "irq": false
+      },
+      "chr": 150,
+      "ppuLocalY": 41
+    }
+  ],
+  "scope": "Original power-on route, DMA snapshots vs isolated original-ROM get_bg_collision CPU at120-frame samples. Static ROM logical256-row codes compared only for matched source columns. Does not validate overhead wall/neighbor rules, player collision or visible landing geometry; no campaign RAM/state injection."
+}
