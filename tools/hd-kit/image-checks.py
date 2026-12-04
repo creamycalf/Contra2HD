@@ -15,8 +15,9 @@ def run(spec):
     bounds=spec.get('nativeSize')
     density=min((box[2]-box[0])/bounds[0],(box[3]-box[1])/bounds[1]) if box and bounds and min(bounds)>0 else None
     if spec.get('localDensity') is not None: density=min(density if density is not None else math.inf,spec['localDensity'])
+    minimum=2 if spec.get('sceneLayer') in ('middle','far') else 4.5
     if density is None: pending('density','native display bounds missing')
-    else: result('density',density>=6,value=density,minimum=6,alphaCrop=box)
+    else: result('density',density>=minimum,value=density,minimum=minimum,alphaCrop=box)
     if 'nativeAspectTolerance' in spec:
         tolerance=spec['nativeAspectTolerance']
         if not isinstance(tolerance,(int,float)) or not math.isfinite(tolerance) or tolerance<0:

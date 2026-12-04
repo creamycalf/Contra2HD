@@ -25,7 +25,11 @@ const assets=[valid,
   {...valid,id:'zero-anchor-scale',anchors:[{pixel:[0,0],native:[0,0],scale:0,origin:[0,0]}]},
   {...valid,id:'shape-match',nativeAspectTolerance:.1},
   {...valid,id:'shape-stretched',nativeSize:[8,16],nativeAspectTolerance:.1},
-  {...valid,id:'invalid-shape-tolerance',nativeAspectTolerance:-.1}
+  {...valid,id:'invalid-shape-tolerance',nativeAspectTolerance:-.1},
+  {...valid,id:'1080-boundary',nativeSize:[96/4.5,96/4.5]},
+  {...valid,id:'1080-below',nativeSize:[96/4.49,96/4.49]},
+  {...valid,id:'far-boundary',nativeSize:[48,48],sceneLayer:'far'},
+  {...valid,id:'far-below',nativeSize:[49,49],sceneLayer:'far'}
 ];
 fs.writeFileSync(`${root}/spec.json`,JSON.stringify({assets}));
 const report=await gate(`${root}/spec.json`,root);
@@ -36,4 +40,6 @@ assert.equal(report.assets.find(r=>r.id==='zero-anchor-scale').checks.anchors.st
 assert.equal(report.assets.find(r=>r.id==='shape-match').checks.shape.status,'pass');
 assert.equal(report.assets.find(r=>r.id==='shape-stretched').checks.shape.status,'fail');
 assert.match(report.assets.find(r=>r.id==='invalid-shape-tolerance').error,/nativeAspectTolerance/);
+for(const id of ['1080-boundary','far-boundary'])assert.equal(report.assets.find(r=>r.id===id).checks.density.status,'pass');
+for(const id of ['1080-below','far-below'])assert.equal(report.assets.find(r=>r.id===id).checks.density.status,'fail');
 console.log('PASS: six negative checks, valid asset, missing evidence, invalid anchor scale and three optional shape checks');

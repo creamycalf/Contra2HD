@@ -69,3 +69,5 @@ check-known-assets依赖本地历史deck候选，其他测试无需该候选。
 
 ## 旧测量来源
 `node tools/hd-kit/verify-audit-sources.mjs`对比本地原始完整gate报告里的历史sha256与当前源图，输出verification/hd-kit/installed-audit-sources.json。只核对字节和保留原crop/nativeSize；原图一致不代表锚点、色调或地形验收通过。
+
+1080p新标准：image-checks默认近景4.5，spec.sceneLayer为middle/far时2；不按图尺寸或颜色猜分层。art-gate16例含4个密度边界用例。reclassify-1080-density.mjs读取保留原始SHA256的本地历史报告，核对源字节后只重判密度，输出独立报告，不改写旧结果。

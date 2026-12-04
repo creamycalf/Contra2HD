@@ -1,0 +1,64 @@
+{
+  "status": "\u5019\u9009",
+  "sourceSize": [
+    1254,
+    1254
+  ],
+  "referenceSize": [
+    576,
+    576
+  ],
+  "nativeRect": {
+    "x": 56,
+    "y": 2832,
+    "w": 144,
+    "h": 144
+  },
+  "density": 8.708333333333334,
+  "rawSSIM": 0.7396456190930674,
+  "SSIMMethod": "RGB channel mean,11x11 Gaussian sigma1.5, data range255, cropped5px border",
+  "rawEdges": {
+    "maxError": 0.25,
+    "minimumCorrelation": 0.6244108570822728,
+    "samples": 139,
+    "method": "33px signed-gradient profile NCC, fixed reference features, +/-8px search. Concrete top/broken lip/left wall; profile matching avoids jumping between nearby cracks."
+  },
+  "automaticCorrection": [
+    {
+      "detailGain": 1,
+      "SSIM": 0.7981924466553396,
+      "edges": {
+        "maxError": 0.0,
+        "minimumCorrelation": 0.828067923585933,
+        "samples": 139,
+        "method": "33px signed-gradient profile NCC, fixed reference features, +/-8px search. Concrete top/broken lip/left wall; profile matching avoids jumping between nearby cracks."
+      }
+    },
+    {
+      "detailGain": 0.75,
+      "SSIM": 0.8668509244180344,
+      "edges": {
+        "maxError": 0.0,
+        "minimumCorrelation": 0.8683104862887788,
+        "samples": 139,
+        "method": "33px signed-gradient profile NCC, fixed reference features, +/-8px search. Concrete top/broken lip/left wall; profile matching avoids jumping between nearby cracks."
+      }
+    },
+    {
+      "detailGain": 0.5,
+      "SSIM": 0.9302059295546989,
+      "edges": {
+        "maxError": 0.0,
+        "minimumCorrelation": 0.9157911935002292,
+        "samples": 139,
+        "method": "33px signed-gradient profile NCC, fixed reference features, +/-8px search. Concrete top/broken lip/left wall; profile matching avoids jumping between nearby cracks."
+      }
+    }
+  ],
+  "acceptedComposition": true,
+  "detailGain": 0.5,
+  "correctedSSIM": 0.9302059295546989,
+  "correctedTopEdgeMaxError": 0.0,
+  "featheredSSIM": 0.9367433424619616,
+  "scope": "Composition and139 fixed concrete top/broken lip/left edge gradient profiles relative to the installed painting; ROM collision alignment remains separate."
+}

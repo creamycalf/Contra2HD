@@ -1,0 +1,19 @@
+{
+  "status": "候选",
+  "id": "stage-2-entry",
+  "source": "/hdpack/scenes/world/stage-2-entry-candidate.png",
+  "sourceRegistration": {
+    "x": 0,
+    "y": 2640,
+    "w": 256,
+    "h": 480
+  },
+  "rect": {
+    "x": 56,
+    "y": 2832,
+    "w": 144,
+    "h": 144
+  },
+  "referenceScale": 4,
+  "overlap": 8
+}

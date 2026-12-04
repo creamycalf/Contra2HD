@@ -1,0 +1,13 @@
+{
+  "status":"候选",
+  "patches":[{
+    "region":"stage-2-entry",
+    "rect":{"x":56,"y":2832,"w":144,"h":144},
+    "image":"/hdpack/candidates/refine/stage-2-entry.png",
+    "compositionAccepted":true,
+    "SSIM":0.9367433424619616,
+    "density":8.708333333333334,
+    "reference":"assets/candidates/stage-2-refine-entry/reference.json",
+    "scope":"Composition/139 existing-painting edge profiles checked; ROM wall alignment remains separate. Original low-frequency painting plus actual image-model high-frequency detail,8px overlap feather."
+  }]
+}

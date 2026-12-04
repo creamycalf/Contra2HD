@@ -22,5 +22,5 @@ for px,py in points[::10]:
     anchors.append(dict(pixel=[float(wx),float(wy)],native=[float(wx),float(1560-.5*wx)],origin=[0,0],scale=1))
 gate=dict(assets=[dict(id='stage-1-slope-local-round-2',image=str(root/'redraw-small.png'),nativeSize=[160,float(height)],requiresAnchors=True,anchors=anchors,anchorUnits='Measured source-edge pixels projected with declared registration to native world units; not image-internal points assumed correct.')])
 (root/'gate-spec.json').write_text(json.dumps(gate,indent=2),encoding='utf8')
-spec=dict(status='候选',image='/hdpack/candidates/alignment/slope-small.png',registration=report['registration'],measuredColumnsAccepted=report['density']>=6 and report['maxMeasuredContourError']<=1)
+spec=dict(status='候选',image='/hdpack/candidates/alignment/slope-small.png',registration=report['registration'],measuredColumnsAccepted=report['density']>=4.5 and report['maxMeasuredContourError']<=1)
 Path('public/hdpack/candidates/alignment/manifest.json').write_text(json.dumps(spec,indent=2),encoding='utf8')
