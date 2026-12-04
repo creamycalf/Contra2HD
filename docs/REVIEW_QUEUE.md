@@ -60,3 +60,7 @@
 - 候选：output/stage-8-environment-resume/solo-review.png与coop-review.png，共32组；终点原生结局180帧、完成标记和独立核心一致。原环境目录缺最终报告，不用其替代重跑证据。
 - 否定：solo-81600-hd.png仍可见旧整图平台/骨架明显低清；当前整体美术未终验。
 - 候选：output/art-gate/stage-8-materials/comparison.png，4种紫色材质首轮全通过；完整提示词/来源assets/candidates/stage-8-materials/provenance.json，内置image_gen，图片仅本地。
+
+## 第4关原图结论纠正
+- 否定：前述“8种可见未绑定”判定；帧末图案银行与渲染时不同。实际--emitted原始单双人可见原图缺项均0，verification/hd-kit/stage-4-runtime-art-emitted.json。
+- 候选：原图素材无需新增替身；旧图与报告仅作帧末IRQ诊断。

@@ -62,7 +62,58 @@
           "tile": 241,
           "signature": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         }
-      ]
+      ],
+      "palette": [
+        0,
+        10148607,
+        10777088,
+        0,
+        0,
+        10148607,
+        6588,
+        0,
+        0,
+        16316664,
+        4681215,
+        6588,
+        0,
+        16316664,
+        2918400,
+        26368
+      ],
+      "tiles": [
+        {
+          "x": 64,
+          "y": 47,
+          "tile": 239,
+          "attr": 3
+        },
+        {
+          "x": 77,
+          "y": 34,
+          "tile": 243,
+          "attr": 3
+        },
+        {
+          "x": 69,
+          "y": 34,
+          "tile": 241,
+          "attr": 3
+        }
+      ],
+      "slots": [
+        12,
+        61,
+        46
+      ],
+      "bounds": null,
+      "emittedSlots": [
+        12,
+        61,
+        46
+      ],
+      "visibility": "actual native OAM emitted nonzero visible samples",
+      "referenceScope": "End-frame CHR decode only; IRQ changes may differ from actual emitted samples. Empty end-frame pattern is not sufficient to infer whole-frame visibility."
     },
     {
       "frame": 39649,
@@ -117,7 +168,58 @@
           "tile": 197,
           "signature": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         }
-      ]
+      ],
+      "palette": [
+        0,
+        10148607,
+        10777088,
+        0,
+        0,
+        10148607,
+        6588,
+        0,
+        0,
+        16316664,
+        4681215,
+        6588,
+        0,
+        16316664,
+        2918400,
+        26368
+      ],
+      "tiles": [
+        {
+          "x": 41,
+          "y": 66,
+          "tile": 219,
+          "attr": 3
+        },
+        {
+          "x": 45,
+          "y": 50,
+          "tile": 197,
+          "attr": 67
+        },
+        {
+          "x": 37,
+          "y": 50,
+          "tile": 197,
+          "attr": 3
+        }
+      ],
+      "slots": [
+        16,
+        1,
+        50
+      ],
+      "bounds": null,
+      "emittedSlots": [
+        16,
+        1,
+        50
+      ],
+      "visibility": "actual native OAM emitted nonzero visible samples",
+      "referenceScope": "End-frame CHR decode only; IRQ changes may differ from actual emitted samples. Empty end-frame pattern is not sufficient to infer whole-frame visibility."
     },
     {
       "frame": 40769,
@@ -150,7 +252,50 @@
           "tile": 253,
           "signature": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         }
-      ]
+      ],
+      "palette": [
+        0,
+        10148607,
+        10777088,
+        0,
+        0,
+        10148607,
+        6588,
+        0,
+        0,
+        16316664,
+        4681215,
+        6588,
+        0,
+        16316664,
+        2918400,
+        26368
+      ],
+      "tiles": [
+        {
+          "x": 168,
+          "y": 0,
+          "tile": 247,
+          "attr": 0
+        },
+        {
+          "x": 162,
+          "y": 0,
+          "tile": 253,
+          "attr": 1
+        }
+      ],
+      "slots": [
+        59,
+        44
+      ],
+      "bounds": null,
+      "emittedSlots": [
+        59,
+        44
+      ],
+      "visibility": "actual native OAM emitted nonzero visible samples",
+      "referenceScope": "End-frame CHR decode only; IRQ changes may differ from actual emitted samples. Empty end-frame pattern is not sufficient to infer whole-frame visibility."
     },
     {
       "frame": 40770,
@@ -183,7 +328,50 @@
           "tile": 249,
           "signature": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         }
-      ]
+      ],
+      "palette": [
+        0,
+        10148607,
+        10777088,
+        0,
+        0,
+        10148607,
+        6588,
+        0,
+        0,
+        16316664,
+        4681215,
+        6588,
+        0,
+        16316664,
+        2918400,
+        26368
+      ],
+      "tiles": [
+        {
+          "x": 166,
+          "y": 0,
+          "tile": 253,
+          "attr": 0
+        },
+        {
+          "x": 160,
+          "y": 0,
+          "tile": 249,
+          "attr": 1
+        }
+      ],
+      "slots": [
+        14,
+        63
+      ],
+      "bounds": null,
+      "emittedSlots": [
+        14,
+        63
+      ],
+      "visibility": "actual native OAM emitted nonzero visible samples",
+      "referenceScope": "End-frame CHR decode only; IRQ changes may differ from actual emitted samples. Empty end-frame pattern is not sufficient to infer whole-frame visibility."
     },
     {
       "frame": 40801,
@@ -216,7 +404,50 @@
           "tile": 249,
           "signature": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         }
-      ]
+      ],
+      "palette": [
+        0,
+        10148607,
+        10777088,
+        0,
+        0,
+        10148607,
+        6588,
+        0,
+        0,
+        16316664,
+        4681215,
+        6588,
+        0,
+        16316664,
+        2918400,
+        26368
+      ],
+      "tiles": [
+        {
+          "x": 166,
+          "y": 8,
+          "tile": 253,
+          "attr": 1
+        },
+        {
+          "x": 160,
+          "y": 8,
+          "tile": 249,
+          "attr": 0
+        }
+      ],
+      "slots": [
+        46,
+        31
+      ],
+      "bounds": null,
+      "emittedSlots": [
+        46,
+        31
+      ],
+      "visibility": "actual native OAM emitted nonzero visible samples",
+      "referenceScope": "End-frame CHR decode only; IRQ changes may differ from actual emitted samples. Empty end-frame pattern is not sufficient to infer whole-frame visibility."
     },
     {
       "frame": 40802,
@@ -249,7 +480,50 @@
           "tile": 253,
           "signature": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         }
-      ]
+      ],
+      "palette": [
+        0,
+        10148607,
+        10777088,
+        0,
+        0,
+        10148607,
+        6588,
+        0,
+        0,
+        16316664,
+        4681215,
+        6588,
+        0,
+        16316664,
+        2918400,
+        26368
+      ],
+      "tiles": [
+        {
+          "x": 168,
+          "y": 8,
+          "tile": 247,
+          "attr": 1
+        },
+        {
+          "x": 162,
+          "y": 8,
+          "tile": 253,
+          "attr": 0
+        }
+      ],
+      "slots": [
+        1,
+        50
+      ],
+      "bounds": null,
+      "emittedSlots": [
+        1,
+        50
+      ],
+      "visibility": "actual native OAM emitted nonzero visible samples",
+      "referenceScope": "End-frame CHR decode only; IRQ changes may differ from actual emitted samples. Empty end-frame pattern is not sufficient to infer whole-frame visibility."
     },
     {
       "frame": 40834,
@@ -290,7 +564,42 @@
           "tile": 253,
           "signature": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         }
-      ]
+      ],
+      "palette": [
+        0,
+        10148607,
+        10777088,
+        0,
+        0,
+        10148607,
+        6588,
+        0,
+        0,
+        16316664,
+        4681215,
+        6588,
+        0,
+        16316664,
+        2918400,
+        26368
+      ],
+      "tiles": [
+        {
+          "x": 154,
+          "y": 51,
+          "tile": 253,
+          "attr": 0
+        }
+      ],
+      "slots": [
+        48
+      ],
+      "bounds": null,
+      "emittedSlots": [
+        48
+      ],
+      "visibility": "actual native OAM emitted nonzero visible samples",
+      "referenceScope": "End-frame CHR decode only; IRQ changes may differ from actual emitted samples. Empty end-frame pattern is not sufficient to infer whole-frame visibility."
     },
     {
       "frame": 40836,
@@ -331,7 +640,42 @@
           "tile": 253,
           "signature": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
         }
-      ]
+      ],
+      "palette": [
+        0,
+        10148607,
+        10777088,
+        0,
+        0,
+        10148607,
+        6588,
+        0,
+        0,
+        16316664,
+        4681215,
+        6588,
+        0,
+        16316664,
+        2918400,
+        26368
+      ],
+      "tiles": [
+        {
+          "x": 153,
+          "y": 54,
+          "tile": 253,
+          "attr": 1
+        }
+      ],
+      "slots": [
+        52
+      ],
+      "bounds": null,
+      "emittedSlots": [
+        52
+      ],
+      "visibility": "actual native OAM emitted nonzero visible samples",
+      "referenceScope": "End-frame CHR decode only; IRQ changes may differ from actual emitted samples. Empty end-frame pattern is not sufficient to infer whole-frame visibility."
     }
   ]
 }
