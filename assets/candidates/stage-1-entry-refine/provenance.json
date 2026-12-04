@@ -1,0 +1,19 @@
+{
+  "status": "候选",
+  "tool": "built-in image_gen",
+  "round": 1,
+  "input": "reference.png",
+  "reference": "reference.json",
+  "assets": [
+    {
+      "image": "generated-a.png",
+      "prompt": "Use case: precise-object-edit. Input image1 is the edit target: a 240x240 native-pixel crop from an existing Super C HD sidescrolling environment. Produce an exactly same-composition square high-detail 2.5D environment bitmap, at least 1254x1254 output. Change ONLY rendering of materials: concrete pores, chipped stone surfaces, oxidized red steel grain, subtle realistic thickness and weathering. Preserve ALL objects, counts, positions, sizes, shapes, camera, colors, light direction and outer contours. In particular the horizontal walkable platform top stays at exactly the same proportional Y, every vertical pier and opening and red steel bar stays precisely in place. Do not add or remove objects, platforms, rubble, windows, lights, people, ornaments or letters. Do not redesign the ruin. Keep all transparent holes truly transparent and the same silhouette. Existing red/gray/yellow speckles in transparent margins are alpha-edge artifacts: don't draw those artifacts as objects. Preserve muted warm gray concrete, dark rust-red steel, tiny blue marks in their exact original location. Fine material detail only, no blur/sharpen filter, no changed perspective, no new cracks that alter silhouettes, no sky or backdrop, no text, no watermark. Return ONE complete square crop with no border, no contact sheet. Variant A: restrained fine concrete aggregate and steel wear.",
+      "source": "C:/Users/lxx/.codex/generated_images/01a2405f-48b0-7691-b2ce-ca335bb0aee8/exec-146794ed-85d7-4f44-bb0e-6ce55228311c.png"
+    },
+    {
+      "image": "generated-b.png",
+      "prompt": "Use case: precise-object-edit. Input image1 is the edit target: a 240x240 native-pixel crop from an existing Super C HD sidescrolling environment. Produce an exactly same-composition square high-detail 2.5D environment bitmap, at least 1254x1254 output. Change ONLY rendering of materials: concrete pores, chipped stone surfaces, oxidized red steel grain, subtle realistic thickness and weathering. Preserve ALL objects, counts, positions, sizes, shapes, camera, colors, light direction and outer contours. In particular the horizontal walkable platform top stays at exactly the same proportional Y, every vertical pier and opening and red steel bar stays precisely in place. Do not add or remove objects, platforms, rubble, windows, lights, people, ornaments or letters. Do not redesign the ruin. Keep all transparent holes truly transparent and the same silhouette. Existing red/gray/yellow speckles in transparent margins are alpha-edge artifacts: don't draw those artifacts as objects. Preserve muted warm gray concrete, dark rust-red steel, tiny blue marks in their exact original location. Fine material detail only, no blur/sharpen filter, no changed perspective, no new cracks that alter silhouettes, no sky or backdrop, no text, no watermark. Return ONE complete square crop with no border, no contact sheet. Variant B: restrained small-scale grain; preserve the original low-frequency shading especially strictly.",
+      "source": "C:/Users/lxx/.codex/generated_images/01a2405f-48b0-7691-b2ce-ca335bb0aee8/exec-b5d719cc-802c-4fb1-a941-6b37d2446e1c.png"
+    }
+  ]
+}

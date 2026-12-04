@@ -47,7 +47,7 @@ export class NativeWorldSceneRenderer {
  private cliffArena=new NativeCliffArena();
  private nestArena=new NativeNestArena();
  private drawPainting(c:CanvasRenderingContext2D,r:LoadedRegion,cx:number,cy:number,w:number,h:number,frame:number):void{
-  this.drawLocalPainting(c,r,cx,cy,w,h,frame);this.refinement.render(c,r.id,cx,cy,w,h);
+  this.refinement.render(c,r.id,cx,cy,w,h,()=>this.drawLocalPainting(c,r,cx,cy,w,h,frame));
  }
  private drawLocalPainting(c:CanvasRenderingContext2D,r:LoadedRegion,cx:number,cy:number,w:number,h:number,frame:number):void{
   if(!this.slopePreviewEnabled||!this.slopePatch||r.id!=='stage-1-upper-continuous'){this.drawBasePainting(c,r,cx,cy,w,h,frame);return;}

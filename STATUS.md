@@ -24,3 +24,5 @@ Manooki4.641/4.609和旧闪光5.375不再因密度返工；历史失败生成候
 工具16例门槛/结构检查及最终tsc --noEmit通过；构建通过于支撑线性校正前。
 交接：docs/HANDOFF_SLOPE_SEAM_2026-12-04.md、docs/HANDOFF_STAGE2_REFINE_2026-12-04.md。
 历史技术测量保留于verification/hd-kit及Git历史；不能将旧流程结果当作当前美术终验。
+
+候选：第1关入口首轮2张编辑式补细节已完成，1254×1254，密度5.225；选a自动校准SSIM0.916332，266结构边缘最大0.25原生像素，边界色差及alpha变化0。内置imagegen完整提示词、来源与原图保存在assets/candidates/stage-1-entry-refine/provenance.json；未覆盖正式图。默认关闭refine=v2；人物接触、原版落脚、固定敌人状态和最终六帧要求仍待本关批量检查。
