@@ -165,3 +165,7 @@ Git素材策略：图片/音频仅本地保留，不再提交。508张图片已�
 ## 第7关实际选择补证
 - 候选：--emitted合并124绑定，单双人实际可见未绑定0，Manooki144/145确实选中原低密度素材，前述两轮否定继续有效；verification/hd-kit/stage-7-runtime-art-emitted.json。
 - 候选：未发出原生OAM的143/19样本单列排除；最终解析激光与源图密度仍分开记录。
+
+## 原始审计源图核对
+- 候选：历史测量320图片/999绑定的sha256与当前本地字节全部一致，verification/hd-kit/installed-audit-sources.json含历史crop/nativeSize；不是用当前哈希冒充历史。
+- 已安装：verify-audit-sources工具；指纹一致仅支持复用源密度，缺失锚点/色调/地形证据仍不通过。

@@ -66,3 +66,6 @@ check-known-assets依赖本地历史deck候选，其他测试无需该候选。
 
 ## 逐关底层碰撞读取
 候选：`node tools/hd-kit/validate-runtime-stage.mjs 2 solo --trace`（双人用coop）。读取现有output/masks/stage-2与原始控制器输入，每120帧将DMA码/地址与隔离ROM CPU比较；静态差异单列保留。俯视玩家额外墙体/邻格规则及显示落脚均不在此检查范围。trace的lastWrite.pc是指令结束REG_PC，不是汇编起始地址。
+
+## 旧测量来源
+`node tools/hd-kit/verify-audit-sources.mjs`对比本地原始完整gate报告里的历史sha256与当前源图，输出verification/hd-kit/installed-audit-sources.json。只核对字节和保留原crop/nativeSize；原图一致不代表锚点、色调或地形验收通过。
