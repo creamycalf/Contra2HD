@@ -1,0 +1,31 @@
+{
+  "status": "\u5019\u9009",
+  "actualSize": [
+    1254,
+    1254
+  ],
+  "sampledColumns": 350,
+  "sourceLine": {
+    "slope": -0.47345571334110054,
+    "intercept": 896.9751503510818
+  },
+  "registration": {
+    "x": 1920,
+    "y": 479.1369636783906,
+    "w": 160,
+    "h": 168.97039732703385
+  },
+  "density": 7.421418306621751,
+  "maxMeasuredContourError": 0.10902836773056242,
+  "targetLine": [
+    [
+      1920,
+      600
+    ],
+    [
+      2080,
+      520
+    ]
+  ],
+  "scope": "Measured neutral opaque ramp edge in independent empty-sky columns210..559; excludes upper building and trace fragments. Unmeasured building-overlap columns need visual review."
+}

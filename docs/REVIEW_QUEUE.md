@@ -91,3 +91,15 @@
 当前已安装：../output/stage-2-plasma-review/solo-18900-off.png
 处理后：../output/stage-2-plasma-review/solo-18900-on.png
 激光：../output/stage-2-plasma-review/coop-26189-{off,on}.png；全姿态同目录。
+
+## 第1关坡道局部候选
+当前已安装：../output/stage-1-alignment-review/solo-2600-off.png
+处理后：../output/stage-1-alignment-review/solo-2600-on.png
+热图：../output/stage-1-contact-review/solo-2600-heatmap.png
+候选：保留精绘，坡顶局部弯曲仍在修正；18组保护/只读/稳定检查通过。
+
+## 第1关局部重绘候选
+当前已安装：../output/stage-1-slope-review/solo-2600-off.png
+处理后：../output/stage-1-slope-review/solo-2600-on.png
+开关?hd=v2&alignment=v2&slope=v2；观察坡沿贴脚、细节过渡和建筑保护边界，仍为候选。
+第二轮1254×1254，实测密度7.421、350列坡沿误差≤0.109；18组技术检查通过。完整提示词assets/candidates/stage-1-slope-local/provenance-round-2.json，内置imagegen编辑。

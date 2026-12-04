@@ -1,0 +1,136 @@
+{
+  "status": "候选",
+  "raw": "output/stage-1-contact-review/measurements.json",
+  "reports": [
+    {
+      "frame": 600,
+      "camera": [
+        149,
+        710
+      ],
+      "anchorColumns": 0,
+      "alphaEdgeColumns": 0,
+      "scope": "Authored registration and actual alpha rising edge vs nearest live ROM contour within32px; missing alpha transitions retained as unmeasured. Red/green authored edge and cyan ROM line."
+    },
+    {
+      "frame": 900,
+      "camera": [
+        449,
+        710
+      ],
+      "anchorColumns": 0,
+      "alphaEdgeColumns": 0,
+      "scope": "Authored registration and actual alpha rising edge vs nearest live ROM contour within32px; missing alpha transitions retained as unmeasured. Red/green authored edge and cyan ROM line."
+    },
+    {
+      "frame": 1100,
+      "camera": [
+        649,
+        710
+      ],
+      "anchorColumns": 129,
+      "alphaEdgeColumns": 38,
+      "scope": "Authored registration and actual alpha rising edge vs nearest live ROM contour within32px; missing alpha transitions retained as unmeasured. Red/green authored edge and cyan ROM line."
+    },
+    {
+      "frame": 1400,
+      "camera": [
+        933,
+        599
+      ],
+      "anchorColumns": 240,
+      "alphaEdgeColumns": 163,
+      "scope": "Authored registration and actual alpha rising edge vs nearest live ROM contour within32px; missing alpha transitions retained as unmeasured. Red/green authored edge and cyan ROM line."
+    },
+    {
+      "frame": 1700,
+      "camera": [
+        1195,
+        576
+      ],
+      "anchorColumns": 240,
+      "alphaEdgeColumns": 224,
+      "scope": "Authored registration and actual alpha rising edge vs nearest live ROM contour within32px; missing alpha transitions retained as unmeasured. Red/green authored edge and cyan ROM line."
+    },
+    {
+      "frame": 2100,
+      "camera": [
+        1569,
+        464
+      ],
+      "anchorColumns": 240,
+      "alphaEdgeColumns": 234,
+      "scope": "Authored registration and actual alpha rising edge vs nearest live ROM contour within32px; missing alpha transitions retained as unmeasured. Red/green authored edge and cyan ROM line."
+    },
+    {
+      "frame": 2300,
+      "camera": [
+        1657,
+        464
+      ],
+      "anchorColumns": 240,
+      "alphaEdgeColumns": 175,
+      "scope": "Authored registration and actual alpha rising edge vs nearest live ROM contour within32px; missing alpha transitions retained as unmeasured. Red/green authored edge and cyan ROM line."
+    },
+    {
+      "frame": 2600,
+      "camera": [
+        1931,
+        384
+      ],
+      "anchorColumns": 240,
+      "alphaEdgeColumns": 149,
+      "scope": "Authored registration and actual alpha rising edge vs nearest live ROM contour within32px; missing alpha transitions retained as unmeasured. Red/green authored edge and cyan ROM line."
+    },
+    {
+      "frame": 2721,
+      "camera": [
+        2047,
+        336
+      ],
+      "anchorColumns": 240,
+      "alphaEdgeColumns": 164,
+      "scope": "Authored registration and actual alpha rising edge vs nearest live ROM contour within32px; missing alpha transitions retained as unmeasured. Red/green authored edge and cyan ROM line."
+    },
+    {
+      "frame": 2800,
+      "camera": [
+        2126,
+        336
+      ],
+      "anchorColumns": 240,
+      "alphaEdgeColumns": 172,
+      "scope": "Authored registration and actual alpha rising edge vs nearest live ROM contour within32px; missing alpha transitions retained as unmeasured. Red/green authored edge and cyan ROM line."
+    },
+    {
+      "frame": 3000,
+      "camera": [
+        2278,
+        336
+      ],
+      "anchorColumns": 240,
+      "alphaEdgeColumns": 153,
+      "scope": "Authored registration and actual alpha rising edge vs nearest live ROM contour within32px; missing alpha transitions retained as unmeasured. Red/green authored edge and cyan ROM line."
+    },
+    {
+      "frame": 3200,
+      "camera": [
+        2285,
+        336
+      ],
+      "anchorColumns": 240,
+      "alphaEdgeColumns": 153,
+      "scope": "Authored registration and actual alpha rising edge vs nearest live ROM contour within32px; missing alpha transitions retained as unmeasured. Red/green authored edge and cyan ROM line."
+    },
+    {
+      "frame": 3400,
+      "camera": [
+        2295,
+        336
+      ],
+      "anchorColumns": 240,
+      "alphaEdgeColumns": 153,
+      "scope": "Authored registration and actual alpha rising edge vs nearest live ROM contour within32px; missing alpha transitions retained as unmeasured. Red/green authored edge and cyan ROM line."
+    }
+  ]
+}

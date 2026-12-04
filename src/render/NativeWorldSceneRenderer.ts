@@ -1,5 +1,5 @@
 import type {NesCore} from '../emu/NesCore';
-import {alignPaintingBand} from './NativeLocalAlignment';
+import {alignPaintingBand,alignFloorBand} from './NativeLocalAlignment';
 import {nestFractures,drawNestFracture,type NestDamagePattern} from './NativeNestFracture';
 import type {NativeDepthRenderer} from './NativeDepthRenderer';
 import {NativeWorldMapResolver,type WorldMapRow} from '../emu/NativeWorldMapResolver';
@@ -29,6 +29,8 @@ export class NativeWorldSceneRenderer {
  public supportsPreviewPixels=0;
  public alignmentEnabled=new URLSearchParams(location.search).get('alignment')==='v2';
  private aligned=new Map<string,LoadedRegion>();
+ public slopePreviewEnabled=new URLSearchParams(location.search).get('slope')==='v2';
+ private slopePatch:{image:HTMLImageElement;registration:Rect}|null=null;
  private supportsPreview:LoadedRegion|null=null;
  public rejectedSources:{key:string;expected:string[];y:number;col:number}[]=[];
  private regions:LoadedRegion[]=[];private resolver:NativeWorldMapResolver|null=null;
@@ -43,7 +45,14 @@ export class NativeWorldSceneRenderer {
  private cliffArena=new NativeCliffArena();
  private nestArena=new NativeNestArena();
  private drawPainting(c:CanvasRenderingContext2D,r:LoadedRegion,cx:number,cy:number,w:number,h:number,frame:number):void{
-  const original=this.alignmentEnabled&&this.aligned.get(r.id)===r?this.regions.find(v=>v.id===r.id):undefined;
+  if(!this.slopePreviewEnabled||!this.slopePatch||r.id!=='stage-1-upper-continuous'){this.drawBasePainting(c,r,cx,cy,w,h,frame);return;}
+  const band=new Path2D();band.moveTo((1920-cx)*w/256,(584-cy)*h/240);band.lineTo((2080-cx)*w/256,(504-cy)*h/240);band.lineTo((2080-cx)*w/256,(536-cy)*h/240);band.lineTo((1920-cx)*w/256,(616-cy)*h/240);band.closePath();
+  const outside=new Path2D();outside.rect(-10000,-10000,20000,20000);outside.addPath(band);
+  c.save();c.clip(outside,'evenodd');this.drawBasePainting(c,r,cx,cy,w,h,frame);c.restore();
+  c.save();c.clip(band);drawWorldSceneBitmap(c,this.slopePatch.image,this.slopePatch.registration,cx,cy,w,h,frame);c.restore();
+ }
+ private drawBasePainting(c:CanvasRenderingContext2D,r:LoadedRegion,cx:number,cy:number,w:number,h:number,frame:number):void{
+  const original=this.alignmentEnabled&&r.id.includes('tower-')&&this.aligned.get(r.id)===r?this.regions.find(v=>v.id===r.id):undefined;
   if(!original){drawWorldSceneBitmap(c,r.bitmap,r.registration,cx,cy,w,h,frame,r.wind);return;}
   const top=(408-cy)*h/240,bottom=(456-cy)*h/240;
   c.save();c.beginPath();c.rect(0,-10000,w,top+10000);c.rect(0,bottom,w,10000);c.clip();
@@ -64,8 +73,14 @@ export class NativeWorldSceneRenderer {
   if(manifest.regions.some(r=>r.effects?.length))await this.ambient.load();
   this.regions=await Promise.all(manifest.regions.map(async r=>{const image=new Image();image.src=r.image;const [data]=await Promise.all([(await fetch(r.source)).json(),image.decode()]);const sources=new Set<string>(data.sources.map((v:any)=>`${v.sourceMode==='native-fortress-ground'?'fortress':v.sourceMode==='native-stomping-ground'?'stomp':'static'}/${v.cell}/${v.chrIndex}/${v.paletteSlot}/${v.signature}/${v.palette.join(',')}`));const backgroundSources=new Set<string>(data.sources.map((v:any)=>`${v.chrIndex}/${v.paletteSlot}/${v.signature}/${v.palette.join(',')}`));const mouthFloorSources=new Set<string>((data.mouthFloorSources||[]).map((v:any)=>`static/${v.cell}/${v.chrIndex}/${v.paletteSlot}/${v.signature}/${v.palette.join(',')}`));const bitmap=r.mesh?registerSceneImage(image,r.mesh,r.registration.w,r.registration.h):image;return {...r,bitmap,sources,backgroundSources,mouthFloorSources};}));core.nativeBackground.enabled=true;
   for(const r of this.regions){
+   if(r.id==='stage-1-ascent-a')this.aligned.set(r.id,{...r,bitmap:alignFloorBand(r.bitmap,r.registration,[[768,872],[800,872],[1056,744],[1312,744],[1536,632],[1792,632]],[[768,880],[816,880],[1072,752],[1328,752],[1552,640],[1792,640]])});
+   if(r.id==='stage-1-upper-continuous')this.aligned.set(r.id,{...r,bitmap:alignFloorBand(r.bitmap,r.registration,[[1728,632],[1824,632],[2080,512],[2320,512]],[[1728,640],[1840,640],[2096,512],[2320,512]])});
    if(r.id==='stage-1-tower-storey-v5')this.aligned.set(r.id,{...r,bitmap:alignPaintingBand(r.bitmap,152,80,[[0,0],[56,56],[64,72],[72,80]]),registration:{...r.registration,h:72},clip:{...r.clip,h:80}});
    if(r.id==='stage-1-tower-supports-v5')this.aligned.set(r.id,{...r,bitmap:alignPaintingBand(r.bitmap,144,72,[[0,0],[24,16],[80,72]]),registration:{...r.registration,y:432,h:80},clip:{...r.clip,y:432,h:80}});
+  }
+  if(this.slopePreviewEnabled){
+   const spec=await(await fetch('/hdpack/candidates/alignment/manifest.json')).json();
+   if(spec.measuredColumnsAccepted){const image=new Image();image.src=spec.image;await image.decode();this.slopePatch={image,registration:spec.registration};}
   }
   if(this.supportsPreviewEnabled){
    const original=this.regions.find(r=>r.id==='stage-1-tower-supports-v5');

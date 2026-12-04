@@ -1,0 +1,13 @@
+{
+  "status": "候选",
+  "tool": "built-in image_gen edit",
+  "round": 1,
+  "prompt": "Use case: precise-object-edit. Edit target is image 1, a square crop of the installed Super C industrial concrete ramp painting. Image 2 is ONLY a geometry guide: cyan line from left at y=2/3 height to right at y=1/6 height is the EXACT required rear contact edge of the sloped walkway. Locally reconstruct the sloped walkway rear rim so its straight smooth edge follows that cyan line precisely, with no stair steps or humps. Remove the old displaced rear ramp edge above it to prevent double edges. Preserve the original ramp's warm beige concrete, panel joints, lower facade windows, subtle blue chevrons, warm light, square framing, perspective, and building layout. Preserve large original composition; only repair the narrow ramp contact edge neighborhood and add fine concrete detail there. Transparent background above architecture, remove all red/yellow/white tracing artifacts; they are diagnostic debris, never game art. Keep foreground lower building and the existing upper buildings. No cyan guide in output, no annotations, text, people, new objects, tiling textures, checkerboard, skyline, or added ground. Produce a high resolution square RGBA painting, same crop boundaries, exact original composition.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a23f3e-1e45-7462-8dde-d18c2ff23217/exec-209f7118-bacc-4097-8e89-fda4e97125b6.png",
+  "image": "assets/candidates/stage-1-slope-local/redraw.png",
+  "reference": [
+    "painting.png",
+    "guide.png"
+  ],
+  "scope": "192x192 native local repair, not full-scene replacement; geometry auto-alignment pending."
+}

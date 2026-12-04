@@ -1,0 +1,39 @@
+[
+  {
+    "id": "stage-1-slope-local-round-2",
+    "image": "assets\\candidates\\stage-1-slope-local\\redraw-small.png",
+    "sha256": "34cbdc07fb3ae6395db390fb1af703a77cebdd73ce34ee9f72328eb7ef527fdf",
+    "status": "needs-evidence",
+    "checks": {
+      "density": {
+        "status": "pass",
+        "value": 7.421418306621751,
+        "minimum": 6,
+        "alphaCrop": [
+          0,
+          0,
+          1254,
+          1254
+        ]
+      },
+      "alpha": {
+        "status": "pass",
+        "scope": "Opaque asset allowed; no alpha-cleanliness claim"
+      },
+      "tiling": {
+        "status": "not-applicable"
+      },
+      "tone": {
+        "status": "needs-evidence",
+        "reason": "stage palette/brightness range has not been approved"
+      },
+      "foot": {
+        "status": "not-applicable"
+      },
+      "anchors": {
+        "status": "pass",
+        "errors": []
+      }
+    }
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "status": "候选",
+  "rect": {
+    "x": 1904,
+    "y": 480,
+    "w": 192,
+    "h": 192
+  },
+  "targetLine": [
+    [
+      1904,
+      608
+    ],
+    [
+      2096,
+      512
+    ]
+  ],
+  "source": "stage-1-upper-continuous registered installed painting",
+  "sourceFiles": [
+    "painting.png",
+    "guide.png"
+  ],
+  "note": "Local edit only; cyan is ROM contour guide, not visible game art."
+}

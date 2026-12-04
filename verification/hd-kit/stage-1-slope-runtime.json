@@ -1,0 +1,69 @@
+{
+  "status": "候选",
+  "defaultOff": true,
+  "withdrawn": false,
+  "reports": [
+    {
+      "mode": "solo",
+      "results": [
+        {
+          "frame": 2600,
+          "pixels": 53760,
+          "changed": 344102,
+          "damage": 0,
+          "damageExamples": [],
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2721,
+          "pixels": 53760,
+          "changed": 228238,
+          "damage": 0,
+          "damageExamples": [],
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        }
+      ],
+      "terminal": {
+        "frame": 12255,
+        "stage": 2,
+        "parity": true
+      }
+    },
+    {
+      "mode": "coop",
+      "results": [
+        {
+          "frame": 2600,
+          "pixels": 53760,
+          "changed": 488496,
+          "damage": 0,
+          "damageExamples": [],
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2721,
+          "pixels": 53760,
+          "changed": 329254,
+          "damage": 0,
+          "damageExamples": [],
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        }
+      ],
+      "terminal": {
+        "frame": 6501,
+        "stage": 2,
+        "parity": true
+      }
+    }
+  ],
+  "scope": "Original power-on solo/coop; updated feathered local patch2600/2721; all4 stable/read-only/native parity/outside-band protection; stage-2 endpoint parity. Base alignment18 fixed samples in sibling report.",
+  "samplePlan": "4 updated-patch samples;18 base samples in stage-1-alignment-runtime.json"
+}

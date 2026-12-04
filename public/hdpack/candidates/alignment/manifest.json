@@ -1,0 +1,12 @@
+{
+  "status": "\u5019\u9009",
+  "image": "/hdpack/candidates/alignment/slope-blended.png",
+  "registration": {
+    "x": 1920,
+    "y": 479.1369636783906,
+    "w": 160,
+    "h": 168.97039732703385
+  },
+  "measuredColumnsAccepted": true,
+  "composite": "Original building above contact; generated ramp below;8px lower and end feather. Candidate visual review required."
+}

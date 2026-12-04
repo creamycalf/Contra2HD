@@ -1,0 +1,24 @@
+{
+  "status": "候选",
+  "tool": "built-in image_gen edit",
+  "round": 2,
+  "prompt": "Use case: precise-object-edit. Edit image1, a 160x160 native-pixel crop of a game ramp painting. Image2 is the strict geometry guide. Preserve the square crop, building positions, concrete warm palette, every major window, panel joint, lower facade, light and perspective of image1. Repair ONLY the rear edge of the ramp: move it DOWN to the cyan line in image2, exactly from left edge at75% of image height to right edge at25% height. This straight diagonal is the ground's rear contact edge, not a painted stripe across the ramp. Remove the old displaced top edge above it. Smooth, continuous diagonal, no steps. Add actual fine concrete pores and worn edge detail, no sharpening of pixels. Keep the other features unchanged; transparent above architecture; remove all diagnostic red/yellow/white fragments. Do not leave the cyan guide, write text, add sky, ground tiles, railings, actors or new structures. Same original crop and square composition, true high resolution RGBA. Only this small slope contact region is being repaired.",
+  "source": "C:/Users/lxx/.codex/generated_images/01a23f3e-1e45-7462-8dde-d18c2ff23217/exec-ee952bf8-a6cc-4164-8aaf-32da6970a4bf.png",
+  "image": "assets/candidates/stage-1-slope-local/redraw-small.png",
+  "reference": [
+    "painting-small.png",
+    "guide-small.png"
+  ],
+  "actualSize": [
+    1254,
+    1254
+  ],
+  "nativeRect": {
+    "x": 1920,
+    "y": 480,
+    "w": 160,
+    "h": 160
+  },
+  "measurement": "verification/hd-kit/stage-1-slope-edit.json",
+  "scope": "Local contact repair. 350 unobstructed columns measured; blocked columns and seam visual review pending."
+}
