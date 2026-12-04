@@ -178,3 +178,7 @@ Git素材策略：图片/音频仅本地保留，不再提交。508张图片已�
 ## T2 独立塔楼参考
 - 候选：第一上层原生参考2136/360/152/72（底432）与支撑2144/432/144/80（底512）；上层256动态未匹配像素另排除，支撑11520像素全部源匹配。output/stage-1-landmark-reference及verification/hd-kit/stage-1-landmark-reference.json。
 - 已安装：独立参考元数据，不改正式v5；x6为原版诊断放大，不是高清素材。整段坡面所有权与落脚终验仍待解决。
+
+## T2 动态身份补证
+- 候选：原始单人逐帧361格中39格身份变化，均在第一塔楼上层；支撑本路线稳定。verification/hd-kit/stage-1-landmark-variation.json。
+- 否定：source-index known等同静态建筑；上层仍含火焰，暂不生图。仅支撑具备独立构图参考，正式v5保持。
