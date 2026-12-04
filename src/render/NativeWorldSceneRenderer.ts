@@ -1,4 +1,5 @@
 import type {NesCore} from '../emu/NesCore';
+import {alignPaintingBand} from './NativeLocalAlignment';
 import {nestFractures,drawNestFracture,type NestDamagePattern} from './NativeNestFracture';
 import type {NativeDepthRenderer} from './NativeDepthRenderer';
 import {NativeWorldMapResolver,type WorldMapRow} from '../emu/NativeWorldMapResolver';
@@ -26,6 +27,8 @@ export class NativeWorldSceneRenderer {
  public enabled=false;public replacedPixels=0;public resolvedRows=0;
  public supportsPreviewEnabled=new URLSearchParams(location.search).get('supports')==='v2';
  public supportsPreviewPixels=0;
+ public alignmentEnabled=new URLSearchParams(location.search).get('alignment')==='v2';
+ private aligned=new Map<string,LoadedRegion>();
  private supportsPreview:LoadedRegion|null=null;
  public rejectedSources:{key:string;expected:string[];y:number;col:number}[]=[];
  private regions:LoadedRegion[]=[];private resolver:NativeWorldMapResolver|null=null;
@@ -39,6 +42,14 @@ export class NativeWorldSceneRenderer {
  private chandelier=new NativeChandelierArena();
  private cliffArena=new NativeCliffArena();
  private nestArena=new NativeNestArena();
+ private drawPainting(c:CanvasRenderingContext2D,r:LoadedRegion,cx:number,cy:number,w:number,h:number,frame:number):void{
+  const original=this.alignmentEnabled&&this.aligned.get(r.id)===r?this.regions.find(v=>v.id===r.id):undefined;
+  if(!original){drawWorldSceneBitmap(c,r.bitmap,r.registration,cx,cy,w,h,frame,r.wind);return;}
+  const top=(408-cy)*h/240,bottom=(456-cy)*h/240;
+  c.save();c.beginPath();c.rect(0,-10000,w,top+10000);c.rect(0,bottom,w,10000);c.clip();
+  drawWorldSceneBitmap(c,original.bitmap,original.registration,cx,cy,w,h,frame,original.wind);c.restore();
+  c.save();c.beginPath();c.rect(0,top,w,bottom-top);c.clip();drawWorldSceneBitmap(c,r.bitmap,r.registration,cx,cy,w,h,frame,r.wind);c.restore();
+ }
  constructor(){this.mask.width=256;this.mask.height=240;this.maskCtx=this.mask.getContext('2d')!;this.pixels=this.maskCtx.createImageData(256,240);}
  async load(core:NesCore,internalPreview=false):Promise<void>{
   const response=await fetch('/hdpack/scenes/world/manifest.json');if(!response.ok)return;
@@ -52,6 +63,10 @@ export class NativeWorldSceneRenderer {
   await this.nestArena.load();
   if(manifest.regions.some(r=>r.effects?.length))await this.ambient.load();
   this.regions=await Promise.all(manifest.regions.map(async r=>{const image=new Image();image.src=r.image;const [data]=await Promise.all([(await fetch(r.source)).json(),image.decode()]);const sources=new Set<string>(data.sources.map((v:any)=>`${v.sourceMode==='native-fortress-ground'?'fortress':v.sourceMode==='native-stomping-ground'?'stomp':'static'}/${v.cell}/${v.chrIndex}/${v.paletteSlot}/${v.signature}/${v.palette.join(',')}`));const backgroundSources=new Set<string>(data.sources.map((v:any)=>`${v.chrIndex}/${v.paletteSlot}/${v.signature}/${v.palette.join(',')}`));const mouthFloorSources=new Set<string>((data.mouthFloorSources||[]).map((v:any)=>`static/${v.cell}/${v.chrIndex}/${v.paletteSlot}/${v.signature}/${v.palette.join(',')}`));const bitmap=r.mesh?registerSceneImage(image,r.mesh,r.registration.w,r.registration.h):image;return {...r,bitmap,sources,backgroundSources,mouthFloorSources};}));core.nativeBackground.enabled=true;
+  for(const r of this.regions){
+   if(r.id==='stage-1-tower-storey-v5')this.aligned.set(r.id,{...r,bitmap:alignPaintingBand(r.bitmap,152,80,[[0,0],[56,56],[64,72],[72,80]]),registration:{...r.registration,h:72},clip:{...r.clip,h:80}});
+   if(r.id==='stage-1-tower-supports-v5')this.aligned.set(r.id,{...r,bitmap:alignPaintingBand(r.bitmap,144,72,[[0,0],[24,16],[80,72]]),registration:{...r.registration,y:432,h:80},clip:{...r.clip,y:432,h:80}});
+  }
   if(this.supportsPreviewEnabled){
    const original=this.regions.find(r=>r.id==='stage-1-tower-supports-v5');
    if(!original)throw Error('Support preview requires the installed source guard');
@@ -74,14 +89,14 @@ export class NativeWorldSceneRenderer {
   if(this.nestArena.active(core))return this.nestArena.renderBackdrop(ctx,core,w,h,rect,depth);
   if(ram[0x61]>1)return this.arena.renderBackdrop(ctx,core,w,h,rect);
   const cameraX=ram[0x63]*256+ram[0xfd],cameraY=ram[0x82]*240+ram[0xfc],wx=rect.x+cameraX,wy=rect.y+cameraY;
-  const regions=this.regions.filter(r=>r.stage===scene.stage+1&&r.coordinateSpace==='native-camera'&&!r.moduleOverrides&&(!r.requiredRam||ram[r.requiredRam.address]===r.requiredRam.value)).sort((a,b)=>regionOrder(a)-regionOrder(b));
+  const regions=this.regions.map(r=>this.alignmentEnabled?(this.aligned.get(r.id)||r):r).filter(r=>r.stage===scene.stage+1&&r.coordinateSpace==='native-camera'&&!r.moduleOverrides&&(!r.requiredRam||ram[r.requiredRam.address]===r.requiredRam.value)).sort((a,b)=>regionOrder(a)-regionOrder(b));
   if(!regions.some(r=>wx>=r.clip.x+(r.blendLeft||0)&&wy>=r.clip.y&&wx+rect.w<=r.clip.x+r.clip.w&&wy+rect.h<=r.clip.y+r.clip.h-(r.blendBottom||0)))return false;
   if(depth){ctx.save();ctx.beginPath();ctx.rect(rect.x*w/256,rect.y*h/240,rect.w*w/256,rect.h*h/240);ctx.clip();depth.renderBackdrop(ctx,core,w,h);ctx.restore();}
   if(this.layer.width!==w||this.layer.height!==h){this.layer.width=w;this.layer.height=h;}const c=this.layer.getContext('2d')!;
   for(const r of regions){const mask=this.pixels.data;mask.fill(0);let count=0;for(let y=Math.max(8,rect.y);y<Math.min(232,rect.y+rect.h);y++)for(let x=Math.max(8,rect.x);x<Math.min(248,rect.x+rect.w);x++){
    const xx=x+cameraX,yy=y+cameraY;if(xx<r.clip.x||xx>=r.clip.x+r.clip.w||yy<r.clip.y||yy>=r.clip.y+r.clip.h)continue;
    mask[(y*256+x)*4+3]=regionAlpha(r,xx,yy);count++;
-  }if(!count)continue;this.maskCtx.putImageData(this.pixels,0,0);c.clearRect(0,0,w,h);c.globalCompositeOperation='source-over';c.imageSmoothingEnabled=true;const a=r.registration;drawWorldSceneBitmap(c,r.bitmap,a,cameraX,cameraY,w,h,core.nativeScene.atmosphereFrame,r.wind);drawWorldSceneWater(c,r.bitmap,a,cameraX,cameraY,w,h,core.nativeScene.atmosphereFrame,r.water);c.globalCompositeOperation='destination-in';c.imageSmoothingEnabled=false;c.drawImage(this.mask,0,0,w,h);c.globalCompositeOperation='source-over';ctx.drawImage(this.layer,0,0);}
+  }if(!count)continue;this.maskCtx.putImageData(this.pixels,0,0);c.clearRect(0,0,w,h);c.globalCompositeOperation='source-over';c.imageSmoothingEnabled=true;const a=r.registration;this.drawPainting(c,r,cameraX,cameraY,w,h,core.nativeScene.atmosphereFrame);drawWorldSceneWater(c,r.bitmap,a,cameraX,cameraY,w,h,core.nativeScene.atmosphereFrame,r.water);c.globalCompositeOperation='destination-in';c.imageSmoothingEnabled=false;c.drawImage(this.mask,0,0,w,h);c.globalCompositeOperation='source-over';ctx.drawImage(this.layer,0,0);}
   return true;
  }
  render(ctx:CanvasRenderingContext2D,core:NesCore,depth:NativeDepthRenderer,w:number,h:number):void{
@@ -92,7 +107,7 @@ export class NativeWorldSceneRenderer {
   if(this.cliffArena.active(core)){this.cliffArena.render(ctx,core,depth,w,h);this.replacedPixels=this.cliffArena.replacedPixels;return;}
   if(this.arena.active(core)){this.arena.render(ctx,core,w,h);this.replacedPixels=this.arena.replacedPixels;return;}
   if(s.levelRoutine!==3)return;
-  const regions=this.regions.filter(r=>r.stage===s.stage+1).map(r=>this.supportsPreviewEnabled&&this.supportsPreview&&r.id==='stage-1-tower-supports-v5'?this.supportsPreview:r).sort((a,b)=>regionOrder(a)-regionOrder(b));if(!regions.length)return;
+  const regions=this.regions.map(r=>this.alignmentEnabled?(this.aligned.get(r.id)||r):r).filter(r=>r.stage===s.stage+1).map(r=>this.supportsPreviewEnabled&&this.supportsPreview&&r.id==='stage-1-tower-supports-v5'?this.supportsPreview:r).sort((a,b)=>regionOrder(a)-regionOrder(b));if(!regions.length)return;
   const bg=core.nativeBackground,rows=this.resolver.resolve(s.stage+1,core.nativeScene.ram,bg.rows);this.resolvedRows=rows.length;
   if(this.layer.width!==w||this.layer.height!==h){this.layer.width=w;this.layer.height=h;}
   const c=this.layer.getContext('2d')!,ram=core.nativeScene.ram,displayScroll=displayedVerticalScroll(s.stage+1,ram,bg.rows);
@@ -133,8 +148,8 @@ export class NativeWorldSceneRenderer {
    const fractures=s.stage===6&&region.damagePatterns?nestFractures(bg,region.damagePatterns).filter(f=>f.x+cameraX>=region.clip.x&&f.x+cameraX+16<=region.clip.x+region.clip.w&&f.y+cameraY>=region.clip.y&&f.y+cameraY+16<=region.clip.y+region.clip.h):[];
    for(const f of fractures)for(let y=f.y;y<f.y+16;y++)for(let x=f.x;x<f.x+16;x++){const i=y*256+x;if(core.presentation.spriteVisible[i])continue;data[i*4+3]=255;count++;if(!this.covered[i]){this.covered[i]=1;this.replacedPixels++;}}
    if(!count)continue;if(region===this.supportsPreview)this.supportsPreviewPixels+=count;this.maskCtx.putImageData(this.pixels,0,0);c.clearRect(0,0,w,h);c.globalCompositeOperation='source-over';depth.renderBackdrop(c,core,w,h);
-   const a=region.registration;c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';drawWorldSceneBitmap(c,region.bitmap,a,cameraX,cameraY,w,h,core.nativeScene.atmosphereFrame,region.wind);drawWorldSceneWater(c,region.bitmap,a,cameraX,cameraY,w,h,core.nativeScene.atmosphereFrame,region.water);
-   for(const delta of new Set(regionRows.filter(r=>r.displayedWorldY!==undefined).map(r=>r.displayedWorldY!-cameraY-r.y))){c.save();c.beginPath();for(const row of regionRows)if(row.displayedWorldY!==undefined&&row.displayedWorldY-cameraY-row.y===delta)c.rect(0,row.y*h/240,w,h/240);c.clip();drawWorldSceneBitmap(c,region.bitmap,a,cameraX,cameraY+delta,w,h,core.nativeScene.atmosphereFrame,region.wind);c.restore();}
+   const a=region.registration;c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';this.drawPainting(c,region,cameraX,cameraY,w,h,core.nativeScene.atmosphereFrame);drawWorldSceneWater(c,region.bitmap,a,cameraX,cameraY,w,h,core.nativeScene.atmosphereFrame,region.water);
+   for(const delta of new Set(regionRows.filter(r=>r.displayedWorldY!==undefined).map(r=>r.displayedWorldY!-cameraY-r.y))){c.save();c.beginPath();for(const row of regionRows)if(row.displayedWorldY!==undefined&&row.displayedWorldY-cameraY-row.y===delta)c.rect(0,row.y*h/240,w,h/240);c.clip();this.drawPainting(c,region,cameraX,cameraY+delta,w,h,core.nativeScene.atmosphereFrame);c.restore();}
    if(backdropRuns.length){c.save();c.beginPath();for(const run of backdropRuns)c.rect(run.x*w/256,run.y*h/240,run.w*w/256,h/240);c.clip();depth.renderBackdrop(c,core,w,h);c.restore();}
    for(const f of fractures)drawNestFracture(c,f,w,h);
    if(physical&&region.effects?.length)this.ambient.render(c,region.effects,core.nativeScene.atmosphereFrame,cameraX,cameraY,w,h);
@@ -145,6 +160,7 @@ export class NativeWorldSceneRenderer {
   this.elevator.render(ctx,core,depth,w,h,this);for(let i=0;i<this.covered.length;i++)if(this.elevator.coverage[i]&&!this.covered[i]){this.covered[i]=1;this.replacedPixels++;}
  }
 }
+
 
 
 

@@ -79,3 +79,9 @@
 - 否定：output/art-gate/stage-1-supports-full/comparison.png，第二轮4张完整脚X/交点/底梁锚点均失败。之前的3张pass只覆盖局部柱脚Y，不能据此安装。
 - 已安装：预览撤下，supports=v2回退正式图；output/stage-1-supports-withdrawn的8组on/off图相同，贡献0，报告verification/hd-kit/stage-1-supports-withdrawn.json。
 - 候选：原两轮图、提示词和历史实战预览仍保留本地；不第三轮，不覆盖正式v5。
+
+## 2026-12-04 第1关塔楼局部校正
+候选：?hd=v2&alignment=v2；terrain不启用。对比楼底和支撑顶接合，红梁局部弯折需看。
+当前已安装：../output/stage-1-alignment-review/solo-2721-off.png
+处理后：../output/stage-1-alignment-review/solo-2721-on.png
+其余单双人2600/2721/2800/3000同目录；坡道仍待校正。

@@ -1,0 +1,100 @@
+{
+  "status": "候选",
+  "defaultOff": true,
+  "withdrawn": false,
+  "reports": [
+    {
+      "mode": "solo",
+      "results": [
+        {
+          "frame": 2600,
+          "pixels": 53760,
+          "changed": 44663,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2721,
+          "pixels": 53760,
+          "changed": 159438,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2800,
+          "pixels": 53760,
+          "changed": 159575,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 3000,
+          "pixels": 42240,
+          "changed": 1296,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        }
+      ],
+      "terminal": {
+        "frame": 12255,
+        "stage": 2,
+        "parity": true
+      }
+    },
+    {
+      "mode": "coop",
+      "results": [
+        {
+          "frame": 2600,
+          "pixels": 53760,
+          "changed": 0,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2721,
+          "pixels": 53760,
+          "changed": 61602,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2800,
+          "pixels": 53760,
+          "changed": 148039,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 3000,
+          "pixels": 42240,
+          "changed": 51444,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        }
+      ],
+      "terminal": {
+        "frame": 6501,
+        "stage": 2,
+        "parity": true
+      }
+    }
+  ],
+  "scope": "Original power-on solo/coop; local tower band world408..456 only. No terrain=v2. Fixed-frame on/off captures; sprite/border/outside-band protection, read-only, stability and independent stage-2 endpoint parity."
+}

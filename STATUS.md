@@ -187,3 +187,9 @@ Git素材策略：图片/音频仅本地保留，不再提交。508张图片已�
 - 否定：两轮8张，第二轮b/c/d仅柱脚Y通过；补全脚X/双X交点/底梁锚点后全部失败，d仍有1.412/1.514/1.318像素偏差。verification/hd-kit/stage-1-supports-full.json。
 - 已安装：候选撤下保护fullGeometryAccepted=false，supports=v2回退正式图；单双人8组贡献0、图像一致、只读/稳定/终点一致，stage-1-supports-withdrawn.json；编译通过。
 - 候选：所有原图/提示词及历史预览保留，仅本地；正式v5未覆盖，不第三轮。上层8px、坡道分层及整体美术仍未终验。
+
+## 2026-12-04 塔楼局部校正
+- 候选：alignment=v2默认关闭，楼底和支撑顶由440校到432，柱脚512固定；正式v5保留。
+- 候选：8组固定帧开关图在output/stage-1-alignment-review；越带/精灵/边框变化0，稳定/只读/单双人到第2关独立终点一致。verification/hd-kit/stage-1-alignment-runtime.json。
+- 否定：terrain=v2与全部材质替换路线；远中景密度改为≥3，旧3.333~3.952密度阻塞取消。
+- 未开始：坡道偏差热图及局部校正终验。第1关整体候选，程序电极激光接续制作。
