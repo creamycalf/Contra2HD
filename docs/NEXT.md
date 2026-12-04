@@ -1,8 +1,9 @@
 # 下一步
 日期：2026-12-04
-候选：alignment=v2塔楼局部8px校正，8组保护/只读/稳定通过，单双人第2关终点一致。
-证据verification/hd-kit/stage-1-alignment-runtime.json，截图output/stage-1-alignment-review。
-下一项：第1关坡道偏差热图及局部带校正；第2关plasma=v2程序电极/激光制作中。
-否定：terrain=v2及材质替换路线；远中景密度门槛3，旧密度阻塞取消。
-候选：塔楼红梁局部弯折需视觉复核，整关尚未终验。
-图片音频仅本地，正式文件保留，不推送。
+候选：alignment=v2塔楼8px局部校正，8组保护/只读/稳定及单双人第2关终点通过。
+候选：plasma=v2程序电极5姿态/激光3方向，11组实际选择检查，单双人第3关终点通过。
+证据verification/hd-kit/stage-{1-alignment,2-plasma}-runtime.json。
+下一项：第1关坡道偏差热图/局部校正，再第2关地形，然后第3~8关。
+候选：measure-local-contacts.mjs正在生成热图，结果待读取；塔楼红梁局部弯折待视觉复核。
+否定：terrain=v2及材质替换；远中景门槛3，八关密度通过，不再按旧6门槛阻塞。
+图片音频仅本地；保留正式文件，不推送，整关未终验。

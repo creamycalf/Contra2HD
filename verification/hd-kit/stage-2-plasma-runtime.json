@@ -1,0 +1,439 @@
+{
+  "status": "候选",
+  "scope": "Original power-on solo/coop, exact emitted CHR-selected effects, deterministic native phases/bounds/recoil/clipping, no independent clock. No terrain=v2. Native stage-3 endpoint parity.",
+  "reports": [
+    {
+      "mode": "solo",
+      "defaultOff": true,
+      "results": [
+        {
+          "frame": 18899,
+          "used": [
+            {
+              "kind": "enemy",
+              "code": 85,
+              "x": 127,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 32
+              }
+            },
+            {
+              "kind": "enemy",
+              "code": 84,
+              "x": 127,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 16
+              }
+            }
+          ],
+          "changed": true,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 18900,
+          "used": [
+            {
+              "kind": "enemy",
+              "code": 86,
+              "x": 127,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 32
+              }
+            },
+            {
+              "kind": "enemy",
+              "code": 84,
+              "x": 127,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 16
+              }
+            }
+          ],
+          "changed": true,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 18901,
+          "used": [
+            {
+              "kind": "enemy",
+              "code": 87,
+              "x": 126,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 32
+              }
+            },
+            {
+              "kind": "enemy",
+              "code": 84,
+              "x": 126,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 16
+              }
+            }
+          ],
+          "changed": true,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 18902,
+          "used": [
+            {
+              "kind": "enemy",
+              "code": 88,
+              "x": 126,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 32
+              }
+            },
+            {
+              "kind": "enemy",
+              "code": 84,
+              "x": 126,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 16
+              }
+            }
+          ],
+          "changed": true,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        }
+      ],
+      "terminal": {
+        "frame": 21192,
+        "stage": 3,
+        "parity": true
+      }
+    },
+    {
+      "mode": "coop",
+      "defaultOff": true,
+      "results": [
+        {
+          "frame": 26189,
+          "used": [
+            {
+              "kind": "projectile",
+              "code": 21,
+              "x": 164,
+              "y": 71,
+              "bounds": {
+                "x": -4,
+                "y": -7,
+                "width": 8,
+                "height": 16
+              }
+            }
+          ],
+          "changed": true,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 26320,
+          "used": [
+            {
+              "kind": "projectile",
+              "code": 23,
+              "x": 145,
+              "y": 77,
+              "bounds": {
+                "x": -4,
+                "y": -7,
+                "width": 8,
+                "height": 16
+              }
+            }
+          ],
+          "changed": true,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 27905,
+          "used": [
+            {
+              "kind": "projectile",
+              "code": 22,
+              "x": 221,
+              "y": 115,
+              "bounds": {
+                "x": -4,
+                "y": -3,
+                "width": 8,
+                "height": 8
+              }
+            }
+          ],
+          "changed": true,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 27921,
+          "used": [
+            {
+              "kind": "enemy",
+              "code": 85,
+              "x": 127,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 32
+              }
+            },
+            {
+              "kind": "enemy",
+              "code": 84,
+              "x": 127,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 16
+              }
+            },
+            {
+              "kind": "projectile",
+              "code": 22,
+              "x": 249,
+              "y": 115,
+              "bounds": {
+                "x": -4,
+                "y": -3,
+                "width": 8,
+                "height": 8
+              }
+            },
+            {
+              "kind": "projectile",
+              "code": 22,
+              "x": 233,
+              "y": 115,
+              "bounds": {
+                "x": -4,
+                "y": -3,
+                "width": 8,
+                "height": 8
+              }
+            }
+          ],
+          "changed": true,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 27922,
+          "used": [
+            {
+              "kind": "enemy",
+              "code": 86,
+              "x": 127,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 32
+              }
+            },
+            {
+              "kind": "enemy",
+              "code": 84,
+              "x": 127,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 16
+              }
+            },
+            {
+              "kind": "projectile",
+              "code": 22,
+              "x": 245,
+              "y": 115,
+              "bounds": {
+                "x": -4,
+                "y": -3,
+                "width": 8,
+                "height": 8
+              }
+            },
+            {
+              "kind": "projectile",
+              "code": 22,
+              "x": 229,
+              "y": 115,
+              "bounds": {
+                "x": -4,
+                "y": -3,
+                "width": 8,
+                "height": 8
+              }
+            }
+          ],
+          "changed": true,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 27923,
+          "used": [
+            {
+              "kind": "enemy",
+              "code": 87,
+              "x": 126,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 32
+              }
+            },
+            {
+              "kind": "enemy",
+              "code": 84,
+              "x": 126,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 16
+              }
+            },
+            {
+              "kind": "projectile",
+              "code": 22,
+              "x": 241,
+              "y": 115,
+              "bounds": {
+                "x": -4,
+                "y": -3,
+                "width": 8,
+                "height": 8
+              }
+            }
+          ],
+          "changed": true,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 27924,
+          "used": [
+            {
+              "kind": "enemy",
+              "code": 88,
+              "x": 126,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 32
+              }
+            },
+            {
+              "kind": "enemy",
+              "code": 84,
+              "x": 126,
+              "y": 98,
+              "bounds": {
+                "x": -32,
+                "y": 32,
+                "width": 64,
+                "height": 16
+              }
+            },
+            {
+              "kind": "projectile",
+              "code": 22,
+              "x": 253,
+              "y": 115,
+              "bounds": {
+                "x": -4,
+                "y": -3,
+                "width": 8,
+                "height": 8
+              }
+            },
+            {
+              "kind": "projectile",
+              "code": 22,
+              "x": 237,
+              "y": 115,
+              "bounds": {
+                "x": -4,
+                "y": -3,
+                "width": 8,
+                "height": 8
+              }
+            }
+          ],
+          "changed": true,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        }
+      ],
+      "terminal": {
+        "frame": 29489,
+        "stage": 3,
+        "parity": true
+      }
+    }
+  ]
+}

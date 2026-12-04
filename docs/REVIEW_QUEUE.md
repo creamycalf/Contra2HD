@@ -85,3 +85,9 @@
 当前已安装：../output/stage-1-alignment-review/solo-2721-off.png
 处理后：../output/stage-1-alignment-review/solo-2721-on.png
 其余单双人2600/2721/2800/3000同目录；坡道仍待校正。
+
+## 2026-12-04 第2关程序电极与激光
+候选：?hd=v2&plasma=v2；查看原框内电极分簇、暖色激光。
+当前已安装：../output/stage-2-plasma-review/solo-18900-off.png
+处理后：../output/stage-2-plasma-review/solo-18900-on.png
+激光：../output/stage-2-plasma-review/coop-26189-{off,on}.png；全姿态同目录。

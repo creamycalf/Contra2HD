@@ -193,3 +193,8 @@ Git素材策略：图片/音频仅本地保留，不再提交。508张图片已�
 - 候选：8组固定帧开关图在output/stage-1-alignment-review；越带/精灵/边框变化0，稳定/只读/单双人到第2关独立终点一致。verification/hd-kit/stage-1-alignment-runtime.json。
 - 否定：terrain=v2与全部材质替换路线；远中景密度改为≥3，旧3.333~3.952密度阻塞取消。
 - 未开始：坡道偏差热图及局部校正终验。第1关整体候选，程序电极激光接续制作。
+
+## 2026-12-04 程序电光与远景门槛
+- 候选：plasma=v2默认关闭，电极84..88、激光21/22/23实际选中；11组稳定/只读/独立核心通过，单双人第3关终点21192/29489。verification/hd-kit/stage-2-plasma-runtime.json。
+- 候选：远中景按≥3复核，八关3.333~3.952通过密度项，原图保留；verification/hd-kit/depth-runtime-density.json。
+- 候选：第1关坡道实时落脚线与整图锚线热图正在测量，尚未整体完成。

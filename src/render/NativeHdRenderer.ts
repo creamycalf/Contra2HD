@@ -2,6 +2,7 @@ import { NativeMenuRenderer } from './NativeMenuRenderer';
 import { NativeTerrainRenderer } from './NativeTerrainRenderer';
 import { lightCombatPixels } from './NativeCombatLighting';
 import { createLaserArt } from './NativeLaserArt';
+import { createElectricArt } from './NativeElectricArt';
 import { NativeWorldSceneRenderer } from './NativeWorldSceneRenderer';
 import { NativeWorldPropRenderer } from './NativeWorldPropRenderer';
 import { NativeFadeRenderer } from './NativeFadeRenderer';
@@ -18,7 +19,7 @@ import { NativeBackgroundEffectsRenderer } from './NativeBackgroundEffectsRender
 export type RenderMode='hd'|'classic'|'split';
 interface FrameArt {code:number;cell:number;nativeBounds:{x:number;y:number;width:number;height:number};chrPattern?:{tile:number;signature:string}[];recoil?:boolean}
 interface Page {kind:'player'|'enemy'|'shared'|'native';image:string;columns:number;rows:number;player?:number;palette?:number;frames:FrameArt[]}
-interface LoadedArt {image:HTMLCanvasElement;sx:number;sy:number;sw:number;sh:number;bounds:FrameArt['nativeBounds'];pattern?:FrameArt['chrPattern'];recoil?:boolean;readableImage?:HTMLCanvasElement;laserImage?:HTMLCanvasElement}
+interface LoadedArt {image:HTMLCanvasElement;sx:number;sy:number;sw:number;sh:number;bounds:FrameArt['nativeBounds'];pattern?:FrameArt['chrPattern'];recoil?:boolean;readableImage?:HTMLCanvasElement;laserImage?:HTMLCanvasElement;electricImage?:HTMLCanvasElement}
 /** Native sprite codes select art frames; there is no animation clock here. */
 export class NativeHdRenderer {
  public mode:RenderMode='hd';
@@ -26,6 +27,7 @@ export class NativeHdRenderer {
  public status='人物素材加载中';
  public replacedCount=0;
  public combatReadability=true;
+ public plasmaEnabled=new URLSearchParams(location.search).get('plasma')==='v2';
  public readonly menu=new NativeMenuRenderer();
  public readonly worldScenes=new NativeWorldSceneRenderer();
  public readonly terrain=new NativeTerrainRenderer();
@@ -97,6 +99,10 @@ export class NativeHdRenderer {
       const pixels=ctx.getImageData(ox+minX,oy+minY,crop.width,crop.height);lightCombatPixels(pixels.data);lit.getContext('2d')!.putImageData(pixels,0,0);art.readableImage=lit;
      }
      if(page.kind==='shared'&&page.palette===2&&frame.chrPattern&&frame.code>=21&&frame.code<=24)art.laserImage=createLaserArt(frame.code);
+     if(frame.chrPattern){
+      if(page.kind==='native'&&frame.code>=84&&frame.code<=88)art.electricImage=createElectricArt(this.nativeSprites.get(frame.code)!,frame.chrPattern,frame.nativeBounds);
+      if(page.kind==='shared'&&page.palette===2&&frame.code>=21&&frame.code<=24)art.electricImage=createLaserArt(frame.code,true);
+     }
      return [page.kind==='native'?`native:${frame.code}`:`${page.kind}:${page.kind==='player'?page.player:page.palette}:${frame.code}`,art] as const;
     });
    }));
@@ -134,8 +140,8 @@ export class NativeHdRenderer {
    if(native){const tiles=actorTiles(actor,native);if(tiles.length<native.tiles.length){c.beginPath();for(const tile of tiles)c.rect(tile.x,tile.y+1,8,16);c.clip();}}
    c.translate(actor.x-(compact&&actor.y<8?1:0),actor.y);if(actor.attr&64&&!compact)c.scale(-1,1);
    // Native player vertical flips are encoded in the metasprite frame itself.
-   const image=this.combatReadability?((actor.kind==='projectile'?art.laserImage:undefined)||art.readableImage||art.image):art.image;
-   const recoil=art.recoil||(image===art.laserImage&&native?.tiles.some(t=>t.recoil));
+   const image=this.plasmaEnabled&&art.electricImage?art.electricImage:this.combatReadability?((actor.kind==='projectile'?art.laserImage:undefined)||art.readableImage||art.image):art.image;
+   const recoil=art.recoil||((image===art.laserImage||image===art.electricImage)&&native?.tiles.some(t=>t.recoil));
    c.drawImage(image,0,0,image.width,image.height,b.x,b.y+(recoil&&actor.attr&4?1:0),b.width,b.height);c.restore();this.replacedCount++;
   }
   this.hud.render(c);c.restore();if(fading)this.fade.finish(c,w,h);

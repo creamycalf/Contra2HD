@@ -1,6 +1,6 @@
 {
   "status": "候选",
-  "method": "Source PNG dimensions divided by actual backdrop cover scale including overscan. No resizing. Density only, no tone/semantic approval.",
+  "method": "Source PNG dimensions divided by actual backdrop cover scale including overscan. No resizing. Decorative background minimum3 per 2026-12-04 direction; no resizing. Density check only.",
   "assets": [
     {
       "stage": 1,
@@ -9,11 +9,11 @@
       "height": 1215,
       "overscan": 1.28,
       "density": 3.9520263671875,
-      "status": "否定",
-      "minimum": 6,
+      "status": "候选",
+      "minimum": 3,
       "minimumSameAspectSize": {
-        "width": 1967,
-        "height": 1845
+        "width": 984,
+        "height": 923
       }
     },
     {
@@ -23,11 +23,11 @@
       "height": 1024,
       "overscan": 1.12,
       "density": 3.8095238095238093,
-      "status": "否定",
-      "minimum": 6,
+      "status": "候选",
+      "minimum": 3,
       "minimumSameAspectSize": {
-        "width": 2420,
-        "height": 1613
+        "width": 1210,
+        "height": 807
       }
     },
     {
@@ -37,11 +37,11 @@
       "height": 1024,
       "overscan": 1.28,
       "density": 3.3333333333333335,
-      "status": "否定",
-      "minimum": 6,
+      "status": "候选",
+      "minimum": 3,
       "minimumSameAspectSize": {
-        "width": 2765,
-        "height": 1844
+        "width": 1383,
+        "height": 922
       }
     },
     {
@@ -51,11 +51,11 @@
       "height": 1024,
       "overscan": 1.28,
       "density": 3.3333333333333335,
-      "status": "否定",
-      "minimum": 6,
+      "status": "候选",
+      "minimum": 3,
       "minimumSameAspectSize": {
-        "width": 2765,
-        "height": 1844
+        "width": 1383,
+        "height": 922
       }
     },
     {
@@ -65,11 +65,11 @@
       "height": 1024,
       "overscan": 1.28,
       "density": 3.3333333333333335,
-      "status": "否定",
-      "minimum": 6,
+      "status": "候选",
+      "minimum": 3,
       "minimumSameAspectSize": {
-        "width": 2765,
-        "height": 1844
+        "width": 1383,
+        "height": 922
       }
     },
     {
@@ -79,11 +79,11 @@
       "height": 1024,
       "overscan": 1.12,
       "density": 3.8095238095238093,
-      "status": "否定",
-      "minimum": 6,
+      "status": "候选",
+      "minimum": 3,
       "minimumSameAspectSize": {
-        "width": 2420,
-        "height": 1613
+        "width": 1210,
+        "height": 807
       }
     },
     {
@@ -93,11 +93,11 @@
       "height": 1024,
       "overscan": 1.28,
       "density": 3.3333333333333335,
-      "status": "否定",
-      "minimum": 6,
+      "status": "候选",
+      "minimum": 3,
       "minimumSameAspectSize": {
-        "width": 2765,
-        "height": 1844
+        "width": 1383,
+        "height": 922
       }
     },
     {
@@ -107,11 +107,11 @@
       "height": 1024,
       "overscan": 1.28,
       "density": 3.3333333333333335,
-      "status": "否定",
-      "minimum": 6,
+      "status": "候选",
+      "minimum": 3,
       "minimumSameAspectSize": {
-        "width": 2765,
-        "height": 1844
+        "width": 1383,
+        "height": 922
       }
     }
   ]
