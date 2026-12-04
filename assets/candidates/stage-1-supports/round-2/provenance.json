@@ -1,0 +1,51 @@
+{
+  "status": "候选",
+  "round": 2,
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "supports-a",
+      "prompt": "Use case: sketch-to-render. FINAL second round. Exact2D geometry reconstruction of reference ONLY: two red steel X brace bays, vertical posts, four light neutral GREY concrete cuffs/feet and a separate thin bottom horizontal beam. Keep all positions in this explicit native144wide by78high geometry: left posts occupy x0..16; doubled central posts occupy x48..80; right posts x112..128. Bottom beam alone extends to x144, thus there is a noticeable extra16-unit overhang to the RIGHT of the rightmost post. Two X centers at x36,y28 and x100,y28. Do not center all posts symmetrically within full base width. FOUR concrete foot cuffs centered x12,60,76,124: their TOP edge is EXACTLY y62 of78 (79.5percent down the visible cropped silhouette), and bottom abouty69. Bottom horizontal beam starts aty72 and endsy78, keep small transparent gap aroundy70..71 between feet and base where shown. Previous candidates put concrete tops aty68, TOO LOW; make the cuffs clearly taller/upward to y62. Preserve reference thickness and openings; source black exterior is transparent, dark steel shading can stay opaque. Orthographic flat side view with material thickness shaded INSIDE geometry; no perspective. Paint actual fine detailed muted oxide-red weathered steel, small realistic scratches, neutral light grey concrete, no glow/shadow/background. One isolated genuine transparent RGBA prop. Requested2048 square image; visible full prop90percent canvas width,48.75percent height, centered with transparent border. No upper building, floor scene, sky, extra beams, chains, text, checkerboard or flames. Do not make a generic scaffold, follow numerical landmark positions and original reference. High resolution fine physically shaded2.5D, no pixel-art enlargement.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/output/stage-1-landmark-reference/first-tower-supports-known-reference-x6.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-173ab8e7-68f8-4d3a-a2d2-fb313e6326c8.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-1-supports\\round-2\\supports-a.png"
+    },
+    {
+      "id": "supports-b",
+      "prompt": "Use case: sketch-to-render. FINAL second round. Exact2D geometry reconstruction of reference ONLY: two red steel X brace bays, vertical posts, four light neutral GREY concrete cuffs/feet and a separate thin bottom horizontal beam. Keep all positions in this explicit native144wide by78high geometry: left posts occupy x0..16; doubled central posts occupy x48..80; right posts x112..128. Bottom beam alone extends to x144, thus there is a noticeable extra16-unit overhang to the RIGHT of the rightmost post. Two X centers at x36,y28 and x100,y28. Do not center all posts symmetrically within full base width. FOUR concrete foot cuffs centered x12,60,76,124: their TOP edge is EXACTLY y62 of78 (79.5percent down the visible cropped silhouette), and bottom abouty69. Bottom horizontal beam starts aty72 and endsy78, keep small transparent gap aroundy70..71 between feet and base where shown. Previous candidates put concrete tops aty68, TOO LOW; make the cuffs clearly taller/upward to y62. Preserve reference thickness and openings; source black exterior is transparent, dark steel shading can stay opaque. Orthographic flat side view with material thickness shaded INSIDE geometry; no perspective. Paint actual fine detailed restrained red brown worn steel, small realistic scratches, neutral light grey concrete, no glow/shadow/background. One isolated genuine transparent RGBA prop. Requested2048 square image; visible full prop90percent canvas width,48.75percent height, centered with transparent border. No upper building, floor scene, sky, extra beams, chains, text, checkerboard or flames. Do not make a generic scaffold, follow numerical landmark positions and original reference. High resolution fine physically shaded2.5D, no pixel-art enlargement.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/output/stage-1-landmark-reference/first-tower-supports-known-reference-x6.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-e17b2f62-da03-4ac8-bd48-0a16b2106e2c.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-1-supports\\round-2\\supports-b.png"
+    },
+    {
+      "id": "supports-c",
+      "prompt": "Use case: sketch-to-render. FINAL second round. Exact2D geometry reconstruction of reference ONLY: two red steel X brace bays, vertical posts, four light neutral GREY concrete cuffs/feet and a separate thin bottom horizontal beam. Keep all positions in this explicit native144wide by78high geometry: left posts occupy x0..16; doubled central posts occupy x48..80; right posts x112..128. Bottom beam alone extends to x144, thus there is a noticeable extra16-unit overhang to the RIGHT of the rightmost post. Two X centers at x36,y28 and x100,y28. Do not center all posts symmetrically within full base width. FOUR concrete foot cuffs centered x12,60,76,124: their TOP edge is EXACTLY y62 of78 (79.5percent down the visible cropped silhouette), and bottom abouty69. Bottom horizontal beam starts aty72 and endsy78, keep small transparent gap aroundy70..71 between feet and base where shown. Previous candidates put concrete tops aty68, TOO LOW; make the cuffs clearly taller/upward to y62. Preserve reference thickness and openings; source black exterior is transparent, dark steel shading can stay opaque. Orthographic flat side view with material thickness shaded INSIDE geometry; no perspective. Paint actual fine detailed muted rusty brick red steel, small realistic scratches, neutral light grey concrete, no glow/shadow/background. One isolated genuine transparent RGBA prop. Requested2048 square image; visible full prop90percent canvas width,48.75percent height, centered with transparent border. No upper building, floor scene, sky, extra beams, chains, text, checkerboard or flames. Do not make a generic scaffold, follow numerical landmark positions and original reference. High resolution fine physically shaded2.5D, no pixel-art enlargement.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/output/stage-1-landmark-reference/first-tower-supports-known-reference-x6.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-1e80c832-b83e-4373-9582-edeeb5e42d64.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-1-supports\\round-2\\supports-c.png"
+    },
+    {
+      "id": "supports-d",
+      "prompt": "Use case: sketch-to-render. FINAL second round. Exact2D geometry reconstruction of reference ONLY: two red steel X brace bays, vertical posts, four light neutral GREY concrete cuffs/feet and a separate thin bottom horizontal beam. Keep all positions in this explicit native144wide by78high geometry: left posts occupy x0..16; doubled central posts occupy x48..80; right posts x112..128. Bottom beam alone extends to x144, thus there is a noticeable extra16-unit overhang to the RIGHT of the rightmost post. Two X centers at x36,y28 and x100,y28. Do not center all posts symmetrically within full base width. FOUR concrete foot cuffs centered x12,60,76,124: their TOP edge is EXACTLY y62 of78 (79.5percent down the visible cropped silhouette), and bottom abouty69. Bottom horizontal beam starts aty72 and endsy78, keep small transparent gap aroundy70..71 between feet and base where shown. Previous candidates put concrete tops aty68, TOO LOW; make the cuffs clearly taller/upward to y62. Preserve reference thickness and openings; source black exterior is transparent, dark steel shading can stay opaque. Orthographic flat side view with material thickness shaded INSIDE geometry; no perspective. Paint actual fine detailed deep red painted steel, small realistic scratches, neutral light grey concrete, no glow/shadow/background. One isolated genuine transparent RGBA prop. Requested2048 square image; visible full prop90percent canvas width,48.75percent height, centered with transparent border. No upper building, floor scene, sky, extra beams, chains, text, checkerboard or flames. Do not make a generic scaffold, follow numerical landmark positions and original reference. High resolution fine physically shaded2.5D, no pixel-art enlargement.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/output/stage-1-landmark-reference/first-tower-supports-known-reference-x6.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-954d169f-a5df-4e02-9dd3-8067b6e3b539.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-1-supports\\round-2\\supports-d.png"
+    }
+  ]
+}

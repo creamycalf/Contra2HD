@@ -24,6 +24,9 @@ function regionAlpha(r:Region&{blendTop?:number},x:number,y:number):number{retur
  * The manifest stays disabled until geometry and rolling seams are accepted. */
 export class NativeWorldSceneRenderer {
  public enabled=false;public replacedPixels=0;public resolvedRows=0;
+ public supportsPreviewEnabled=new URLSearchParams(location.search).get('supports')==='v2';
+ public supportsPreviewPixels=0;
+ private supportsPreview:LoadedRegion|null=null;
  public rejectedSources:{key:string;expected:string[];y:number;col:number}[]=[];
  private regions:LoadedRegion[]=[];private resolver:NativeWorldMapResolver|null=null;
  private layer=document.createElement('canvas');private mask=document.createElement('canvas');
@@ -49,6 +52,18 @@ export class NativeWorldSceneRenderer {
   await this.nestArena.load();
   if(manifest.regions.some(r=>r.effects?.length))await this.ambient.load();
   this.regions=await Promise.all(manifest.regions.map(async r=>{const image=new Image();image.src=r.image;const [data]=await Promise.all([(await fetch(r.source)).json(),image.decode()]);const sources=new Set<string>(data.sources.map((v:any)=>`${v.sourceMode==='native-fortress-ground'?'fortress':v.sourceMode==='native-stomping-ground'?'stomp':'static'}/${v.cell}/${v.chrIndex}/${v.paletteSlot}/${v.signature}/${v.palette.join(',')}`));const backgroundSources=new Set<string>(data.sources.map((v:any)=>`${v.chrIndex}/${v.paletteSlot}/${v.signature}/${v.palette.join(',')}`));const mouthFloorSources=new Set<string>((data.mouthFloorSources||[]).map((v:any)=>`static/${v.cell}/${v.chrIndex}/${v.paletteSlot}/${v.signature}/${v.palette.join(',')}`));const bitmap=r.mesh?registerSceneImage(image,r.mesh,r.registration.w,r.registration.h):image;return {...r,bitmap,sources,backgroundSources,mouthFloorSources};}));core.nativeBackground.enabled=true;
+  if(this.supportsPreviewEnabled){
+   const original=this.regions.find(r=>r.id==='stage-1-tower-supports-v5');
+   if(!original)throw Error('Support preview requires the installed source guard');
+   const spec:{image:string;crop:number[];registration:Rect}=await(await fetch('/hdpack/candidates/supports/manifest.json')).json();
+   const image=new Image();image.src=spec.image;await image.decode();const [x,y,right,bottom]=spec.crop;
+   if(x<0||y<0||right>image.width||bottom>image.height||right<=x||bottom<=y)throw Error('Invalid support crop');
+   const source=document.createElement('canvas');source.width=image.width;source.height=image.height;const c=source.getContext('2d',{willReadFrequently:true})!;c.drawImage(image,0,0);
+   const bitmap=document.createElement('canvas');bitmap.width=right-x;bitmap.height=bottom-y;bitmap.getContext('2d')!.putImageData(c.getImageData(x,y,bitmap.width,bitmap.height),0,0);
+   // Keep the installed source guard and clip, including its upper boundary.
+   // The preview does not authorize clearing the historical storey's8px band.
+   this.supportsPreview={...original,id:'stage-1-supports-preview',image:spec.image,mesh:undefined,bitmap,registration:spec.registration};
+  }
  }
  /** Only for an independently matched complete native object footprint. Its
   * full CHR/palette pattern supplies permission when dynamic writes replaced
@@ -69,14 +84,14 @@ export class NativeWorldSceneRenderer {
   return true;
  }
  render(ctx:CanvasRenderingContext2D,core:NesCore,depth:NativeDepthRenderer,w:number,h:number):void{
-  this.replacedPixels=0;this.resolvedRows=0;this.rejectedSources=[];this.covered.fill(0);const s=core.nativeScene.scene;
+  this.replacedPixels=0;this.resolvedRows=0;this.supportsPreviewPixels=0;this.rejectedSources=[];this.covered.fill(0);const s=core.nativeScene.scene;
   if(!this.enabled||!this.resolver||!s?.supported||s.gameRoutine!==4||![3,4].includes(s.levelRoutine))return;
   if(this.nestArena.active(core)){this.nestArena.render(ctx,core,depth,w,h);this.replacedPixels=this.nestArena.replacedPixels;return;}
   if(this.chandelier.active(core)){this.chandelier.render(ctx,core,depth,w,h);this.replacedPixels=this.chandelier.replacedPixels;return;}
   if(this.cliffArena.active(core)){this.cliffArena.render(ctx,core,depth,w,h);this.replacedPixels=this.cliffArena.replacedPixels;return;}
   if(this.arena.active(core)){this.arena.render(ctx,core,w,h);this.replacedPixels=this.arena.replacedPixels;return;}
   if(s.levelRoutine!==3)return;
-  const regions=this.regions.filter(r=>r.stage===s.stage+1).sort((a,b)=>regionOrder(a)-regionOrder(b));if(!regions.length)return;
+  const regions=this.regions.filter(r=>r.stage===s.stage+1).map(r=>this.supportsPreviewEnabled&&this.supportsPreview&&r.id==='stage-1-tower-supports-v5'?this.supportsPreview:r).sort((a,b)=>regionOrder(a)-regionOrder(b));if(!regions.length)return;
   const bg=core.nativeBackground,rows=this.resolver.resolve(s.stage+1,core.nativeScene.ram,bg.rows);this.resolvedRows=rows.length;
   if(this.layer.width!==w||this.layer.height!==h){this.layer.width=w;this.layer.height=h;}
   const c=this.layer.getContext('2d')!,ram=core.nativeScene.ram,displayScroll=displayedVerticalScroll(s.stage+1,ram,bg.rows);
@@ -116,7 +131,7 @@ export class NativeWorldSceneRenderer {
    }
    const fractures=s.stage===6&&region.damagePatterns?nestFractures(bg,region.damagePatterns).filter(f=>f.x+cameraX>=region.clip.x&&f.x+cameraX+16<=region.clip.x+region.clip.w&&f.y+cameraY>=region.clip.y&&f.y+cameraY+16<=region.clip.y+region.clip.h):[];
    for(const f of fractures)for(let y=f.y;y<f.y+16;y++)for(let x=f.x;x<f.x+16;x++){const i=y*256+x;if(core.presentation.spriteVisible[i])continue;data[i*4+3]=255;count++;if(!this.covered[i]){this.covered[i]=1;this.replacedPixels++;}}
-   if(!count)continue;this.maskCtx.putImageData(this.pixels,0,0);c.clearRect(0,0,w,h);c.globalCompositeOperation='source-over';depth.renderBackdrop(c,core,w,h);
+   if(!count)continue;if(region===this.supportsPreview)this.supportsPreviewPixels+=count;this.maskCtx.putImageData(this.pixels,0,0);c.clearRect(0,0,w,h);c.globalCompositeOperation='source-over';depth.renderBackdrop(c,core,w,h);
    const a=region.registration;c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';drawWorldSceneBitmap(c,region.bitmap,a,cameraX,cameraY,w,h,core.nativeScene.atmosphereFrame,region.wind);drawWorldSceneWater(c,region.bitmap,a,cameraX,cameraY,w,h,core.nativeScene.atmosphereFrame,region.water);
    for(const delta of new Set(regionRows.filter(r=>r.displayedWorldY!==undefined).map(r=>r.displayedWorldY!-cameraY-r.y))){c.save();c.beginPath();for(const row of regionRows)if(row.displayedWorldY!==undefined&&row.displayedWorldY-cameraY-row.y===delta)c.rect(0,row.y*h/240,w,h/240);c.clip();drawWorldSceneBitmap(c,region.bitmap,a,cameraX,cameraY+delta,w,h,core.nativeScene.atmosphereFrame,region.wind);c.restore();}
    if(backdropRuns.length){c.save();c.beginPath();for(const run of backdropRuns)c.rect(run.x*w/256,run.y*h/240,run.w*w/256,h/240);c.clip();depth.renderBackdrop(c,core,w,h);c.restore();}

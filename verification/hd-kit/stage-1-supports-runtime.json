@@ -1,0 +1,100 @@
+{
+  "status": "候选",
+  "defaultOff": true,
+  "reports": [
+    {
+      "mode": "solo",
+      "results": [
+        {
+          "frame": 2600,
+          "pixels": 7128,
+          "changed": 69989,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2721,
+          "pixels": 15480,
+          "changed": 283817,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2800,
+          "pixels": 13392,
+          "changed": 282951,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 3000,
+          "pixels": 1360,
+          "changed": 927,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        }
+      ],
+      "terminal": {
+        "frame": 12255,
+        "stage": 2,
+        "parity": true
+      }
+    },
+    {
+      "mode": "coop",
+      "results": [
+        {
+          "frame": 2600,
+          "pixels": 936,
+          "changed": 0,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2721,
+          "pixels": 8496,
+          "changed": 101351,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2800,
+          "pixels": 14184,
+          "changed": 257028,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 3000,
+          "pixels": 3320,
+          "changed": 57492,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        }
+      ],
+      "terminal": {
+        "frame": 6501,
+        "stage": 2,
+        "parity": true
+      }
+    }
+  ],
+  "scope": "Original power-on first-stage controller routes, both modes; on/off fixed-frame1536x1440 captures. Exact installed source guards and clip retained. Candidate alpha crop has bottom anchorworld512; top6px is still clipped by historical y440 boundary. Read-only/stability/independent endpoint parity; not full structure/foot or upper-storey acceptance.",
+  "endpointSampling": "Post-frame live CPU RAM $18/$50, whereas earlier environment endpoints sampled DMA snapshot; a one-frame difference is not gameplay divergence. Each core is compared with an independent same-input core."
+}

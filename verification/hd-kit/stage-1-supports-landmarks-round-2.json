@@ -1,0 +1,161 @@
+{
+  "status": "\u5019\u9009",
+  "measurements": [
+    {
+      "id": "supports-a",
+      "alphaCrop": [
+        45,
+        302,
+        1209,
+        939
+      ],
+      "referenceCrop": [
+        0,
+        2,
+        144,
+        80
+      ],
+      "origin": [
+        2144,
+        434
+      ],
+      "nativeSize": [
+        144,
+        78
+      ],
+      "maxColumnContourErrorDiagnostic": 71,
+      "mismatchedNativeCellsDiagnostic": 2569,
+      "intersectionOverUnionDiagnostic": 0.596513271556463,
+      "feetTopNative": [
+        63.673469387755105,
+        63.673469387755105,
+        63.673469387755105,
+        63.673469387755105
+      ],
+      "referenceFeetTopNative": [
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999
+      ],
+      "scope": "Raw CHR occupancy is diagnostic only, not a solid-object silhouette. Gate anchors compare four light-concrete top edges in declared reference bands: neutral RGB spread<28, mean>70, y40..74, second-percentile edge. This material-landmark measurement never infers collision; all four required."
+    },
+    {
+      "id": "supports-b",
+      "alphaCrop": [
+        42,
+        351,
+        1212,
+        937
+      ],
+      "referenceCrop": [
+        0,
+        2,
+        144,
+        80
+      ],
+      "origin": [
+        2144,
+        434
+      ],
+      "nativeSize": [
+        144,
+        78
+      ],
+      "maxColumnContourErrorDiagnostic": 71,
+      "mismatchedNativeCellsDiagnostic": 2544,
+      "intersectionOverUnionDiagnostic": 0.6018779342723005,
+      "feetTopNative": [
+        62.959044368600686,
+        62.959044368600686,
+        62.959044368600686,
+        62.959044368600686
+      ],
+      "referenceFeetTopNative": [
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999
+      ],
+      "scope": "Raw CHR occupancy is diagnostic only, not a solid-object silhouette. Gate anchors compare four light-concrete top edges in declared reference bands: neutral RGB spread<28, mean>70, y40..74, second-percentile edge. This material-landmark measurement never infers collision; all four required."
+    },
+    {
+      "id": "supports-c",
+      "alphaCrop": [
+        47,
+        297,
+        1207,
+        937
+      ],
+      "referenceCrop": [
+        0,
+        2,
+        144,
+        80
+      ],
+      "origin": [
+        2144,
+        434
+      ],
+      "nativeSize": [
+        144,
+        78
+      ],
+      "maxColumnContourErrorDiagnostic": 71,
+      "mismatchedNativeCellsDiagnostic": 2793,
+      "intersectionOverUnionDiagnostic": 0.5740430074729297,
+      "feetTopNative": [
+        61.790625000000006,
+        61.912499999999994,
+        61.790625000000006,
+        61.912499999999994
+      ],
+      "referenceFeetTopNative": [
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999
+      ],
+      "scope": "Raw CHR occupancy is diagnostic only, not a solid-object silhouette. Gate anchors compare four light-concrete top edges in declared reference bands: neutral RGB spread<28, mean>70, y40..74, second-percentile edge. This material-landmark measurement never infers collision; all four required."
+    },
+    {
+      "id": "supports-d",
+      "alphaCrop": [
+        51,
+        333,
+        1203,
+        937
+      ],
+      "referenceCrop": [
+        0,
+        2,
+        144,
+        80
+      ],
+      "origin": [
+        2144,
+        434
+      ],
+      "nativeSize": [
+        144,
+        78
+      ],
+      "maxColumnContourErrorDiagnostic": 72,
+      "mismatchedNativeCellsDiagnostic": 2773,
+      "intersectionOverUnionDiagnostic": 0.5777371707019948,
+      "feetTopNative": [
+        62.1158940397351,
+        62.1158940397351,
+        62.1158940397351,
+        62.1158940397351
+      ],
+      "referenceFeetTopNative": [
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999
+      ],
+      "scope": "Raw CHR occupancy is diagnostic only, not a solid-object silhouette. Gate anchors compare four light-concrete top edges in declared reference bands: neutral RGB spread<28, mean>70, y40..74, second-percentile edge. This material-landmark measurement never infers collision; all four required."
+    }
+  ]
+}

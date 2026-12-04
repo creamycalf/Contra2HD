@@ -1,0 +1,312 @@
+{
+  "assets": [
+    {
+      "id": "supports-a",
+      "image": "assets\\candidates\\stage-1-supports\\round-2\\supports-a.png",
+      "nativeSize": [
+        144,
+        78
+      ],
+      "nativeAspectTolerance": 0.1,
+      "transparent": true,
+      "toneRange": [
+        40,
+        190
+      ],
+      "requiresAnchors": true,
+      "anchors": [
+        {
+          "pixel": [
+            12,
+            63.673469387755105
+          ],
+          "native": [
+            12,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        },
+        {
+          "pixel": [
+            60,
+            63.673469387755105
+          ],
+          "native": [
+            60,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        },
+        {
+          "pixel": [
+            76,
+            63.673469387755105
+          ],
+          "native": [
+            76,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        },
+        {
+          "pixel": [
+            124,
+            63.673469387755105
+          ],
+          "native": [
+            124,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "id": "supports-b",
+      "image": "assets\\candidates\\stage-1-supports\\round-2\\supports-b.png",
+      "nativeSize": [
+        144,
+        78
+      ],
+      "nativeAspectTolerance": 0.1,
+      "transparent": true,
+      "toneRange": [
+        40,
+        190
+      ],
+      "requiresAnchors": true,
+      "anchors": [
+        {
+          "pixel": [
+            12,
+            62.959044368600686
+          ],
+          "native": [
+            12,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        },
+        {
+          "pixel": [
+            60,
+            62.959044368600686
+          ],
+          "native": [
+            60,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        },
+        {
+          "pixel": [
+            76,
+            62.959044368600686
+          ],
+          "native": [
+            76,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        },
+        {
+          "pixel": [
+            124,
+            62.959044368600686
+          ],
+          "native": [
+            124,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "id": "supports-c",
+      "image": "assets\\candidates\\stage-1-supports\\round-2\\supports-c.png",
+      "nativeSize": [
+        144,
+        78
+      ],
+      "nativeAspectTolerance": 0.1,
+      "transparent": true,
+      "toneRange": [
+        40,
+        190
+      ],
+      "requiresAnchors": true,
+      "anchors": [
+        {
+          "pixel": [
+            12,
+            61.790625000000006
+          ],
+          "native": [
+            12,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        },
+        {
+          "pixel": [
+            60,
+            61.912499999999994
+          ],
+          "native": [
+            60,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        },
+        {
+          "pixel": [
+            76,
+            61.790625000000006
+          ],
+          "native": [
+            76,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        },
+        {
+          "pixel": [
+            124,
+            61.912499999999994
+          ],
+          "native": [
+            124,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "id": "supports-d",
+      "image": "assets\\candidates\\stage-1-supports\\round-2\\supports-d.png",
+      "nativeSize": [
+        144,
+        78
+      ],
+      "nativeAspectTolerance": 0.1,
+      "transparent": true,
+      "toneRange": [
+        40,
+        190
+      ],
+      "requiresAnchors": true,
+      "anchors": [
+        {
+          "pixel": [
+            12,
+            62.1158940397351
+          ],
+          "native": [
+            12,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        },
+        {
+          "pixel": [
+            60,
+            62.1158940397351
+          ],
+          "native": [
+            60,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        },
+        {
+          "pixel": [
+            76,
+            62.1158940397351
+          ],
+          "native": [
+            76,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        },
+        {
+          "pixel": [
+            124,
+            62.1158940397351
+          ],
+          "native": [
+            124,
+            61.99999999999999
+          ],
+          "origin": [
+            0,
+            0
+          ],
+          "scale": 1
+        }
+      ]
+    }
+  ]
+}

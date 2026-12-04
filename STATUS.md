@@ -182,3 +182,8 @@ Git素材策略：图片/音频仅本地保留，不再提交。508张图片已�
 ## T2 动态身份补证
 - 候选：原始单人逐帧361格中39格身份变化，均在第一塔楼上层；支撑本路线稳定。verification/hd-kit/stage-1-landmark-variation.json。
 - 否定：source-index known等同静态建筑；上层仍含火焰，暂不生图。仅支撑具备独立构图参考，正式v5保持。
+
+## T2 独立支撑候选
+- 候选：两轮8张，第二轮b/c/d通过当前gate；d密度7.744、4柱脚顶部偏差0.116，完整结构仍待审。素材/提示词assets/candidates/stage-1-supports，仅本地。
+- 已安装：supports=v2默认关闭预览，保留旧源保护与y440..512裁切；8组单双人开关图稳定/只读/终点一致、范围外受损0。verification/hd-kit/stage-1-supports-runtime.json。
+- 候选：顶部6像素仍被旧裁切截去，上层历史8px与坡道分层未解决。初始CHR占用轮廓比较已否定，当前以独立柱脚材质标记检查；不默认启用、不第三轮。

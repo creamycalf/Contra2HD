@@ -1,0 +1,51 @@
+{
+  "status": "候选",
+  "round": 1,
+  "tool": "built-in image_gen",
+  "assets": [
+    {
+      "id": "supports-a",
+      "prompt": "Use case: sketch-to-render. Reconstruct ONLY the scaffold support object in the reference as a genuine highly detailed photoreal physically shaded2.5D game prop, orthographic SIDE view. Reference is a hard layout stencil from Super C: red steel upright posts and EXACTLY TWO adjacent X brace bays, same positions, with small grey concrete feet near the bottom and one thin continuous horizontal foundation beam along the bottom. Match the exact original144:80 visible width:height silhouette and EVERY LARGE TRANSPARENT GAP. Keep the two X intersections, post widths and base coordinates at the same normalized positions as reference. No perspective or receding depth, no building above it, no sky or ground. NO extra steel beams, chains, platforms, bolts protruding outside the reference silhouette, lights or new objects. Preserve top/bottom edges, lower foot positions and beam heights, do not move the base or add a thick plinth. Source black means alpha0, all empty spaces between steel must stay genuinely transparent. Render actual fine paint scratches, muted oxide-red weathered steel with restrained warm highlights, grey concrete pores, subtle material thickness staying INSIDE stencil edges. Not enlarged pixel art. Requested2048 square transparent RGBA canvas, whole object occupies90percent of canvas width and50percent of height, centered with transparent margin all four edges. No glow, shadow, vignette, opaque background, fog, text, logo, checkerboard, characters or effects. Keep silhouette144:80 and exact construction, variation only material finish. Return one isolated prop, no contact sheet.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/output/stage-1-landmark-reference/first-tower-supports-known-reference-x6.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-87c58f86-a2d6-4b93-9921-d7d72bcc1c6b.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-1-supports\\supports-a.png"
+    },
+    {
+      "id": "supports-b",
+      "prompt": "Use case: sketch-to-render. Reconstruct ONLY the scaffold support object in the reference as a genuine highly detailed photoreal physically shaded2.5D game prop, orthographic SIDE view. Reference is a hard layout stencil from Super C: red steel upright posts and EXACTLY TWO adjacent X brace bays, same positions, with small grey concrete feet near the bottom and one thin continuous horizontal foundation beam along the bottom. Match the exact original144:80 visible width:height silhouette and EVERY LARGE TRANSPARENT GAP. Keep the two X intersections, post widths and base coordinates at the same normalized positions as reference. No perspective or receding depth, no building above it, no sky or ground. NO extra steel beams, chains, platforms, bolts protruding outside the reference silhouette, lights or new objects. Preserve top/bottom edges, lower foot positions and beam heights, do not move the base or add a thick plinth. Source black means alpha0, all empty spaces between steel must stay genuinely transparent. Render actual fine paint scratches, muted dark red painted steel with subtle worn edges, grey concrete pores, subtle material thickness staying INSIDE stencil edges. Not enlarged pixel art. Requested2048 square transparent RGBA canvas, whole object occupies90percent of canvas width and50percent of height, centered with transparent margin all four edges. No glow, shadow, vignette, opaque background, fog, text, logo, checkerboard, characters or effects. Keep silhouette144:80 and exact construction, variation only material finish. Return one isolated prop, no contact sheet.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/output/stage-1-landmark-reference/first-tower-supports-known-reference-x6.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-444f4473-a9cb-4d00-89ed-a198a4947b3a.png",
+      "actualSize": [
+        1684,
+        934
+      ],
+      "image": "assets\\candidates\\stage-1-supports\\supports-b.png"
+    },
+    {
+      "id": "supports-c",
+      "prompt": "Use case: sketch-to-render. Reconstruct ONLY the scaffold support object in the reference as a genuine highly detailed photoreal physically shaded2.5D game prop, orthographic SIDE view. Reference is a hard layout stencil from Super C: red steel upright posts and EXACTLY TWO adjacent X brace bays, same positions, with small grey concrete feet near the bottom and one thin continuous horizontal foundation beam along the bottom. Match the exact original144:80 visible width:height silhouette and EVERY LARGE TRANSPARENT GAP. Keep the two X intersections, post widths and base coordinates at the same normalized positions as reference. No perspective or receding depth, no building above it, no sky or ground. NO extra steel beams, chains, platforms, bolts protruding outside the reference silhouette, lights or new objects. Preserve top/bottom edges, lower foot positions and beam heights, do not move the base or add a thick plinth. Source black means alpha0, all empty spaces between steel must stay genuinely transparent. Render actual fine paint scratches, restrained brick-red steel with small authentic paint chips, grey concrete pores, subtle material thickness staying INSIDE stencil edges. Not enlarged pixel art. Requested2048 square transparent RGBA canvas, whole object occupies90percent of canvas width and50percent of height, centered with transparent margin all four edges. No glow, shadow, vignette, opaque background, fog, text, logo, checkerboard, characters or effects. Keep silhouette144:80 and exact construction, variation only material finish. Return one isolated prop, no contact sheet.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/output/stage-1-landmark-reference/first-tower-supports-known-reference-x6.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-e5b78821-89b8-4ec6-93da-9bb58d9ca2f2.png",
+      "actualSize": [
+        1684,
+        934
+      ],
+      "image": "assets\\candidates\\stage-1-supports\\supports-c.png"
+    },
+    {
+      "id": "supports-d",
+      "prompt": "Use case: sketch-to-render. Reconstruct ONLY the scaffold support object in the reference as a genuine highly detailed photoreal physically shaded2.5D game prop, orthographic SIDE view. Reference is a hard layout stencil from Super C: red steel upright posts and EXACTLY TWO adjacent X brace bays, same positions, with small grey concrete feet near the bottom and one thin continuous horizontal foundation beam along the bottom. Match the exact original144:80 visible width:height silhouette and EVERY LARGE TRANSPARENT GAP. Keep the two X intersections, post widths and base coordinates at the same normalized positions as reference. No perspective or receding depth, no building above it, no sky or ground. NO extra steel beams, chains, platforms, bolts protruding outside the reference silhouette, lights or new objects. Preserve top/bottom edges, lower foot positions and beam heights, do not move the base or add a thick plinth. Source black means alpha0, all empty spaces between steel must stay genuinely transparent. Render actual fine paint scratches, deep rusty red steel with fine brushed surface detail, grey concrete pores, subtle material thickness staying INSIDE stencil edges. Not enlarged pixel art. Requested2048 square transparent RGBA canvas, whole object occupies90percent of canvas width and50percent of height, centered with transparent margin all four edges. No glow, shadow, vignette, opaque background, fog, text, logo, checkerboard, characters or effects. Keep silhouette144:80 and exact construction, variation only material finish. Return one isolated prop, no contact sheet.",
+      "reference": "F:/aiworkspace/codexworkspace/rea/FCHD/Contra/superc-hd/output/stage-1-landmark-reference/first-tower-supports-known-reference-x6.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a23c22-a37e-78e3-8d2b-a8f067853ff5\\exec-689137be-3196-462a-bbef-d3592c10d160.png",
+      "actualSize": [
+        1254,
+        1254
+      ],
+      "image": "assets\\candidates\\stage-1-supports\\supports-d.png"
+    }
+  ]
+}

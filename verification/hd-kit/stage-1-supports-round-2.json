@@ -1,0 +1,207 @@
+{
+  "status": "fail",
+  "assets": [
+    {
+      "id": "supports-a",
+      "image": "assets\\candidates\\stage-1-supports\\round-2\\supports-a.png",
+      "sha256": "7c72753e81b680521c1960dcafb13f8274bbf73d85d702bd9d4141d57ea694b5",
+      "status": "fail",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 8.083333333333334,
+          "minimum": 6,
+          "alphaCrop": [
+            45,
+            302,
+            1209,
+            939
+          ]
+        },
+        "shape": {
+          "status": "pass",
+          "aspect": 1.8273155416012559,
+          "nativeAspect": 1.8461538461538463,
+          "relativeError": 0.010204081632653073,
+          "maximum": 0.1
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 70.13080440593514,
+          "range": [
+            40,
+            190
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "fail",
+          "errors": [
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel",
+            "anchor deviates more than one native pixel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "supports-b",
+      "image": "assets\\candidates\\stage-1-supports\\round-2\\supports-b.png",
+      "sha256": "a15932a3068eebe492adae45b43fa5d19b57b07e2d8436fbe963d821fbabdbf3",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 7.512820512820513,
+          "minimum": 6,
+          "alphaCrop": [
+            42,
+            351,
+            1212,
+            937
+          ]
+        },
+        "shape": {
+          "status": "pass",
+          "aspect": 1.9965870307167235,
+          "nativeAspect": 1.8461538461538463,
+          "relativeError": 0.08148464163822511,
+          "maximum": 0.1
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 60.51423606229775,
+          "range": [
+            40,
+            190
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "supports-c",
+      "image": "assets\\candidates\\stage-1-supports\\round-2\\supports-c.png",
+      "sha256": "be1de6cf96e8dee3e6edac6916af80a8054b271f15409e152c76f2eb7fc39dc2",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 8.055555555555555,
+          "minimum": 6,
+          "alphaCrop": [
+            47,
+            297,
+            1207,
+            937
+          ]
+        },
+        "shape": {
+          "status": "pass",
+          "aspect": 1.8125,
+          "nativeAspect": 1.8461538461538463,
+          "relativeError": 0.01822916666666674,
+          "maximum": 0.1
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 59.5131429293531,
+          "range": [
+            40,
+            190
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    },
+    {
+      "id": "supports-d",
+      "image": "assets\\candidates\\stage-1-supports\\round-2\\supports-d.png",
+      "sha256": "b761eeb6da6b949c04d28e2ce8d3f6493a0dc7d417f58a8ac96b1ec0b59778a0",
+      "status": "pass",
+      "checks": {
+        "density": {
+          "status": "pass",
+          "value": 7.743589743589744,
+          "minimum": 6,
+          "alphaCrop": [
+            51,
+            333,
+            1203,
+            937
+          ]
+        },
+        "shape": {
+          "status": "pass",
+          "aspect": 1.9072847682119205,
+          "nativeAspect": 1.8461538461538463,
+          "relativeError": 0.0331125827814569,
+          "maximum": 0.1
+        },
+        "alpha": {
+          "status": "pass",
+          "opaqueBorderFraction": 0,
+          "scope": "Transparent margin/empty image check; baked internal checkerboard requires visual review"
+        },
+        "tiling": {
+          "status": "not-applicable"
+        },
+        "tone": {
+          "status": "pass",
+          "meanLuminance": 56.85183559402685,
+          "range": [
+            40,
+            190
+          ]
+        },
+        "foot": {
+          "status": "not-applicable"
+        },
+        "anchors": {
+          "status": "pass",
+          "errors": []
+        }
+      }
+    }
+  ],
+  "scope": "Six independent checks plus optional declared native-aspect check. Missing required evidence blocks acceptance. Contact sheet contains first 96 entries; JSON covers every entry."
+}

@@ -69,3 +69,8 @@
 - 候选：verification/hd-kit/emitted-art-summary.json汇总逐关实际选择，原始单双人可见未绑定均0，整体美术仍未终验。
 - 否定：旧第4关“8种可见缺图”结论；IRQ银行切换导致帧末查询误判，实际选择报告优先。其余关卡实际绑定数与旧资格记录一致。
 - 候选：已保留所有失败素材及完整提示词；第2关效果、第7关Manooki已达两轮上限，不第三轮。
+
+## T2 独立支撑
+- 候选：?supports=v2默认关闭；output/stage-1-supports-review的solo/coop-2600/2721/2800/3000-on/off.png。重点看双X钢梁、脚座、底梁与上层交界。coop2600被遮住无可见变化，其余7组贡献非零。
+- 候选：output/art-gate/stage-1-supports-current/comparison.png和stage-1-supports-round-2/comparison.png，第二轮b/c/d通过当前4柱脚标记检查，选d预览；上沿被旧裁切截去6像素，旧上层8px问题仍在。
+- 否定：最初非零CHR占用率不能等同实体结构，原初stage-1-supports/report.json仅历史诊断。完整提示词/来源assets/candidates/stage-1-supports/provenance.json及round-2/provenance.json；内置image_gen、原图仅本地。

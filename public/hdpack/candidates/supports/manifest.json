@@ -1,0 +1,20 @@
+{
+  "status": "候选",
+  "image": "/hdpack/candidates/supports/supports.png",
+  "crop": [
+    51,
+    333,
+    1203,
+    937
+  ],
+  "registration": {
+    "x": 2144,
+    "y": 434,
+    "w": 144,
+    "h": 78
+  },
+  "scope": "Default-off URL supports=v2. Keeps installed source signature/palette guards and original clip y440..512. Upper6px of actual support footprint remains clipped; installed upper storey historical8px issue is unchanged. Bottom world512; no mesh or gameplay change.",
+  "sourceSha256": "b761eeb6da6b949c04d28e2ce8d3f6493a0dc7d417f58a8ac96b1ec0b59778a0",
+  "gateReport": "verification/hd-kit/stage-1-supports-round-2.json",
+  "landmarkReport": "verification/hd-kit/stage-1-supports-landmarks-round-2.json"
+}
