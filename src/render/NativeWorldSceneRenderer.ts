@@ -55,7 +55,8 @@ export class NativeWorldSceneRenderer {
   if(this.supportsPreviewEnabled){
    const original=this.regions.find(r=>r.id==='stage-1-tower-supports-v5');
    if(!original)throw Error('Support preview requires the installed source guard');
-   const spec:{image:string;crop:number[];registration:Rect}=await(await fetch('/hdpack/candidates/supports/manifest.json')).json();
+   const spec:{image:string;crop:number[];registration:Rect;fullGeometryAccepted?:boolean}=await(await fetch('/hdpack/candidates/supports/manifest.json')).json();
+   if(spec.fullGeometryAccepted!==true)return;
    const image=new Image();image.src=spec.image;await image.decode();const [x,y,right,bottom]=spec.crop;
    if(x<0||y<0||right>image.width||bottom>image.height||right<=x||bottom<=y)throw Error('Invalid support crop');
    const source=document.createElement('canvas');source.width=image.width;source.height=image.height;const c=source.getContext('2d',{willReadFrequently:true})!;c.drawImage(image,0,0);

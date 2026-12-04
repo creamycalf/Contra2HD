@@ -184,6 +184,6 @@ Git素材策略：图片/音频仅本地保留，不再提交。508张图片已�
 - 否定：source-index known等同静态建筑；上层仍含火焰，暂不生图。仅支撑具备独立构图参考，正式v5保持。
 
 ## T2 独立支撑候选
-- 候选：两轮8张，第二轮b/c/d通过当前gate；d密度7.744、4柱脚顶部偏差0.116，完整结构仍待审。素材/提示词assets/candidates/stage-1-supports，仅本地。
-- 已安装：supports=v2默认关闭预览，保留旧源保护与y440..512裁切；8组单双人开关图稳定/只读/终点一致、范围外受损0。verification/hd-kit/stage-1-supports-runtime.json。
-- 候选：顶部6像素仍被旧裁切截去，上层历史8px与坡道分层未解决。初始CHR占用轮廓比较已否定，当前以独立柱脚材质标记检查；不默认启用、不第三轮。
+- 否定：两轮8张，第二轮b/c/d仅柱脚Y通过；补全脚X/双X交点/底梁锚点后全部失败，d仍有1.412/1.514/1.318像素偏差。verification/hd-kit/stage-1-supports-full.json。
+- 已安装：候选撤下保护fullGeometryAccepted=false，supports=v2回退正式图；单双人8组贡献0、图像一致、只读/稳定/终点一致，stage-1-supports-withdrawn.json；编译通过。
+- 候选：所有原图/提示词及历史预览保留，仅本地；正式v5未覆盖，不第三轮。上层8px、坡道分层及整体美术仍未终验。

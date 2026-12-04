@@ -1,0 +1,100 @@
+{
+  "status": "已安装",
+  "defaultOff": true,
+  "withdrawn": true,
+  "reports": [
+    {
+      "mode": "solo",
+      "results": [
+        {
+          "frame": 2600,
+          "pixels": 0,
+          "changed": 0,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2721,
+          "pixels": 0,
+          "changed": 0,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2800,
+          "pixels": 0,
+          "changed": 0,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 3000,
+          "pixels": 0,
+          "changed": 0,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        }
+      ],
+      "terminal": {
+        "frame": 12255,
+        "stage": 2,
+        "parity": true
+      }
+    },
+    {
+      "mode": "coop",
+      "results": [
+        {
+          "frame": 2600,
+          "pixels": 0,
+          "changed": 0,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2721,
+          "pixels": 0,
+          "changed": 0,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 2800,
+          "pixels": 0,
+          "changed": 0,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        },
+        {
+          "frame": 3000,
+          "pixels": 0,
+          "changed": 0,
+          "damage": 0,
+          "stable": true,
+          "readOnly": true,
+          "parity": true
+        }
+      ],
+      "terminal": {
+        "frame": 6501,
+        "stage": 2,
+        "parity": true
+      }
+    }
+  ],
+  "scope": "Original power-on both modes. Rejected candidate contributes zero pixels and query on/off images identical. Installed art preserved; read-only/stability/independent first-stage endpoint parity."
+}

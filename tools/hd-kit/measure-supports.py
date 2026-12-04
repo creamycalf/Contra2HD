@@ -23,6 +23,24 @@ def foot_edges(a,box):
         points.append(float(np.percentile(ny[yy],2)) if len(yy) else None)
     return points
 expected_feet=foot_edges(np.array(ref),rbox)
+def full_landmarks(a,box):
+    rgb=a[:,:,:3].astype(float);visible=a[:,:,3]>=96
+    nx=(np.arange(a.shape[1])-box[0])/(box[2]-box[0])*w;ny=(np.arange(a.shape[0])-box[1])/(box[3]-box[1])*h
+    gray=visible&(rgb.max(2)-rgb.min(2)<28)&(rgb.mean(2)>70)
+    red=visible&(rgb[:,:,0]-rgb[:,:,1]>15)&(rgb[:,:,0]-rgb[:,:,2]>15)
+    points=[]
+    for lo,hi in [(0,32),(40,70),(70,100),(104,140)]:
+        yy,xx=np.where(gray&(nx[None,:]>=lo)&(nx[None,:]<hi)&(ny[:,None]>=63)&(ny[:,None]<69))
+        points.append([float(nx[xx].mean()),66] if len(xx) else None)
+    for lo,hi in [(26,46),(90,110)]:
+        yy,xx=np.where(red&(nx[None,:]>=lo)&(nx[None,:]<hi)&(ny[:,None]>=20)&(ny[:,None]<36))
+        points.append([float(nx[xx].mean()),float(ny[yy].mean())] if len(xx) else None)
+    yy,xx=np.where(visible&(nx[None,:]>=136)&(nx[None,:]<143))
+    points.append([139.5,float(np.percentile(ny[yy],2))] if len(xx) else None)
+    points.append([139.5,float(np.percentile(ny[yy],98))] if len(xx) else None)
+    return points
+reference_full=full_landmarks(np.array(ref),rbox)
+full='--full' in sys.argv
 for e in provenance['assets']:
  im=np.array(Image.open(e['image']).convert('RGBA'));m=im[:,:,3]>=96;yy,xx=np.where(m);box=[int(xx.min()),int(yy.min()),int(xx.max()+1),int(yy.max()+1)]
  sx=(box[2]-box[0])/w;sy=(box[3]-box[1])/h
@@ -41,9 +59,14 @@ for e in provenance['assets']:
  measured_feet=foot_edges(im,box);valid_anchors=[]
  for x,actual_y,expected_y in zip([12,60,76,124],measured_feet,expected_feet):
     if actual_y is not None and expected_y is not None:valid_anchors.append(dict(pixel=[x,actual_y],native=[x,expected_y],origin=[0,0],scale=1))
- assets.append(dict(id=e['id'],image=e['image'],nativeSize=[w,h],nativeAspectTolerance=.1,transparent=True,toneRange=[40,190],requiresAnchors=True,**(dict(anchors=valid_anchors) if len(valid_anchors)==4 else {})))
- measurements.append(dict(id=e['id'],alphaCrop=box,referenceCrop=rbox,origin=[2144+rbox[0],432+rbox[1]],nativeSize=[w,h],maxColumnContourErrorDiagnostic=max(errors),mismatchedNativeCellsDiagnostic=mismatch,intersectionOverUnionDiagnostic=iou,feetTopNative=measured_feet,referenceFeetTopNative=expected_feet,scope='Raw CHR occupancy is diagnostic only, not a solid-object silhouette. Gate anchors compare four light-concrete top edges in declared reference bands: neutral RGB spread<28, mean>70, y40..74, second-percentile edge. This material-landmark measurement never infers collision; all four required.'))
-(root/'gate-spec.json').write_text(json.dumps(dict(assets=assets),indent=2),encoding='utf8')
-suffix='-round-2' if root.name=='round-2' else ''
+ measured_full=full_landmarks(im,box)
+ if full:
+    for actual_point,expected_point in zip(measured_full,reference_full):
+        if actual_point is None or expected_point is None:valid_anchors=[];break
+        valid_anchors.append(dict(pixel=actual_point,native=expected_point,origin=[0,0],scale=1))
+ assets.append(dict(id=e['id'],image=e['image'],nativeSize=[w,h],nativeAspectTolerance=.1,transparent=True,toneRange=[40,190],requiresAnchors=True,**(dict(anchors=valid_anchors) if len(valid_anchors)==(12 if full else 4) else {})))
+ measurements.append(dict(id=e['id'],alphaCrop=box,referenceCrop=rbox,origin=[2144+rbox[0],432+rbox[1]],nativeSize=[w,h],maxColumnContourErrorDiagnostic=max(errors),mismatchedNativeCellsDiagnostic=mismatch,intersectionOverUnionDiagnostic=iou,feetTopNative=measured_feet,referenceFeetTopNative=expected_feet,fullLandmarks=measured_full,referenceFullLandmarks=reference_full,scope='Raw CHR occupancy is diagnostic only, not a solid-object silhouette. Gate uses declared material landmarks, never collision inference. Four concrete top edges plus optional full footX/red-cross-centroid/base2..98percentile checks in fixed native windows; RGB thresholds only label art materials.'))
+(root/('full-gate-spec.json' if full else 'gate-spec.json')).write_text(json.dumps(dict(assets=assets),indent=2),encoding='utf8')
+suffix=('-round-2' if root.name=='round-2' else '')+('-full' if full else '')
 Path(f'verification/hd-kit/stage-1-supports-landmarks{suffix}.json').write_text(json.dumps(dict(status='候选',measurements=measurements),indent=2),encoding='utf8')
 print([(m['id'],m['feetTopNative'],m['referenceFeetTopNative']) for m in measurements])

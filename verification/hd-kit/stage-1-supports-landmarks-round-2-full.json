@@ -1,0 +1,433 @@
+{
+  "status": "\u5019\u9009",
+  "measurements": [
+    {
+      "id": "supports-a",
+      "alphaCrop": [
+        45,
+        302,
+        1209,
+        939
+      ],
+      "referenceCrop": [
+        0,
+        2,
+        144,
+        80
+      ],
+      "origin": [
+        2144,
+        434
+      ],
+      "nativeSize": [
+        144,
+        78
+      ],
+      "maxColumnContourErrorDiagnostic": 71,
+      "mismatchedNativeCellsDiagnostic": 2569,
+      "intersectionOverUnionDiagnostic": 0.596513271556463,
+      "feetTopNative": [
+        63.673469387755105,
+        63.673469387755105,
+        63.673469387755105,
+        63.673469387755105
+      ],
+      "referenceFeetTopNative": [
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999
+      ],
+      "fullLandmarks": [
+        [
+          12.045100701949007,
+          66
+        ],
+        [
+          60.56279001406765,
+          66
+        ],
+        [
+          76.68612641594486,
+          66
+        ],
+        [
+          124.92588900363539,
+          66
+        ],
+        [
+          35.950249094648804,
+          27.93629137711692
+        ],
+        [
+          100.03514061501609,
+          27.99199443662627
+        ],
+        [
+          139.5,
+          72.9795918367347
+        ],
+        [
+          139.5,
+          77.75510204081633
+        ]
+      ],
+      "referenceFullLandmarks": [
+        [
+          8.080645161290322,
+          66
+        ],
+        [
+          59.127906976744185,
+          66
+        ],
+        [
+          75.28947368421052,
+          66
+        ],
+        [
+          120.08064516129032,
+          66
+        ],
+        [
+          35.5,
+          27.416666666666668
+        ],
+        [
+          99.5,
+          27.416666666666668
+        ],
+        [
+          139.5,
+          71.0
+        ],
+        [
+          139.5,
+          77.0
+        ]
+      ],
+      "scope": "Raw CHR occupancy is diagnostic only, not a solid-object silhouette. Gate uses declared material landmarks, never collision inference. Four concrete top edges plus optional full footX/red-cross-centroid/base2..98percentile checks in fixed native windows; RGB thresholds only label art materials."
+    },
+    {
+      "id": "supports-b",
+      "alphaCrop": [
+        42,
+        351,
+        1212,
+        937
+      ],
+      "referenceCrop": [
+        0,
+        2,
+        144,
+        80
+      ],
+      "origin": [
+        2144,
+        434
+      ],
+      "nativeSize": [
+        144,
+        78
+      ],
+      "maxColumnContourErrorDiagnostic": 71,
+      "mismatchedNativeCellsDiagnostic": 2544,
+      "intersectionOverUnionDiagnostic": 0.6018779342723005,
+      "feetTopNative": [
+        62.959044368600686,
+        62.959044368600686,
+        62.959044368600686,
+        62.959044368600686
+      ],
+      "referenceFeetTopNative": [
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999
+      ],
+      "fullLandmarks": [
+        [
+          10.922933045578338,
+          66
+        ],
+        [
+          58.67601295178087,
+          66
+        ],
+        [
+          75.22459709681107,
+          66
+        ],
+        [
+          121.20033994074004,
+          66
+        ],
+        [
+          35.755757580240704,
+          28.172491316604017
+        ],
+        [
+          99.09783494895139,
+          28.097059482478073
+        ],
+        [
+          139.5,
+          73.20819112627986
+        ],
+        [
+          139.5,
+          77.73378839590443
+        ]
+      ],
+      "referenceFullLandmarks": [
+        [
+          8.080645161290322,
+          66
+        ],
+        [
+          59.127906976744185,
+          66
+        ],
+        [
+          75.28947368421052,
+          66
+        ],
+        [
+          120.08064516129032,
+          66
+        ],
+        [
+          35.5,
+          27.416666666666668
+        ],
+        [
+          99.5,
+          27.416666666666668
+        ],
+        [
+          139.5,
+          71.0
+        ],
+        [
+          139.5,
+          77.0
+        ]
+      ],
+      "scope": "Raw CHR occupancy is diagnostic only, not a solid-object silhouette. Gate uses declared material landmarks, never collision inference. Four concrete top edges plus optional full footX/red-cross-centroid/base2..98percentile checks in fixed native windows; RGB thresholds only label art materials."
+    },
+    {
+      "id": "supports-c",
+      "alphaCrop": [
+        47,
+        297,
+        1207,
+        937
+      ],
+      "referenceCrop": [
+        0,
+        2,
+        144,
+        80
+      ],
+      "origin": [
+        2144,
+        434
+      ],
+      "nativeSize": [
+        144,
+        78
+      ],
+      "maxColumnContourErrorDiagnostic": 71,
+      "mismatchedNativeCellsDiagnostic": 2793,
+      "intersectionOverUnionDiagnostic": 0.5740430074729297,
+      "feetTopNative": [
+        61.790625000000006,
+        61.912499999999994,
+        61.790625000000006,
+        61.912499999999994
+      ],
+      "referenceFeetTopNative": [
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999
+      ],
+      "fullLandmarks": [
+        [
+          13.279324114326181,
+          66
+        ],
+        [
+          61.307769918196826,
+          66
+        ],
+        [
+          77.12187200584755,
+          66
+        ],
+        [
+          125.60208893326164,
+          66
+        ],
+        [
+          35.988990287464965,
+          27.892191930529297
+        ],
+        [
+          99.84559641431656,
+          27.91940598315939
+        ],
+        [
+          139.5,
+          72.39375
+        ],
+        [
+          139.5,
+          77.878125
+        ]
+      ],
+      "referenceFullLandmarks": [
+        [
+          8.080645161290322,
+          66
+        ],
+        [
+          59.127906976744185,
+          66
+        ],
+        [
+          75.28947368421052,
+          66
+        ],
+        [
+          120.08064516129032,
+          66
+        ],
+        [
+          35.5,
+          27.416666666666668
+        ],
+        [
+          99.5,
+          27.416666666666668
+        ],
+        [
+          139.5,
+          71.0
+        ],
+        [
+          139.5,
+          77.0
+        ]
+      ],
+      "scope": "Raw CHR occupancy is diagnostic only, not a solid-object silhouette. Gate uses declared material landmarks, never collision inference. Four concrete top edges plus optional full footX/red-cross-centroid/base2..98percentile checks in fixed native windows; RGB thresholds only label art materials."
+    },
+    {
+      "id": "supports-d",
+      "alphaCrop": [
+        51,
+        333,
+        1203,
+        937
+      ],
+      "referenceCrop": [
+        0,
+        2,
+        144,
+        80
+      ],
+      "origin": [
+        2144,
+        434
+      ],
+      "nativeSize": [
+        144,
+        78
+      ],
+      "maxColumnContourErrorDiagnostic": 72,
+      "mismatchedNativeCellsDiagnostic": 2773,
+      "intersectionOverUnionDiagnostic": 0.5777371707019948,
+      "feetTopNative": [
+        62.1158940397351,
+        62.1158940397351,
+        62.1158940397351,
+        62.1158940397351
+      ],
+      "referenceFeetTopNative": [
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999,
+        61.99999999999999
+      ],
+      "fullLandmarks": [
+        [
+          9.492650191734128,
+          66
+        ],
+        [
+          58.75543575920934,
+          66
+        ],
+        [
+          74.62851536952256,
+          66
+        ],
+        [
+          119.38606104055715,
+          66
+        ],
+        [
+          35.396710924660496,
+          27.943959509907426
+        ],
+        [
+          97.98603723404256,
+          27.895040993687946
+        ],
+        [
+          139.5,
+          72.31788079470198
+        ],
+        [
+          139.5,
+          77.74172185430463
+        ]
+      ],
+      "referenceFullLandmarks": [
+        [
+          8.080645161290322,
+          66
+        ],
+        [
+          59.127906976744185,
+          66
+        ],
+        [
+          75.28947368421052,
+          66
+        ],
+        [
+          120.08064516129032,
+          66
+        ],
+        [
+          35.5,
+          27.416666666666668
+        ],
+        [
+          99.5,
+          27.416666666666668
+        ],
+        [
+          139.5,
+          71.0
+        ],
+        [
+          139.5,
+          77.0
+        ]
+      ],
+      "scope": "Raw CHR occupancy is diagnostic only, not a solid-object silhouette. Gate uses declared material landmarks, never collision inference. Four concrete top edges plus optional full footX/red-cross-centroid/base2..98percentile checks in fixed native windows; RGB thresholds only label art materials."
+    }
+  ]
+}

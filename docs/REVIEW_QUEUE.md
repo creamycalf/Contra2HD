@@ -74,3 +74,8 @@
 - 候选：?supports=v2默认关闭；output/stage-1-supports-review的solo/coop-2600/2721/2800/3000-on/off.png。重点看双X钢梁、脚座、底梁与上层交界。coop2600被遮住无可见变化，其余7组贡献非零。
 - 候选：output/art-gate/stage-1-supports-current/comparison.png和stage-1-supports-round-2/comparison.png，第二轮b/c/d通过当前4柱脚标记检查，选d预览；上沿被旧裁切截去6像素，旧上层8px问题仍在。
 - 否定：最初非零CHR占用率不能等同实体结构，原初stage-1-supports/report.json仅历史诊断。完整提示词/来源assets/candidates/stage-1-supports/provenance.json及round-2/provenance.json；内置image_gen、原图仅本地。
+
+## T2 支撑最终结论（优先于局部预览）
+- 否定：output/art-gate/stage-1-supports-full/comparison.png，第二轮4张完整脚X/交点/底梁锚点均失败。之前的3张pass只覆盖局部柱脚Y，不能据此安装。
+- 已安装：预览撤下，supports=v2回退正式图；output/stage-1-supports-withdrawn的8组on/off图相同，贡献0，报告verification/hd-kit/stage-1-supports-withdrawn.json。
+- 候选：原两轮图、提示词和历史实战预览仍保留本地；不第三轮，不覆盖正式v5。

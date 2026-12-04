@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {pathToFileURL} from 'node:url';
 import {createServer} from 'vite';
-const out='output/stage-1-supports-review';fs.mkdirSync(out,{recursive:true});
+const withdrawn=process.argv.includes('--withdrawn'),out=withdrawn?'output/stage-1-supports-withdrawn':'output/stage-1-supports-review';fs.mkdirSync(out,{recursive:true});
 const {chromium}=await import(pathToFileURL(process.argv[2]).href);
 const server=await createServer({configFile:false,server:{host:'127.0.0.1',port:5189,strictPort:true,hmr:false,watch:{ignored:['**/output/**','**/dist/**']}}});await server.listen();
 const browser=await chromium.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true});const reports=[];
@@ -21,8 +21,8 @@ try{
    },target);
    for(const k of ['on','off'])fs.writeFileSync(`${out}/${mode}-${target}-${k}.png`,Buffer.from(shot[k].split(',')[1],'base64'));results.push(shot.result);assert(shot.result.stable&&shot.result.readOnly&&shot.result.parity&&shot.result.damage===0);console.log(mode,shot.result);
   }
-  assert(results.some(r=>r.pixels>0&&r.changed>0),'Candidate must really contribute');
+  if(withdrawn)assert(results.every(r=>r.pixels===0&&r.changed===0),'Withdrawn candidate must leave installed art untouched');else assert(results.some(r=>r.pixels>0&&r.changed>0),'Candidate must really contribute');
   const terminal=await page.evaluate(()=>{const l=window.supportLab,{core,baseline,pads}=l;while(l.frame<pads.length){const pad=pads[l.frame];for(const c of [core,baseline]){c.nativeBackground.enabled=false;for(let p=1;p<=2;p++)for(let b=0;b<8;b++)c.nes[pad[p-1]&(1<<b)?'buttonDown':'buttonUp'](p,b);c.stepFrame();}l.frame++;if(core.getRam()[0x18]===4&&core.getRam()[0x50]===1)break;}return {frame:l.frame,stage:core.getRam()[0x50]+1,parity:JSON.stringify(core.nes.toJSON())===JSON.stringify(baseline.nes.toJSON())};});assert(terminal.stage===2&&terminal.parity);reports.push({mode,results,terminal});await page.close();
  }
- fs.writeFileSync('verification/hd-kit/stage-1-supports-runtime.json',JSON.stringify({status:'候选',defaultOff,reports,scope:'Original power-on first-stage controller routes, both modes; on/off fixed-frame1536x1440 captures. Exact installed source guards and clip retained. Candidate alpha crop has bottom anchorworld512; top6px is still clipped by historical y440 boundary. Read-only/stability/independent endpoint parity; not full structure/foot or upper-storey acceptance.'},null,2));
+ fs.writeFileSync(`verification/hd-kit/stage-1-supports-${withdrawn?'withdrawn':'runtime'}.json`,JSON.stringify({status:withdrawn?'已安装':'候选',defaultOff,withdrawn,reports,scope:withdrawn?'Original power-on both modes. Rejected candidate contributes zero pixels and query on/off images identical. Installed art preserved; read-only/stability/independent first-stage endpoint parity.':'Original power-on first-stage controller routes, both modes; on/off fixed-frame1536x1440 captures. Exact installed source guards and clip retained. Candidate alpha crop has bottom anchorworld512; top6px is still clipped by historical y440 boundary. Read-only/stability/independent endpoint parity; not full structure/foot or upper-storey acceptance.'},null,2));
 }finally{await browser.close();await server.close();}
