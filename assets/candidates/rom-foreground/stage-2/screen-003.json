@@ -43,7 +43,7 @@
     "assets\\candidates\\rom-foreground\\stage-2\\screen-003-check-2.json",
     "assets\\candidates\\rom-foreground\\stage-2\\screen-003-mask-check.json"
   ],
-  "selected": "assets/candidates/rom-foreground/stage-2/screen-003-delivery.png",
+  "selected": "assets/candidates/rom-foreground/stage-2/screen-003-grade.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "maskCorrection": {
@@ -62,6 +62,8 @@
   "deliveryPassed": false,
   "transparencyRepair": {
     "source": "assets/candidates/rom-foreground/stage-2/screen-003-grade.png",
-    "sourceSha256": "fd2d8c04c984a37886145731cafe6148e942e096223643fda33a4fdddd36874b"
-  }
+    "sourceSha256": "fd2d8c04c984a37886145731cafe6148e942e096223643fda33a4fdddd36874b",
+    "superseded": "23:10 revision: opaque depth inpaint required"
+  },
+  "deliveryRevision": "2026-12-05 23:10"
 }
