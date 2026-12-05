@@ -1,0 +1,64 @@
+{
+  "id": "screen-004",
+  "stage": 7,
+  "frame": 63510,
+  "key": "7/0/4/3",
+  "rect": {
+    "x": 8,
+    "y": 771,
+    "w": 240,
+    "h": 224
+  },
+  "view": "side",
+  "fixedCandidates": [
+    {
+      "type": 3,
+      "state": 2,
+      "code": 32,
+      "x": 36,
+      "y": 801
+    },
+    {
+      "type": 3,
+      "state": 2,
+      "code": 28,
+      "x": 156,
+      "y": 872
+    },
+    {
+      "type": 59,
+      "state": 3,
+      "code": 144,
+      "x": 104,
+      "y": 947
+    },
+    {
+      "type": 60,
+      "state": 2,
+      "code": 147,
+      "x": 122,
+      "y": 928
+    },
+    {
+      "type": 60,
+      "state": 2,
+      "code": 146,
+      "x": 149,
+      "y": 930
+    }
+  ],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-7-observed.png",
+  "status": "未开始：额度拒绝，无生成图",
+  "original": "assets/candidates/rom-foreground/stage-7/screen-004-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-7/screen-004-base.png",
+  "coverage": 1.0,
+  "previewEligible": false,
+  "attempts": 0,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-7-coverage.png",
+  "layoutAgreement": 1.0,
+  "generationBlocked": "HTTP 429 usage_limit_reached；详见generation-errors.json",
+  "defaultEnabled": false,
+  "deliveryPassed": false
+}
