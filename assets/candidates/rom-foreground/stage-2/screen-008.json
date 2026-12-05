@@ -1,0 +1,104 @@
+{
+  "id": "screen-008",
+  "stage": 2,
+  "frame": 17255,
+  "key": "2/0/7/3",
+  "rect": {
+    "x": 8,
+    "y": 1533,
+    "w": 240,
+    "h": 224
+  },
+  "view": "overhead",
+  "fixedCandidates": [
+    {
+      "type": 99,
+      "state": 2,
+      "code": 70,
+      "x": 191,
+      "y": 1573
+    },
+    {
+      "type": 99,
+      "state": 2,
+      "code": 65,
+      "x": 92,
+      "y": 1724
+    },
+    {
+      "type": 14,
+      "state": 3,
+      "code": 5,
+      "x": 123,
+      "y": 1683
+    },
+    {
+      "type": 14,
+      "state": 3,
+      "code": 5,
+      "x": 49,
+      "y": 1597
+    },
+    {
+      "type": 14,
+      "state": 3,
+      "code": 5,
+      "x": 69,
+      "y": 1602
+    },
+    {
+      "type": 14,
+      "state": 3,
+      "code": 5,
+      "x": 71,
+      "y": 1627
+    },
+    {
+      "type": 92,
+      "state": 2,
+      "code": 72,
+      "x": 120,
+      "y": 1704
+    },
+    {
+      "type": 91,
+      "state": 3,
+      "code": 1,
+      "x": 32,
+      "y": 1592
+    }
+  ],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-2-observed.png",
+  "status": "候选",
+  "original": "assets/candidates/rom-foreground/stage-2/screen-008-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-2/screen-008-base.png",
+  "coverage": 1.0,
+  "previewEligible": false,
+  "attempts": 1,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "layoutAgreement": 0.20850074404761904,
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-2-coverage.png",
+  "checks": [
+    "assets\\candidates\\rom-foreground\\stage-2\\screen-008-check-1.json",
+    "assets\\candidates\\rom-foreground\\stage-2\\screen-008-mask-check.json"
+  ],
+  "backgroundObjectRects": [
+    [
+      0,
+      32,
+      56,
+      64
+    ]
+  ],
+  "maskCorrection": {
+    "input": "screen-008-generated-1.png",
+    "wallMask": "screen-008-wall-mask.png",
+    "edgeBand": "screen-008-edge-band.png",
+    "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
+    "status": "边缘带已重绘并复核"
+  },
+  "selected": "assets\\candidates\\rom-foreground\\stage-2\\screen-008-aligned.png",
+  "defaultEnabled": false,
+  "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run."
+}
