@@ -1,0 +1,77 @@
+{
+  "id": "screen-008",
+  "stage": 6,
+  "frame": 56710,
+  "key": "6/0/7/3",
+  "rect": {
+    "x": 8,
+    "y": 1533,
+    "w": 240,
+    "h": 224
+  },
+  "view": "overhead",
+  "fixedCandidates": [
+    {
+      "type": 36,
+      "state": 2,
+      "code": 123,
+      "x": 202,
+      "y": 1631
+    },
+    {
+      "type": 95,
+      "state": 6,
+      "code": 17,
+      "x": 115,
+      "y": 1633
+    },
+    {
+      "type": 14,
+      "state": 3,
+      "code": 5,
+      "x": 197,
+      "y": 1647
+    },
+    {
+      "type": 95,
+      "state": 3,
+      "code": 135,
+      "x": 103,
+      "y": 1679
+    }
+  ],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-6-observed.png",
+  "status": "候选待校正审看",
+  "original": "assets/candidates/rom-foreground/stage-6/screen-008-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-6/screen-008-base.png",
+  "coverage": 1,
+  "previewEligible": false,
+  "attempts": 1,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-6-coverage.png",
+  "layoutAgreement": 0.9993489583333334,
+  "selected": "assets\\candidates\\rom-foreground\\stage-6\\screen-008-generated-1.png",
+  "deliveryPassed": false,
+  "defaultEnabled": false,
+  "generation": {
+    "tool": "built-in image_gen",
+    "source": "assets\\candidates\\rom-foreground\\stage-6\\screen-008-generated-1.png",
+    "sha256": "473bfa01da3fab7e0eb5cd482b8af1d95810c59d65a36324096f2b2a333adcdc",
+    "sourceWidth": 1298,
+    "sourceHeight": 1212,
+    "references": [
+      "assets/candidates/rom-foreground/stage-6/screen-008-rom.png",
+      "assets\\candidates\\rom-foreground\\stage-6\\screen-000-depth-edit.png",
+      "assets/style-reference/ref-energy-industrial.png"
+    ],
+    "scope": "按修订整屏含深处生成，不透明，不拆层；未接入"
+  },
+  "deliveryEvidence": {
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    }
+  },
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-008-delivery-check.json"
+}
