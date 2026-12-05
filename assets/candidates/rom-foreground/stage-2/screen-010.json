@@ -1,0 +1,68 @@
+{
+  "id": "screen-010",
+  "stage": 2,
+  "frame": 17735,
+  "key": "2/0/5/3",
+  "rect": {
+    "x": 8,
+    "y": 1149,
+    "w": 240,
+    "h": 224
+  },
+  "view": "overhead",
+  "fixedCandidates": [
+    {
+      "type": 92,
+      "state": 2,
+      "code": 68,
+      "x": 168,
+      "y": 1304
+    },
+    {
+      "type": 92,
+      "state": 2,
+      "code": 0,
+      "x": 168,
+      "y": 1144
+    },
+    {
+      "type": 92,
+      "state": 2,
+      "code": 0,
+      "x": 88,
+      "y": 1144
+    },
+    {
+      "type": 14,
+      "state": 3,
+      "code": 5,
+      "x": 156,
+      "y": 1288
+    }
+  ],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-2-observed.png",
+  "status": "候选",
+  "original": "assets/candidates/rom-foreground/stage-2/screen-010-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-2/screen-010-base.png",
+  "coverage": 1.0,
+  "previewEligible": false,
+  "attempts": 1,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "layoutAgreement": 0.344140625,
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-2-coverage.png",
+  "checks": [
+    "assets\\candidates\\rom-foreground\\stage-2\\screen-010-check-1.json",
+    "assets\\candidates\\rom-foreground\\stage-2\\screen-010-mask-check.json"
+  ],
+  "maskCorrection": {
+    "input": "screen-010-generated-1.png",
+    "wallMask": "screen-010-wall-mask.png",
+    "edgeBand": "screen-010-edge-band.png",
+    "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
+    "status": "边缘带已重绘并复核"
+  },
+  "selected": "assets\\candidates\\rom-foreground\\stage-2\\screen-010-aligned.png",
+  "defaultEnabled": false,
+  "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run."
+}
