@@ -1,0 +1,82 @@
+{
+  "stage": 7,
+  "id": "screen-003",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-7/screen-003-generated-1.png",
+  "inputSha256": "ef09b77c4a2fb9ed75bbd5805e3863fea7599b2aed4b7c3dd26812f91d21c4b5",
+  "output": "assets/candidates/rom-foreground/stage-7/screen-003-generated-1.png",
+  "outputSha256": "ef09b77c4a2fb9ed75bbd5805e3863fea7599b2aed4b7c3dd26812f91d21c4b5",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "bgHoles": 0,
+      "foregroundSize": [
+        1298,
+        1212
+      ],
+      "reason": "Hash-bound visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 60,
+          "state": 2,
+          "code": 0,
+          "x": 80,
+          "y": 702
+        },
+        {
+          "type": 60,
+          "state": 2,
+          "code": 146,
+          "x": 102,
+          "y": 693
+        },
+        {
+          "type": 59,
+          "state": 3,
+          "code": 144,
+          "x": 73,
+          "y": 718
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.9495170263375687,
+        "brightness": 0.3131356231326319,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.9597504559500922,
+        "brightness": 0.29948161565954406,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-7/screen-000-generated-1.png"
+    },
+    "density": {
+      "passed": true,
+      "effectiveDensity": 5.408333333333333,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-7/screen-003-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
