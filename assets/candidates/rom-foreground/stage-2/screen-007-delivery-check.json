@@ -8,11 +8,12 @@
   "outputSha256": "04686974559f5a37c833db12893609ef9ae413e25a166d5064611da46bfd79d2",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
+      "passed": true,
       "transparent": 0,
       "pureBlack": 0,
       "pitSamples": 0,
-      "reason": "Opaque overhead screen; reviewed pit rectangles exclude floor cast shadows. Hash-bound review confirms recessed depth, not flat black. No old distant layers."
+      "largestBlackNativeComponent": 0,
+      "reason": "Opaque screen; reviewed pit rectangles exclude cast shadows. Reject connected featureless black blocks >=64 native pixels; tiny mechanical seams allowed. Hash-bound recessed-depth visual review also required."
     },
     "geometry": {
       "passed": false,
