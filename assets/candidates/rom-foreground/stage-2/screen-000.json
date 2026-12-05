@@ -28,7 +28,7 @@
   "layoutAgreement": 1,
   "layoutHoleFill": "Verified ROM layout, physical row //240 *256 + row%240; >=99% observed-pixel agreement required",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-2-coverage.png",
-  "selected": "assets/candidates/rom-foreground/stage-2/screen-000-delivery.png",
+  "selected": "assets/candidates/rom-foreground/stage-2/screen-000-grade.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "maskCorrection": {
@@ -47,6 +47,8 @@
   "deliveryPassed": false,
   "transparencyRepair": {
     "source": "assets/candidates/rom-foreground/stage-2/screen-000-grade.png",
-    "sourceSha256": "4b806dfdd98111c75029984171442e3a0e8aafd799598abf7df7c07cd48cf5a2"
-  }
+    "sourceSha256": "4b806dfdd98111c75029984171442e3a0e8aafd799598abf7df7c07cd48cf5a2",
+    "superseded": "23:10 revision: opaque depth inpaint required"
+  },
+  "deliveryRevision": "2026-12-05 23:10"
 }
