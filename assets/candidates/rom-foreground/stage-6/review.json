@@ -1,0 +1,8 @@
+{
+  "stage": 6,
+  "screensPrepared": 16,
+  "screensProcessed": 16,
+  "candidates": 0,
+  "defaultEnabled": false,
+  "scope": "Observed route screen candidates only, direct native-camera coordinates. World thumbnail is review assembly, not seam/color/density acceptance or whole-map coverage certification. Material edge artifacts and stage color unification deferred to final pass. No gameplay tests run."
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-06",
+  "tool": "built-in image_gen",
+  "error": "HTTP 429 usage_limit_reached",
+  "savedArtifacts": false,
+  "requests": [
+    {
+      "screens": [
+        "screen-000",
+        "screen-001",
+        "screen-002",
+        "screen-003"
+      ],
+      "purpose": "修复16原生像素远景遮挡带，去掉重复前景",
+      "result": "全部额度拒绝；保留首版未通过补画，不计新图"
+    },
+    {
+      "screens": [
+        "screen-004",
+        "screen-005",
+        "screen-006",
+        "screen-007"
+      ],
+      "purpose": "整屏同光照首轮生图",
+      "result": "全部额度拒绝，无首稿落盘；实际attempts仍为0"
+    }
+  ]
+}
