@@ -103,9 +103,9 @@
     "depthInpaintWorldRects": [
       [
         8,
-        800,
+        848,
         240,
-        320
+        272
       ]
     ],
     "density": {
@@ -116,7 +116,7 @@
       "passed": true,
       "candidateSha256": "368b10228fbff9aeb8b349adbba9d3c6290f604ff02e28c19efa017da520a99d",
       "reviewer": "window-A",
-      "notes": "Inspected generated inset machinery; composed only pure-black ROM pit mask; bridge and floor pixels outside mask retained exactly."
+      "notes": "Reviewed ROM world map: open shaft y848..1119; y800..847 is cliff crevice shading, not void. Large shaft voids in 011/012 locally inpainted; other palette-zero regions are floor cast shadows or surface detail, preserved opaque."
     }
   },
   "depthEdit": {
