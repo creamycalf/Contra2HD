@@ -89,7 +89,7 @@ export class NativeWorldSceneRenderer {
   }
   if(this.slopePreviewEnabled){
    const spec=await(await fetch('/hdpack/candidates/alignment/manifest.json')).json();
-   if(spec.measuredColumnsAccepted){const image=new Image();image.src=spec.image;await image.decode();this.slopePatch={image,registration:spec.registration};}
+   if(spec.measuredColumnsAccepted&&spec.previewEligible!==false){const image=new Image();image.src=spec.image;await image.decode();this.slopePatch={image,registration:spec.registration};}
   }
   if(this.supportsPreviewEnabled){
    const original=this.regions.find(r=>r.id==='stage-1-tower-supports-v5');
@@ -184,7 +184,3 @@ export class NativeWorldSceneRenderer {
   this.elevator.render(ctx,core,depth,w,h,this);for(let i=0;i<this.covered.length;i++)if(this.elevator.coverage[i]&&!this.covered[i]){this.covered[i]=1;this.replacedPixels++;}
  }
 }
-
-
-
-

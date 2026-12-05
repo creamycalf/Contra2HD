@@ -1,0 +1,151 @@
+{
+  "status": "\u5019\u9009",
+  "scope": "Opaque-region SSIM, distributed strong structure gradient profiles relative to installed painting only. Original alpha retained;8px feather borders. ROM contact, fixed-enemy state exclusions, character contact and full stage seams still require evidence; not runtime acceptance.",
+  "reference": {
+    "status": "\u5019\u9009",
+    "region": "stage-1-upper-continuous",
+    "aligned": true,
+    "rect": {
+      "x": 2080,
+      "y": 432,
+      "w": 240,
+      "h": 240
+    },
+    "out": "assets/candidates/stage-1-crest-detail",
+    "source": "/hdpack/scenes/world/stage-1-upper-continuous-v1.png",
+    "sourceRegistration": {
+      "x": 1728,
+      "y": 0,
+      "w": 1856,
+      "h": 960
+    },
+    "id": "stage-1-upper-continuous",
+    "referenceScale": 4,
+    "overlap": 8,
+    "scope": "Offline installed painting crop; optional existing local alignment. No ROM execution or new geometry evidence."
+  },
+  "reports": [
+    {
+      "source": "generated-a.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "density": 5.225,
+      "sha256": "f9fe41da634e1a143eb25f406180021c3ee0b14f4b254c11971db8c0b9b3bdc6",
+      "tested": [
+        {
+          "gain": 1,
+          "SSIM": 0.5537805943876246,
+          "edges": {
+            "samples": 165,
+            "maxError": 0.5,
+            "minimumCorrelation": 0.559575572574706
+          }
+        },
+        {
+          "gain": 0.75,
+          "SSIM": 0.6663530410709924,
+          "edges": {
+            "samples": 165,
+            "maxError": 0.5,
+            "minimumCorrelation": 0.6330042236329508
+          }
+        },
+        {
+          "gain": 0.5,
+          "SSIM": 0.7984835155154598,
+          "edges": {
+            "samples": 165,
+            "maxError": 0.25,
+            "minimumCorrelation": 0.739506282564593
+          }
+        },
+        {
+          "gain": 0.35,
+          "SSIM": 0.8799039989151085,
+          "edges": {
+            "samples": 165,
+            "maxError": 0.25,
+            "minimumCorrelation": 0.8265374126587611
+          }
+        },
+        {
+          "gain": 0.25,
+          "SSIM": 0.9293674429362146,
+          "edges": {
+            "samples": 165,
+            "maxError": 0.25,
+            "minimumCorrelation": 0.8901115107979195
+          }
+        }
+      ],
+      "compositionAccepted": true,
+      "output": "detail-a.png",
+      "boundaryMaxChannelDifference": 0.0,
+      "boundaryMaxLuminanceDifference": 0.0,
+      "alphaMaxDifference": 0
+    },
+    {
+      "source": "generated-b.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "density": 5.225,
+      "sha256": "da001d1f3b38eceece7b6c5fb9562734870c826e7d8430a493885bfbde04acf5",
+      "tested": [
+        {
+          "gain": 1,
+          "SSIM": 0.5478179544121226,
+          "edges": {
+            "samples": 165,
+            "maxError": 0.5,
+            "minimumCorrelation": 0.6379818223162679
+          }
+        },
+        {
+          "gain": 0.75,
+          "SSIM": 0.6606336232168563,
+          "edges": {
+            "samples": 165,
+            "maxError": 0.25,
+            "minimumCorrelation": 0.7135227257445538
+          }
+        },
+        {
+          "gain": 0.5,
+          "SSIM": 0.7946166680724626,
+          "edges": {
+            "samples": 165,
+            "maxError": 0.25,
+            "minimumCorrelation": 0.8177816111967982
+          }
+        },
+        {
+          "gain": 0.35,
+          "SSIM": 0.8778321626300702,
+          "edges": {
+            "samples": 165,
+            "maxError": 0.25,
+            "minimumCorrelation": 0.8856164805747031
+          }
+        },
+        {
+          "gain": 0.25,
+          "SSIM": 0.92840760441521,
+          "edges": {
+            "samples": 165,
+            "maxError": 0.0,
+            "minimumCorrelation": 0.9329868330323425
+          }
+        }
+      ],
+      "compositionAccepted": true,
+      "output": "detail-b.png",
+      "boundaryMaxChannelDifference": 0.0,
+      "boundaryMaxLuminanceDifference": 0.0,
+      "alphaMaxDifference": 0
+    }
+  ]
+}

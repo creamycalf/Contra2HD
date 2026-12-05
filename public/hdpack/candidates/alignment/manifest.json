@@ -8,5 +8,7 @@
     "h": 168.97039732703385
   },
   "measuredColumnsAccepted": true,
-  "composite": "Original building above contact; generated ramp below;8px lower and end feather. Candidate visual review required."
+  "composite": "Original building above contact; generated ramp below;8px lower and end feather. Candidate visual review required.",
+  "previewEligible": false,
+  "withdrawalReason": "Actual fixed-frame patch boundaries still visible; independent350-column contact fit remains historical evidence only."
 }

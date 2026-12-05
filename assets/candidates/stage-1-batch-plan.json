@@ -1,0 +1,7 @@
+[
+ {"region":"stage-1-entry","rect":{"x":304,"y":736,"w":240,"h":240},"out":"assets/candidates/stage-1-entry-middle"},
+ {"region":"stage-1-entry","rect":{"x":544,"y":736,"w":240,"h":240},"out":"assets/candidates/stage-1-entry-end"},
+ {"region":"stage-1-upper-continuous","aligned":true,"rect":{"x":2080,"y":432,"w":240,"h":240},"out":"assets/candidates/stage-1-crest-detail"},
+ {"region":"stage-1-upper-continuous","rect":{"x":2320,"y":416,"w":272,"h":272},"out":"assets/candidates/stage-1-rear-groove-a"},
+ {"region":"stage-1-upper-continuous","rect":{"x":3104,"y":320,"w":272,"h":272},"out":"assets/candidates/stage-1-rear-groove-b"}
+]

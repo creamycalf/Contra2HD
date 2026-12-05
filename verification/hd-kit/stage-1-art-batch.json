@@ -1,0 +1,134 @@
+{
+  "status": "候选",
+  "scope": "Batch offline art production; source and opaque-region edge checks do not certify ROM collision or whole-stage quality.",
+  "results": [
+    {
+      "id": "stage-1-entry-middle",
+      "selected": "a",
+      "rect": {
+        "x": 304,
+        "y": 736,
+        "w": 240,
+        "h": 240
+      },
+      "density": 5.225,
+      "SSIM": 0.9299201546118817,
+      "edges": {
+        "samples": 256,
+        "maxError": 0,
+        "minimumCorrelation": 0.9606660842145114
+      },
+      "boundaryMaxChannelDifference": 0,
+      "boundaryMaxLuminanceDifference": 0,
+      "preserveRects": [],
+      "reference": "assets/candidates/stage-1-entry-middle/reference.json",
+      "image": "/hdpack/candidates/refine/stage-1-entry-middle.png",
+      "provenance": "assets/candidates/stage-1-entry-middle/provenance.json"
+    },
+    {
+      "id": "stage-1-entry-end",
+      "selected": "b",
+      "rect": {
+        "x": 544,
+        "y": 736,
+        "w": 240,
+        "h": 240
+      },
+      "density": 5.225,
+      "SSIM": 0.9395735384628773,
+      "edges": {
+        "samples": 250,
+        "maxError": 0,
+        "minimumCorrelation": 0.9607963960427497
+      },
+      "boundaryMaxChannelDifference": 0,
+      "boundaryMaxLuminanceDifference": 0,
+      "preserveRects": [],
+      "reference": "assets/candidates/stage-1-entry-end/reference.json",
+      "image": "/hdpack/candidates/refine/stage-1-entry-end.png",
+      "provenance": "assets/candidates/stage-1-entry-end/provenance.json"
+    },
+    {
+      "id": "stage-1-crest-detail",
+      "selected": "b",
+      "rect": {
+        "x": 2080,
+        "y": 432,
+        "w": 240,
+        "h": 240
+      },
+      "density": 5.225,
+      "SSIM": 0.92840760441521,
+      "edges": {
+        "samples": 165,
+        "maxError": 0,
+        "minimumCorrelation": 0.9329868330323425
+      },
+      "boundaryMaxChannelDifference": 0,
+      "boundaryMaxLuminanceDifference": 0,
+      "preserveRects": [],
+      "reference": "assets/candidates/stage-1-crest-detail/reference.json",
+      "image": "/hdpack/candidates/refine/stage-1-crest-detail.png",
+      "provenance": "assets/candidates/stage-1-crest-detail/provenance.json"
+    },
+    {
+      "id": "stage-1-rear-groove-a",
+      "selected": "b",
+      "rect": {
+        "x": 2320,
+        "y": 416,
+        "w": 272,
+        "h": 272
+      },
+      "density": 4.610294117647059,
+      "SSIM": 0.9218420706003027,
+      "edges": {
+        "samples": 112,
+        "maxError": 0.25,
+        "minimumCorrelation": 0.8650786344290368
+      },
+      "boundaryMaxChannelDifference": 0,
+      "boundaryMaxLuminanceDifference": 0,
+      "preserveRects": [
+        {
+          "x": 2432,
+          "y": 480,
+          "w": 32,
+          "h": 64
+        },
+        {
+          "x": 2560,
+          "y": 480,
+          "w": 32,
+          "h": 64
+        }
+      ],
+      "reference": "assets/candidates/stage-1-rear-groove-a/reference.json",
+      "image": "/hdpack/candidates/refine/stage-1-rear-groove-a.png",
+      "provenance": "assets/candidates/stage-1-rear-groove-a/provenance.json"
+    },
+    {
+      "id": "stage-1-rear-groove-b",
+      "selected": "b",
+      "rect": {
+        "x": 3104,
+        "y": 320,
+        "w": 272,
+        "h": 272
+      },
+      "density": 4.610294117647059,
+      "SSIM": 0.9211585231435978,
+      "edges": {
+        "samples": 73,
+        "maxError": 0.25,
+        "minimumCorrelation": 0.9074561540926722
+      },
+      "boundaryMaxChannelDifference": 0,
+      "boundaryMaxLuminanceDifference": 0,
+      "preserveRects": [],
+      "reference": "assets/candidates/stage-1-rear-groove-b/reference.json",
+      "image": "/hdpack/candidates/refine/stage-1-rear-groove-b.png",
+      "provenance": "assets/candidates/stage-1-rear-groove-b/provenance.json"
+    }
+  ]
+}

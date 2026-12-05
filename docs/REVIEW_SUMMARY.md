@@ -5,7 +5,7 @@
 
 | 关卡 | 当前进展 | 当前 / 新版对比 |
 |---|---|---|
-| 1 | 候选：建筑交界硬切已消除；支撑红梁改线性缩放，保留柱脚。坡顶、入口、后半凹槽仍待处理，整关未完成 | [六组对比](../output/stage-1-seam-review/index.html)；[当前](../output/stage-1-seam-review/solo-2721-off.png) / [新版](../output/stage-1-seam-review/solo-2721-on.png) |
+| 1 | 候选：五块补绘首轮10张，离线密度4.610~5.225、SSIM0.921~0.940、856结构采样≤0.25；实际边界仍有细线，否定本轮渲染接入，已撤下预览。塔楼线性校正保留 | [六组对比](../output/stage-1-batch-review-corrected/index.html)；[站立接缝](../output/stage-1-batch-review-corrected/solo-564-on.png) / [炮台摧毁](../output/stage-1-batch-review-corrected/coop-3285-on.png) |
 | 2 | 候选：入口局部补细节，SSIM0.936743；程序电光已具备候选。地形校正、生成来源补证未完成 | [六组对比](../output/stage-2-detail-review/index.html)；[当前](../output/stage-2-detail-review/solo-12600-off.png) / [新版](../output/stage-2-detail-review/solo-12600-on.png) |
 | 3 | 未开始：本轮整关美术批量处理；既有水流/树叶动态保留 | 待本轮产出 |
 | 4 | 未开始：本轮整关美术批量处理 | 待本轮产出 |
@@ -17,3 +17,5 @@
 源哈希核对320图片/999绑定，按新门槛解除14个密度失败；另55个密度失败与361个缺尺寸项继续保留。没有整体art-gate通过项，原因仍包含锚点/色调/落脚证据。报告：verification/hd-kit/installed-audit-1080.json。预设preview=all尚未接入，当前使用alignment=v2&slope=v2或refine=v2单独查看。
 
 入口离线候选：首轮2张，选a；[校准后](../assets/candidates/stage-1-entry-refine/detail-a.png)，SSIM0.916332/密度5.225，266既有图结构边缘最大0.25，边界色差/alpha变化0。新补绘尚未截整关最终帧；旧六帧不代表新增人物、固定敌人完好/摧毁检查已完成。角色光照协调也留待最终六帧逐张判断。
+
+2026-12-05：第1关新增六帧含3组接缝、3组原版跳跃状态为0的人物，以及墙炮state4完好/state8摧毁；人物完整，脚底/光照仍以逐帧视觉为准。原版墙炮3处位置已推导，两处重绘范围保留独立对象范围。背景升清晰后人物亮度偏高，留到角色批量统一协调。alpha边缘插值与矩形所有权裁切接缝两次处理仍未通过，stage-1补绘及旧slope局部图previewEligible=false，PNG离线候选保留。当前正式场景本身也有IRQ分段及旧图模糊问题，不能用新局部纹理将其掩盖。下一项第2关。

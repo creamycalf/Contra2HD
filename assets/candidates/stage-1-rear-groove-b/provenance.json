@@ -1,0 +1,18 @@
+{
+  "status": "候选",
+  "tool": "built-in image_gen",
+  "round": 1,
+  "reference": "reference.json",
+  "assets": [
+    {
+      "image": "generated-a.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-48b0-7691-b2ce-ca335bb0aee8\\exec-3f3d84eb-e40f-4679-bbf6-e96b790f1227.png",
+      "prompt": "Use case: precise-object-edit. Input image is the edit target, a crop of an existing Super C HD sidescroller. Produce ONE same-composition square high-detail transparent PNG, at least1254x1254. Change ONLY material rendering: restrained concrete aggregate, subtle pores and chipped stone, fine rust-red steel grain and surface wear. Preserve EVERY object's kind,count,position,size,shape,outline and color, including all piers, openings, ladders, blue wall marks and steel braces. Preserve every platform top, pit floor, step, wall edge and silhouette at EXACTLY identical proportional coordinates. Do NOT add/remove/replace ANY object; no new beams, rubble, windows, decorations, emblems, lights, characters, sky, scenery, text, watermarks or border. Keep original warm-gray concrete, muted rust-red steel, blue paint and original lighting. Transparent holes must remain transparent and in the same position. Ignore red/yellow/gray speckle artifacts in alpha margins: they are not objects. Realistic2.5D fine material detail, no redesign, no blur or sharpening-filter substitute. Keep entire crop square with no reframing. Keep the reference's transparent lower margin as well as its platform silhouette. Preserve all red braces and concrete feet exactly; do not bend or straighten them without a provided geometry instruction. Variant A: natural subtle material grain."
+    },
+    {
+      "image": "generated-b.png",
+      "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a2405f-48b0-7691-b2ce-ca335bb0aee8\\exec-467b5267-7c0e-49dd-ba7a-056ec572dc30.png",
+      "prompt": "Use case: precise-object-edit. Input image is the edit target, a crop of an existing Super C HD sidescroller. Produce ONE same-composition square high-detail transparent PNG, at least1254x1254. Change ONLY material rendering: restrained concrete aggregate, subtle pores and chipped stone, fine rust-red steel grain and surface wear. Preserve EVERY object's kind,count,position,size,shape,outline and color, including all piers, openings, ladders, blue wall marks and steel braces. Preserve every platform top, pit floor, step, wall edge and silhouette at EXACTLY identical proportional coordinates. Do NOT add/remove/replace ANY object; no new beams, rubble, windows, decorations, emblems, lights, characters, sky, scenery, text, watermarks or border. Keep original warm-gray concrete, muted rust-red steel, blue paint and original lighting. Transparent holes must remain transparent and in the same position. Ignore red/yellow/gray speckle artifacts in alpha margins: they are not objects. Realistic2.5D fine material detail, no redesign, no blur or sharpening-filter substitute. Keep entire crop square with no reframing. Keep the reference's transparent lower margin as well as its platform silhouette. Preserve all red braces and concrete feet exactly; do not bend or straighten them without a provided geometry instruction. Variant B: especially restrained microdetail and unchanged broad lighting."
+    }
+  ]
+}

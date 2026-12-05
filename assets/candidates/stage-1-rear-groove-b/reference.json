@@ -1,0 +1,22 @@
+{
+  "status": "候选",
+  "region": "stage-1-upper-continuous",
+  "rect": {
+    "x": 3104,
+    "y": 320,
+    "w": 272,
+    "h": 272
+  },
+  "out": "assets/candidates/stage-1-rear-groove-b",
+  "source": "/hdpack/scenes/world/stage-1-upper-continuous-v1.png",
+  "sourceRegistration": {
+    "x": 1728,
+    "y": 0,
+    "w": 1856,
+    "h": 960
+  },
+  "id": "stage-1-upper-continuous",
+  "referenceScale": 4,
+  "overlap": 8,
+  "scope": "Offline installed painting crop; optional existing local alignment. No ROM execution or new geometry evidence."
+}

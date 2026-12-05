@@ -1,5 +1,5 @@
 {
-  "status": "候选",
+  "status": "\u5019\u9009",
   "patches": [
     {
       "region": "stage-2-entry",
@@ -30,7 +30,127 @@
       "SSIM": 0.9163316396570231,
       "density": 5.225,
       "reference": "assets/candidates/stage-1-entry-refine/reference.json",
-      "scope": "Offline266 installed-painting edge samples max0.25, original alpha unchanged, border delta0. Native contact/fixed-enemy states/character screenshots pending; excluded from any automatic accepted preset."
+      "scope": "Offline266 installed-painting edge samples max0.25, original alpha unchanged, border delta0. Native contact/fixed-enemy states/character screenshots pending; excluded from any automatic accepted preset.",
+      "previewEligible": false,
+      "withdrawalReason": "Two fixed-frame seam checks still show patch-edge hairlines. Offline assets retained; rendering withheld pending compositing repair."
+    },
+    {
+      "id": "stage-1-entry-middle",
+      "region": "stage-1-entry",
+      "rect": {
+        "x": 304,
+        "y": 736,
+        "w": 240,
+        "h": 240
+      },
+      "image": "/hdpack/candidates/refine/stage-1-entry-middle.png",
+      "compositionAccepted": true,
+      "runtimeAccepted": false,
+      "visualAccepted": false,
+      "SSIM": 0.9299201546118817,
+      "density": 5.225,
+      "reference": "assets/candidates/stage-1-entry-middle/reference.json",
+      "preserveRects": [],
+      "scope": "Offline installed-painting composition/edge/seam checks only. Native contact, character inspection and intact/destroyed object state screenshots pending; no automatic accepted preset.",
+      "previewEligible": false,
+      "withdrawalReason": "Two fixed-frame seam checks still show patch-edge hairlines. Offline assets retained; rendering withheld pending compositing repair."
+    },
+    {
+      "id": "stage-1-entry-end",
+      "region": "stage-1-entry",
+      "rect": {
+        "x": 544,
+        "y": 736,
+        "w": 240,
+        "h": 240
+      },
+      "image": "/hdpack/candidates/refine/stage-1-entry-end.png",
+      "compositionAccepted": true,
+      "runtimeAccepted": false,
+      "visualAccepted": false,
+      "SSIM": 0.9395735384628773,
+      "density": 5.225,
+      "reference": "assets/candidates/stage-1-entry-end/reference.json",
+      "preserveRects": [],
+      "scope": "Offline installed-painting composition/edge/seam checks only. Native contact, character inspection and intact/destroyed object state screenshots pending; no automatic accepted preset.",
+      "previewEligible": false,
+      "withdrawalReason": "Two fixed-frame seam checks still show patch-edge hairlines. Offline assets retained; rendering withheld pending compositing repair."
+    },
+    {
+      "id": "stage-1-crest-detail",
+      "region": "stage-1-upper-continuous",
+      "rect": {
+        "x": 2080,
+        "y": 432,
+        "w": 240,
+        "h": 240
+      },
+      "image": "/hdpack/candidates/refine/stage-1-crest-detail.png",
+      "compositionAccepted": true,
+      "runtimeAccepted": false,
+      "visualAccepted": false,
+      "SSIM": 0.92840760441521,
+      "density": 5.225,
+      "reference": "assets/candidates/stage-1-crest-detail/reference.json",
+      "preserveRects": [],
+      "scope": "Offline installed-painting composition/edge/seam checks only. Native contact, character inspection and intact/destroyed object state screenshots pending; no automatic accepted preset.",
+      "previewEligible": false,
+      "withdrawalReason": "Two fixed-frame seam checks still show patch-edge hairlines. Offline assets retained; rendering withheld pending compositing repair."
+    },
+    {
+      "id": "stage-1-rear-groove-a",
+      "region": "stage-1-upper-continuous",
+      "rect": {
+        "x": 2320,
+        "y": 416,
+        "w": 272,
+        "h": 272
+      },
+      "image": "/hdpack/candidates/refine/stage-1-rear-groove-a.png",
+      "compositionAccepted": true,
+      "runtimeAccepted": false,
+      "visualAccepted": false,
+      "SSIM": 0.9218420706003027,
+      "density": 4.610294117647059,
+      "reference": "assets/candidates/stage-1-rear-groove-a/reference.json",
+      "preserveRects": [
+        {
+          "x": 2432,
+          "y": 480,
+          "w": 32,
+          "h": 64
+        },
+        {
+          "x": 2560,
+          "y": 480,
+          "w": 32,
+          "h": 64
+        }
+      ],
+      "scope": "Offline installed-painting composition/edge/seam checks only. Native contact, character inspection and intact/destroyed object state screenshots pending; no automatic accepted preset.",
+      "previewEligible": false,
+      "withdrawalReason": "Two fixed-frame seam checks still show patch-edge hairlines. Offline assets retained; rendering withheld pending compositing repair."
+    },
+    {
+      "id": "stage-1-rear-groove-b",
+      "region": "stage-1-upper-continuous",
+      "rect": {
+        "x": 3104,
+        "y": 320,
+        "w": 272,
+        "h": 272
+      },
+      "image": "/hdpack/candidates/refine/stage-1-rear-groove-b.png",
+      "compositionAccepted": true,
+      "runtimeAccepted": false,
+      "visualAccepted": false,
+      "SSIM": 0.9211585231435978,
+      "density": 4.610294117647059,
+      "reference": "assets/candidates/stage-1-rear-groove-b/reference.json",
+      "preserveRects": [],
+      "scope": "Offline installed-painting composition/edge/seam checks only. Native contact, character inspection and intact/destroyed object state screenshots pending; no automatic accepted preset.",
+      "previewEligible": false,
+      "withdrawalReason": "Two fixed-frame seam checks still show patch-edge hairlines. Offline assets retained; rendering withheld pending compositing repair."
     }
   ]
 }

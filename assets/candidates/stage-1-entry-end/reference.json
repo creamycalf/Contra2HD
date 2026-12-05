@@ -1,0 +1,22 @@
+{
+  "status": "候选",
+  "region": "stage-1-entry",
+  "rect": {
+    "x": 544,
+    "y": 736,
+    "w": 240,
+    "h": 240
+  },
+  "out": "assets/candidates/stage-1-entry-end",
+  "source": "/hdpack/scenes/world/stage-1-entry-candidate.png",
+  "sourceRegistration": {
+    "x": 0,
+    "y": 508,
+    "w": 1024,
+    "h": 512
+  },
+  "id": "stage-1-entry",
+  "referenceScale": 4,
+  "overlap": 8,
+  "scope": "Offline installed painting crop; optional existing local alignment. No ROM execution or new geometry evidence."
+}

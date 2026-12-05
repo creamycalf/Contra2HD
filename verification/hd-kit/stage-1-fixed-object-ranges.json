@@ -1,0 +1,68 @@
+{
+  "status": "\u5019\u9009",
+  "stage": 1,
+  "type": 32,
+  "source": [
+    "references/nes-super-c/src/bank-4.asm:level_1_enemy_screen_25/26",
+    "references/nes-super-c/src/bank-2.asm:wall_cannon_routine_00/wall_cannon_set_supertiles",
+    "references/nes-super-c/src/bank-3.asm:load_banks_update_enemy_supertiles",
+    "references/nes-super-c/src/bank-f.asm:update_nametable_supertile"
+  ],
+  "objects": [
+    {
+      "screen": 37,
+      "spawnByte": 9,
+      "spawnWorld": [
+        2456,
+        488
+      ],
+      "initializedWorld": [
+        2448,
+        496
+      ],
+      "preserveRect": {
+        "x": 2432,
+        "y": 480,
+        "w": 32,
+        "h": 64
+      }
+    },
+    {
+      "screen": 38,
+      "spawnByte": 1,
+      "spawnWorld": [
+        2584,
+        488
+      ],
+      "initializedWorld": [
+        2576,
+        496
+      ],
+      "preserveRect": {
+        "x": 2560,
+        "y": 480,
+        "w": 32,
+        "h": 64
+      }
+    },
+    {
+      "screen": 25,
+      "spawnByte": 143,
+      "spawnWorld": [
+        3064,
+        376
+      ],
+      "initializedWorld": [
+        3056,
+        384
+      ],
+      "preserveRect": {
+        "x": 3040,
+        "y": 368,
+        "w": 32,
+        "h": 64
+      }
+    }
+  ],
+  "derivation": "Level width14; spawn packed nibble positions +8; physical vertical screen stride240. Init x-8,y+8. Two32px supertile writes, second (+8,+24), tile origins aligned32. Full affected cell union retained for original-object ownership. Runtime intact/destroyed sampling still pending. Y origins are aligned within each240px physical screen, NOT by masking the whole world coordinate. Third cannon source:screen19."
+}

@@ -1,0 +1,166 @@
+{
+  "status": "\u5019\u9009",
+  "scope": "Opaque-region SSIM, distributed strong structure gradient profiles relative to installed painting only. Original alpha retained;8px feather borders. ROM contact, fixed-enemy state exclusions, character contact and full stage seams still require evidence; not runtime acceptance.",
+  "reference": {
+    "status": "\u5019\u9009",
+    "region": "stage-1-upper-continuous",
+    "rect": {
+      "x": 2320,
+      "y": 416,
+      "w": 272,
+      "h": 272
+    },
+    "out": "assets/candidates/stage-1-rear-groove-a",
+    "source": "/hdpack/scenes/world/stage-1-upper-continuous-v1.png",
+    "sourceRegistration": {
+      "x": 1728,
+      "y": 0,
+      "w": 1856,
+      "h": 960
+    },
+    "id": "stage-1-upper-continuous",
+    "referenceScale": 4,
+    "overlap": 8,
+    "scope": "Offline installed painting crop; optional existing local alignment. No ROM execution or new geometry evidence.",
+    "preserveRects": [
+      {
+        "x": 2432,
+        "y": 480,
+        "w": 32,
+        "h": 64
+      },
+      {
+        "x": 2560,
+        "y": 480,
+        "w": 32,
+        "h": 64
+      }
+    ]
+  },
+  "reports": [
+    {
+      "source": "generated-a.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "density": 4.610294117647059,
+      "sha256": "dd80ae00a33007f56c0f78353fa0dbcb6db0d67345a2dd0b8d3b1f6f29f8935b",
+      "tested": [
+        {
+          "gain": 1,
+          "SSIM": 0.5311333166800862,
+          "edges": {
+            "samples": 112,
+            "maxError": 1.75,
+            "minimumCorrelation": 0.1938642941602576
+          }
+        },
+        {
+          "gain": 0.75,
+          "SSIM": 0.6389789342342648,
+          "edges": {
+            "samples": 112,
+            "maxError": 1.25,
+            "minimumCorrelation": 0.3673498496989493
+          }
+        },
+        {
+          "gain": 0.5,
+          "SSIM": 0.7721726060568145,
+          "edges": {
+            "samples": 112,
+            "maxError": 1.0,
+            "minimumCorrelation": 0.6326405734763213
+          }
+        },
+        {
+          "gain": 0.35,
+          "SSIM": 0.8598206578771971,
+          "edges": {
+            "samples": 112,
+            "maxError": 0.5,
+            "minimumCorrelation": 0.7521710709035083
+          }
+        },
+        {
+          "gain": 0.25,
+          "SSIM": 0.9159537855300606,
+          "edges": {
+            "samples": 112,
+            "maxError": 0.25,
+            "minimumCorrelation": 0.8564728425553542
+          }
+        }
+      ],
+      "compositionAccepted": true,
+      "output": "backplate-a.png",
+      "boundaryMaxChannelDifference": 0.0,
+      "boundaryMaxLuminanceDifference": 0.0,
+      "alphaMaxDifference": 0,
+      "fixedObjectScope": "Generated empty backplate in independent object cells; composition measurements exclude these cells. Runtime clips these cells out and preserves installed object appearance. Intact/destroyed verification pending."
+    },
+    {
+      "source": "generated-b.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "density": 4.610294117647059,
+      "sha256": "08e6c885123c0fd074f560c9c758684056eb7d00e66d0704f4e7f87cd3ea2f65",
+      "tested": [
+        {
+          "gain": 1,
+          "SSIM": 0.5527930255418365,
+          "edges": {
+            "samples": 112,
+            "maxError": 0.75,
+            "minimumCorrelation": 0.36768930696420954
+          }
+        },
+        {
+          "gain": 0.75,
+          "SSIM": 0.6587319810832175,
+          "edges": {
+            "samples": 112,
+            "maxError": 0.75,
+            "minimumCorrelation": 0.4691533355513364
+          }
+        },
+        {
+          "gain": 0.5,
+          "SSIM": 0.7867086259780287,
+          "edges": {
+            "samples": 112,
+            "maxError": 0.5,
+            "minimumCorrelation": 0.6397731903094726
+          }
+        },
+        {
+          "gain": 0.35,
+          "SSIM": 0.8694318735720199,
+          "edges": {
+            "samples": 112,
+            "maxError": 0.5,
+            "minimumCorrelation": 0.7768477211000439
+          }
+        },
+        {
+          "gain": 0.25,
+          "SSIM": 0.9218420706003027,
+          "edges": {
+            "samples": 112,
+            "maxError": 0.25,
+            "minimumCorrelation": 0.8650786344290368
+          }
+        }
+      ],
+      "compositionAccepted": true,
+      "output": "backplate-b.png",
+      "boundaryMaxChannelDifference": 0.0,
+      "boundaryMaxLuminanceDifference": 0.0,
+      "alphaMaxDifference": 0,
+      "fixedObjectScope": "Generated empty backplate in independent object cells; composition measurements exclude these cells. Runtime clips these cells out and preserves installed object appearance. Intact/destroyed verification pending."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "status": "\u5019\u9009",
+  "scope": "Opaque-region SSIM, distributed strong structure gradient profiles relative to installed painting only. Original alpha retained;8px feather borders. ROM contact, fixed-enemy state exclusions, character contact and full stage seams still require evidence; not runtime acceptance.",
+  "reference": {
+    "status": "\u5019\u9009",
+    "region": "stage-1-upper-continuous",
+    "rect": {
+      "x": 3104,
+      "y": 320,
+      "w": 272,
+      "h": 272
+    },
+    "out": "assets/candidates/stage-1-rear-groove-b",
+    "source": "/hdpack/scenes/world/stage-1-upper-continuous-v1.png",
+    "sourceRegistration": {
+      "x": 1728,
+      "y": 0,
+      "w": 1856,
+      "h": 960
+    },
+    "id": "stage-1-upper-continuous",
+    "referenceScale": 4,
+    "overlap": 8,
+    "scope": "Offline installed painting crop; optional existing local alignment. No ROM execution or new geometry evidence."
+  },
+  "reports": [
+    {
+      "source": "generated-a.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "density": 4.610294117647059,
+      "sha256": "1b86dabbeee4f256d498ddba3dbe12843936a0df63cbbb86324e7f2d33000391",
+      "tested": [
+        {
+          "gain": 1,
+          "SSIM": 0.45752416408546526,
+          "edges": {
+            "samples": 73,
+            "maxError": 1.5,
+            "minimumCorrelation": 0.4803746026543694
+          }
+        },
+        {
+          "gain": 0.75,
+          "SSIM": 0.5742997147100096,
+          "edges": {
+            "samples": 73,
+            "maxError": 1.0,
+            "minimumCorrelation": 0.5498472466945846
+          }
+        },
+        {
+          "gain": 0.5,
+          "SSIM": 0.7251537599072252,
+          "edges": {
+            "samples": 73,
+            "maxError": 0.5,
+            "minimumCorrelation": 0.6809786795745565
+          }
+        },
+        {
+          "gain": 0.35,
+          "SSIM": 0.8283165403533937,
+          "edges": {
+            "samples": 73,
+            "maxError": 0.5,
+            "minimumCorrelation": 0.7829674192544293
+          }
+        },
+        {
+          "gain": 0.25,
+          "SSIM": 0.8962381854873486,
+          "edges": {
+            "samples": 73,
+            "maxError": 0.25,
+            "minimumCorrelation": 0.8657513586896536
+          }
+        }
+      ],
+      "compositionAccepted": false
+    },
+    {
+      "source": "generated-b.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "density": 4.610294117647059,
+      "sha256": "347d28c36bb1b179ca9a89a475822505f8c0d186e2e11b1fd74dbcc22aca2ddb",
+      "tested": [
+        {
+          "gain": 1,
+          "SSIM": 0.5271801464250284,
+          "edges": {
+            "samples": 73,
+            "maxError": 1.25,
+            "minimumCorrelation": 0.495518416757535
+          }
+        },
+        {
+          "gain": 0.75,
+          "SSIM": 0.6420349124311602,
+          "edges": {
+            "samples": 73,
+            "maxError": 1.25,
+            "minimumCorrelation": 0.46022708300779874
+          }
+        },
+        {
+          "gain": 0.5,
+          "SSIM": 0.7794918538577036,
+          "edges": {
+            "samples": 73,
+            "maxError": 0.25,
+            "minimumCorrelation": 0.6660620841483349
+          }
+        },
+        {
+          "gain": 0.35,
+          "SSIM": 0.866743656731874,
+          "edges": {
+            "samples": 73,
+            "maxError": 0.25,
+            "minimumCorrelation": 0.8319786938425491
+          }
+        },
+        {
+          "gain": 0.25,
+          "SSIM": 0.9211585231435978,
+          "edges": {
+            "samples": 73,
+            "maxError": 0.25,
+            "minimumCorrelation": 0.9074561540926722
+          }
+        }
+      ],
+      "compositionAccepted": true,
+      "output": "detail-b.png",
+      "boundaryMaxChannelDifference": 0.0,
+      "boundaryMaxLuminanceDifference": 0.0,
+      "alphaMaxDifference": 0
+    }
+  ]
+}
