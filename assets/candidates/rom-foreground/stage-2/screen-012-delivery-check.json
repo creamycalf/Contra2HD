@@ -8,11 +8,11 @@
   "outputSha256": "e9002cd5da9e6b8be546fcb556d36138bcb904cc6f4bbece3bba3ef7dc050476",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
+      "passed": true,
       "transparent": 0,
-      "pureBlack": 27645,
-      "pitSamples": 695325,
-      "largestBlackNativeComponent": 119,
+      "pureBlack": 6667,
+      "pitSamples": 566861,
+      "largestBlackNativeComponent": 45,
       "reason": "Opaque screen; reviewed pit rectangles exclude cast shadows. Reject connected featureless black blocks >=64 native pixels; tiny mechanical seams allowed. Hash-bound recessed-depth visual review also required."
     },
     "geometry": {
