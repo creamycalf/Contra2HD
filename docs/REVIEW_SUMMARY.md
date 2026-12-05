@@ -6,8 +6,8 @@
 | 关卡 | 当前进展 | 当前 / 新版对比 |
 |---|---|---|
 | 1 | 候选：五块补绘首轮10张，离线密度4.610~5.225、SSIM0.921~0.940、856结构采样≤0.25；实际边界仍有细线，否定本轮渲染接入，已撤下预览。塔楼线性校正保留 | [六组对比](../output/stage-1-batch-review-corrected/index.html)；[站立接缝](../output/stage-1-batch-review-corrected/solo-564-on.png) / [炮台摧毁](../output/stage-1-batch-review-corrected/coop-3285-on.png) |
-| 2 | 候选：室内基地，饱和钴蓝/橄榄绿地板、暖象牙亮边、深蓝阴影；已处理17屏，17屏结构检查候选。000~003旧回退作废，按原版遮罩校正及边缘带局部重绘；俯视界线p95≤2/最大≤3，整关未完成，默认关闭 | [原版](../assets/candidates/rom-foreground/stage-2/screen-016-rom.png) / [现有](../output/fullscreen-art-bases-clean/stage-2/screen-016-base.png) / [新版](../assets/candidates/rom-foreground/stage-2/screen-016-aligned.png)；[三联图](../assets/candidates/rom-foreground/stage-2/screen-016-comparison.png) |
-| 3 | 未开始：本轮整关美术批量处理；既有水流/树叶动态保留 | 待本轮产出 |
+| 2 | 候选：17屏近景首遍存稿，钴蓝→橄榄绿基地、暖象牙亮边/深色阴影；000~003已撤销灰调回退并按ROM遮罩修正，15屏完成边缘带编辑，004阈值≤1，005无墙界。已统一轻调饱和度/对比度；边界数字为墙层alpha测量，材质条纹/接缝/密度及整关覆盖留最后验，默认关闭 | [整关缩略](../assets/candidates/rom-foreground/stage-2/world-thumbnail.png) / [17屏](../assets/candidates/rom-foreground/stage-2/contact-sheet.png)；原版/现有/新版：[入口](../assets/candidates/rom-foreground/stage-2/screen-000-comparison.png) / [蓝绿](../assets/candidates/rom-foreground/stage-2/screen-004-comparison.png) / [墙界](../assets/candidates/rom-foreground/stage-2/screen-007-comparison.png) / [桥面](../assets/candidates/rom-foreground/stage-2/screen-012-comparison.png) |
+| 3 | 制作中：原版浓绿丛林，明亮绿色草地与有色深绿暗部，近景暖色亮边；先做关键屏000，远中景沿用现有图 | [原版](../assets/candidates/rom-foreground/stage-3/screen-000-rom.png) / [现有](../output/fullscreen-art-bases-clean/stage-3/screen-000-base.png) / 新版待生成 |
 | 4 | 未开始：本轮整关美术批量处理 | 待本轮产出 |
 | 5 | 未开始：本轮整关美术批量处理 | 待本轮产出 |
 | 6 | 未开始：本轮俯视地形批量处理，维持巢穴暗调 | 待本轮产出 |

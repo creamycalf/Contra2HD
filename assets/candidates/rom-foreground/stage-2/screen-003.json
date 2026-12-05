@@ -43,7 +43,7 @@
     "assets\\candidates\\rom-foreground\\stage-2\\screen-003-check-2.json",
     "assets\\candidates\\rom-foreground\\stage-2\\screen-003-mask-check.json"
   ],
-  "selected": "assets\\candidates\\rom-foreground\\stage-2\\screen-003-aligned.png",
+  "selected": "assets/candidates/rom-foreground/stage-2/screen-003-grade.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "maskCorrection": {
@@ -52,5 +52,10 @@
     "edgeBand": "screen-003-edge-band.png",
     "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
     "status": "边缘带已重绘并复核"
+  },
+  "stageGrade": {
+    "saturation": 1.03,
+    "contrast": 1.02,
+    "method": "One shared stage grade after assembly; keep blue/olive original zones and source art intact"
   }
 }
