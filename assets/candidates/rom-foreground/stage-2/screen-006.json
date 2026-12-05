@@ -90,7 +90,7 @@
     "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
     "status": "边缘带已重绘并复核"
   },
-  "selected": "assets/candidates/rom-foreground/stage-2/screen-006-delivery.png",
+  "selected": "assets/candidates/rom-foreground/stage-2/screen-006-grade.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "stageGrade": {
@@ -102,6 +102,8 @@
   "deliveryPassed": false,
   "transparencyRepair": {
     "source": "assets/candidates/rom-foreground/stage-2/screen-006-grade.png",
-    "sourceSha256": "1cd38c5f30eb3381eba261ab48807e2c5a3ee2fc3162a743fdb8a10dd123f915"
-  }
+    "sourceSha256": "1cd38c5f30eb3381eba261ab48807e2c5a3ee2fc3162a743fdb8a10dd123f915",
+    "superseded": "23:10 revision: opaque depth inpaint required"
+  },
+  "deliveryRevision": "2026-12-05 23:10"
 }
