@@ -1,0 +1,66 @@
+{
+  "stage": 2,
+  "id": "screen-016",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-2/screen-016-grade.png",
+  "inputSha256": "f478f222a6394373400d49b8b7d6e61ab83b877b4e6821a64a4fec910a7efc80",
+  "output": "assets/candidates/rom-foreground/stage-2/screen-016-delivery.png",
+  "outputSha256": "e9f963d3710ebab4f8a47731eff8edf0d0e39524e5207baf20206bc85f0269be",
+  "checks": {
+    "transparentHoles": {
+      "passed": true,
+      "opaqueBefore": 176445,
+      "opaqueAfter": 0,
+      "nativeHoles": 22614,
+      "source": "output/whole-level-maps/physical-solo/stage-2-observed.png",
+      "featherNativePixels": 0
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [
+        [
+          70,
+          90,
+          108,
+          116
+        ]
+      ],
+      "fixedCandidates": []
+    },
+    "palette": {
+      "passed": false,
+      "candidate": {
+        "saturation": 0.9773948127891474,
+        "brightness": 0.17788015395368645,
+        "samples": 912577
+      },
+      "key": {
+        "saturation": 0.7915720945369016,
+        "brightness": 0.36836649517284487,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-2/screen-000-grade.png"
+    },
+    "density": {
+      "passed": false,
+      "effectiveDensity": 0,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-2/screen-016-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
