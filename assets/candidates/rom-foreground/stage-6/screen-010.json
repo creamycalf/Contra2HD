@@ -1,0 +1,119 @@
+{
+  "id": "screen-010",
+  "stage": 6,
+  "frame": 57126,
+  "key": "6/0/5/3",
+  "rect": {
+    "x": 8,
+    "y": 1150,
+    "w": 240,
+    "h": 224
+  },
+  "view": "overhead",
+  "fixedCandidates": [
+    {
+      "type": 96,
+      "state": 3,
+      "code": 130,
+      "x": 224,
+      "y": 1169
+    },
+    {
+      "type": 96,
+      "state": 4,
+      "code": 131,
+      "x": 185,
+      "y": 1233
+    },
+    {
+      "type": 96,
+      "state": 4,
+      "code": 131,
+      "x": 71,
+      "y": 1233
+    },
+    {
+      "type": 0,
+      "state": 3,
+      "code": 10,
+      "x": 208,
+      "y": 1355
+    },
+    {
+      "type": 0,
+      "state": 3,
+      "code": 9,
+      "x": 134,
+      "y": 1315
+    },
+    {
+      "type": 96,
+      "state": 3,
+      "code": 130,
+      "x": 32,
+      "y": 1169
+    },
+    {
+      "type": 96,
+      "state": 4,
+      "code": 131,
+      "x": 188,
+      "y": 1283
+    },
+    {
+      "type": 96,
+      "state": 4,
+      "code": 130,
+      "x": 156,
+      "y": 1335
+    },
+    {
+      "type": 96,
+      "state": 4,
+      "code": 131,
+      "x": 163,
+      "y": 1312
+    },
+    {
+      "type": 96,
+      "state": 4,
+      "code": 130,
+      "x": 51,
+      "y": 1289
+    }
+  ],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-6-observed.png",
+  "status": "候选待校正审看",
+  "original": "assets/candidates/rom-foreground/stage-6/screen-010-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-6/screen-010-base.png",
+  "coverage": 1,
+  "previewEligible": false,
+  "attempts": 1,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-6-coverage.png",
+  "layoutAgreement": 0.5161644345238096,
+  "selected": "assets\\candidates\\rom-foreground\\stage-6\\screen-010-generated-1.png",
+  "deliveryPassed": false,
+  "defaultEnabled": false,
+  "generation": {
+    "tool": "built-in image_gen",
+    "source": "assets\\candidates\\rom-foreground\\stage-6\\screen-010-generated-1.png",
+    "sha256": "ffbce79466db1985a472b93b510458bb79fc79581bea2defb5722b5a2694dffe",
+    "sourceWidth": 1298,
+    "sourceHeight": 1212,
+    "references": [
+      "assets/candidates/rom-foreground/stage-6/screen-010-rom.png",
+      "assets\\candidates\\rom-foreground\\stage-6\\screen-000-depth-edit.png",
+      "assets/style-reference/ref-energy-industrial.png"
+    ],
+    "scope": "按修订整屏含深处生成，不透明，不拆层；未接入"
+  },
+  "deliveryEvidence": {
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    }
+  },
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-010-delivery-check.json"
+}
