@@ -6,7 +6,7 @@
 | 关卡 | 当前进展 | 当前 / 新版对比 |
 |---|---|---|
 | 1 | 候选：五块补绘首轮10张，离线密度4.610~5.225、SSIM0.921~0.940、856结构采样≤0.25；实际边界仍有细线，否定本轮渲染接入，已撤下预览。塔楼线性校正保留 | [六组对比](../output/stage-1-batch-review-corrected/index.html)；[站立接缝](../output/stage-1-batch-review-corrected/solo-564-on.png) / [炮台摧毁](../output/stage-1-batch-review-corrected/coop-3285-on.png) |
-| 2 | 候选：室内基地，饱和钴蓝/橄榄绿地板、暖象牙亮边、深蓝阴影；已处理11屏，11屏结构检查候选。000~003旧回退作废，按原版遮罩校正及边缘带局部重绘；俯视界线p95≤2/最大≤3，整关未完成，默认关闭 | [原版](../assets/candidates/rom-foreground/stage-2/screen-010-rom.png) / [现有](../output/fullscreen-art-bases-clean/stage-2/screen-010-base.png) / [新版](../assets/candidates/rom-foreground/stage-2/screen-010-aligned.png)；[三联图](../assets/candidates/rom-foreground/stage-2/screen-010-comparison.png) |
+| 2 | 候选：室内基地，饱和钴蓝/橄榄绿地板、暖象牙亮边、深蓝阴影；已处理12屏，12屏结构检查候选。000~003旧回退作废，按原版遮罩校正及边缘带局部重绘；俯视界线p95≤2/最大≤3，整关未完成，默认关闭 | [原版](../assets/candidates/rom-foreground/stage-2/screen-011-rom.png) / [现有](../output/fullscreen-art-bases-clean/stage-2/screen-011-base.png) / [新版](../assets/candidates/rom-foreground/stage-2/screen-011-aligned.png)；[三联图](../assets/candidates/rom-foreground/stage-2/screen-011-comparison.png) |
 | 3 | 未开始：本轮整关美术批量处理；既有水流/树叶动态保留 | 待本轮产出 |
 | 4 | 未开始：本轮整关美术批量处理 | 待本轮产出 |
 | 5 | 未开始：本轮整关美术批量处理 | 待本轮产出 |
