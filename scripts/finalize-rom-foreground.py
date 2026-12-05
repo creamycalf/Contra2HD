@@ -18,7 +18,7 @@ for q in sorted(root.glob('screen-???.json')):
  z=json.loads(q.read_text(encoding='utf-8'))
  if z.get('selected'):completed.append(z)
 nextpath=Path('docs/NEXT.md');lines=nextpath.read_text(encoding='utf-8').splitlines();lines=[l for l in lines if not l.startswith('当前：')]
-lines.insert(5,f"当前：第{stage}关已处理{len(completed)}屏（{sum(z['status']=='候选' for z in completed)}候选，其余保留底图）；最近{sid}，尝试{m['attempts']}次；逐屏清单assets/candidates/rom-foreground/stage-{stage}。");nextpath.write_text('\n'.join(lines)+'\n',encoding='utf-8')
+lines.insert(5,f"当前：第{stage}关已处理{len(completed)}屏（{sum(z['status']=='候选' for z in completed)}候选，{sum(z['status']=='保留底图' for z in completed)}保留底图）；最近{sid}，尝试{m['attempts']}次；逐屏清单assets/candidates/rom-foreground/stage-{stage}。");nextpath.write_text('\n'.join(lines)+'\n',encoding='utf-8')
 review=Path('docs/REVIEW_SUMMARY.md');text=review.read_text(encoding='utf-8');rows=text.splitlines()
 for i,line in enumerate(rows):
  if line.startswith(f'| {stage} |'):
@@ -28,6 +28,7 @@ paths=[str(p),*checks,str(root/f'{sid}-provenance.json'),'docs/NEXT.md','docs/RE
 paths=[s for s in dict.fromkeys(paths) if Path(s).exists()]
 paths += [str(q) for q in Path('scripts').glob('*rom*foreground*') if q.is_file()]
 paths += [str(q) for q in Path('scripts').glob('*rom*mask*') if q.is_file()]
+paths += ['scripts/finish-rom-wall-edge.py']
 subprocess.run(['git','-c','core.fsmonitor=false','add','--',*paths],check=True)
 subprocess.run(['git','-c','core.fsmonitor=false','commit','-m',f'art: stage {stage} {sid} '+('foreground candidate' if passed else 'retain base after two geometry failures')],check=True)
 print(m['status'],p)
