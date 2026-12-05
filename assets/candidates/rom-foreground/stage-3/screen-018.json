@@ -21,13 +21,24 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "未开始",
+  "status": "整屏待校正拆层",
   "original": "assets/candidates/rom-foreground/stage-3/screen-018-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-018-base.png",
   "coverage": 0.9993303571428571,
   "previewEligible": false,
-  "attempts": 0,
+  "attempts": 1,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-3-coverage.png",
-  "layoutAgreement": 0.8543667634576726
+  "layoutAgreement": 0.8543667634576726,
+  "generatedFull": "assets/candidates/rom-foreground/stage-3/screen-018-full.png",
+  "deliveryPassed": false,
+  "generation": {
+    "tool": "built-in image_gen",
+    "references": [
+      "assets/candidates/rom-foreground/stage-3/screen-018-rom.png",
+      "assets/candidates/rom-foreground/stage-3/screen-000-full.png",
+      "assets/style-reference/ref-waterfall-nature.png"
+    ],
+    "brief": "Full opaque scene; exact original rock/metal terrain, no added foreground platforms; recessed canyon forest in same light."
+  }
 }
