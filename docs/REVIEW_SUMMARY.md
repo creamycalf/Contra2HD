@@ -8,7 +8,7 @@
 |---|---|---|
 | 1 | 候选：五块补绘首轮10张，离线密度4.610~5.225、SSIM0.921~0.940、856结构采样≤0.25；实际边界仍有细线，否定本轮渲染接入，已撤下预览。塔楼线性校正保留 | [六组对比](../output/stage-1-batch-review-corrected/index.html)；[站立接缝](../output/stage-1-batch-review-corrected/solo-564-on.png) / [炮台摧毁](../output/stage-1-batch-review-corrected/coop-3285-on.png) |
 | 2 | 17屏空洞/不透明复查通过，已处理AUDIT第1条；011/012补深坑，015/016补上沿深处，004恢复既有RGB不透明。自查：未整体通过，几何/固定对象证据及部分配色仍缺；拼接纹理重复、跨屏细线留待末轮统一 | [整关缩略](../assets/candidates/rom-foreground/stage-2/world-thumbnail.png) / [17屏](../assets/candidates/rom-foreground/stage-2/contact-sheet.png) / [011三联](../assets/candidates/rom-foreground/stage-2/screen-011-delivery-comparison.png) / [012三联](../assets/candidates/rom-foreground/stage-2/screen-012-delivery-comparison.png) |
-| 3 | 明亮浓绿丛林，暖金亮边与深蓝绿阴影；000整屏同光照生成，已拆层并局部补画16像素；自查：轮廓验收未完成，其余制作中 | [000合成审看](../assets/candidates/rom-foreground/stage-3/screen-000-layer-review.png) / [三联](../assets/candidates/rom-foreground/stage-3/screen-000-delivery-comparison.png) |
+| 3 | 明亮浓绿丛林、暖金亮边、深蓝绿阴影；15屏整屏存稿（000、005~016、018~019），未交付；000拆层补画16像素，mask待验；005画风需补绘。自查：未完成；429额度耗尽，017及后续受阻 | [000合成](../assets/candidates/rom-foreground/stage-3/screen-000-layer-review.png) / [三联](../assets/candidates/rom-foreground/stage-3/screen-000-delivery-comparison.png) / [存稿清单](../assets/candidates/rom-foreground/stage-3/review.json) |
 | 4 | 未开始：本轮整关美术批量处理 | 待本轮产出 |
 | 5 | 未开始：本轮整关美术批量处理 | 待本轮产出 |
 | 6 | 未开始：本轮俯视地形批量处理，维持巢穴暗调 | 待本轮产出 |

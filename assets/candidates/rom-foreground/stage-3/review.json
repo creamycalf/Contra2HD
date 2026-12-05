@@ -1,0 +1,86 @@
+{
+  "stage": 3,
+  "prepared": 26,
+  "fullSceneFiles": [
+    {
+      "id": "screen-000",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-000-full.png",
+      "status": "整屏候选待拆层"
+    },
+    {
+      "id": "screen-005",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-005-full.png",
+      "status": "画风需补绘"
+    },
+    {
+      "id": "screen-006",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-006-full.png",
+      "status": "整屏待校正拆层"
+    },
+    {
+      "id": "screen-007",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-007-full.png",
+      "status": "整屏待校正拆层"
+    },
+    {
+      "id": "screen-008",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-008-full.png",
+      "status": "整屏待校正拆层"
+    },
+    {
+      "id": "screen-009",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-009-full.png",
+      "status": "整屏待校正拆层"
+    },
+    {
+      "id": "screen-010",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-010-full.png",
+      "status": "整屏待校正拆层"
+    },
+    {
+      "id": "screen-011",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-011-full.png",
+      "status": "整屏待校正拆层"
+    },
+    {
+      "id": "screen-012",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-012-full.png",
+      "status": "整屏待校正拆层"
+    },
+    {
+      "id": "screen-013",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-013-full.png",
+      "status": "整屏待校正拆层"
+    },
+    {
+      "id": "screen-014",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-014-full.png",
+      "status": "整屏待校正拆层"
+    },
+    {
+      "id": "screen-015",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-015-full.png",
+      "status": "整屏待校正拆层"
+    },
+    {
+      "id": "screen-016",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-016-full.png",
+      "status": "整屏待校正拆层"
+    },
+    {
+      "id": "screen-018",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-018-full.png",
+      "status": "整屏待校正拆层"
+    },
+    {
+      "id": "screen-019",
+      "path": "assets/candidates/rom-foreground/stage-3/screen-019-full.png",
+      "status": "整屏待校正拆层"
+    }
+  ],
+  "unassignedBatch": "batch-001-004-provenance.json",
+  "deliveryPassed": 0,
+  "generationBlocked": "HTTP429 usage_limit_reached",
+  "defaultEnabled": false,
+  "scope": "Partial generation inventory only; no complete-stage, geometry or gameplay acceptance. 000 mask provisional and 005 style failed."
+}

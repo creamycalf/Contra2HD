@@ -1,18 +1,20 @@
 # 窗口A进度
 日期：2026-12-06
 第2、3关按规格第二、三节执行（已重读23:10修订）。
-公共脚本已提交：check-foreground-delivery.mjs、split-foreground-layers.mjs；2/6关禁止--fix-alpha。
-检查：node scripts/check-foreground-delivery.mjs <关> [screen-NNN]；非零退出表示未全部通过。
-拆层：node scripts/split-foreground-layers.mjs <screen.json> <整屏.png> <原生地形mask.png> [远景局部补画.png]。
-拆层先输出白色16像素补画带；图像模型编辑后再次运行才记录补画完成；须核对遮罩，不能将装饰树当落脚面。
-俯视关deliveryEvidence.depthInpaintWorldRects标注深坑，depthReview绑定候选哈希；阴影不计空洞。
-第2关17屏恢复不透明选择并复查；011/012仅纯黑空洞遮罩补画深处，桥面外像素锁定。
 已处理AUDIT第1条：17屏空洞/不透明复查通过；011/012补深坑，015/016补上沿深处，004恢复既有RGB不透明。
-第2关整体仍有geometry/fixedObjects证据缺项及部分palette失败，全部默认关闭；不得称整屏已交付。
-第3关基调：明亮浓绿丛林，暖金亮边，深蓝绿阴影；000整屏已生成、拆层、补画16像素并离线合成审看。
-第3关000轮廓mask为暂定平地范围，未完成原版轮廓验收，deliveryPassed=false。
-第3关001~004批次并发返回未保留屏号映射；本地exec图片及batch-001-004-provenance.json保留，禁止盲选。
-第3关005~008整屏已落盘并逐屏提交（005风格需补绘）；009~016整屏生成中，屏号映射已存。
-后续仍为第3→4→5→1关整屏含远景，不另做旧远景。
-源码/清单具体路径提交；图片仅本地；未启动游戏或服务器。
-Git post-commit的LFS shell遇系统对象访问错误，但提交已入HEAD；确认log后不重复提交。
+第2关已打开更新的整关缩略和17屏表自查；全交付仍未通过：geometry/fixedObjects证据缺项、部分palette失败及拼接纹理问题。
+交付脚本已提交：node scripts/check-foreground-delivery.mjs <关> [screen-NNN]；非零表示未全通过。
+2/6关禁止--fix-alpha与拆层；depthInpaintWorldRects标注真实深坑，阴影/岩缝另辨，depthReview绑定候选哈希。
+拆层脚本已提交：node scripts/split-foreground-layers.mjs <screen.json> <整屏.png> <原生地形mask.png> [远景局部补画.png]。
+首次拆层输出16原生像素补画带，图像模型局部编辑后再次运行；视差比例≤25%、最大位移≤16。
+脚本需真实结构ownership mask和哈希绑定审看，缺证据保留失败；不凭旧墙层指标宣称全通过。
+第3关基调：明亮浓绿丛林，暖金亮边、深蓝绿阴影；近远景一起生成。
+第3关已保存15屏整屏稿：000、005~016、018~019；全部未交付，005画风需补绘，其余待校正/拆层。
+000已拆层和局部补画16像素并合成审看；mask暂定，轮廓验收未完成；羽化28556样本仅有2黑/2白孤立像素，无连续边带。
+001~004四张并发返回未保留屏号映射，本地exec图和batch-001-004-provenance.json保留；禁止盲选或宣称通过。
+生图阻塞：HTTP429 usage_limit_reached；017无返回图，020~024批次中断无确认产物，025未生成。
+下一步：额度恢复后完成第3关校正/局部边缘补绘/拆层/背景补画与逐屏清单，再第4→5→1关整屏含远景。
+第4/5关仅保留先前裁好的ROM清单，第1关尚未重画；未启动游戏/服务器、未接入正式素材。
+图片仅本地；源码/清单按具体路径提交，不处理B目录和其NEXT/REVIEW。
+Git post-commit的LFS shell报系统对象访问错误，但提交已进入HEAD；先看log，不重复提交。
+API/CLI备用需用户明确选择并配置密钥；未自动切换。
