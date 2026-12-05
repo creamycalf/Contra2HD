@@ -1,0 +1,95 @@
+{
+  "stage": 6,
+  "id": "screen-012",
+  "passed": false,
+  "input": "assets\\candidates\\rom-foreground\\stage-6\\screen-012-generated-1.png",
+  "inputSha256": "fef99ae8ee56944612398c49ccf09159d9136724039c93f36e92a9639a146b58",
+  "output": "assets\\candidates\\rom-foreground\\stage-6\\screen-012-generated-1.png",
+  "outputSha256": "fef99ae8ee56944612398c49ccf09159d9136724039c93f36e92a9639a146b58",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "transparent": 0,
+      "pureBlack": 0,
+      "pitSamples": 0,
+      "largestBlackNativeComponent": 0,
+      "reason": "Opaque screen; reviewed pit rectangles exclude cast shadows. Reject connected featureless black blocks >=64 native pixels; tiny mechanical seams allowed. Hash-bound recessed-depth visual review also required."
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 36,
+          "state": 2,
+          "code": 122,
+          "x": 166,
+          "y": 941
+        },
+        {
+          "type": 113,
+          "state": 2,
+          "code": 0,
+          "x": 24,
+          "y": 759
+        },
+        {
+          "type": 96,
+          "state": 4,
+          "code": 131,
+          "x": 145,
+          "y": 946
+        },
+        {
+          "type": 96,
+          "state": 4,
+          "code": 131,
+          "x": 36,
+          "y": 969
+        },
+        {
+          "type": 96,
+          "state": 3,
+          "code": 130,
+          "x": 32,
+          "y": 976
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.8798073840072362,
+        "brightness": 0.35979531402734183,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.7023707024724497,
+        "brightness": 0.34223953801081247,
+        "samples": 1573176
+      },
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-6\\screen-000-aligned.png"
+    },
+    "density": {
+      "passed": true,
+      "effectiveDensity": 5.408333333333333,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-6/screen-012-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}

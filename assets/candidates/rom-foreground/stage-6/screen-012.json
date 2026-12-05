@@ -1,0 +1,84 @@
+{
+  "id": "screen-012",
+  "stage": 6,
+  "frame": 57554,
+  "key": "6/0/3/3",
+  "rect": {
+    "x": 8,
+    "y": 765,
+    "w": 240,
+    "h": 224
+  },
+  "view": "overhead",
+  "fixedCandidates": [
+    {
+      "type": 36,
+      "state": 2,
+      "code": 122,
+      "x": 166,
+      "y": 941
+    },
+    {
+      "type": 113,
+      "state": 2,
+      "code": 0,
+      "x": 24,
+      "y": 759
+    },
+    {
+      "type": 96,
+      "state": 4,
+      "code": 131,
+      "x": 145,
+      "y": 946
+    },
+    {
+      "type": 96,
+      "state": 4,
+      "code": 131,
+      "x": 36,
+      "y": 969
+    },
+    {
+      "type": 96,
+      "state": 3,
+      "code": 130,
+      "x": 32,
+      "y": 976
+    }
+  ],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-6-observed.png",
+  "status": "候选待校正审看",
+  "original": "assets/candidates/rom-foreground/stage-6/screen-012-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-6/screen-012-base.png",
+  "coverage": 1,
+  "previewEligible": false,
+  "attempts": 1,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-6-coverage.png",
+  "layoutAgreement": 0.44231770833333334,
+  "selected": "assets\\candidates\\rom-foreground\\stage-6\\screen-012-generated-1.png",
+  "deliveryPassed": false,
+  "defaultEnabled": false,
+  "generation": {
+    "tool": "built-in image_gen",
+    "source": "assets\\candidates\\rom-foreground\\stage-6\\screen-012-generated-1.png",
+    "sha256": "fef99ae8ee56944612398c49ccf09159d9136724039c93f36e92a9639a146b58",
+    "sourceWidth": 1298,
+    "sourceHeight": 1212,
+    "references": [
+      "assets/candidates/rom-foreground/stage-6/screen-012-rom.png",
+      "assets\\candidates\\rom-foreground\\stage-6\\screen-000-depth-edit.png",
+      "assets/style-reference/ref-energy-industrial.png"
+    ],
+    "scope": "全屏不透明；此前连接失败无图，本次为首张实际产物"
+  },
+  "deliveryEvidence": {
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    }
+  },
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-012-delivery-check.json"
+}
