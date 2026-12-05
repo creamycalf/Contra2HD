@@ -14,6 +14,7 @@ fs.mkdirSync(root,{recursive:true});
 const source=`output/whole-level-maps/physical-solo/stage-${stage}-observed.png`,native=readPng(source);
 const screens=JSON.parse(fs.readFileSync('output/fullscreen-art-bases-clean/inventory.json')).screens.filter(s=>s.stage===stage);
 for(const s of screens){
+ if(fs.existsSync(`${root}/${s.id}.json`))continue;
  const {x,y,w,h}=s.rect,rgba=Buffer.alloc(w*h*4);let observed=0;
  for(let j=0;j<h;j++)for(let i=0;i<w;i++){const k=(j*w+i)*4,q=((y+j)*native.w+x+i)*4;if(x+i<native.w&&y+j<native.h){native.rgba.copy(rgba,k,q,q+4);if(rgba[k+3])observed++;}}
  fs.writeFileSync(`${root}/${s.id}-rom.png`,encodePng(w,h,rgba));

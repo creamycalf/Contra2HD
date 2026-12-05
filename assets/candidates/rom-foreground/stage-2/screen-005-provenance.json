@@ -1,0 +1,7 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Use case: style-transfer. Super C STAGE 2 screen-005. Image1 exact original ROM composition (240x224), image2 Soul1 painterly material style, image3 established stage key palette. Produce 1200x1120 HD 2.5D illustration at EXACT 5x original coordinates. Strict overhead camera, NO horizon. Adopt style reference saturation contrast and volumetric rim lighting, but structure strictly from original. This part of original stage is dark saturated OLIVE GREEN tiled metal floor, colored ink-green shadows, warm ivory structure with amber rim glints. Do NOT recolor floor blue merely because key image contains blue: follow this original olive palette. Objects, tile count, wall sizes and contact silhouettes unchanged to within1 native pixel. Only foreground. No new decor, lights, pipes, rails. Remove every enemy/turret/destructible entirely and paint backing only. No people bullets HUD text, no realism gray wash or fog. Entire frame is a flat uninterrupted olive-green industrial tiled FLOOR. REMOVE the three silver tank/turret fixtures touching TOP LEFT, TOP RIGHT and BOTTOM CENTER, painting floor tiles underneath. No walls on this screen.",
+  "style": "assets/style-reference/ref-hangar-metal.png",
+  "imageLocalOnly": true,
+  "defaultEnabled": false
+}

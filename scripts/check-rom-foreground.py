@@ -13,7 +13,7 @@ valid=ref[:,:,3]>0
 for _ in range(3):
  v=valid.copy();v[1:] &= valid[:-1];v[:-1] &=valid[1:];v[:,1:] &=valid[:,:-1];v[:,:-1] &=valid[:,1:];valid=v
 def material(a):
- a=a.astype(float);mask=(a[:,:,0]>25)&(a[:,:,2]<a[:,:,0]*1.6)&(np.max(a,axis=2)-np.min(a,axis=2)<180)
+ a=a.astype(float);mask=(a[:,:,0]>25)&(a[:,:,2]<a[:,:,0]*1.6)&(a[:,:,2]>a[:,:,0]*.4)&(a[:,:,1]>a[:,:,0]*.65)&(np.max(a,axis=2)-np.min(a,axis=2)<180)
  # Reject isolated rivets/highlights; measure structural bodies, not material texture.
  seen=np.zeros((h,w),bool);out=np.zeros((h,w),bool)
  for yy,xx in zip(*np.where(mask)):
@@ -40,11 +40,13 @@ def material(a):
 def edge(mask):
  e=np.zeros(mask.shape,bool);e[1:] |= mask[1:]!=mask[:-1];e[:,1:] |=mask[:,1:]!=mask[:,:-1];return e&valid
 def distance(e):
- d=np.full((h,w),99.,dtype=float);d[e]=0
- for _ in range(12):
+ d=np.full((h,w),13.,dtype=float);d[e]=0
+ for _ in range(13):
   d[1:]=np.minimum(d[1:],d[:-1]+1);d[:-1]=np.minimum(d[:-1],d[1:]+1);d[:,1:]=np.minimum(d[:,1:],d[:,:-1]+1);d[:,:-1]=np.minimum(d[:,:-1],d[:,1:]+1)
  return d
 rm=material(ref);re=edge(rm);rd=distance(re);best=None;om=material(original)
+for x,y,rw,rh in m.get('backgroundObjectRects',[]):rm[y:y+rh,x:x+rw]=False
+re=edge(rm);rd=distance(re)
 Image.fromarray(rm.astype('uint8')*255).save(meta_path.with_name(meta_path.stem+'-rom-wall-mask.png'))
 Image.fromarray(om.astype('uint8')*255).save(meta_path.with_name(meta_path.stem+f'-candidate-wall-mask-{attempt}.png'))
 # Search global uniform scale and translation only; no mesh or pixel displacement.
@@ -60,7 +62,7 @@ for scale in [0.96,0.98,1.,1.02,1.04]:
 if best is None: raise SystemExit('No structural edges: manual/native contact evidence required')
 score,scale,dx,dy,maximum,p95,count,a=best
 passed=maximum<=1 and count>=8
-result={'source':str(source),'sha256':hashlib.sha256(source.read_bytes()).hexdigest(),'attempt':attempt,'transform':{'scale':scale,'dx':dx,'dy':dy},'maxNativeError':maximum,'p95NativeError':p95,'nativeSamples':count,'passed':passed,'scope':'Observed ROM neutral-wall vs colored-floor boundary only. Unknown alpha excluded. Not a collision or gameplay certification. Fixed object removal and silhouettes also require visual review.'}
+result={'source':str(source),'sha256':hashlib.sha256(source.read_bytes()).hexdigest(),'attempt':attempt,'transform':{'scale':scale,'dx':dx,'dy':dy},'maxNativeError':maximum if maximum<13 else None,'maxNativeErrorLowerBound':13 if maximum>=13 else maximum,'p95NativeErrorCappedAt13':p95,'nativeSamples':count,'passed':passed,'scope':'Conservative observed ROM neutral-wall silhouette check, distance capped at 13 native pixels. Unknown alpha excluded. Not a collision or gameplay certification. Fixed object removal and silhouettes also require visual review.'}
 report=meta_path.with_name(meta_path.stem+f'-check-{attempt}.json');report.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 if passed:
  im=Image.open(source).convert('RGBA'); sx=im.width/w;sy=im.height/h

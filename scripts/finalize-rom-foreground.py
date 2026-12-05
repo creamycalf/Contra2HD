@@ -22,11 +22,12 @@ lines.insert(5,f"当前：第{stage}关已处理{len(completed)}屏（{sum(z['st
 review=Path('docs/REVIEW_SUMMARY.md');text=review.read_text(encoding='utf-8');rows=text.splitlines()
 for i,line in enumerate(rows):
  if line.startswith(f'| {stage} |'):
-  rows[i]=f"| {stage} | 候选：室内基地，饱和钴蓝/橄榄绿地板、暖象牙亮边、深蓝阴影；已处理{len(completed)}屏，{sum(z['status']=='候选' for z in completed)}屏结构检查候选。其余按两次上限保留底图；未完成整关，预览默认关闭 | [原版](../{m['original']}) / [现有](../{m['current']}) / [新版或回退](../{chosen})；[三联图](../{comparison}) |"
+  rows[i]=f"| {stage} | 候选：室内基地，饱和钴蓝/橄榄绿地板、暖象牙亮边、深蓝阴影；已处理{len(completed)}屏，{sum(z['status']=='候选' for z in completed)}屏结构检查候选。000~003旧回退作废，按原版遮罩校正及边缘带局部重绘；俯视界线p95≤2/最大≤3，整关未完成，默认关闭 | [原版](../{m['original']}) / [现有](../{m['current']}) / [新版](../{chosen.as_posix()})；[三联图](../{comparison.as_posix()}) |"
 review.write_text('\n'.join(rows)+'\n',encoding='utf-8')
 paths=[str(p),*checks,str(root/f'{sid}-provenance.json'),'docs/NEXT.md','docs/REVIEW_SUMMARY.md']
 paths=[s for s in dict.fromkeys(paths) if Path(s).exists()]
-if len(completed)==1:paths+=['scripts/prepare-rom-foreground.mjs','scripts/complete-rom-foreground.py','scripts/check-rom-foreground.py','scripts/check-rom-threshold.py','scripts/finalize-rom-foreground.py']
+paths += [str(q) for q in Path('scripts').glob('*rom*foreground*') if q.is_file()]
+paths += [str(q) for q in Path('scripts').glob('*rom*mask*') if q.is_file()]
 subprocess.run(['git','-c','core.fsmonitor=false','add','--',*paths],check=True)
 subprocess.run(['git','-c','core.fsmonitor=false','commit','-m',f'art: stage {stage} {sid} '+('foreground candidate' if passed else 'retain base after two geometry failures')],check=True)
 print(m['status'],p)

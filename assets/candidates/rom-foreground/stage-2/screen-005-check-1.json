@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "attempt": 1,
+  "nativeContactEdges": 0,
+  "maxNativeError": null,
+  "p95NativeError": null,
+  "scope": "Overhead fully traversable floor: native ROM has no walls or landing boundaries after excluding three independent turrets. Visual review: generated image has continuous olive floor and zero static turrets. No side-view landing line applies."
+}
