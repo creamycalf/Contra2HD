@@ -42,16 +42,16 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-6-observed.png",
-  "status": "候选待校正审看",
+  "status": "候选待交付复核",
   "original": "assets/candidates/rom-foreground/stage-6/screen-007-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-6/screen-007-base.png",
   "coverage": 1,
   "previewEligible": false,
-  "attempts": 1,
+  "attempts": 2,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-6-coverage.png",
   "layoutAgreement": 0.9993489583333334,
-  "selected": "assets\\candidates\\rom-foreground\\stage-6\\screen-007-generated-1.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-6\\screen-007-generated-2.png",
   "deliveryPassed": false,
   "defaultEnabled": false,
   "generation": {
@@ -69,9 +69,28 @@
   },
   "deliveryEvidence": {
     "density": {
-      "sourceWidth": 1298,
-      "sourceHeight": 1212
+      "sourceWidth": 1299,
+      "sourceHeight": 1211
     }
   },
-  "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-007-delivery-check.json"
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-007-delivery-check.json",
+  "checks": [
+    "assets\\candidates\\rom-foreground\\stage-6\\screen-007-check-1.json"
+  ],
+  "maskCorrection": {
+    "input": "screen-007-generated-1.png",
+    "wallMask": "screen-007-wall-mask.png",
+    "edgeBand": "screen-007-edge-band.png",
+    "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
+    "status": "边缘带待重绘"
+  },
+  "secondGeneration": {
+    "source": "assets\\candidates\\rom-foreground\\stage-6\\screen-007-generated-2.png",
+    "sha256": "ece90ba6cd142404fd3f5d2ccb20ad1e509b2ac97e8046d71109cfe9e71dfbbe",
+    "sourceWidth": 1299,
+    "sourceHeight": 1211,
+    "reason": "纠正首稿构图/固定对象；006/007旧颜色阈值遮罩校正作废，不选拉伸稿。"
+  },
+  "reviewLimitations": "原版遮罩校正及边缘重绘不自动等同实际视觉轮廓合格；旧wall-layer检查不作为完成依据。",
+  "rejectedCorrection": "旧颜色阈值误判导致大面积拉伸，mask-corrected稿否定；选择第二轮实际生图。"
 }
