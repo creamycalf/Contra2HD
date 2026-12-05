@@ -41,7 +41,7 @@
     "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
     "status": "边缘带已重绘并复核"
   },
-  "selected": "assets/candidates/rom-foreground/stage-2/screen-016-depth.png",
+  "selected": "assets/candidates/rom-foreground/stage-2/screen-016-depth-final.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "stageGrade": {
@@ -77,10 +77,10 @@
       "sourceHeight": 1212
     },
     "depthReview": {
-      "passed": false,
-      "candidateSha256": "4b68e559f8cd78c56522d0e8749b979b984434c50f63b43a4d07e66d66ae460e",
+      "passed": true,
+      "candidateSha256": "2e6266f0973b69c17288628c1bdfbdab2c003652ab023b7f6e225f391d8f8e30",
       "reviewer": "window-A",
-      "notes": "Only alpha-clipped top strip locally inpainted into dim service void; existing painted floor and walls locked. 016 still has top black band, pending correction."
+      "notes": "Second masked local edit fills top140 output rows; all remaining pixels preserved. Dim service-depth structure reaches top edge, no black band."
     }
   }
 }
