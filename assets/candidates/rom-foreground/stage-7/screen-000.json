@@ -1,0 +1,70 @@
+{
+  "id": "screen-000",
+  "stage": 7,
+  "frame": 62205,
+  "key": "7/0/0/3",
+  "rect": {
+    "x": 8,
+    "y": 8,
+    "w": 240,
+    "h": 224
+  },
+  "view": "side",
+  "fixedCandidates": [],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-7-observed.png",
+  "status": "完整画面候选；拆层补画否定待重绘",
+  "original": "assets/candidates/rom-foreground/stage-7/screen-000-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-7/screen-000-base.png",
+  "coverage": 1,
+  "previewEligible": false,
+  "attempts": 1,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-7-coverage.png",
+  "layoutAgreement": 1,
+  "selected": "assets/candidates/rom-foreground/stage-7/screen-000-generated-1.png",
+  "deliveryPassed": false,
+  "defaultEnabled": false,
+  "generation": {
+    "tool": "built-in image_gen",
+    "source": "assets\\candidates\\rom-foreground\\stage-7\\screen-000-generated-1.png",
+    "sha256": "36f98ad2318fde138295a79ccbc3154c2680c501689e13389d1f1986c69b11c5",
+    "sourceWidth": 1298,
+    "sourceHeight": 1212,
+    "references": [
+      "assets/candidates/rom-foreground/stage-7/screen-000-rom.png",
+      "assets\\candidates\\rom-foreground\\stage-7\\screen-000-rom.png",
+      "assets/style-reference/ref-energy-industrial.png"
+    ],
+    "scope": "整屏近远景同光照，不透明；尚未补画遮挡区域"
+  },
+  "deliveryEvidence": {
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": false,
+      "reviewer": "窗口B",
+      "notes": "split-parallax-review.png中0/±8/16像素检查发现重复前景，不能作为无缝远景交付。"
+    }
+  },
+  "layers": {
+    "foreground": "assets/candidates/rom-foreground/stage-7/screen-000-foreground.png",
+    "background": "assets/candidates/rom-foreground/stage-7/screen-000-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-7/screen-000-generated-1.png",
+    "fullSceneSha256": "36f98ad2318fde138295a79ccbc3154c2680c501689e13389d1f1986c69b11c5",
+    "ownershipMask": "assets/candidates/rom-foreground/stage-7/screen-000-native-ownership.png",
+    "ownershipSha256": "6730cdb7a5d9f0e2017255536fd41e921bcb1ed583810e3d737cd7263228dfc4",
+    "inpaintMask": "assets/candidates/rom-foreground/stage-7/screen-000-background-inpaint-mask.png",
+    "inpaintNativePixels": 16,
+    "inpaintSource": "assets/candidates/rom-foreground/stage-7/screen-000-background-inpaint.png",
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 16,
+    "status": "首版遮挡带含重复前景，未通过视差审看；修正调用额度拒绝"
+  },
+  "generationBlocked": "HTTP 429 usage_limit_reached；详见generation-errors.json",
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-7/screen-000-delivery-check.json"
+}
