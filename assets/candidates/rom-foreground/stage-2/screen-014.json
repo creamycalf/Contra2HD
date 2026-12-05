@@ -1,0 +1,47 @@
+{
+  "id": "screen-014",
+  "stage": 2,
+  "frame": 18710,
+  "key": "2/0/1/3",
+  "rect": {
+    "x": 8,
+    "y": 381,
+    "w": 240,
+    "h": 224
+  },
+  "view": "overhead",
+  "fixedCandidates": [],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-2-observed.png",
+  "status": "候选",
+  "original": "assets/candidates/rom-foreground/stage-2/screen-014-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-2/screen-014-base.png",
+  "coverage": 1.0,
+  "previewEligible": false,
+  "attempts": 1,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "layoutAgreement": 0.17468377976190477,
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-2-coverage.png",
+  "backgroundObjectRects": [
+    [
+      72,
+      0,
+      104,
+      16
+    ]
+  ],
+  "checks": [
+    "assets\\candidates\\rom-foreground\\stage-2\\screen-014-check-1.json",
+    "assets\\candidates\\rom-foreground\\stage-2\\screen-014-mask-check.json"
+  ],
+  "maskCorrection": {
+    "input": "screen-014-generated-1.png",
+    "wallMask": "screen-014-wall-mask.png",
+    "edgeBand": "screen-014-edge-band.png",
+    "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
+    "status": "边缘带已重绘并复核"
+  },
+  "selected": "assets\\candidates\\rom-foreground\\stage-2\\screen-014-aligned.png",
+  "defaultEnabled": false,
+  "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run."
+}
