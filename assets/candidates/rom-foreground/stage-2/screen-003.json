@@ -28,7 +28,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-2-observed.png",
-  "status": "保留底图",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-2/screen-003-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-2/screen-003-base.png",
   "coverage": 1.0,
@@ -40,9 +40,17 @@
   "coverageSource": "output/whole-level-maps/physical-solo/stage-2-coverage.png",
   "checks": [
     "assets\\candidates\\rom-foreground\\stage-2\\screen-003-check-1.json",
-    "assets\\candidates\\rom-foreground\\stage-2\\screen-003-check-2.json"
+    "assets\\candidates\\rom-foreground\\stage-2\\screen-003-check-2.json",
+    "assets\\candidates\\rom-foreground\\stage-2\\screen-003-mask-check.json"
   ],
-  "selected": "output\\fullscreen-art-bases-clean\\stage-2\\screen-003-base.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-2\\screen-003-aligned.png",
   "defaultEnabled": false,
-  "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run."
+  "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
+  "maskCorrection": {
+    "input": "screen-003-generated-2.png",
+    "wallMask": "screen-003-wall-mask.png",
+    "edgeBand": "screen-003-edge-band.png",
+    "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
+    "status": "边缘带已重绘并复核"
+  }
 }
