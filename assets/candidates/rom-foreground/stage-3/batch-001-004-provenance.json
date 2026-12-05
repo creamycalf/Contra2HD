@@ -1,0 +1,17 @@
+{
+  "screens": [
+    "001",
+    "002",
+    "003",
+    "004"
+  ],
+  "tool": "built-in image_gen",
+  "files": [
+    "exec-a98f58c4-163d-4f81-a69c-244244f95db2.png",
+    "exec-982258f6-29f2-4266-91cd-a306c64c312b.png",
+    "exec-e41480a7-b364-483d-8740-71aeacc739e6.png",
+    "exec-480f42d2-8eef-4cbc-af74-3523a8a4df7d.png"
+  ],
+  "status": "Unassigned batch returns: concurrent completion order did not retain screen IDs; do not select without source-layout verification",
+  "brief": "Full opaque same-light jungle, exact each ROM reference, key000 and waterfall nature style; fixed ground guns removed"
+}
