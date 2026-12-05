@@ -113,5 +113,19 @@
     "sourceSha256": "be0b330637eddabc4c82a664d073d8eb6ed6334eb0b90c762427ca756fa6edd9",
     "superseded": "23:10 revision: opaque depth inpaint required"
   },
-  "deliveryRevision": "2026-12-05 23:10"
+  "deliveryRevision": "2026-12-05 23:10",
+  "deliveryEvidence": {
+    "depthInpaintWorldRects": [
+      [
+        8,
+        800,
+        240,
+        320
+      ]
+    ],
+    "density": {
+      "sourceWidth": 1299,
+      "sourceHeight": 1211
+    }
+  }
 }
