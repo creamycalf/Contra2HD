@@ -41,7 +41,7 @@
     "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
     "status": "边缘带已重绘并复核"
   },
-  "selected": "assets/candidates/rom-foreground/stage-2/screen-016-grade.png",
+  "selected": "assets/candidates/rom-foreground/stage-2/screen-016-depth.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "stageGrade": {
@@ -64,6 +64,12 @@
         848,
         240,
         272
+      ],
+      [
+        8,
+        190,
+        240,
+        70
       ]
     ],
     "density": {
@@ -71,10 +77,10 @@
       "sourceHeight": 1212
     },
     "depthReview": {
-      "passed": true,
-      "candidateSha256": "f478f222a6394373400d49b8b7d6e61ab83b877b4e6821a64a4fec910a7efc80",
+      "passed": false,
+      "candidateSha256": "4b68e559f8cd78c56522d0e8749b979b984434c50f63b43a4d07e66d66ae460e",
       "reviewer": "window-A",
-      "notes": "Reviewed ROM world map: open shaft y848..1119; y800..847 is cliff crevice shading, not void. Large shaft voids in 011/012 locally inpainted; other palette-zero regions are floor cast shadows or surface detail, preserved opaque."
+      "notes": "Only alpha-clipped top strip locally inpainted into dim service void; existing painted floor and walls locked. 016 still has top black band, pending correction."
     }
   }
 }

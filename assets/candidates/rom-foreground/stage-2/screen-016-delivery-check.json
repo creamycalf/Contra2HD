@@ -2,17 +2,17 @@
   "stage": 2,
   "id": "screen-016",
   "passed": false,
-  "input": "assets/candidates/rom-foreground/stage-2/screen-016-grade.png",
-  "inputSha256": "f478f222a6394373400d49b8b7d6e61ab83b877b4e6821a64a4fec910a7efc80",
-  "output": "assets/candidates/rom-foreground/stage-2/screen-016-grade.png",
-  "outputSha256": "f478f222a6394373400d49b8b7d6e61ab83b877b4e6821a64a4fec910a7efc80",
+  "input": "assets/candidates/rom-foreground/stage-2/screen-016-depth.png",
+  "inputSha256": "4b68e559f8cd78c56522d0e8749b979b984434c50f63b43a4d07e66d66ae460e",
+  "output": "assets/candidates/rom-foreground/stage-2/screen-016-depth.png",
+  "outputSha256": "4b68e559f8cd78c56522d0e8749b979b984434c50f63b43a4d07e66d66ae460e",
   "checks": {
     "holesAndLayers": {
       "passed": false,
-      "transparent": 484154,
-      "pureBlack": 0,
-      "pitSamples": 0,
-      "largestBlackNativeComponent": 0,
+      "transparent": 0,
+      "pureBlack": 233449,
+      "pitSamples": 485827,
+      "largestBlackNativeComponent": 6276,
       "reason": "Opaque screen; reviewed pit rectangles exclude cast shadows. Reject connected featureless black blocks >=64 native pixels; tiny mechanical seams allowed. Hash-bound recessed-depth visual review also required."
     },
     "geometry": {
@@ -35,9 +35,9 @@
     "palette": {
       "passed": false,
       "candidate": {
-        "saturation": 0.9802611370845956,
-        "brightness": 0.17774188900666377,
-        "samples": 1089022
+        "saturation": 0.8435219054708479,
+        "brightness": 0.14019363551387828,
+        "samples": 1573176
       },
       "key": {
         "saturation": 0.7915720945369016,
