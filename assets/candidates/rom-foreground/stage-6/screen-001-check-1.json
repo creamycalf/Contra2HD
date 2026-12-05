@@ -1,0 +1,16 @@
+{
+  "source": "assets\\candidates\\rom-foreground\\stage-6\\screen-001-aligned.png",
+  "sha256": "206768681aa526930e828f3b38f8607ac2aa515f5d908e9d8f60c87211b87852",
+  "attempt": 1,
+  "transform": {
+    "scale": 1.0,
+    "dx": 0,
+    "dy": 0
+  },
+  "maxNativeError": 8.0,
+  "maxNativeErrorLowerBound": 8.0,
+  "p95NativeErrorCappedAt13": 4.0,
+  "nativeSamples": 998,
+  "passed": false,
+  "scope": "Conservative observed ROM neutral-wall silhouette check, distance capped at 13 native pixels. Unknown alpha excluded. Not a collision or gameplay certification. Fixed object removal and silhouettes also require visual review."
+}

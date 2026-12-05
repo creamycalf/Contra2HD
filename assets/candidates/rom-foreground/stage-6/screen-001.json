@@ -1,0 +1,95 @@
+{
+  "id": "screen-001",
+  "stage": 6,
+  "frame": 55308,
+  "key": "6/0/14/3",
+  "rect": {
+    "x": 8,
+    "y": 2877,
+    "w": 240,
+    "h": 224
+  },
+  "view": "overhead",
+  "fixedCandidates": [],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-6-observed.png",
+  "status": "待补绘",
+  "original": "assets/candidates/rom-foreground/stage-6/screen-001-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-6/screen-001-base.png",
+  "coverage": 1,
+  "previewEligible": false,
+  "attempts": 1,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-6-coverage.png",
+  "layoutAgreement": 1,
+  "defaultEnabled": false,
+  "generation": {
+    "tool": "built-in image_gen",
+    "source": "assets\\candidates\\rom-foreground\\stage-6\\screen-001-generated-1.png",
+    "sha256": "f5d0d6ef30c755f0d15e344810996f42c2644e8702fcea07d97b20d313503f4b",
+    "sourceWidth": 1298,
+    "sourceHeight": 1212,
+    "references": [
+      "assets/candidates/rom-foreground/stage-6/screen-001-rom.png",
+      "assets\\candidates\\rom-foreground\\stage-6\\screen-000-rom.png",
+      "assets/style-reference/ref-energy-industrial.png"
+    ],
+    "note": "首批在修订前发起；透明版仅为过程稿，正对空洞局部重绘深处。"
+  },
+  "selected": "assets\\candidates\\rom-foreground\\stage-6\\screen-001-aligned.png",
+  "deliveryPassed": false,
+  "depthEdit": {
+    "source": "assets\\candidates\\rom-foreground\\stage-6\\screen-001-depth-edit.png",
+    "sha256": "34a0d6c0775871c200735a30a392dfb5a7e310887e5d1f92a2b63c5d594df816",
+    "dimensions": [
+      1298,
+      1212
+    ],
+    "alphaExtrema": [
+      255,
+      255
+    ],
+    "method": "image_gen局部空洞重绘深处；不拆层；不沿用旧中远景",
+    "review": "深处已补画，墙界尚未通过定量检查，不能交付"
+  },
+  "deliveryEvidence": {
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    },
+    "depthInpaintWorldRects": [
+      [
+        8,
+        2877,
+        240,
+        224
+      ]
+    ],
+    "depthReview": {
+      "passed": true,
+      "candidateSha256": "206768681aa526930e828f3b38f8607ac2aa515f5d908e9d8f60c87211b87852",
+      "reviewer": "窗口B",
+      "notes": "原版缝隙已补画深蓝绿管道/有机深处，整屏不透明；无旧中远景或纯黑块。"
+    },
+    "fixedObjects": {
+      "passed": true,
+      "candidateSha256": "206768681aa526930e828f3b38f8607ac2aa515f5d908e9d8f60c87211b87852",
+      "reviewer": "窗口B",
+      "notes": "原版背景裁片及完整候选对照，000~003仅骨道、肋壁及深处，无炮台、Boss、敌人本体。"
+    },
+    "candidateSha256": "206768681aa526930e828f3b38f8607ac2aa515f5d908e9d8f60c87211b87852"
+  },
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-001-delivery-check.json",
+  "checks": [
+    "assets\\candidates\\rom-foreground\\stage-6\\screen-001-check-1.json",
+    "assets\\candidates\\rom-foreground\\stage-6\\screen-001-mask-check.json",
+    "assets\\candidates\\rom-foreground\\stage-6\\screen-001-check-1.json"
+  ],
+  "maskCorrection": {
+    "input": "screen-001-depth-edit.png",
+    "wallMask": "screen-001-wall-mask.png",
+    "edgeBand": "screen-001-edge-band.png",
+    "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
+    "status": "边缘带已重绘并复核"
+  }
+}
