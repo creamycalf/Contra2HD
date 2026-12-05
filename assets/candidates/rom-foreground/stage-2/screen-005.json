@@ -31,7 +31,7 @@
   "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-2/screen-005-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-2/screen-005-base.png",
-  "coverage": 1.0,
+  "coverage": 1,
   "previewEligible": false,
   "attempts": 1,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
@@ -60,12 +60,18 @@
   "checks": [
     "assets\\candidates\\rom-foreground\\stage-2\\screen-005-check-1.json"
   ],
-  "selected": "assets/candidates/rom-foreground/stage-2/screen-005-grade.png",
+  "selected": "assets/candidates/rom-foreground/stage-2/screen-005-delivery.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "stageGrade": {
     "saturation": 1.03,
     "contrast": 1.02,
     "method": "One shared stage grade after assembly; keep blue/olive original zones and source art intact"
+  },
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-2/screen-005-delivery-check.json",
+  "deliveryPassed": false,
+  "transparencyRepair": {
+    "source": "assets/candidates/rom-foreground/stage-2/screen-005-grade.png",
+    "sourceSha256": "706076055c19946676104a1282312b25369311d45aff7567c27b54c266707902"
   }
 }
