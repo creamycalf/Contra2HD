@@ -1,0 +1,19 @@
+{
+  "attempt": 1,
+  "nativeSamples": 224,
+  "referenceRows": [
+    100
+  ],
+  "candidateRows": [
+    96,
+    97
+  ],
+  "transform": {
+    "scale": 1,
+    "dx": 0,
+    "dy": 3
+  },
+  "maxNativeError": 1.0,
+  "passed": true,
+  "scope": "Only stage-2 traversable green/blue threshold, 224 native columns; no side-view landing platforms in this overhead screen. Turret removed by visual review. Floor tile geometry still needs final density/seam review."
+}
