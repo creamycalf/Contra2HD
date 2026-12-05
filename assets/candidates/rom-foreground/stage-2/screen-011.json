@@ -83,7 +83,7 @@
     "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
     "status": "边缘带已重绘并复核"
   },
-  "selected": "assets/candidates/rom-foreground/stage-2/screen-011-grade.png",
+  "selected": "assets/candidates/rom-foreground/stage-2/screen-011-depth.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "stageGrade": {
@@ -98,5 +98,23 @@
     "sourceSha256": "f86e04b56e9a2dc04d63742d98bac2ad57216467245958719455253171590be9",
     "superseded": "23:10 revision: opaque depth inpaint required"
   },
-  "deliveryRevision": "2026-12-05 23:10"
+  "deliveryRevision": "2026-12-05 23:10",
+  "deliveryEvidence": {
+    "depthInpaintWorldRects": [
+      [
+        8,
+        800,
+        240,
+        320
+      ]
+    ]
+  },
+  "depthEdit": {
+    "source": "assets/candidates/rom-foreground/stage-2/screen-011-grade.png",
+    "sourceSha256": "f86e04b56e9a2dc04d63742d98bac2ad57216467245958719455253171590be9",
+    "edit": "assets/candidates/rom-foreground/stage-2/screen-011-depth-edit.png",
+    "editSha256": "6e5e1f58efcfbd61e79a63e8b0482f5c523f7a4325e0db51ce951c1c29662512",
+    "changedPixels": 712675,
+    "mask": "ROM palette-zero AND reviewed pit world rectangles AND source pure black; outside locked"
+  }
 }
