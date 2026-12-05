@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "method": "Rendered wall-layer alpha versus original-ROM wall silhouette, bidirectional Manhattan boundary distance; 1-native-pixel closing removes minor chips. Separate material appearance is visual review, not certified by this metric.",
+  "nativeSamples": 2044,
+  "p95NativeError": 0.0,
+  "maxNativeError": 0.0,
+  "thresholds": {
+    "p95": 2,
+    "maximum": 3
+  },
+  "edgeEditSha256": "fcd22df8d9f85ad09d9575d1ebe8421aeafd1c6ddc7e062f21d204bbba4cd327",
+  "defaultEnabled": false
+}
