@@ -107,7 +107,17 @@
         240,
         320
       ]
-    ]
+    ],
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    },
+    "depthReview": {
+      "passed": true,
+      "candidateSha256": "368b10228fbff9aeb8b349adbba9d3c6290f604ff02e28c19efa017da520a99d",
+      "reviewer": "window-A",
+      "notes": "Inspected generated inset machinery; composed only pure-black ROM pit mask; bridge and floor pixels outside mask retained exactly."
+    }
   },
   "depthEdit": {
     "source": "assets/candidates/rom-foreground/stage-2/screen-011-grade.png",
