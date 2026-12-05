@@ -1,0 +1,8 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Use case: style-transfer. Super C stage 2 foreground-only HD 2.5D game illustration. Image 1 EXACT original-ROM crop (240x224), image 2 style material reference, image 3 stage KEY COLOR frame. Output approximately 1200x1120 or larger. STRICT TOP DOWN, same exact crop, no horizon. Adopt reference saturation, contrast and volumetric edge light; geometry strictly from ORIGINAL. Saturated cobalt/navy metal floor, warm ivory lit structural walls and dark blue shadows, sparse amber rim glints. Match key frame palette; do not copy key frame structure. Keep exact number/size/position of tiles, walls, corners, diagonal bevels and floor contact lines within 1 native pixel. No new objects, pipes, lights, rails or decorations. Remove EVERY circular floor gun and large turret/device, replace with continuous underlying floor or wall backing: static background must contain NO fixed enemy or destructible. No actors bullets HUD text. Do not fill unobserved transparent regions with new architecture. No gray fog or photo realism. Only change painting style, not structural content. Large warm structural block upper LEFT x0..181, y0..114, with diagonal brace; large dark shadow downward. Blue floor other areas. Lower right warm wall begins x122,y197. Preserve these positions.",
+  "style": "assets/style-reference/ref-hangar-metal.png",
+  "key": "screen-000-generated-1.png",
+  "imageLocalOnly": true,
+  "defaultEnabled": false
+}
