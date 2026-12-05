@@ -49,16 +49,16 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-6-observed.png",
-  "status": "候选待校正审看",
+  "status": "候选待交付复核",
   "original": "assets/candidates/rom-foreground/stage-6/screen-006-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-6/screen-006-base.png",
   "coverage": 1,
   "previewEligible": false,
-  "attempts": 1,
+  "attempts": 2,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-6-coverage.png",
   "layoutAgreement": 1,
-  "selected": "assets\\candidates\\rom-foreground\\stage-6\\screen-006-generated-1.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-6\\screen-006-generated-2.png",
   "deliveryPassed": false,
   "defaultEnabled": false,
   "generation": {
@@ -80,5 +80,24 @@
       "sourceHeight": 1212
     }
   },
-  "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-006-delivery-check.json"
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-006-delivery-check.json",
+  "checks": [
+    "assets\\candidates\\rom-foreground\\stage-6\\screen-006-check-1.json"
+  ],
+  "maskCorrection": {
+    "input": "screen-006-generated-1.png",
+    "wallMask": "screen-006-wall-mask.png",
+    "edgeBand": "screen-006-edge-band.png",
+    "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
+    "status": "边缘带待重绘"
+  },
+  "secondGeneration": {
+    "source": "assets\\candidates\\rom-foreground\\stage-6\\screen-006-generated-2.png",
+    "sha256": "12338648afc83845946096d0a648abc19ea5977890c8fbb485cfa689e458756d",
+    "sourceWidth": 1298,
+    "sourceHeight": 1212,
+    "reason": "纠正首稿构图/固定对象；006/007旧颜色阈值遮罩校正作废，不选拉伸稿。"
+  },
+  "reviewLimitations": "原版遮罩校正及边缘重绘不自动等同实际视觉轮廓合格；旧wall-layer检查不作为完成依据。",
+  "rejectedCorrection": "旧颜色阈值误判导致大面积拉伸，mask-corrected稿否定；选择第二轮实际生图。"
 }
