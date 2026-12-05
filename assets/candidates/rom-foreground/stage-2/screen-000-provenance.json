@@ -1,0 +1,8 @@
+{
+  "tool": "built-in image_gen",
+  "prompt": "Use case: style-transfer. Game foreground artwork, Super C stage 2 KEY SCREEN screen-000. Image 1 is EXACT original-ROM background geometry, native crop 240x224. Image 2 is quality/material style reference only. Redraw image 1 as saturated next-generation HD 2.5D hand-painted game illustration, output 1200x1120 minimum, identical framing. STRICT TOP DOWN camera, no horizon, no side-view platforms. Stage palette: deep saturated cobalt/navy tiled industrial floor, ivory warm-lit raised structural concrete/metal mass upper right and lower left, strong colored blue shadows and amber rim glints. Preserve original brightness distribution. Adopt style reference saturation, contrast, volumetric materials and lighting style BUT geometry strictly from original. Keep exact wall silhouettes, corners, diagonal boundaries, floor tile count/size/positions. Upper right wall block occupies x122..239 y0..120 with corner at (122,24) and diagonal bevel; lower-left diagonal wall enters at y150, ending near x76 at bottom. Do NOT invent machinery, railings, pipes, objects or architecture. The repeated small circular guns in blue floor tiles are fixed enemies: REMOVE ALL circular gun/vent devices and paint uninterrupted blue floor tile underneath. No people enemies bullets HUD text. Only foreground floor and walls. No fog, no gray washed-out realism, no extra lights beyond subtle material rim glints. Crisp readable contact edges aligned within 1 native pixel. Reproduce exact input boundaries, do not recompose.",
+  "style": "assets/style-reference/ref-hangar-metal.png",
+  "key": "screen-000-generated-1.png",
+  "imageLocalOnly": true,
+  "defaultEnabled": false
+}
