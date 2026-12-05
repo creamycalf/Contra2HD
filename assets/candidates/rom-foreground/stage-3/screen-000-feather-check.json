@@ -1,0 +1,8 @@
+{
+  "scope": "Actual foreground feather RGB band only; isolated material highlights and crevices are reported, not mistaken for a continuous fringe. Geometry and shifted parallax still pending.",
+  "longestBlackOrWhiteRunOutputPixels": 1,
+  "isolatedBlackSamples": 2,
+  "samples": 28556,
+  "passed": true,
+  "isolatedWhiteSamples": 2
+}
