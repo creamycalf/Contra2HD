@@ -2,10 +2,10 @@
   "stage": 6,
   "id": "screen-013",
   "passed": false,
-  "input": "assets\\candidates\\rom-foreground\\stage-6\\screen-013-generated-1.png",
-  "inputSha256": "39473f73c5deb3c2208603b8d07c6fee432b1a9ce614060d14657f3929c656f7",
-  "output": "assets\\candidates\\rom-foreground\\stage-6\\screen-013-generated-1.png",
-  "outputSha256": "39473f73c5deb3c2208603b8d07c6fee432b1a9ce614060d14657f3929c656f7",
+  "input": "assets\\candidates\\rom-foreground\\stage-6\\screen-013-generated-2.png",
+  "inputSha256": "eceeb3f5b7e389ba3b519cdeca05b8471e37867c216b917b02742b5375feb61b",
+  "output": "assets\\candidates\\rom-foreground\\stage-6\\screen-013-generated-2.png",
+  "outputSha256": "eceeb3f5b7e389ba3b519cdeca05b8471e37867c216b917b02742b5375feb61b",
   "checks": {
     "holesAndLayers": {
       "passed": false,
@@ -13,7 +13,8 @@
       "pureBlack": 0,
       "pitSamples": 0,
       "largestBlackNativeComponent": 0,
-      "reason": "Opaque screen; reviewed pit rectangles exclude cast shadows. Reject connected featureless black blocks >=64 native pixels; tiny mechanical seams allowed. Hash-bound recessed-depth visual review also required."
+      "hasBlackBlock8x8": false,
+      "reason": "Opaque screen; reviewed pit rectangles exclude cast shadows. Reject featureless pure-black rectangles >=8x8 native pixels; report connected shadows separately, since pipe crevices can form large thin networks. Hash-bound recessed-depth visual review also required."
     },
     "geometry": {
       "passed": false,
@@ -34,10 +35,10 @@
       ]
     },
     "palette": {
-      "passed": true,
+      "passed": false,
       "candidate": {
-        "saturation": 0.8249045056529848,
-        "brightness": 0.28686513716179884,
+        "saturation": 0.8762999902455623,
+        "brightness": 0.24972555580543113,
         "samples": 1573176
       },
       "key": {
