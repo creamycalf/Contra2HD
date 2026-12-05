@@ -68,7 +68,7 @@
   "checks": [
     "assets\\candidates\\rom-foreground\\stage-2\\screen-004-check-1.json"
   ],
-  "selected": "assets/candidates/rom-foreground/stage-2/screen-004-grade.png",
+  "selected": "assets/candidates/rom-foreground/stage-2/screen-004-opaque.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "stageGrade": {
@@ -99,9 +99,10 @@
     },
     "depthReview": {
       "passed": true,
-      "candidateSha256": "4f744491058587de1ce4f061c2f0c420980515dc47a27ef1fa84c1274f5c7f92",
+      "candidateSha256": "76dbde5e52206ac56724a3dcee0664c9c37ae25950c3720bb228503b4f0ea075",
       "reviewer": "window-A",
       "notes": "Reviewed ROM world map: open shaft y848..1119; y800..847 is cliff crevice shading, not void. Large shaft voids in 011/012 locally inpainted; other palette-zero regions are floor cast shadows or surface detail, preserved opaque."
     }
-  }
+  },
+  "opacityRepair": "Restore opaque alpha on existing generated RGB only; do not import old background"
 }
