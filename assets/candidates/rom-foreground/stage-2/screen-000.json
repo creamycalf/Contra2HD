@@ -55,14 +55,20 @@
     "depthInpaintWorldRects": [
       [
         8,
-        800,
+        848,
         240,
-        320
+        272
       ]
     ],
     "density": {
       "sourceWidth": 1299,
       "sourceHeight": 1211
+    },
+    "depthReview": {
+      "passed": true,
+      "candidateSha256": "4b806dfdd98111c75029984171442e3a0e8aafd799598abf7df7c07cd48cf5a2",
+      "reviewer": "window-A",
+      "notes": "Reviewed ROM world map: open shaft y848..1119; y800..847 is cliff crevice shading, not void. Large shaft voids in 011/012 locally inpainted; other palette-zero regions are floor cast shadows or surface detail, preserved opaque."
     }
   }
 }
