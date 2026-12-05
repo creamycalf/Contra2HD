@@ -1,0 +1,15 @@
+{
+  "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-001-generated-1.png",
+  "sha256": "24409024e087e417c1cdb504f151d020d03c73186616c3a3ce801a5d6ffd5458",
+  "attempt": 1,
+  "transform": {
+    "scale": 1.04,
+    "dx": 2,
+    "dy": 4
+  },
+  "maxNativeError": 99.0,
+  "p95NativeError": 99.0,
+  "nativeSamples": 850,
+  "passed": false,
+  "scope": "Observed ROM neutral-wall vs colored-floor boundary only. Unknown alpha excluded. Not a collision or gameplay certification. Fixed object removal and silhouettes also require visual review."
+}
