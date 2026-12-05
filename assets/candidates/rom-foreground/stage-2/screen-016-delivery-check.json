@@ -10,8 +10,9 @@
     "holesAndLayers": {
       "passed": false,
       "transparent": 484154,
-      "pureBlack": 435008,
-      "reason": "Opaque overhead full screen; hash-bound review confirms dark depth, not featureless black. No old distant layers."
+      "pureBlack": 0,
+      "pitSamples": 0,
+      "reason": "Opaque overhead screen; reviewed pit rectangles exclude floor cast shadows. Hash-bound review confirms recessed depth, not flat black. No old distant layers."
     },
     "geometry": {
       "passed": false,
@@ -45,8 +46,8 @@
       "keyPath": "assets/candidates/rom-foreground/stage-2/screen-000-grade.png"
     },
     "density": {
-      "passed": false,
-      "effectiveDensity": 0,
+      "passed": true,
+      "effectiveDensity": 5.408333333333333,
       "canvasDensity": 5.408333333333333,
       "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
     },
