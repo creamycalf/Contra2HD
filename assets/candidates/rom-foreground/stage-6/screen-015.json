@@ -21,16 +21,16 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-6-observed.png",
-  "status": "候选待校正审看",
+  "status": "候选待交付复核",
   "original": "assets/candidates/rom-foreground/stage-6/screen-015-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-6/screen-015-base.png",
   "coverage": 1,
   "previewEligible": false,
-  "attempts": 1,
+  "attempts": 2,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-6-coverage.png",
   "layoutAgreement": 0.4568080357142857,
-  "selected": "assets\\candidates\\rom-foreground\\stage-6\\screen-015-generated-1.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-6\\screen-015-generated-2.png",
   "deliveryPassed": false,
   "defaultEnabled": false,
   "generation": {
@@ -48,9 +48,17 @@
   },
   "deliveryEvidence": {
     "density": {
-      "sourceWidth": 1298,
-      "sourceHeight": 1212
+      "sourceWidth": 1153,
+      "sourceHeight": 1364
     }
   },
-  "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-015-delivery-check.json"
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-015-delivery-check.json",
+  "secondGeneration": {
+    "source": "assets\\candidates\\rom-foreground\\stage-6\\screen-015-generated-2.png",
+    "sha256": "16b680587ddc0e750166daa0552d45449eeb488d2a8d079190f5d0cfeb7c0480",
+    "sourceWidth": 1153,
+    "sourceHeight": 1364,
+    "reason": "纠正首稿构图/固定对象；006/007旧颜色阈值遮罩校正作废，不选拉伸稿。"
+  },
+  "reviewLimitations": "原版遮罩校正及边缘重绘不自动等同实际视觉轮廓合格；旧wall-layer检查不作为完成依据。"
 }

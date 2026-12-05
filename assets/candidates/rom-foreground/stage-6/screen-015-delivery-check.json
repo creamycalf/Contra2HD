@@ -2,10 +2,10 @@
   "stage": 6,
   "id": "screen-015",
   "passed": false,
-  "input": "assets\\candidates\\rom-foreground\\stage-6\\screen-015-generated-1.png",
-  "inputSha256": "2facbe4122eca49901569fe7ddacd324bd31b555e369ae644e88aaa0282f5fc5",
-  "output": "assets\\candidates\\rom-foreground\\stage-6\\screen-015-generated-1.png",
-  "outputSha256": "2facbe4122eca49901569fe7ddacd324bd31b555e369ae644e88aaa0282f5fc5",
+  "input": "assets\\candidates\\rom-foreground\\stage-6\\screen-015-generated-2.png",
+  "inputSha256": "16b680587ddc0e750166daa0552d45449eeb488d2a8d079190f5d0cfeb7c0480",
+  "output": "assets\\candidates\\rom-foreground\\stage-6\\screen-015-generated-2.png",
+  "outputSha256": "16b680587ddc0e750166daa0552d45449eeb488d2a8d079190f5d0cfeb7c0480",
   "checks": {
     "holesAndLayers": {
       "passed": false,
@@ -13,7 +13,8 @@
       "pureBlack": 0,
       "pitSamples": 0,
       "largestBlackNativeComponent": 0,
-      "reason": "Opaque screen; reviewed pit rectangles exclude cast shadows. Reject connected featureless black blocks >=64 native pixels; tiny mechanical seams allowed. Hash-bound recessed-depth visual review also required."
+      "hasBlackBlock8x8": false,
+      "reason": "Opaque screen; reviewed pit rectangles exclude cast shadows. Reject featureless pure-black rectangles >=8x8 native pixels; report connected shadows separately, since pipe crevices can form large thin networks. Hash-bound recessed-depth visual review also required."
     },
     "geometry": {
       "passed": false,
@@ -36,9 +37,9 @@
     "palette": {
       "passed": true,
       "candidate": {
-        "saturation": 0.8210555087827334,
-        "brightness": 0.3003503864841276,
-        "samples": 1573176
+        "saturation": 0.8544531947221775,
+        "brightness": 0.34581912078454496,
+        "samples": 1572692
       },
       "key": {
         "saturation": 0.7023707024724497,
@@ -49,8 +50,8 @@
     },
     "density": {
       "passed": true,
-      "effectiveDensity": 5.408333333333333,
-      "canvasDensity": 5.408333333333333,
+      "effectiveDensity": 4.804166666666666,
+      "canvasDensity": 4.804166666666666,
       "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
     },
     "comparison": {
