@@ -13,7 +13,7 @@
   "fixedCandidates": [],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-2-observed.png",
-  "status": "保留底图",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-2/screen-000-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-2/screen-000-base.png",
   "coverage": 1.0,
@@ -22,17 +22,20 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "checks": [
     "assets\\candidates\\rom-foreground\\stage-2\\screen-000-check-1.json",
-    "assets\\candidates\\rom-foreground\\stage-2\\screen-000-check-1.json",
-    "assets\\candidates\\rom-foreground\\stage-2\\screen-000-check-1.json",
-    "assets\\candidates\\rom-foreground\\stage-2\\screen-000-check-1.json",
-    "assets\\candidates\\rom-foreground\\stage-2\\screen-000-check-1.json",
-    "assets\\candidates\\rom-foreground\\stage-2\\screen-000-check-1.json",
-    "assets\\candidates\\rom-foreground\\stage-2\\screen-000-check-2.json"
+    "assets\\candidates\\rom-foreground\\stage-2\\screen-000-check-2.json",
+    "assets\\candidates\\rom-foreground\\stage-2\\screen-000-mask-check.json"
   ],
   "layoutAgreement": 1.0,
   "layoutHoleFill": "Verified ROM layout, physical row //240 *256 + row%240; >=99% observed-pixel agreement required",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-2-coverage.png",
-  "selected": "output\\fullscreen-art-bases-clean\\stage-2\\screen-000-base.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-aligned.png",
   "defaultEnabled": false,
-  "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run."
+  "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
+  "maskCorrection": {
+    "input": "screen-000-generated-2.png",
+    "wallMask": "screen-000-wall-mask.png",
+    "edgeBand": "screen-000-edge-band.png",
+    "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
+    "status": "边缘带已重绘并复核"
+  }
 }
