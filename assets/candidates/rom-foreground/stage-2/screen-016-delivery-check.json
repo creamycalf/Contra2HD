@@ -4,16 +4,14 @@
   "passed": false,
   "input": "assets/candidates/rom-foreground/stage-2/screen-016-grade.png",
   "inputSha256": "f478f222a6394373400d49b8b7d6e61ab83b877b4e6821a64a4fec910a7efc80",
-  "output": "assets/candidates/rom-foreground/stage-2/screen-016-delivery.png",
-  "outputSha256": "e9f963d3710ebab4f8a47731eff8edf0d0e39524e5207baf20206bc85f0269be",
+  "output": "assets/candidates/rom-foreground/stage-2/screen-016-grade.png",
+  "outputSha256": "f478f222a6394373400d49b8b7d6e61ab83b877b4e6821a64a4fec910a7efc80",
   "checks": {
-    "transparentHoles": {
-      "passed": true,
-      "opaqueBefore": 176445,
-      "opaqueAfter": 0,
-      "nativeHoles": 22614,
-      "source": "output/whole-level-maps/physical-solo/stage-2-observed.png",
-      "featherNativePixels": 0
+    "holesAndLayers": {
+      "passed": false,
+      "transparent": 484154,
+      "pureBlack": 435008,
+      "reason": "Opaque overhead full screen; hash-bound review confirms dark depth, not featureless black. No old distant layers."
     },
     "geometry": {
       "passed": false,
@@ -35,9 +33,9 @@
     "palette": {
       "passed": false,
       "candidate": {
-        "saturation": 0.9773948127891474,
-        "brightness": 0.17788015395368645,
-        "samples": 912577
+        "saturation": 0.9802611370845956,
+        "brightness": 0.17774188900666377,
+        "samples": 1089022
       },
       "key": {
         "saturation": 0.7915720945369016,
