@@ -1,0 +1,56 @@
+{
+  "id": "screen-015",
+  "stage": 6,
+  "frame": 61388,
+  "key": "6/0/1/4",
+  "rect": {
+    "x": 8,
+    "y": 248,
+    "w": 240,
+    "h": 224
+  },
+  "view": "overhead",
+  "fixedCandidates": [
+    {
+      "type": 113,
+      "state": 2,
+      "code": 0,
+      "x": 24,
+      "y": 242
+    }
+  ],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-6-observed.png",
+  "status": "候选待校正审看",
+  "original": "assets/candidates/rom-foreground/stage-6/screen-015-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-6/screen-015-base.png",
+  "coverage": 1,
+  "previewEligible": false,
+  "attempts": 1,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-6-coverage.png",
+  "layoutAgreement": 0.4568080357142857,
+  "selected": "assets\\candidates\\rom-foreground\\stage-6\\screen-015-generated-1.png",
+  "deliveryPassed": false,
+  "defaultEnabled": false,
+  "generation": {
+    "tool": "built-in image_gen",
+    "source": "assets\\candidates\\rom-foreground\\stage-6\\screen-015-generated-1.png",
+    "sha256": "2facbe4122eca49901569fe7ddacd324bd31b555e369ae644e88aaa0282f5fc5",
+    "sourceWidth": 1298,
+    "sourceHeight": 1212,
+    "references": [
+      "assets/candidates/rom-foreground/stage-6/screen-015-rom.png",
+      "assets\\candidates\\rom-foreground\\stage-6\\screen-000-depth-edit.png",
+      "assets/style-reference/ref-energy-industrial.png"
+    ],
+    "scope": "按修订整屏含深处生成，不透明，不拆层；未接入"
+  },
+  "deliveryEvidence": {
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    }
+  },
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-015-delivery-check.json"
+}
