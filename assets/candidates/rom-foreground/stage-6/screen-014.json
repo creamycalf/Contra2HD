@@ -21,7 +21,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-6-observed.png",
-  "status": "候选待校正审看",
+  "status": "候选待交付复核",
   "original": "assets/candidates/rom-foreground/stage-6/screen-014-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-6/screen-014-base.png",
   "coverage": 1,
@@ -52,5 +52,16 @@
       "sourceHeight": 1212
     }
   },
-  "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-014-delivery-check.json"
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-014-delivery-check.json",
+  "checks": [
+    "assets\\candidates\\rom-foreground\\stage-6\\screen-014-check-1.json"
+  ],
+  "maskCorrection": {
+    "input": "screen-014-generated-1.png",
+    "wallMask": "screen-014-wall-mask.png",
+    "edgeBand": "screen-014-edge-band.png",
+    "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
+    "status": "边缘带待重绘"
+  },
+  "reviewLimitations": "原版遮罩校正及边缘重绘不自动等同实际视觉轮廓合格；旧wall-layer检查不作为完成依据。"
 }
