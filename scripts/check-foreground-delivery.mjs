@@ -44,14 +44,27 @@ for(const name of names){
  const file=`${root}/${name}`,m=JSON.parse(fs.readFileSync(file,'utf8')),prefix=`${root}/${m.id}`,checks={},e=m.deliveryEvidence||{};
  if(!m.selected||!fs.existsSync(m.selected)){console.log(`${m.id}: no generated candidate`);failures++;continue;}
  const input=m.selected,im=read(input),rom=crop(world,m.rect),before=hash(input);
+ const depthArg=args.find(a=>a.startsWith('--depth-edit='));
+ if(depthArg){
+  if(!overhead||!only||!e.depthInpaintWorldRects?.length)throw Error('Depth edit requires one overhead screen and explicitly reviewed world mask rectangles');
+  const editFile=depthArg.slice('--depth-edit='.length),paint=resize(read(editFile),im.w,im.h);let changed=0;
+  for(let y=0;y<im.h;y++)for(let x=0;x<im.w;x++){
+   const nx=Math.floor(x*rom.w/im.w),ny=Math.floor(y*rom.h/im.h),k=(y*im.w+x)*4;
+   if(rom.rgba[(ny*rom.w+nx)*4+3]===0&&Math.max(...im.rgba.subarray(k,k+3))<=3&&e.depthInpaintWorldRects.some(([rx,ry,rw,rh])=>nx+m.rect.x>=rx&&nx+m.rect.x<rx+rw&&ny+m.rect.y>=ry&&ny+m.rect.y<ry+rh)){
+    for(let c=0;c<3;c++)im.rgba[k+c]=paint.rgba[k+c];im.rgba[k+3]=255;changed++;
+   }
+  }
+  const out=`${prefix}-depth.png`;fs.writeFileSync(out,encodePng(im.w,im.h,im.rgba));m.selected=out;m.depthEdit={source:input,sourceSha256:before,edit:editFile,editSha256:hash(editFile),changedPixels:changed,mask:'ROM palette-zero AND reviewed pit world rectangles AND source pure black; outside locked'};
+  fs.writeFileSync(file,JSON.stringify(m,null,2)+'\n');console.log(`${m.id}: masked depth saved, ${changed} pixels; rerun gate on saved selection`);continue;
+ }
  // Export alpha is palette-index-zero information. Do not use -rom.png: older completion script overwrote its alpha with coverage.
  const hole=Uint8Array.from({length:rom.w*rom.h},(_,i)=>rom.rgba[i*4+3]===0?1:0);
  let opaqueBefore=0;for(let y=0;y<im.h;y++)for(let x=0;x<im.w;x++){const j=Math.floor(y*rom.h/im.h)*rom.w+Math.floor(x*rom.w/im.w),k=(y*im.w+x)*4;if(hole[j]&&im.rgba[k+3]){opaqueBefore++;if(fix)im.rgba[k+3]=0;}}
  const output=fix?`${prefix}-delivery.png`:input;if(fix)fs.writeFileSync(output,encodePng(im.w,im.h,im.rgba));
  let opaqueAfter=0;for(let y=0;y<im.h;y++)for(let x=0;x<im.w;x++)if(hole[Math.floor(y*rom.h/im.h)*rom.w+Math.floor(x*rom.w/im.w)]&&im.rgba[(y*im.w+x)*4+3])opaqueAfter++;
  if(overhead){
-  let transparent=0,pureBlack=0;for(let k=0;k<im.rgba.length;k+=4){if(im.rgba[k+3]!==255)transparent++;if(Math.max(im.rgba[k],im.rgba[k+1],im.rgba[k+2])<=3)pureBlack++;}
-  const depth=e.depthReview;checks.holesAndLayers={passed:transparent===0&&pureBlack/(im.w*im.h)<.001&&!!(depth?.passed&&depth.candidateSha256===hash(output)),transparent,pureBlack,reason:'Opaque overhead full screen; hash-bound review confirms dark depth, not featureless black. No old distant layers.'};
+  let transparent=0,pureBlack=0,pitSamples=0;for(let y=0;y<im.h;y++)for(let x=0;x<im.w;x++){const k=(y*im.w+x)*4,nx=Math.floor(x*rom.w/im.w),ny=Math.floor(y*rom.h/im.h);if(im.rgba[k+3]!==255)transparent++;const pit=e.depthInpaintWorldRects?.some(([rx,ry,rw,rh])=>nx+m.rect.x>=rx&&nx+m.rect.x<rx+rw&&ny+m.rect.y>=ry&&ny+m.rect.y<ry+rh)&&rom.rgba[(ny*rom.w+nx)*4+3]===0;if(pit){pitSamples++;if(Math.max(im.rgba[k],im.rgba[k+1],im.rgba[k+2])<=3)pureBlack++;}}
+  const depth=e.depthReview;checks.holesAndLayers={passed:transparent===0&&pureBlack/Math.max(1,pitSamples)<.001&&!!(depth?.passed&&depth.candidateSha256===hash(output)),transparent,pureBlack,pitSamples,reason:'Opaque overhead screen; reviewed pit rectangles exclude floor cast shadows. Hash-bound review confirms recessed depth, not flat black. No old distant layers.'};
  }else{
   checks.holesAndLayers={passed:false,opaqueBefore,opaqueAfter,reason:'Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review',layers:m.layers||null};
   if(m.layers){const fg=read(m.layers.foreground),bg=read(m.layers.background);let bgHoles=0;for(let k=3;k<bg.rgba.length;k+=4)if(bg.rgba[k]!==255)bgHoles++;const review=e.layerReview;checks.holesAndLayers={passed:bgHoles===0&&!!(review?.passed&&review.foregroundSha256===hash(m.layers.foreground)&&review.backgroundSha256===hash(m.layers.background))&&m.layers.inpaintNativePixels>=16&&m.layers.maxParallaxNativePixels<=16&&m.layers.parallaxRatio<=.25,bgHoles,foregroundSize:[fg.w,fg.h],reason:'Hash-bound visual seam and hidden-region review required; transparent pixels alone do not prove split quality'};}

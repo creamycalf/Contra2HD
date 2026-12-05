@@ -13,13 +13,46 @@
   "fixedCandidates": [],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "未开始",
+  "status": "整屏候选待拆层",
   "original": "assets/candidates/rom-foreground/stage-3/screen-000-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-000-base.png",
-  "coverage": 1.0,
+  "coverage": 1,
   "previewEligible": false,
-  "attempts": 0,
+  "attempts": 1,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-3-coverage.png",
-  "layoutAgreement": 1.0
+  "layoutAgreement": 1,
+  "selected": "assets/candidates/rom-foreground/stage-3/screen-000-full.png",
+  "deliveryEvidence": {
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    }
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "references": [
+      "assets/candidates/rom-foreground/stage-3/screen-000-rom.png",
+      "assets/candidates/rom-foreground/stage-3/screen-000-intermediate-foreground.png",
+      "assets/style-reference/ref-waterfall-nature.png"
+    ],
+    "brief": "Full opaque scene, bright saturated green jungle, preserve ROM geometry, foreground and distant forest generated together."
+  },
+  "layers": {
+    "foreground": "assets/candidates/rom-foreground/stage-3/screen-000-foreground.png",
+    "background": "assets/candidates/rom-foreground/stage-3/screen-000-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-3/screen-000-full.png",
+    "fullSceneSha256": "37d364bcba9399de36eb0e3ee06cd58843e5ab21dc9ececc08106396aa5951f4",
+    "ownershipMask": "assets/candidates/rom-foreground/stage-3/screen-000-native-solid-mask.png",
+    "ownershipSha256": "a6d6b0176f2f8362b6dd801676f569d45028347fbaaffbe28c13d671fad1cf45",
+    "inpaintMask": "assets/candidates/rom-foreground/stage-3/screen-000-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 16,
+    "status": "待遮罩局部补画"
+  },
+  "deliveryPassed": false
 }
