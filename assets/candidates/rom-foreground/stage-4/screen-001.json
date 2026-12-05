@@ -1,0 +1,89 @@
+{
+  "id": "screen-001",
+  "stage": 4,
+  "frame": 33958,
+  "key": "4/1/15/3",
+  "rect": {
+    "x": 210,
+    "y": 2888,
+    "w": 240,
+    "h": 224
+  },
+  "view": "side",
+  "fixedCandidates": [
+    {
+      "type": 3,
+      "state": 2,
+      "code": 27,
+      "x": 217,
+      "y": 3031
+    },
+    {
+      "type": 107,
+      "state": 2,
+      "code": 94,
+      "x": 290,
+      "y": 2988
+    },
+    {
+      "type": 107,
+      "state": 2,
+      "code": 94,
+      "x": 295,
+      "y": 2988
+    },
+    {
+      "type": 1,
+      "state": 2,
+      "code": 7,
+      "x": 292,
+      "y": 2997
+    },
+    {
+      "type": 107,
+      "state": 3,
+      "code": 94,
+      "x": 305,
+      "y": 2964
+    },
+    {
+      "type": 3,
+      "state": 5,
+      "code": 28,
+      "x": 408,
+      "y": 3003
+    },
+    {
+      "type": 108,
+      "state": 2,
+      "code": 0,
+      "x": 289,
+      "y": 2968
+    },
+    {
+      "type": 3,
+      "state": 2,
+      "code": 28,
+      "x": 261,
+      "y": 3031
+    },
+    {
+      "type": 107,
+      "state": 2,
+      "code": 94,
+      "x": 257,
+      "y": 2979
+    }
+  ],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-4-observed.png",
+  "status": "未开始",
+  "original": "assets/candidates/rom-foreground/stage-4/screen-001-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-4/screen-001-base.png",
+  "coverage": 1.0,
+  "previewEligible": false,
+  "attempts": 0,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-4-coverage.png",
+  "layoutAgreement": 1.0
+}
