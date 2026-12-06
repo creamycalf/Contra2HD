@@ -28,13 +28,26 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-  "status": "未开始",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-5/screen-011-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-5/screen-011-base.png",
-  "coverage": 1.0,
+  "coverage": 1,
   "previewEligible": false,
   "attempts": 0,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
-  "layoutAgreement": 0.6794084821428571
+  "layoutAgreement": 0.6794084821428571,
+  "selected": "assets/candidates/rom-foreground/stage-5/screen-011-full.png",
+  "generation": {
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-1f108626-2fe9-4fd7-8971-67e08fa690e0.png",
+    "screen": "stage5-screen-011",
+    "brief": "绿钢货箱真实材质和连续洞窟；边界不变"
+  },
+  "pending": [
+    "落脚校正与拆层补画"
+  ],
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-011-delivery-check.json",
+  "deliveryPassed": false,
+  "defaultEnabled": false
 }
