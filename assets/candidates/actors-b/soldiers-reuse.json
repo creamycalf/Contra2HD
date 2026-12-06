@@ -198,7 +198,138 @@
         ]
       },
       "method": "原图HSV饱和/对比提亮，绿色衣料轻微补绿；低alpha边缘RGB从最近不透明像素扩色，alpha逐像素完全保留",
-      "status": "候选，待实际游戏尺寸审看"
+      "status": "候选：原生尺寸审看通过，保留完整动作/尺寸/锚点，未接入",
+      "runtimeCrops": [
+        {
+          "code": 27,
+          "cell": 0,
+          "x": 53,
+          "y": 50,
+          "width": 151,
+          "height": 238
+        },
+        {
+          "code": 28,
+          "cell": 1,
+          "x": 375,
+          "y": 56,
+          "width": 172,
+          "height": 232
+        },
+        {
+          "code": 29,
+          "cell": 2,
+          "x": 734,
+          "y": 54,
+          "width": 101,
+          "height": 235
+        },
+        {
+          "code": 30,
+          "cell": 3,
+          "x": 1011,
+          "y": 57,
+          "width": 140,
+          "height": 231
+        },
+        {
+          "code": 31,
+          "cell": 4,
+          "x": 98,
+          "y": 367,
+          "width": 98,
+          "height": 231
+        },
+        {
+          "code": 32,
+          "cell": 5,
+          "x": 379,
+          "y": 339,
+          "width": 129,
+          "height": 250
+        },
+        {
+          "code": 33,
+          "cell": 6,
+          "x": 703,
+          "y": 378,
+          "width": 147,
+          "height": 221
+        },
+        {
+          "code": 34,
+          "cell": 7,
+          "x": 982,
+          "y": 487,
+          "width": 257,
+          "height": 100
+        },
+        {
+          "code": 35,
+          "cell": 8,
+          "x": 96,
+          "y": 655,
+          "width": 129,
+          "height": 254
+        },
+        {
+          "code": 36,
+          "cell": 9,
+          "x": 385,
+          "y": 679,
+          "width": 162,
+          "height": 230
+        },
+        {
+          "code": 37,
+          "cell": 10,
+          "x": 699,
+          "y": 679,
+          "width": 121,
+          "height": 230
+        },
+        {
+          "code": 38,
+          "cell": 11,
+          "x": 973,
+          "y": 779,
+          "width": 267,
+          "height": 118
+        },
+        {
+          "code": 39,
+          "cell": 12,
+          "x": 78,
+          "y": 1013,
+          "width": 172,
+          "height": 231
+        },
+        {
+          "code": 40,
+          "cell": 13,
+          "x": 398,
+          "y": 972,
+          "width": 138,
+          "height": 271
+        },
+        {
+          "code": 55,
+          "cell": 14,
+          "x": 711,
+          "y": 1029,
+          "width": 96,
+          "height": 112
+        },
+        {
+          "code": 56,
+          "cell": 15,
+          "x": 1040,
+          "y": 1026,
+          "width": 93,
+          "height": 113
+        }
+      ],
+      "nativeSizeReview": "soldiers-native-size-review.png，按alpha96裁切规则缩至nativeBounds，颜色清楚、边缘无明显黑/白毛边，未启动游戏"
     },
     {
       "source": "public/hdpack/actors/soldiers-side-red-v1.png",
@@ -395,7 +526,138 @@
         ]
       },
       "method": "原图HSV饱和/对比提亮，绿色衣料轻微补绿；低alpha边缘RGB从最近不透明像素扩色，alpha逐像素完全保留",
-      "status": "候选，待实际游戏尺寸审看"
+      "status": "候选：原生尺寸审看通过，保留完整动作/尺寸/锚点，未接入",
+      "runtimeCrops": [
+        {
+          "code": 27,
+          "cell": 0,
+          "x": 53,
+          "y": 49,
+          "width": 150,
+          "height": 239
+        },
+        {
+          "code": 28,
+          "cell": 1,
+          "x": 375,
+          "y": 55,
+          "width": 172,
+          "height": 231
+        },
+        {
+          "code": 29,
+          "cell": 2,
+          "x": 733,
+          "y": 53,
+          "width": 102,
+          "height": 236
+        },
+        {
+          "code": 30,
+          "cell": 3,
+          "x": 1012,
+          "y": 56,
+          "width": 138,
+          "height": 232
+        },
+        {
+          "code": 31,
+          "cell": 4,
+          "x": 98,
+          "y": 366,
+          "width": 97,
+          "height": 231
+        },
+        {
+          "code": 32,
+          "cell": 5,
+          "x": 378,
+          "y": 339,
+          "width": 133,
+          "height": 250
+        },
+        {
+          "code": 33,
+          "cell": 6,
+          "x": 703,
+          "y": 377,
+          "width": 146,
+          "height": 223
+        },
+        {
+          "code": 34,
+          "cell": 7,
+          "x": 984,
+          "y": 486,
+          "width": 254,
+          "height": 102
+        },
+        {
+          "code": 35,
+          "cell": 8,
+          "x": 96,
+          "y": 655,
+          "width": 128,
+          "height": 255
+        },
+        {
+          "code": 36,
+          "cell": 9,
+          "x": 386,
+          "y": 678,
+          "width": 160,
+          "height": 231
+        },
+        {
+          "code": 37,
+          "cell": 10,
+          "x": 698,
+          "y": 678,
+          "width": 121,
+          "height": 232
+        },
+        {
+          "code": 38,
+          "cell": 11,
+          "x": 974,
+          "y": 778,
+          "width": 266,
+          "height": 120
+        },
+        {
+          "code": 39,
+          "cell": 12,
+          "x": 79,
+          "y": 1012,
+          "width": 172,
+          "height": 231
+        },
+        {
+          "code": 40,
+          "cell": 13,
+          "x": 397,
+          "y": 970,
+          "width": 139,
+          "height": 273
+        },
+        {
+          "code": 55,
+          "cell": 14,
+          "x": 711,
+          "y": 1028,
+          "width": 95,
+          "height": 113
+        },
+        {
+          "code": 56,
+          "cell": 15,
+          "x": 1040,
+          "y": 1026,
+          "width": 93,
+          "height": 114
+        }
+      ],
+      "nativeSizeReview": "soldiers-native-size-review.png，按alpha96裁切规则缩至nativeBounds，颜色清楚、边缘无明显黑/白毛边，未启动游戏"
     },
     {
       "source": "public/hdpack/actors/soldiers-overhead-green-v1.png",
@@ -592,7 +854,139 @@
         ]
       },
       "method": "原图HSV饱和/对比提亮，绿色衣料轻微补绿；低alpha边缘RGB从最近不透明像素扩色，alpha逐像素完全保留",
-      "status": "候选，待实际游戏尺寸审看"
+      "status": "候选：原生尺寸审看通过，保留完整动作/尺寸/锚点，未接入",
+      "runtimeCrops": [
+        {
+          "code": 59,
+          "cell": 0,
+          "x": 99,
+          "y": 33,
+          "width": 106,
+          "height": 260
+        },
+        {
+          "code": 60,
+          "cell": 1,
+          "x": 415,
+          "y": 33,
+          "width": 102,
+          "height": 260
+        },
+        {
+          "code": 61,
+          "cell": 2,
+          "x": 729,
+          "y": 33,
+          "width": 108,
+          "height": 256
+        },
+        {
+          "code": 62,
+          "cell": 3,
+          "x": 1042,
+          "y": 33,
+          "width": 109,
+          "height": 258
+        },
+        {
+          "code": 63,
+          "cell": 4,
+          "x": 86,
+          "y": 353,
+          "width": 110,
+          "height": 255
+        },
+        {
+          "code": 64,
+          "cell": 5,
+          "x": 399,
+          "y": 355,
+          "width": 148,
+          "height": 252
+        },
+        {
+          "code": 65,
+          "cell": 6,
+          "x": 699,
+          "y": 355,
+          "width": 155,
+          "height": 252
+        },
+        {
+          "code": 66,
+          "cell": 7,
+          "x": 1010,
+          "y": 351,
+          "width": 178,
+          "height": 265
+        },
+        {
+          "code": 67,
+          "cell": 8,
+          "x": 85,
+          "y": 658,
+          "width": 167,
+          "height": 253
+        },
+        {
+          "code": 68,
+          "cell": 9,
+          "x": 406,
+          "y": 657,
+          "width": 127,
+          "height": 263
+        },
+        {
+          "code": 69,
+          "cell": 10,
+          "x": 665,
+          "y": 657,
+          "width": 179,
+          "height": 261
+        },
+        {
+          "code": 70,
+          "cell": 11,
+          "x": 972,
+          "y": 657,
+          "width": 235,
+          "height": 262
+        },
+        {
+          "code": 71,
+          "cell": 12,
+          "x": 52,
+          "y": 976,
+          "width": 224,
+          "height": 266
+        },
+        {
+          "code": 72,
+          "cell": 13,
+          "x": 415,
+          "y": 967,
+          "width": 104,
+          "height": 262
+        },
+        {
+          "code": 73,
+          "cell": 14,
+          "x": 729,
+          "y": 966,
+          "width": 106,
+          "height": 273
+        },
+        {
+          "code": 74,
+          "cell": 15,
+          "x": 1043,
+          "y": 966,
+          "width": 106,
+          "height": 278
+        }
+      ],
+      "nativeSizeReview": "soldiers-native-size-review.png，按alpha96裁切规则缩至nativeBounds，颜色清楚、边缘无明显黑/白毛边，未启动游戏"
     }
-  ]
+  ],
+  "previewMethod": "按NativeHdRenderer.load的alpha>=96裁切后缩到nativeBounds原生尺寸；alpha未变，裁切边界相同；离线未启动游戏"
 }
