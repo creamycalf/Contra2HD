@@ -1,0 +1,58 @@
+{
+  "stage": 1,
+  "id": "screen-011",
+  "passed": false,
+  "input": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-full.png",
+  "inputSha256": "9d3721a145ac2b393fc5bd1acb703eca78945f595cc449accf88cbba6c54e6e1",
+  "output": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-full.png",
+  "outputSha256": "9d3721a145ac2b393fc5bd1acb703eca78945f595cc449accf88cbba6c54e6e1",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "opaqueBefore": 642622,
+      "opaqueAfter": 642622,
+      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
+      "layers": null
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": []
+    },
+    "palette": {
+      "passed": false,
+      "candidate": {
+        "saturation": 0.37867607734125536,
+        "brightness": 0.4057294687590192,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.5089854430376276,
+        "brightness": 0.4897840174087992,
+        "samples": 1571964
+      },
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-sky-edit.png"
+    },
+    "density": {
+      "passed": false,
+      "effectiveDensity": 0,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-1/screen-011-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
