@@ -1,0 +1,70 @@
+{
+  "stage": 5,
+  "id": "screen-017",
+  "passed": true,
+  "input": "assets/candidates/rom-foreground/stage-5/screen-017-full.png",
+  "inputSha256": "0e50ec3f5f7cfeaa8b490539983a3650ce593575f117c3289a1c75b9604c9d11",
+  "output": "assets/candidates/rom-foreground/stage-5/screen-017-full.png",
+  "outputSha256": "0e50ec3f5f7cfeaa8b490539983a3650ce593575f117c3289a1c75b9604c9d11",
+  "checks": {
+    "holesAndLayers": {
+      "passed": true,
+      "bgHoles": 0,
+      "foregroundSize": [
+        1298,
+        1212
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
+    },
+    "geometry": {
+      "passed": true,
+      "maxNativeError": null,
+      "p95NativeError": null,
+      "samples": 0
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 89,
+          "state": 5,
+          "code": 1,
+          "x": 1664,
+          "y": 380
+        }
+      ]
+    },
+    "palette": {
+      "passed": false,
+      "candidate": {
+        "saturation": 0.9688355537225759,
+        "brightness": 0.41995863095973335,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.726582834556242,
+        "brightness": 0.29500178332925875,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-5/screen-000-full.png"
+    },
+    "density": {
+      "passed": false,
+      "effectiveDensity": 0,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-5/screen-017-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
