@@ -14,14 +14,14 @@
   "note": "Observed ROM camera crop; prior HD viewport unavailable. Current comparison uses ROM placeholder, not an old-HD capture.",
   "original": "assets/candidates/rom-foreground/stage-1/screen-005-rom.png",
   "current": "assets/candidates/rom-foreground/stage-1/screen-005-rom.png",
-  "coverage": 1.0,
-  "status": "待修",
+  "coverage": 1,
+  "status": "候选",
   "previewEligible": false,
   "attempts": 1,
   "scope": "ROM structural outer contours only; generate near and far together, then split. Empty regions are distant only; no gameplay changes.",
   "referenceCoverage": {
     "source": "output/whole-level-maps/physical-solo/stage-1-coverage.png",
-    "observedRatio": 1.0,
+    "observedRatio": 1,
     "note": "完整观测"
   },
   "foregroundAlphaRatio": 0.6466889880952381,
@@ -31,8 +31,66 @@
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-54263d2b-cd0c-407a-b219-1bbcb52e2f5d.png",
     "prompt": "stage1-screen-005 KEY SCREEN. One full opaque1298x1212 modern high-end2.5D side-scrolling action-game scene. Image1 is the original EXACT structural layout, Image2 the stage key original palette/layout, Image3 reference for physical material quality ONLY. Keep every ramp slope, walkable top, wall boundary, rooftop block silhouette, building count/size/position and support exactly where Image1 puts it. ONLY the drawing changes. Original gray architecture becomes solid reinforced concrete and weathered steel, with chamfered thickness, microcracks, chipped corners, believable panel joints, warm sunset grazing light, cool blue/navy shadow faces, cast shadows and ambient occlusion. Reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace the pixel ornaments. Color is hue direction, not flat NES palette. Cloud zigzags become naturally varied volumetric dusk clouds: warm burnt-gold/pink horizon, deep plum/navy sky, distant areas darker/cooler with atmospheric depth. Original black/empty areas are ONLY dark distant sky/very faint far industrial silhouettes, NEVER additional near platforms, ramps or solid ground. Generate near architecture and distant sky together in one coherent light. Walkable concrete tops must be easy to read at original exact heights. Original red rails/supports stay only where present, as worn dark red steel; do not invent extra scaffolding. No repetitive tile wallpaper, no copied pixel brick/window ornaments. No new trees, foliage, vines, water, platforms or buildings. No people, enemies, gun barrels, Boss, HUD or text. Fixed weapon bodies should have backing only; retain actual terrain geometry. Same orthographic side-view framing, no perspective shift or stretching."
   },
-  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-full.png",
-  "pending": [
-    "整屏关键稿已保存，按原版ROM落脚/可见边缘校正及拆层"
-  ]
+  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-contour-corrected.png",
+  "pending": [],
+  "geometryGuide": {
+    "collisionCells": "output/masks/stage-1/mask.json",
+    "landingContours": "output/masks/landing-contours.json",
+    "physicalReference": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-rom-collision-reference.png",
+    "method": "原ROM落脚曲线与240行物理坐标；近景再含原版可见平台上表面，不用RGB推断碰撞。背景建筑不充作落脚。"
+  },
+  "dynamicAssetPreparation": {
+    "water": false,
+    "foliage": false,
+    "notes": "原版为工业屋顶/暮色天空，无水、树冠或草丛，不凭空添加。"
+  },
+  "contourCorrection": {
+    "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-full.png",
+    "restoration": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-background-inpaint.png",
+    "method": "原ROM落脚区域+原版可见上表面校正；背景建筑保持远景"
+  },
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-background.png",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-contour-corrected.png",
+    "fullSceneSha256": "03373cfc3d3dce7114dffd5a67210e01db2f7959dc7f28fbb35c11dd9008d122",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-native-solid-mask.png",
+    "ownershipSha256": "71031501725add5af599f351a70aecbab603f3e7f71b858a6368cc6507d590e9",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-background-inpaint-mask.png",
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-background-inpaint.png",
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
+  },
+  "deliveryPassed": true,
+  "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-native-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-candidate-solid-mask.png",
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "原版/拆层/12像素视差及ROM支撑线叠图已查看；支撑线全在坡道上表面内，背景楼体完整，遮挡带无露底、黑白边或重复坡面。"
+    },
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    }
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "reviewer": "窗口A",
+    "notes": "原版空区仅暮色天空和远处城市；未新增近景台梁/坡道。背景原有楼体不计可站结构。"
+  },
+  "footSupportReview": {
+    "passed": true,
+    "guide": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-rom-collision-reference.png",
+    "preview": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-support-line-thumb.jpg",
+    "notes": "原ROM落脚线保持原世界坐标，并落在新版可见坡道顶面内。"
+  },
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-1/screen-005-delivery-check.json",
+  "defaultEnabled": false
 }
