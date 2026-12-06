@@ -1,0 +1,68 @@
+{
+  "stage": 8,
+  "id": "screen-018",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-8/screen-018-modern-scene.png",
+  "inputSha256": "aba08cc589617f31252ac4746078ed468149705b2d1f4e7ab4962ba2a36da6b5",
+  "output": "assets/candidates/rom-foreground/stage-8/screen-018-modern-scene.png",
+  "outputSha256": "aba08cc589617f31252ac4746078ed468149705b2d1f4e7ab4962ba2a36da6b5",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "bgHoles": 0,
+      "foregroundSize": [
+        1298,
+        1212
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 73,
+          "state": 4,
+          "code": 0,
+          "x": 2817,
+          "y": 513
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.4240765995589263,
+        "brightness": 0.3244001817942046,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.4573910543494315,
+        "brightness": 0.29398189818987125,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-8/screen-000-modern-key.png"
+    },
+    "density": {
+      "passed": true,
+      "effectiveDensity": 5.408333333333333,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-8/screen-018-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
