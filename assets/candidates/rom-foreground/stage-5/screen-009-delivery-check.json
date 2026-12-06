@@ -1,0 +1,66 @@
+{
+  "stage": 5,
+  "id": "screen-009",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-5/screen-009-full.png",
+  "inputSha256": "995b6cbb1f9f94a220ea6c4453c3df56684627fa94e6d294a42db88eef89d74a",
+  "output": "assets/candidates/rom-foreground/stage-5/screen-009-full.png",
+  "outputSha256": "995b6cbb1f9f94a220ea6c4453c3df56684627fa94e6d294a42db88eef89d74a",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "opaqueBefore": 1218357,
+      "opaqueAfter": 1218357,
+      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
+      "layers": null
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 3,
+          "state": 2,
+          "code": 31,
+          "x": 484,
+          "y": 167
+        }
+      ]
+    },
+    "palette": {
+      "passed": false,
+      "candidate": {
+        "saturation": 0.754005189998266,
+        "brightness": 0.36801869243278523,
+        "samples": 1573089
+      },
+      "key": {
+        "saturation": 0.726582834556242,
+        "brightness": 0.29500178332925875,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-5/screen-000-full.png"
+    },
+    "density": {
+      "passed": false,
+      "effectiveDensity": 0,
+      "canvasDensity": 5.40625,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-5/screen-009-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
