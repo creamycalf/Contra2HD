@@ -2,10 +2,10 @@
   "stage": 1,
   "id": "screen-012",
   "passed": false,
-  "input": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-contour-corrected.png",
-  "inputSha256": "89321c1d7a71c3e4c00b298e9e5458b3c366e06b2d42c12440a97f8964cf6dba",
-  "output": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-contour-corrected.png",
-  "outputSha256": "89321c1d7a71c3e4c00b298e9e5458b3c366e06b2d42c12440a97f8964cf6dba",
+  "input": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-repair-contour-corrected.png",
+  "inputSha256": "5ce3011f2d6a67c5fe88982c1101435e8e9417abdfe590794b67a77e3573b90d",
+  "output": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-repair-contour-corrected.png",
+  "outputSha256": "5ce3011f2d6a67c5fe88982c1101435e8e9417abdfe590794b67a77e3573b90d",
   "checks": {
     "holesAndLayers": {
       "passed": false,
@@ -31,8 +31,8 @@
     "palette": {
       "passed": true,
       "candidate": {
-        "saturation": 0.4906548570669072,
-        "brightness": 0.3951844262182523,
+        "saturation": 0.49641071552730587,
+        "brightness": 0.4098550732441676,
         "samples": 1573176
       },
       "key": {
