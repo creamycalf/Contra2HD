@@ -19,7 +19,7 @@
   "coverage": 1,
   "previewEligible": false,
   "attempts": 0,
-  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "scope": "Original structural positions and outer contours only; one coherent modern near/far scene, original empty regions distant only. No gameplay changes. Restore hidden regions from edits of the same full scene.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
   "layoutAgreement": 0.9485677083333334,
   "selected": "assets\\candidates\\rom-foreground\\stage-5\\screen-007-native-details-preserved.png",
@@ -88,5 +88,9 @@
   },
   "observations": [
     "少量未确认细线保留原版，局部有效密度1；主体为高清材质，密度项只记录。"
-  ]
+  ],
+  "backgroundRestorationRequest": {
+    "manifest": "assets\\candidates\\rom-foreground\\stage-5\\generation-restoration-provenance.json",
+    "request": "screen-007"
+  }
 }

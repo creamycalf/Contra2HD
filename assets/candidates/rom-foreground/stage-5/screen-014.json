@@ -62,7 +62,7 @@
   "coverage": 1,
   "previewEligible": false,
   "attempts": 0,
-  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "scope": "Original structural positions and outer contours only; one coherent modern near/far scene, original empty regions distant only. No gameplay changes. Restore hidden regions from edits of the same full scene.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
   "layoutAgreement": 0.850985863095238,
   "selected": "assets/candidates/rom-foreground/stage-5/screen-014-aligned.png",

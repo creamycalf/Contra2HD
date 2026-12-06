@@ -1,0 +1,127 @@
+{
+  "stage": 5,
+  "mode": "built-in image_gen; existing full-scene restoration edits, no CLI",
+  "promptTemplates": {
+    "template-1": "stage5-{screenId} HIDDEN BACKGROUND RESTORATION EDIT of Image1. ERASE ALL foreground green-moss-capped rock platforms/islands/walls and any embedded gun bodies from Image1; restore continuous DISTANT cave depth behind their whole former areas. Image2 is the approved DARK SOFT DISTANT CAVE rendering/light reference, not a source of foreground objects. Keep the source image's overall blue-violet cave atmosphere and coherent lighting. Result is a background restoration plate; the unchanged rock foreground will be restored separately from the original full scene, only at ORIGINAL contours. The plate itself must contain NO foreground rock islands, NO standable platforms or slopes, NO bright ledge rims, NO continuous floor. Especially central/lower regions are deep air/abyss, mist and darker/cooler distant walls; only remote cave ceiling/walls can appear, visibly FAR and SOFT, not foreground terrain. Reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace pixel ornaments or copy repeating blue cloud blobs. Natural mineral volumes, cool layered air perspective and restrained distant glows, no wallpaper. No Boss, enemies, weapons, people, text, UI or water. Full opaque image with EXACT dimensions/aspect of Image1.",
+    "template-2": "stage5-{screenId} HIDDEN BACKGROUND RESTORATION EDIT of Image1. Completely ERASE all NEAR foreground objects: moss-capped rock islands, platforms, walls, green steel cargo containers, metal roofs and gun bodies. Restore continuous DISTANT cave depth behind their entire former areas. Image2 is the approved DARK SOFT DISTANT CAVE rendering/light reference, not a source of foreground objects. Keep source atmosphere and coherent blue-violet lighting. This plate has NO foreground; unchanged original rock/steel foreground is restored separately, only at original structural contours. NO standable platforms, slopes, bright ledge rims or continuous bottom floor. Central and lower areas read as deep air/abyss, mist and darker/cooler far walls; any cave ceiling/wall is visibly FAR and SOFT, never a near terrain surface. Reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace pixel ornaments or copy repeating cloud blobs. Natural mineral depth and layered air perspective, no wallpaper. No Boss, enemies, weapons, people, text, UI, water or extra structures. Full opaque image matching EXACT dimensions/aspect of Image1."
+  },
+  "requests": {
+    "screen-000": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-1",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-60497d74-8f12-45b8-8a0c-77cae03dd5ad.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-000-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-000-full.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    },
+    "screen-001": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-1",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-55bbe9b7-8b86-40b7-b150-bb253a41288f.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-001-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-001-full.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    },
+    "screen-002": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-1",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-ffc90544-9271-4a22-8e77-0d25ac3c69b1.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-002-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-002-full.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    },
+    "screen-003": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-1",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-3c6fb349-c72e-4542-b326-631f9bd9bb8d.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-003-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-003-full.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    },
+    "screen-004": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-2",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-371ed65e-10b3-4a68-98ca-0578b575d1a5.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-004-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-004-full.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    },
+    "screen-005": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-2",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-bf1f0237-cebb-480f-9fbc-adfad81c5704.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-005-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-005-full.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    },
+    "screen-006": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-2",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-000970f9-cf4c-4e1e-9a30-fe2937a4bf19.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-006-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-006-full.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    },
+    "screen-007": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-2",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-f6dfaf27-78d0-48c3-bc05-6f7dc6794ef7.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-007-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-007-full.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    },
+    "screen-008": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-2",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-b489f2d9-0657-4063-8f20-f10b16b9caa8.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-008-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-008-full.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    },
+    "screen-010": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-2",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-165d39a6-148a-4b96-b29a-0b8d5c806791.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-010-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-010-full.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    },
+    "screen-011": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-2",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-81820aea-86c2-4c24-8a53-78a3c13b12bc.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-011-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-011-full.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    },
+    "screen-013": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-2",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-964d418c-9f8f-4039-86d0-7c31753eab1f.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-013-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-013-full.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    },
+    "screen-015": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-2",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-c2d2d712-41b0-4263-aaa2-95ac3edf42fb.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-015-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-015-aligned.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    },
+    "screen-019": {
+      "tool": "built-in image_gen",
+      "promptTemplate": "template-2",
+      "generatedSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-22e9530d-401c-4199-98b8-74be3fc876f6.png",
+      "workingCopy": "assets/candidates/rom-foreground/stage-5/screen-019-background-audit10.png",
+      "editTarget": "assets/candidates/rom-foreground/stage-5/screen-019-material-edit.png",
+      "lightingReference": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-background-inpaint.png"
+    }
+  },
+  "reuse": {
+    "screen-012": "screen-009",
+    "screen-018": "screen-017"
+  },
+  "notes": "Only same-source far restoration and original structural masks are used; images remain local."
+}
