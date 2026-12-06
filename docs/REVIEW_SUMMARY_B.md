@@ -22,3 +22,10 @@
 - stage-6-entrance：[原尺寸](../assets/candidates/actors-b/scene-audit12/stage-6-entrance-native.png) / [1080p](../assets/candidates/actors-b/scene-audit12/stage-6-entrance-1080p.png)。本批场景审看通过，未接入。
 - stage-6-face：[原尺寸](../assets/candidates/actors-b/scene-audit12/stage-6-face-native.png) / [1080p](../assets/candidates/actors-b/scene-audit12/stage-6-face-1080p.png)。本批场景审看通过，未接入。
 已处理AUDIT第12条（当前3套敌兵/13组Boss；天气特效沿用）。
+
+## AUDIT第16条窗口B已处理
+第3关敌人按实际OAM子精灵的背景优先级裁切，不把整个高清人形压到前景；原版半身水兵55～57通过原水域遮罩恢复露头范围。固定炮台及全部已映射敌人均按所在屏环境光/色温调色。原版输入开机回放，同帧切换前后，模拟器状态一致，0脚本错误；服务器已关闭。
+- 树中敌人：[前](../assets/candidates/actors-b/stage3-runtime/audit16/frame-23752-before.png) / [后](../assets/candidates/actors-b/stage3-runtime/audit16/frame-23752-after.png)。原版优先级遮挡恢复，藏入叶片。
+- 水中敌人：[前](../assets/candidates/actors-b/stage3-runtime/audit16/frame-24168-before.png) / [后](../assets/candidates/actors-b/stage3-runtime/audit16/frame-24168-after.png)。3个水兵各恢复144原生像素水面遮挡，只露头肩。
+- 固定炮台：[前](../assets/candidates/actors-b/stage3-runtime/audit16/frame-21658-before.png) / [后](../assets/candidates/actors-b/stage3-runtime/audit16/frame-21658-after.png)。调色只作用物体，底板不套矩形滤镜。
+- [整关长图](../assets/candidates/actors-b/stage3-runtime/audit16-world-native.png) / [缩略图](../assets/candidates/actors-b/stage3-runtime/audit16-world-thumbnail.png)：风格检查不通过，交A统一；第3关保持旧图，仅保留审查候选。未通过风格门槛不会进入普通试玩，已浏览器验证。

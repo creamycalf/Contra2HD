@@ -23,7 +23,7 @@ try{
   document.body.innerHTML='<canvas width="1280" height="1200"></canvas>';document.body.style.cssText='margin:0;padding:0';
   const canvas=document.querySelector('canvas'),core=new NesCore();core.loadRomBuffer(await(await fetch('/roms/superc.nes')).arrayBuffer());core.nativeScene.verified=true;core.muted=true;
   const renderer=new NativeHdRenderer(canvas,core);await renderer.assetsReady;
-  const defaultOff=renderer.stage3Preview.enabled===false;await renderer.stage3Preview.ensureReady();renderer.stage3Preview.enabled=true;
+  const defaultOff=renderer.stage3Preview.enabled===false;renderer.stage3Preview.allowUnreviewedForAudit=true;await renderer.stage3Preview.ensureReady();renderer.stage3Preview.enabled=true;
   window.lab={core,renderer,canvas,frame:0};return{defaultOff,pieces:renderer.stage3Preview.pieces.length};
  });
  if(!initial.defaultOff||initial.pieces!==26)throw Error('Default-off or piece count check failed');

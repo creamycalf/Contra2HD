@@ -20,7 +20,7 @@ artPreviewButton.onclick=async()=>{
   renderer.stage3Preview.enabled=!renderer.stage3Preview.enabled;
   artPreviewButton.textContent=renderer.stage3Preview.enabled?'新版美术预览：第3关':'新版美术预览：关';
   renderer.render();
- }catch(error){status.textContent=String(error);}
+ }catch(error){status.textContent=String(error);artPreviewButton.textContent='新版美术预览：本关暂用旧图';}
  finally{artPreviewButton.disabled=false;}
 };
 const stageSelect=$<HTMLSelectElement>('trial-stage'),stageEnter=$<HTMLButtonElement>('btn-stage-enter');

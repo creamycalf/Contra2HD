@@ -9,6 +9,7 @@ interface LoadedFrame extends PropFrame {bitmap:HTMLCanvasElement;anchors:Map<st
  * wrecked body; OAM continues to own the gunner, bullets and explosions. */
 export class NativeWorldPropRenderer {
  public drawn:{id:number;kind:string;x:number;y:number}[]=[];
+ public imageTransform:((image:HTMLCanvasElement,x:number,y:number,nativeHeight:number)=>HTMLCanvasElement)|undefined;
  private frames:LoadedFrame[]=[];
  private layer=document.createElement('canvas');private mask=document.createElement('canvas');private pixels:ImageData;private mc:CanvasRenderingContext2D;
  constructor(){this.mask.width=256;this.mask.height=240;this.mc=this.mask.getContext('2d')!;this.pixels=this.mc.createImageData(256,240);}
@@ -51,7 +52,7 @@ export class NativeWorldPropRenderer {
    // ambiguous originals until the visible native pattern selects one state.
    if(this.frames.some(other=>other!==f&&other.id!==f.id&&other.kind===f.kind&&other.columns===f.columns&&other.rows===f.rows&&matchNativeBossRegion(bg,other,x,y,232,clipTop)&&matchNativeBossPalette(bg,other,other.palettes,x,y,232,clipTop)))continue;
    c.clearRect(0,0,w,h);c.globalCompositeOperation='source-over';if(!world.renderKnownObjectBackdrop(c,core,w,h,{x,y,w:f.columns*8,h:f.rows*8},depth))continue;
-   c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';const b=f.bounds;c.save();c.beginPath();c.rect(0,clipTop*h/240,w,(232-clipTop)*h/240);c.clip();if(!f.clearOnly)c.drawImage(f.bitmap,(x+b.x)*w/256,(y+b.y)*h/240,b.w*w/256,b.h*h/240);c.restore();
+   c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';const b=f.bounds;c.save();c.beginPath();c.rect(0,clipTop*h/240,w,(232-clipTop)*h/240);c.clip();if(!f.clearOnly){const image=this.imageTransform?.(f.bitmap,x+b.x+b.w/2,y+b.y+b.h/2,b.h)||f.bitmap;c.drawImage(image,(x+b.x)*w/256,(y+b.y)*h/240,b.w*w/256,b.h*h/240);}c.restore();
    const mask=this.pixels.data;mask.fill(0);const clip=f.kind==='mouth-pit'&&f.clearOnly?{x:x+b.x,y:y+b.y,w:b.w,h:b.h}:{x,y,w:f.columns*8,h:f.rows*8};for(let yy=Math.max(8,clip.y);yy<Math.min(232,clip.y+clip.h);yy++)for(let xx=Math.max(8,clip.x);xx<Math.min(248,clip.x+clip.w);xx++){const i=yy*256+xx;if(!core.presentation.spriteVisible[i])mask[i*4+3]=255;}
    this.mc.putImageData(this.pixels,0,0);c.globalCompositeOperation='destination-in';c.imageSmoothingEnabled=false;c.drawImage(this.mask,0,0,w,h);c.globalCompositeOperation='source-over';ctx.drawImage(this.layer,0,0);this.drawn.push({id:f.id,kind:f.kind||'tank',x,y});
   }}

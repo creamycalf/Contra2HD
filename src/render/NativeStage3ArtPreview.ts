@@ -1,17 +1,26 @@
 import type {NesCore} from '../emu/NesCore';
 import type {NativeDepthRenderer} from './NativeDepthRenderer';
 import {NativeWorldSceneRenderer} from './NativeWorldSceneRenderer';
+import type {NativeActor} from '../emu/NativeSceneReader';
+import type {OamTile} from './NativeMetasprites';
 
 interface Rect{x:number;y:number;w:number;h:number}
-interface Piece{id:string;rect:Rect;far:string;near:string;farImage:HTMLImageElement;nearImage:HTMLImageElement}
+interface Piece{id:string;rect:Rect;far:string;near:string;farImage:HTMLImageElement;nearImage:HTMLImageElement;ambient:{rgb:number[];lightX:number;luma:number}}
 
 /** Opt-in, direct world-coordinate artwork. No mesh or sampled-image deformation. */
 export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  public ready=false;
+ /** Audit harness only. The playable preview must pass the whole-level style gate. */
+ public allowUnreviewedForAudit=false;
  public error='';
  public animationEnabled=false;
  public camera={x:0,y:0};
  public drawnPieces:string[]=[];
+ public occlusionEnabled=true;
+ public enemyLightingEnabled=true;
+ public occlusionDiagnostics:{slot:number;type:number;code:number;hiddenPixels:number;waterPixels:number}[]=[];
+ private gradeCache=new WeakMap<HTMLCanvasElement,Map<string,HTMLCanvasElement>>();
+ private waterMasks=new Map<string,Uint8ClampedArray>();
  private pieces:Piece[]=[];
  private loading:Promise<void>|null=null;
  private spriteCanvas=document.createElement('canvas');
@@ -23,6 +32,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    const response=await fetch('/hdpack/scenes/stage-3-preview-b/manifest.json');
    if(!response.ok)throw Error('第3关预览清单加载失败');
    const manifest=await response.json();
+   if(!this.allowUnreviewedForAudit&&manifest.styleReview?.status!=='passed')throw Error('本关画稿尚未通过整关风格检查，继续使用旧图');
    if(manifest.parallaxRatio!==0||manifest.maxParallaxNativePixels!==0)throw Error('隐藏区域尚未补画，当前预览必须使用零视差');
    this.pieces=[];
    // Limit image decoding concurrency and keep every source below 4096 pixels.
@@ -31,8 +41,20 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
      const farImage=new Image(),nearImage=new Image();farImage.src=p.far;nearImage.src=p.near;
      await Promise.all([farImage.decode(),nearImage.decode()]);
      if(Math.max(farImage.width,farImage.height,nearImage.width,nearImage.height)>4096)throw Error('预览贴图超过4096');
-     return {...p,farImage,nearImage};
+     const sample=document.createElement('canvas');sample.width=16;sample.height=16;
+     const sc=sample.getContext('2d',{willReadFrequently:true})!;sc.drawImage(farImage,0,0,16,16);
+     const rgba=sc.getImageData(0,0,16,16).data,rgb=[0,0,0];let left=0,right=0;
+     for(let i=0;i<256;i++){for(let c=0;c<3;c++)rgb[c]+=rgba[i*4+c]/256;const v=rgba[i*4]+rgba[i*4+1]+rgba[i*4+2];if(i%16<8)left+=v;else right+=v;}
+     return {...p,farImage,nearImage,ambient:{rgb,lightX:left>=right?-1:1,luma:rgb.reduce((a,b)=>a+b,0)/3}};
     }));this.pieces.push(...batch);
+   }
+   // Authored once from ROM water tiles, not classified by colour each frame.
+   for(const p of this.pieces){if(!/^screen-0(09|1[0-3])$/.test(p.id))continue;
+    const response=await fetch(`/hdpack/scenes/stage-3-preview-b/${p.id}-water-mask.png`);
+    if(!response.ok||!response.headers.get('content-type')?.includes('image'))continue;
+    const image=new Image();image.src=URL.createObjectURL(await response.blob());await image.decode();
+    const c=document.createElement('canvas');c.width=p.rect.w;c.height=p.rect.h;const cc=c.getContext('2d',{willReadFrequently:true})!;cc.drawImage(image,0,0,c.width,c.height);
+    this.waterMasks.set(p.id,cc.getImageData(0,0,c.width,c.height).data);URL.revokeObjectURL(image.src);
    }
    this.ready=true;
   })().catch(error=>{this.error=String(error);this.loading=null;throw error;});return this.loading;
@@ -69,6 +91,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  override render(ctx:CanvasRenderingContext2D,core:NesCore,_depth:NativeDepthRenderer,w:number,h:number):void{
   if(!this.enabled||!this.ready||core.nativeScene.scene?.stage!==2)return;
   this.paint(ctx,core,w,h);
+  this.occlusionDiagnostics=[];
   // Preserve only OAM pixels for actors whose HD replacement is not available.
   const data=this.spritePixels.data;new Uint32Array(data.buffer).set(core.presentation.pixels);
   for(let i=0;i<256*240;i++)data[i*4+3]=core.presentation.spriteVisible[i]?255:0;
@@ -76,6 +99,50 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   ctx.save();ctx.beginPath();ctx.rect(8*w/256,8*h/240,240*w/256,224*h/240);ctx.clip();
   ctx.imageSmoothingEnabled=false;ctx.drawImage(this.spriteCanvas,0,0,w,h);ctx.restore();
   this.replacedPixels=240*224;
+ }
+ /** Clip only this HD sprite; repainting scenery afterwards would wrongly cover
+  * a foreground player that was already drawn behind the same enemy. */
+ clipBehindBackground(ctx:CanvasRenderingContext2D,core:NesCore,actor:NativeActor,tiles:OamTile[]):void{
+  if(!this.occlusionEnabled)return;
+  const behind=tiles.filter(t=>t.attr&0x20);
+  // The ROM has separate half-body water poses (two tiles, rather than the
+  // standing four-tile body). Their lower body belongs beneath the water even
+  // when that pose does not also set the OAM background-priority bit.
+  const swimming=actor.kind==='enemy'&&actor.type===3&&[55,56,57].includes(actor.code);
+  if(!behind.length&&!swimming)return;
+  const blocked=new Uint8Array(256*240);let hiddenPixels=0,waterPixels=0;
+  const waterAt=(x:number,y:number)=>{
+   for(const p of this.pieces){const mask=this.waterMasks.get(p.id);if(!mask)continue;
+    const wx=x+this.camera.x-p.rect.x,wy=y+this.camera.y-p.rect.y;
+    if(wx>=0&&wy>=0&&wx<p.rect.w&&wy<p.rect.h&&mask[(Math.floor(wy)*p.rect.w+Math.floor(wx))*4+3]>96)return true;
+   }return false;
+  };
+  for(const t of behind)for(let y=Math.max(8,t.y+1);y<Math.min(232,t.y+17);y++)for(let x=Math.max(8,t.x);x<Math.min(248,t.x+8);x++){
+   const water=waterAt(x,y);
+   const i=y*256+x;if(!blocked[i]&&(core.presentation.backgroundOpaque[i]||water)){blocked[i]=1;hiddenPixels++;if(water)waterPixels++;}
+  }
+  if(swimming)for(let y=Math.max(8,actor.y-7);y<Math.min(232,actor.y+2);y++)for(let x=Math.max(8,actor.x-8);x<Math.min(248,actor.x+8);x++){
+   const i=y*256+x;if(!blocked[i]&&waterAt(x,y)){blocked[i]=1;hiddenPixels++;waterPixels++;}
+  }
+  if(!hiddenPixels)return;
+  const path=new Path2D();for(let y=8;y<232;y++){let start=8;for(let x=8;x<=248;x++)if(x===248||blocked[y*256+x]){if(x>start)path.rect(start,y,x-start,1);start=x+1;}}
+  ctx.clip(path);this.occlusionDiagnostics.push({slot:actor.slot,type:actor.type,code:actor.code,hiddenPixels,waterPixels});
+ }
+ enemyImage(image:HTMLCanvasElement,actor:Pick<NativeActor,'x'|'y'>,nativeHeight:number):HTMLCanvasElement{
+  if(!this.enemyLightingEnabled)return image;
+  const wx=actor.x+this.camera.x,wy=actor.y+this.camera.y;
+  const candidates=this.pieces.filter(p=>wx>=p.rect.x&&wx<p.rect.x+p.rect.w&&wy>=p.rect.y&&wy<p.rect.y+p.rect.h);
+  const piece=candidates.sort((a,b)=>Math.abs(wx-a.rect.x-a.rect.w/2)-Math.abs(wx-b.rect.x-b.rect.w/2))[0];if(!piece)return image;
+  let cache=this.gradeCache.get(image);if(!cache){cache=new Map();this.gradeCache.set(image,cache);}const old=cache.get(piece.id);if(old)return old;
+  const canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const c=canvas.getContext('2d',{willReadFrequently:true})!;c.drawImage(image,0,0);
+  const pixels=c.getImageData(0,0,canvas.width,canvas.height),d=pixels.data,original=new Uint8ClampedArray(d),ambient=piece.ambient;
+  const mean=ambient.rgb.reduce((a,b)=>a+b,0)/3||1,tint=ambient.rgb.map(v=>Math.max(.84,Math.min(1.13,v/mean))),gain=.82+Math.min(.29,ambient.luma/255*.7),radius=Math.max(1,Math.round(canvas.height/Math.max(1,nativeHeight)*.65));
+  const alpha=(x:number,y:number)=>x<0||y<0||x>=canvas.width||y>=canvas.height?0:original[(y*canvas.width+x)*4+3]/255;
+  for(let y=0;y<canvas.height;y++)for(let x=0;x<canvas.width;x++){const k=(y*canvas.width+x)*4;if(!d[k+3])continue;
+   const nx=alpha(x-radius,y)-alpha(x+radius,y),ny=alpha(x,y-radius)-alpha(x,y+radius),rim=Math.max(0,nx*ambient.lightX*.6-ny*.8);
+   for(let ch=0;ch<3;ch++)d[k+ch]=Math.max(0,Math.min(255,((Math.pow(original[k+ch]/255,.91)*255-96)*1.08+96)*tint[ch]*gain+rim*[32,37,25][ch]));
+  }
+  c.putImageData(pixels,0,0);cache.set(piece.id,canvas);return canvas;
  }
  override renderKnownObjectBackdrop(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number,rect:Rect,_depth?:NativeDepthRenderer):boolean{
   if(!this.enabled||!this.ready||core.nativeScene.scene?.stage!==2)return false;

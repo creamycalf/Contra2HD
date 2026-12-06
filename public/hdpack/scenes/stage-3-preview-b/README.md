@@ -9,3 +9,5 @@
 rect原样沿用screen-NNN.json的世界坐标；不使用网格、透视或逐列变形。重叠屏按世界坐标重叠区中点分界。单张贴图不超过4096。俯视关整屏一张，可提供fullSource，B另处理不分层分支。
 
 示例：{"stage":3,"enabled":false,"coordinateSpace":"native-camera","parallaxRatio":0,"maxParallaxNativePixels":0,"screens":[{"id":"screen-000","rect":{"x":8,"y":8,"w":240,"h":224},"near":"/hdpack/scenes/stage-3-preview-b/screen-000-near.png","far":"/hdpack/scenes/stage-3-preview-b/screen-000-far.png","source":"assets/candidates/rom-foreground/stage-3/screen-000-full.png","sourceFrame":21345}]}
+
+AUDIT16新增接入门槛：每关先按世界坐标拼整关长图，B人工审看画法、亮度、地面材质一致性，并填写styleReview:{status:"passed",worldMap:"长图路径",thumbnail:"缩略图路径"}才可试玩。缺省needs-review或rejected均保留旧图；不一致交回A统一。审查脚本可显式allowUnreviewedForAudit检查问题，但不能据此把关卡记为已接入。水遮罩URL可按screen-NNN-water-mask.png提供，原版水区白色且岸边不动。

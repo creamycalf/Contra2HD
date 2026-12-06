@@ -370,5 +370,17 @@
       "sourceSha256": "02c071aee768900da7c809531d223ffe782e554e22623f4d9b18ea061fe46401",
       "sourceFrame": 32785
     }
-  ]
+  ],
+  "styleReview": {
+    "status": "rejected",
+    "audit": 16,
+    "worldMap": "assets/candidates/actors-b/stage3-runtime/audit16-world-native.png",
+    "thumbnail": "assets/candidates/actors-b/stage3-runtime/audit16-world-thumbnail.png",
+    "findings": [
+      "000～015与016～025画法断层",
+      "019/021/023与020/022地面材质交替",
+      "009～013水池过亮且缺倒影/深度"
+    ],
+    "next": "窗口A统一画法、地面和水体并交付叶子/水遮罩后，B重新拼长图审看；通过前试玩保留旧图"
+  }
 }

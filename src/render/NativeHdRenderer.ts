@@ -134,21 +134,33 @@ export class NativeHdRenderer {
    this.bosses.render(c,this.core,this.depth,w,h,activeWorld);
    if(!preview)this.arenaBands.render(c,this.core,this.depth,w,h);
     this.backgroundEffects.render(c,this.core,w,h,this.depth);
+   this.worldProps.imageTransform=preview?(image,x,y,nativeHeight)=>this.stage3Preview.enemyImage(image,{x,y},nativeHeight):undefined;
    this.worldProps.render(c,this.core,activeWorld,w,h,this.depth);
    if(this.mode==='hd')this.fade.capture(this.canvas,this.core);
   }
   c.scale(w/256,h/240);c.beginPath();c.rect(8,8,240,224);c.clip();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
-  for(const actor of this.core.presentation.replaced){const art=this.selected.get(actor);if(!art)continue;const b=art.bounds;
+  for(const actor of this.core.presentation.replaced){const art=this.selected.get(actor);if(!art)continue;let b=art.bounds;
    const compact=actor.kind!=='player'&&this.compactCodes.has(actor.code);
    c.save();
+   if(this.stage3Preview.enabled&&this.stage3Preview.ready&&s.stage===2){
+    const sprite=(actor.kind==='player'?this.core.presentation.catalog?.players:this.core.presentation.catalog?.sprites)?.find(v=>v.code===actor.code);
+    if(sprite){const tiles=this.core.presentation.partialTiles.get(actor)||actorTiles(actor,sprite);
+     // Align a background-priority body with its actual native tile footprint;
+     // the old approximate art bounds can otherwise lower its head into leaves.
+     if(actor.kind==='enemy'&&tiles.some(t=>t.attr&0x20))b=sprite.bounds;
+     this.stage3Preview.clipBehindBackground(c,this.core,actor,tiles);
+    }
+   }
    const surviving=this.core.presentation.partialTiles.get(actor);
    if(surviving){c.beginPath();for(const tile of surviving)c.rect(tile.x,tile.y+1,8,16);c.clip();}
    const native=actor.kind!=='player'&&!compact?this.nativeSprites.get(actor.code):undefined;
    if(native){const tiles=actorTiles(actor,native);if(tiles.length<native.tiles.length){c.beginPath();for(const tile of tiles)c.rect(tile.x,tile.y+1,8,16);c.clip();}}
    c.translate(actor.x-(compact&&actor.y<8?1:0),actor.y);if(actor.attr&64&&!compact)c.scale(-1,1);
    // Native player vertical flips are encoded in the metasprite frame itself.
-   const image=this.plasmaEnabled&&art.electricImage?art.electricImage:this.combatReadability?((actor.kind==='projectile'?art.laserImage:undefined)||art.readableImage||art.image):art.image;
-   const recoil=art.recoil||((image===art.laserImage||image===art.electricImage)&&native?.tiles.some(t=>t.recoil));
+   let image=this.plasmaEnabled&&art.electricImage?art.electricImage:this.combatReadability?((actor.kind==='projectile'?art.laserImage:undefined)||art.readableImage||art.image):art.image;
+   const specialEffect=image===art.laserImage||image===art.electricImage;
+   if(actor.kind==='enemy'&&this.stage3Preview.enabled&&this.stage3Preview.ready&&s.stage===2)image=this.stage3Preview.enemyImage(specialEffect?image:art.image,actor,b.height);
+   const recoil=art.recoil||(specialEffect&&native?.tiles.some(t=>t.recoil));
    c.drawImage(image,0,0,image.width,image.height,b.x,b.y+(recoil&&actor.attr&4?1:0),b.width,b.height);c.restore();this.replacedCount++;
   }
   this.hud.render(c);c.restore();if(fading)this.fade.finish(c,w,h);

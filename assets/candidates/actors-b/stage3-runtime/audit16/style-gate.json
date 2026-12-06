@@ -1,0 +1,8 @@
+{
+  "defaultOff": true,
+  "unreviewedAuditOverrideOff": true,
+  "styleRejected": true,
+  "notLoaded": true,
+  "message": "Error: 本关画稿尚未通过整关风格检查，继续使用旧图",
+  "serverClosedOnExit": true
+}
