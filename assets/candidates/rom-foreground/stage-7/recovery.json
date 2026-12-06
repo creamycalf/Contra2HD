@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "matched": {
+    "004": "8e0ebad2",
+    "005": "b159e81a",
+    "006": "58f86e49",
+    "007": "dd7ae0e1",
+    "008": "0e2bbc2e"
+  },
+  "unassigned": [
+    {
+      "file": "recovered-0859f706.png",
+      "type": "background-only, screen mapping unverified"
+    },
+    {
+      "file": "recovered-ebb580f0.png",
+      "type": "background-only, screen mapping unverified"
+    },
+    {
+      "file": "recovered-ea07c54b.png",
+      "type": "blue shaft full scene, likely 001 variant, unverified"
+    }
+  ],
+  "notes": "All 8 unmatched cache PNGs preserved locally. No regeneration of recovered screens. Only geometry and holes/layers block delivery."
+}
