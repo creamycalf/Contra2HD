@@ -157,5 +157,26 @@
       "classification": "ROM alpha, palms excluded above native grass band",
       "reviewStatus": "待轮廓和固定对象复核"
     }
+  },
+  "dynamicAssetPreparation": {
+    "water": false,
+    "foliage": true,
+    "foliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-foliage.png",
+    "foliageRequest": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-foliage-request.json",
+    "foliageReview": {
+      "passed": false,
+      "dimensionsMatch": true,
+      "alphaBbox": [
+        0,
+        10,
+        1298,
+        459
+      ],
+      "notes": "已去除alpha<8残留；待叶片表审看，不含树干/地面/平台"
+    },
+    "foliageInpaintNativePixels": 16,
+    "fixedScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-fixed-scene.png",
+    "foliageReconstructed": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-foliage-reconstructed.png",
+    "fixedBackStatus": "已补画16原生像素，待复合审看"
   }
 }
