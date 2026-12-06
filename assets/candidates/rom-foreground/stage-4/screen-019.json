@@ -13,7 +13,7 @@
   "fixedCandidates": [],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-4-observed.png",
-  "status": "未开始",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-4/screen-019-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-4/screen-019-base.png",
   "coverage": 0.7515625,
@@ -21,5 +21,16 @@
   "attempts": 0,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-4-coverage.png",
-  "layoutAgreement": 1.0
+  "layoutAgreement": 1,
+  "selected": "assets/candidates/rom-foreground/stage-4/screen-019-full.png",
+  "reuse": {
+    "screen": "screen-018",
+    "reason": "AUDIT第6条重复屏只生成一次"
+  },
+  "pending": [
+    "各屏落脚/墙界校正与拆层补画"
+  ],
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-4/screen-019-delivery-check.json",
+  "deliveryPassed": false,
+  "defaultEnabled": false
 }
