@@ -30,9 +30,39 @@
     "prompt": "stage5-screen-020. One full opaque1298x1212 next-generation 2.5D game background. Image1 original composition; Image2 established cave lighting; Image3 metal finish. The white/silver flying mechanical skull craft in image1 is an independent BOSS (entity type89): REMOVE IT ENTIRELY and paint continuous distant blue-violet cave depth in its place. Do NOT draw any boss, craft, floating platform, weapon or creature. Keep only the tiny green steel cargo-floor fragment at lower left, exact original geometry; remove the mechanical craft at lower right. Deep saturated navy blue and violet cave with dimensional recessed geology and restrained distant glows, coherent with key-screen light. No pure black void, gray haze, text, people, enemies, guns, HUD. No adding platforms, beams, islands or foreground rock masses. Keep original camera framing and all genuine terrain silhouettes."
   },
   "pending": [
-    "落脚/墙界校正与拆层补画"
+    "按原版轮廓初拆完成，背景16像素局部补画与边缘审看待修"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-020-delivery-check.json",
   "deliveryPassed": false,
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-020-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-020-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-020-full.png",
+    "fullSceneSha256": "fd17165c48a057ea30e49267ea13a0255cd254abb3f09cf71ce17cda81e6a6f2",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-020-native-solid-mask.png",
+    "ownershipSha256": "6ad6e0a518c394a6a82c2004fa320e69309e7e2197126bf3abadcb51d37c6c01",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-020-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 16,
+    "status": "待遮罩局部补画",
+    "maskProvenance": {
+      "classification": "人工确认钢箱及其顶面；008只取下方岩角/钢箱，020只取左端地板，排除独立Boss",
+      "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
+      "rect": {
+        "x": 1458,
+        "y": 432,
+        "w": 240,
+        "h": 224
+      }
+    }
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets/candidates/rom-foreground/stage-5/screen-020-native-solid-mask.png",
+    "candidateMask": "assets/candidates/rom-foreground/stage-5/screen-020-candidate-solid-mask.png"
+  }
 }
