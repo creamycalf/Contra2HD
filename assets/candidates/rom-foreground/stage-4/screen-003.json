@@ -69,10 +69,10 @@
   "coverage": 1,
   "previewEligible": false,
   "attempts": 0,
-  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "scope": "原版布局与结构轮廓；近远一起画后拆层，黑/空区仅远景；不改玩法",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-4-coverage.png",
   "layoutAgreement": 1,
-  "selected": "assets/candidates/rom-foreground/stage-4/screen-003-full.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-contour-corrected.png",
   "generation": {
     "tool": "built-in image_gen",
     "screen": "stage4-screen-003",
@@ -80,9 +80,66 @@
     "brief": "整屏含远景；翠绿金属、钴蓝机械、暖金亮边；原版结构不变"
   },
   "pending": [
-    "落脚/墙界校正及拆层补画待验收"
+    "坑底支撑线左段落在背景/侧壁处，需末轮校准坑底可见上表面；不当场反复修"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-4/screen-003-delivery-check.json",
   "deliveryPassed": false,
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "geometryGuide": {
+    "collisionCells": "output/masks/stage-4/mask.json",
+    "landingContours": "output/masks/landing-contours.json",
+    "physicalReference": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-rom-collision-reference.png",
+    "method": "原ROM碰撞区域/240行物理坐标；仅在相邻16像素内并入原版绿色可见金属外表面，不把蓝色背景当平台"
+  },
+  "dynamicAssetPreparation": {
+    "water": false,
+    "foliage": false,
+    "notes": "原版机械设施无水/叶，不新增"
+  },
+  "contourCorrection": {
+    "source": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-full.png",
+    "restoration": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-background-inpaint.png",
+    "method": "原ROM落脚区域和可见上表面轮廓，原版空区只用恢复背景"
+  },
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-background.png",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-contour-corrected.png",
+    "fullSceneSha256": "87a7101b2a863d5f251e6bdd97495178d62a2b0ec68548ffbe16a116ca9d0345",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-native-solid-mask.png",
+    "ownershipSha256": "d67a6f237d90995a0ac564775d4c0a62df1ac4515c923d301bbef282f6c9fe85",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-background-inpaint-mask.png",
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-background-inpaint.png",
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-native-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-missing-geometry-review.png",
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": false,
+      "reviewer": "窗口A",
+      "notes": "已看原版/分层/12像素视差，背景补画不露黑或透明；坑底支撑线左段尚不贴合可见顶面"
+    }
+  },
+  "footSupportReview": {
+    "passed": false,
+    "guide": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-rom-collision-reference.png",
+    "preview": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-support-line-thumb.jpg",
+    "notes": "已叠加原ROM落脚线逐屏查看"
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "reviewer": "窗口A",
+    "notes": "原版黑/空区为暗的后墙和管线；明亮近景金属台梁仅在原版轮廓内。"
+  }
 }
