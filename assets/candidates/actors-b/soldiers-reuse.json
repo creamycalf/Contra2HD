@@ -329,7 +329,15 @@
           "height": 113
         }
       ],
-      "nativeSizeReview": "soldiers-native-size-review.png，按alpha96裁切规则缩至nativeBounds，颜色清楚、边缘无明显黑/白毛边，未启动游戏"
+      "nativeSizeReview": "soldiers-native-size-review.png，按alpha96裁切规则缩至nativeBounds，颜色清楚、边缘无明显黑/白毛边，未启动游戏",
+      "sceneCandidate": "assets/candidates/actors-b/soldiers-side-green-reuse-rim.png",
+      "rimLighting": {
+        "audit": 12,
+        "source": "assets/candidates/actors-b/soldiers-side-green-reuse.png",
+        "output": "assets/candidates/actors-b/soldiers-side-green-reuse-rim.png",
+        "alphaUnchanged": true,
+        "note": "上左暖轮廓光/背侧冷轮廓光，中间调局部提亮、提高明暗对比；随后在本关场景检查"
+      }
     },
     {
       "source": "public/hdpack/actors/soldiers-side-red-v1.png",
@@ -657,7 +665,15 @@
           "height": 114
         }
       ],
-      "nativeSizeReview": "soldiers-native-size-review.png，按alpha96裁切规则缩至nativeBounds，颜色清楚、边缘无明显黑/白毛边，未启动游戏"
+      "nativeSizeReview": "soldiers-native-size-review.png，按alpha96裁切规则缩至nativeBounds，颜色清楚、边缘无明显黑/白毛边，未启动游戏",
+      "sceneCandidate": "assets/candidates/actors-b/soldiers-side-red-reuse-rim.png",
+      "rimLighting": {
+        "audit": 12,
+        "source": "assets/candidates/actors-b/soldiers-side-red-reuse.png",
+        "output": "assets/candidates/actors-b/soldiers-side-red-reuse-rim.png",
+        "alphaUnchanged": true,
+        "note": "上左暖轮廓光/背侧冷轮廓光，中间调局部提亮、提高明暗对比；随后在本关场景检查"
+      }
     },
     {
       "source": "public/hdpack/actors/soldiers-overhead-green-v1.png",
@@ -985,7 +1001,15 @@
           "height": 278
         }
       ],
-      "nativeSizeReview": "soldiers-native-size-review.png，按alpha96裁切规则缩至nativeBounds，颜色清楚、边缘无明显黑/白毛边，未启动游戏"
+      "nativeSizeReview": "soldiers-native-size-review.png，按alpha96裁切规则缩至nativeBounds，颜色清楚、边缘无明显黑/白毛边，未启动游戏",
+      "sceneCandidate": "assets/candidates/actors-b/soldiers-overhead-green-reuse-rim.png",
+      "rimLighting": {
+        "audit": 12,
+        "source": "assets/candidates/actors-b/soldiers-overhead-green-reuse.png",
+        "output": "assets/candidates/actors-b/soldiers-overhead-green-reuse-rim.png",
+        "alphaUnchanged": true,
+        "note": "上左暖轮廓光/背侧冷轮廓光，中间调局部提亮、提高明暗对比；随后在本关场景检查"
+      }
     }
   ],
   "previewMethod": "按NativeHdRenderer.load的alpha>=96裁切后缩到nativeBounds原生尺寸；alpha未变，裁切边界相同；离线未启动游戏"
