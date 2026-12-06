@@ -176,5 +176,20 @@
     "sourceScreen": "screen-006",
     "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-audit16-unified.png",
     "notes": "AUDIT6重复原版屏，只编辑一次，不重新生成；叶片和固定层也复用同组"
+  },
+  "dynamicAssetPreparation": {
+    "water": false,
+    "foliage": true,
+    "foliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-foliage.png",
+    "foliageRequest": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-foliage-request.json",
+    "foliageReview": {
+      "passed": true,
+      "notes": "叶片缩略表已审，画布一致；排除树干、地面、平台、水；alpha<8残留已清"
+    },
+    "foliageInpaintNativePixels": 16,
+    "fixedScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-fixed-scene.png",
+    "foliageReconstructed": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-foliage-reconstructed.png",
+    "fixedBackStatus": "已补画16原生像素；000~013复合表已审，无明显露底/树干消失/叶片错位",
+    "reusedFromScreen": "screen-006"
   }
 }
