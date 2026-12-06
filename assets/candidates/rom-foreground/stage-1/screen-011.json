@@ -15,7 +15,7 @@
   "original": "assets/candidates/rom-foreground/stage-1/screen-011-rom.png",
   "current": "assets/candidates/rom-foreground/stage-1/screen-011-rom.png",
   "coverage": 1,
-  "status": "待修",
+  "status": "候选",
   "previewEligible": false,
   "attempts": 1,
   "scope": "ROM structural outer contours only; generate near and far together, then split. Empty regions are distant only; no gameplay changes.",
@@ -37,16 +37,60 @@
     "foliage": false,
     "notes": "原版为工业屋顶/暮色天空，无水、树冠或草丛，不凭空添加。"
   },
-  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-full.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-contour-corrected.png",
   "generation": {
     "tool": "built-in image_gen",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-7daa79b2-a0ed-400f-9d8e-b7976f2ed010.png",
     "prompt": "stage1-screen-011. One full opaque1298x1212 modern high-end2.5D side-scrolling action-game scene. Image1 EXACT original layout, Image2 approved new stage lighting/material key, Image3 render-quality/material reference. Preserve every genuine ramp slope, walkable top, wall boundary, architectural block, red support frame and railing at the original positions, sizes and outer silhouettes. Original only determines STRUCTURE, not decorative patterns. Reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace the pixel ornaments. Reinforced concrete and worn steel with real thickness, bevels, microcracks, varied stains and joints, warm gold sunset grazing light, cool navy-blue shadow faces, ambient occlusion. Deep plum/navy dusk sky with natural volumetric orange/pink clouds and air perspective, no copied pixel cloud zigzags. Near and far generated together in one coherent light. Original black/empty areas are ONLY soft dark distant sky/very faint far industrial silhouettes, NEVER new near platforms, slopes or ground. Background architectural blocks remain visibly behind the main walking route, no invented climbable roofs. Keep existing red steel only where present; no extra structures. No repeating tile wallpaper or traced window glyphs. No trees, vines, foliage, water, new buildings, people, enemies, guns, Boss, HUD or text. Clearly independent weapon bodies get backing only. Same orthographic side view, no stretch or camera change. "
   },
-  "pending": [
-    "整屏已保存，待ROM支撑线/轮廓校正、拆层和空区审看"
-  ],
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-1/screen-011-delivery-check.json",
-  "deliveryPassed": false,
-  "defaultEnabled": false
+  "deliveryPassed": true,
+  "defaultEnabled": false,
+  "contourCorrection": {
+    "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-full.png",
+    "restoration": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-background-inpaint.png",
+    "method": "原ROM落脚区域和可见上表面轮廓，原版空区只用恢复背景"
+  },
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-background.png",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-contour-corrected.png",
+    "fullSceneSha256": "dab199f23310ab34f84dfdd56f5a195f826c034bcbea6bb1f154685846eb8e61",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-native-solid-mask.png",
+    "ownershipSha256": "84af0b86eef2f087cc3302266126fb1f6e4985bf86d4a4d1ed23aba62038b1be",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-background-inpaint-mask.png",
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-background-inpaint.png",
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-native-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-candidate-solid-mask.png",
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "已看原版/分层/12像素视差，背景补画不露黑或透明；支撑线落在可见顶面内"
+    }
+  },
+  "footSupportReview": {
+    "passed": true,
+    "guide": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-rom-collision-reference.png",
+    "preview": "assets\\candidates\\rom-foreground\\stage-1\\screen-011-support-line-thumb.jpg",
+    "notes": "已叠加原ROM落脚线逐屏查看"
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "reviewer": "窗口A",
+    "notes": "天空仅云光，原有远景构架保留；未添加近景平台。坑底按原版轮廓。"
+  }
 }
