@@ -1,0 +1,68 @@
+{
+  "stage": 7,
+  "id": "screen-016",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-7/screen-016-modern-material-edit.png",
+  "inputSha256": "75542fe82c99ee52dc9ffbcebbdae709c8b0007fe58b4f6a3b3d6cfc7b31f75e",
+  "output": "assets/candidates/rom-foreground/stage-7/screen-016-modern-material-edit.png",
+  "outputSha256": "75542fe82c99ee52dc9ffbcebbdae709c8b0007fe58b4f6a3b3d6cfc7b31f75e",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "bgHoles": 0,
+      "foregroundSize": [
+        1298,
+        1212
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 81,
+          "state": 2,
+          "code": 1,
+          "x": 120,
+          "y": 3292
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.7766377743157358,
+        "brightness": 0.22263799909395232,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.7322965319470521,
+        "brightness": 0.23210266689779327,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-7/screen-000-modern-material-edit.png"
+    },
+    "density": {
+      "passed": true,
+      "effectiveDensity": 5.408333333333333,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-7/screen-016-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
