@@ -21,7 +21,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-7-observed.png",
-  "status": "待修：工业串图已否定，原洞穴底图保留，纯远景修正生成中",
+  "status": "待修：现代材质底板已存，无前景；检查无边界/Boss底板分支待支持",
   "original": "assets/candidates/rom-foreground/stage-7/screen-015-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-7/screen-015-base.png",
   "coverage": 1,
@@ -30,7 +30,7 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-7-coverage.png",
   "layoutAgreement": 1,
-  "selected": "assets/candidates/rom-foreground/stage-7/screen-015-generated-1.png",
+  "selected": "assets/candidates/rom-foreground/stage-7/screen-015-modern-material-repair.png",
   "generation": {
     "source": "assets/candidates/rom-foreground/stage-7/screen-015-generated-1.png",
     "sha256": "a9594c94d11d5568140694ac8310a9d7bdfe06ebc070fa5648d899e43b8c708f",
@@ -42,6 +42,10 @@
     "density": {
       "sourceWidth": 1298,
       "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": false,
+      "notes": "原版整屏空背景，空近景层；通用检查的无边界分支待支持"
     }
   },
   "reuse": {
@@ -51,13 +55,11 @@
   "previousSelected": "assets/candidates/rom-foreground/stage-7/screen-015-generated-1.png",
   "materialLightingEdit": {
     "source": "assets/candidates/rom-foreground/stage-7/screen-015-generated-1.png",
-    "output": "assets/candidates/rom-foreground/stage-7/screen-015-modern-material-edit.png",
-    "sha256": "57ce1e16b4a3cefefd87171c86d1ca2baf6e0e03f026b179bea62cf4fb7d5880",
-    "edits": 1,
-    "key": "screen-006-modern-key.png",
+    "output": "assets/candidates/rom-foreground/stage-7/screen-015-modern-material-repair.png",
     "audit": 10,
-    "sourceWidth": 1832,
-    "sourceHeight": 858
+    "validEdits": 1,
+    "attempts": 2,
+    "repairReason": "第一次串入工业参考产生不存在地形，必须项不合格，已否定；第二次按自身底图修正为无地形远景"
   },
   "deliveryPassed": false,
   "rejectedEdits": [
@@ -65,5 +67,19 @@
       "image": "assets/candidates/rom-foreground/stage-7/screen-015-modern-material-edit.png",
       "reason": "串入工业参考，凭空新增工业地形；否定，不作为候选或交付"
     }
-  ]
+  ],
+  "layers": {
+    "foreground": "assets/candidates/rom-foreground/stage-7/screen-015-modern-empty-foreground.png",
+    "background": "assets/candidates/rom-foreground/stage-7/screen-015-modern-material-repair.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-7/screen-015-modern-material-repair.png",
+    "ownershipMask": "assets/candidates/rom-foreground/stage-7/screen-015-modern-empty-ownership.png",
+    "noForeground": true,
+    "noHiddenArea": true,
+    "inpaintNativePixels": 0,
+    "parallaxRatio": 0,
+    "maxParallaxNativePixels": 0,
+    "status": "原版整屏空背景，空近景层；通用检查的无边界分支待支持"
+  },
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-7/screen-015-delivery-check.json",
+  "defaultEnabled": false
 }
