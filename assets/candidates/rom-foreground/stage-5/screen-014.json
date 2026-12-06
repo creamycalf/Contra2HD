@@ -56,7 +56,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-5/screen-014-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-5/screen-014-base.png",
   "coverage": 1,
@@ -65,47 +65,59 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
   "layoutAgreement": 0.850985863095238,
-  "selected": "assets/candidates/rom-foreground/stage-5/screen-014-full.png",
+  "selected": "assets/candidates/rom-foreground/stage-5/screen-014-aligned.png",
   "generation": {
     "tool": "built-in image_gen",
     "screen": "stage5-screen-014",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-a396fab5-057b-4cd9-beca-95a9fae23639.png",
     "prompt": "stage5-screen-014. Full opaque1298x1212 next-generation 2.5D game scene. First image is strict exact geometry, second stage light, third metal finish. Preserve EXACT top heights, widths, wall contours and positions of green steel cargo containers, pale ribbed walking tops. Emerald enamel, deep navy shadow, worn dimensional varied metal. Original black is recessed blue-violet distant cavern, no extra standable platforms. Foreground and background together same light. No enemies, guns, bosses, text, UI or people. Do not change layout or turn metal into rock."
   },
-  "pending": [
-    "按原版轮廓初拆完成，背景16像素局部补画与边缘审看待修"
-  ],
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-014-delivery-check.json",
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "defaultEnabled": false,
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-014-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-014-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-014-full.png",
-    "fullSceneSha256": "cfe77804cb8b1c6340e38668e620ee559ab1b9a99dcda5204a2a40053a71ce68",
+    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-014-aligned.png",
+    "fullSceneSha256": "a85059ed7810d992b1b6fef8233330d37dd398b97ff1d4ec8971e73be3cec76a",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-014-native-solid-mask.png",
     "ownershipSha256": "226c72289f59550823da06e6f38354cba1613f186e743f95a17b19b57d1eda8b",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-014-background-inpaint-mask.png",
-    "inpaintNativePixels": 0,
-    "inpaintSource": null,
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-5\\screen-014-background-inpaint.png",
     "featherNativePixels": 4,
     "colorExtension": true,
     "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 16,
-    "status": "待遮罩局部补画",
-    "maskProvenance": {
-      "classification": "已确认落地钢箱外轮廓；填实内部编号/缝线等像素装饰，按AUDIT9不将装饰纹样当作结构空洞。008仅下方连续岩角/箱体；020仅左端真实地板。",
-      "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-      "rect": {
-        "x": 1042,
-        "y": 387,
-        "w": 240,
-        "h": 224
-      }
-    }
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-014-native-solid-mask.png",
-    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-014-candidate-solid-mask.png"
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-014-candidate-solid-mask.png",
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "已查看原稿、真实无钢箱背景plate与轮廓内外16像素局部合成；0/纵横12像素位移下物体边缘不再露双屋顶，无黑白边。视差预览的画布环绕边不作为世界拼接依据，整关接缝末轮检查。"
+    },
+    "density": {
+      "sourceWidth": 1204,
+      "sourceHeight": 1124
+    }
+  },
+  "alignment": {
+    "source": "assets/candidates/rom-foreground/stage-5/screen-014-full.png",
+    "uniformScale": 1.077589661390503,
+    "anchor": "top-left",
+    "roofNativeTarget": 142,
+    "sourceRoofMedianPx": 713,
+    "method": "whole-image uniform scale, then ROM silhouette correction; no warp"
+  },
+  "backgroundInpaint": {
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-e509b3a6-24b5-4f94-9f31-3896613ecb5f.png",
+    "prompt": "stage5-screen-014 BACKGROUND RESTORATION EDIT of Image1. Completely ERASE the GREEN STEEL CARGO CONTAINER at lower left, including its bright metal roof, ribs, walls, labels and side face. Extend the same blue-violet recessed cave NATURALLY into the entire erased region down to bottom edge. The result must contain NO metal container or roof anywhere. Keep the existing cave above and right unchanged as closely as possible, same light and same camera. Image2 shows original container position to REMOVE, not to draw. Image3 approved modern cave rendering/lighting reference. Image4 rock material/render quality only, do NOT add waterfall or water. This is a hidden background restoration plate derived from one full scene; original steel foreground will be restored separately from Image1. Reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace pixel ornaments. Natural fractured mineral surfaces, depth, warm grazing glints, cool purple-blue shadow and air perspective, not tiled glowing blobs. No foreground ledges, platforms, moss islands, metal beams, buildings, enemies, bosses, text, people or UI. Full opaque same1298x1212 as Image1.",
+    "use": "only original-mask inner 16-native-pixel band; keep outside locked"
   }
 }
