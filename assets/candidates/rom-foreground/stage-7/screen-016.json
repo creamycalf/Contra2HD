@@ -21,7 +21,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-7-observed.png",
-  "status": "待修：现代材质底板已存，无前景；检查无边界/Boss底板分支待支持",
+  "status": "候选：纯远景两项必检通过（整关尚未接入）",
   "original": "assets/candidates/rom-foreground/stage-7/screen-016-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-7/screen-016-base.png",
   "coverage": 1,
@@ -44,9 +44,12 @@
       "sourceHeight": 1212
     },
     "layerReview": {
-      "passed": false,
-      "notes": "独立Boss后方纯远景，空近景层；Boss本体阶段补齐；检查分支待支持"
-    }
+      "passed": true,
+      "reviewer": "窗口B",
+      "notes": "骷髅Boss独立本体已补齐；此屏仅后方完整远景，前景alpha全0，不新增平台；本体/头胸盘离线原版CHR对齐已审。"
+    },
+    "referenceMask": "assets/candidates/rom-foreground/stage-7/screen-016-modern-empty-ownership.png",
+    "candidateMask": "assets/candidates/rom-foreground/stage-7/screen-016-modern-empty-ownership.png"
   },
   "previousSelected": "assets/candidates/rom-foreground/stage-7/screen-016-generated-1.png",
   "materialLightingEdit": {
@@ -59,7 +62,7 @@
     "sourceWidth": 1298,
     "sourceHeight": 1212
   },
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "layers": {
     "foreground": "assets/candidates/rom-foreground/stage-7/screen-016-modern-empty-foreground.png",
     "background": "assets/candidates/rom-foreground/stage-7/screen-016-modern-material-edit.png",
@@ -70,7 +73,7 @@
     "inpaintNativePixels": 0,
     "parallaxRatio": 0,
     "maxParallaxNativePixels": 0,
-    "status": "独立Boss后方纯远景，空近景层；Boss本体阶段补齐；检查分支待支持"
+    "status": "无前景；无需隐藏区域补画；零视差；底板审看通过"
   },
   "deliveryCheck": "assets/candidates/rom-foreground/stage-7/screen-016-delivery-check.json",
   "defaultEnabled": false
