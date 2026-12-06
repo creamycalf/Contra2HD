@@ -1,0 +1,143 @@
+{
+  "stage": 3,
+  "id": "screen-006",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-3/screen-006-full.png",
+  "inputSha256": "4e93b9db6dcec735ff137409641a5ad32076508f335d469296fe9d92023ae001",
+  "output": "assets/candidates/rom-foreground/stage-3/screen-006-full.png",
+  "outputSha256": "4e93b9db6dcec735ff137409641a5ad32076508f335d469296fe9d92023ae001",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "opaqueBefore": 708080,
+      "opaqueAfter": 708080,
+      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
+      "layers": null
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 41,
+          "state": 2,
+          "code": 58,
+          "x": 1443,
+          "y": 132
+        },
+        {
+          "type": 41,
+          "state": 2,
+          "code": 58,
+          "x": 1442,
+          "y": 127
+        },
+        {
+          "type": 41,
+          "state": 2,
+          "code": 58,
+          "x": 1443,
+          "y": 120
+        },
+        {
+          "type": 41,
+          "state": 2,
+          "code": 58,
+          "x": 1443,
+          "y": 116
+        },
+        {
+          "type": 41,
+          "state": 2,
+          "code": 58,
+          "x": 1443,
+          "y": 107
+        },
+        {
+          "type": 41,
+          "state": 2,
+          "code": 58,
+          "x": 1438,
+          "y": 112
+        },
+        {
+          "type": 41,
+          "state": 2,
+          "code": 58,
+          "x": 1435,
+          "y": 94
+        },
+        {
+          "type": 41,
+          "state": 2,
+          "code": 58,
+          "x": 1432,
+          "y": 81
+        },
+        {
+          "type": 40,
+          "state": 3,
+          "code": 1,
+          "x": 1454,
+          "y": 158
+        },
+        {
+          "type": 1,
+          "state": 2,
+          "code": 7,
+          "x": 1428,
+          "y": 77
+        },
+        {
+          "type": 2,
+          "state": 3,
+          "code": 5,
+          "x": 1453,
+          "y": 163
+        },
+        {
+          "type": 3,
+          "state": 2,
+          "code": 31,
+          "x": 1323,
+          "y": 167
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.9686317719645523,
+        "brightness": 0.43925707625698107,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.9596009337144206,
+        "brightness": 0.4198106874497415,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-3/screen-000-full.png"
+    },
+    "density": {
+      "passed": false,
+      "effectiveDensity": 0,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-3/screen-006-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
