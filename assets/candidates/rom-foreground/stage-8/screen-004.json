@@ -63,7 +63,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-8-observed.png",
-  "status": "待修：首稿已存，落脚校正及分层待完成",
+  "status": "待修：一次现代材质光影编辑完成，结构/分层待校正",
   "original": "assets/candidates/rom-foreground/stage-8/screen-004-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-8/screen-004-base.png",
   "coverage": 1,
@@ -72,7 +72,7 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-8-coverage.png",
   "layoutAgreement": 0.9582217261904762,
-  "selected": "assets/candidates/rom-foreground/stage-8/screen-004-generated-1.png",
+  "selected": "assets/candidates/rom-foreground/stage-8/screen-004-modern-material-edit.png",
   "generation": {
     "tool": "built-in image_gen",
     "source": "assets/candidates/rom-foreground/stage-8/screen-004-generated-1.png",
@@ -85,5 +85,14 @@
       "sourceWidth": 1298,
       "sourceHeight": 1212
     }
-  }
+  },
+  "previousSelected": "assets/candidates/rom-foreground/stage-8/screen-004-generated-1.png",
+  "materialLightingEdit": {
+    "source": "assets/candidates/rom-foreground/stage-8/screen-004-generated-1.png",
+    "output": "assets/candidates/rom-foreground/stage-8/screen-004-modern-material-edit.png",
+    "edits": 1,
+    "key": "screen-000-modern-key.png",
+    "audit": 9
+  },
+  "deliveryPassed": false
 }
