@@ -17,7 +17,7 @@ const coverageMask=fs.existsSync(coverageSource)?readPng(coverageSource):null;
 let screens=JSON.parse(fs.readFileSync('output/fullscreen-art-bases-clean/inventory.json')).screens.filter(s=>s.stage===stage);
 // Stage 1 has no old HD viewport inventory. Reuse observed camera positions; never capture again.
 if(!screens.length && stage===1){
- const frames=JSON.parse(fs.readFileSync(`output/whole-level-maps/physical-solo/stage-${stage}-frames.json`));
+ const frames=JSON.parse(fs.readFileSync(`output/whole-level-maps/physical-solo/stage-${stage}-frames.json`)).filter(f=>f.accepted===224&&f.sourceTransforms?.length);
  let last=null;
  for(const f of frames){
   const x=Math.max(0,Math.min(native.w-240,f.cameraX+8)),y=Math.max(0,Math.min(native.h-224,f.cameraY+8));
@@ -25,6 +25,7 @@ if(!screens.length && stage===1){
   const id=`screen-${String(screens.length).padStart(3,'0')}`;
   screens.push({stage,id,frame:f.frame,rect:{x,y,w:240,h:224},view:'side',fixedCandidates:[],source:`${root}/${id}-rom.png`,note:'Observed ROM camera crop; prior HD viewport unavailable. Current comparison uses ROM placeholder, not an old-HD capture.'});last={x,y};
  }
+ const f=frames.at(-1);if(f){const x=Math.max(0,Math.min(native.w-240,f.cameraX+8)),y=Math.max(0,Math.min(native.h-224,f.cameraY+8));if(!last||x!==last.x||y!==last.y){const id=`screen-${String(screens.length).padStart(3,'0')}`;screens.push({stage,id,frame:f.frame,rect:{x,y,w:240,h:224},view:'side',fixedCandidates:[],source:`${root}/${id}-rom.png`,note:'Last fully observed normal terrain viewport; partial Boss scroll frames excluded.'});}}
 }
 
 for(const s of screens){
