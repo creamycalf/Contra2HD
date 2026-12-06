@@ -78,8 +78,35 @@
   },
   "selected": "assets/candidates/rom-foreground/stage-3/screen-007-full.png",
   "pending": [
-    "原有整屏已保存；落脚/空洞两项待修，末轮统一处理"
+    "拆层已导出；落脚线及16像素背景补画、接缝仍待修"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-007-delivery-check.json",
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-3/screen-007-full.png",
+    "fullSceneSha256": "4f5162bcf97691edde5777ea9b8a13c86527dc3fd11e59a4b661552ba23f5d6c",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-native-solid-mask.png",
+    "ownershipSha256": "7b8220f307cc4690133fee386c6394f5a5d5c6fc70854402204529c6ab7ebd53",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 16,
+    "status": "待遮罩局部补画",
+    "maskProvenance": {
+      "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
+      "rect": {
+        "x": 1458,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "classification": "ROM alpha, palms excluded above native grass band",
+      "reviewStatus": "待轮廓和固定对象复核"
+    }
+  }
 }
