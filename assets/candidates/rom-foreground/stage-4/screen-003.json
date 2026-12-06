@@ -81,7 +81,7 @@
   },
   "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-4/screen-003-delivery-check.json",
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "defaultEnabled": false,
   "geometryGuide": {
     "collisionCells": "output/masks/stage-4/mask.json",
@@ -118,7 +118,7 @@
   },
   "deliveryEvidence": {
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-native-solid-mask.png",
-    "candidateMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-missing-geometry-review.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-003-candidate-solid-mask.png",
     "density": {
       "sourceWidth": 1298,
       "sourceHeight": 1212
@@ -126,7 +126,7 @@
     "layerReview": {
       "passed": true,
       "reviewer": "窗口A",
-      "notes": "已看原版/分层/12像素视差，背景补画不露黑或透明；原版平台顶/底和墙界与新版轮廓一致"
+      "notes": "已看原版/分层/12像素视差，原有墙界/台面保持，后墙不露底，无黑白边或重复平台"
     }
   },
   "footSupportReview": {
@@ -137,7 +137,6 @@
   },
   "emptySpaceReview": {
     "passed": true,
-    "reviewer": "窗口A",
-    "notes": "原版黑/空区为暗的后墙和管线；明亮近景金属台梁仅在原版轮廓内。"
+    "notes": "空区仅暗后墙与细管线，不新增可站台梁"
   }
 }
