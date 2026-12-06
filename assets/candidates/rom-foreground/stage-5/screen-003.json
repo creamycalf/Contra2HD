@@ -84,13 +84,26 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-  "status": "未开始",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-5/screen-003-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-5/screen-003-base.png",
-  "coverage": 1.0,
+  "coverage": 1,
   "previewEligible": false,
   "attempts": 0,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
-  "layoutAgreement": 0.9407738095238095
+  "layoutAgreement": 0.9407738095238095,
+  "selected": "assets/candidates/rom-foreground/stage-5/screen-003-full.png",
+  "generation": {
+    "tool": "built-in image_gen",
+    "screen": "stage5-screen-003",
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-0e2147dd-82a7-43cc-97f1-004873336f1f.png",
+    "prompt": "stage5-screen-003. One full opaque 1298x1212 orthographic side-view next-generation 2.5D game scene. Image1 strict original layout; image2 stage original key composition/palette; image3 dimensional rock rendering style ONLY, do not add its waterfall. Lock all diagonal slopes, horizontal ledges, island sizes and exact positions to image1. Lush saturated emerald moss over rugged cool blue-purple rocky cave ledges, warm subtle rim highlights, deep cobalt violet cavern depth in original black gaps. Near rocks and distant cavern generated together with matching light. Keep original dim cave atmosphere, saturated dark blues and purples not flat gray. Rocks have natural different forms, angular fractures, recesses, moist glints and true volume, never uniform repeating wallpaper. Do not alter slope angles or add/remove islands. Round white fixed gun objects in original must be removed, paint continuous rock backing at their locations. No guns, people, enemies, bosses, text, HUD. No added water or plants beyond original moss. Background must not resemble standable foreground platforms."
+  },
+  "pending": [
+    "落脚/墙界校正与拆层补画"
+  ],
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-003-delivery-check.json",
+  "deliveryPassed": false,
+  "defaultEnabled": false
 }
