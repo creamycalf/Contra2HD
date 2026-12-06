@@ -38,7 +38,7 @@
     "prompt": "stage5-screen-015. Full opaque1298x1212 next-generation 2.5D game scene. First image is strict exact geometry, second stage light, third metal finish. Preserve EXACT top heights, widths, wall contours and positions of green steel cargo containers, pale ribbed walking tops. Emerald enamel, deep navy shadow, worn dimensional varied metal. Original black is recessed blue-violet distant cavern, no extra standable platforms. Foreground and background together same light. No enemies, guns, bosses, text, UI or people. Do not change layout or turn metal into rock."
   },
   "pending": [
-    "新材质已按原版轮廓重拆；待16像素背景补画与接缝审看"
+    "背景补画未去净钢箱顶面，视差露出双层屋顶；保留待修，不继续同屏重试"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-015-delivery-check.json",
   "deliveryPassed": false,
@@ -65,26 +65,26 @@
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-native-solid-mask.png",
     "ownershipSha256": "54de1210e165f2a6b53c0f5cb102c0977df84cac9ec32cd5c0893d9f1a11a2a6",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-background-inpaint-mask.png",
-    "inpaintNativePixels": 0,
-    "inpaintSource": null,
+    "inpaintNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-background-inpaint.png",
     "featherNativePixels": 4,
     "colorExtension": true,
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 16,
-    "status": "待遮罩局部补画",
-    "maskProvenance": {
-      "classification": "已确认落地钢箱外轮廓；填实内部编号/缝线等像素装饰，按AUDIT9不将装饰纹样当作结构空洞。008仅下方连续岩角/箱体；020仅左端真实地板。",
-      "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-      "rect": {
-        "x": 1250,
-        "y": 490,
-        "w": 240,
-        "h": 224
-      }
-    }
+    "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-native-solid-mask.png",
-    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-candidate-solid-mask.png"
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-candidate-solid-mask.png",
+    "layerReview": {
+      "passed": false,
+      "reviewer": "窗口A",
+      "notes": "768宽零位/16像素视差审看：补画仍留金属屋顶，出现双层屋顶；按限时留待统一修。"
+    }
+  },
+  "backgroundInpaint": {
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-45dfda1e-4787-4498-8b91-c092e69cdbe0.png",
+    "prompt": "stage5-screen-015 HIDDEN BACKGROUND INPAINT, not a new scene. Image1 aligned full scene edit target. Image2 binary edit mask: WHITE band is the only editable zone, BLACK locked. Image3 original structure reference, Image4 approved modern cave lighting, Image5 steel rendering quality. In the WHITE band only, REMOVE the near steel roof/panel pixels and extend the existing dim blue-violet distant cavern naturally downward behind the foreground: coherent recessed mineral walls, soft layered atmospheric depth, matching light and color at the band's upper edge. Keep every pixel outside mask unchanged. Return the full opaque same-size image with NO visible mask or white stripe. It is a hidden background plate, foreground steel comes from the unchanged full scene separately and covers the band. Reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace the pixel ornaments. Do not add platforms, foreground rocks, steel beams, guns, text, HUD, people or bosses inside the band. Same1298x1212 as image1."
   }
 }
