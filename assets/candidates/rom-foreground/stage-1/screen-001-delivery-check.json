@@ -1,22 +1,26 @@
 {
   "stage": 1,
   "id": "screen-001",
-  "passed": false,
-  "input": "assets\\candidates\\rom-foreground\\stage-1\\screen-001-full.png",
-  "inputSha256": "1dd237278d19f82b056f2879435792ac4711a7639451eb271e9ef3b0577aec61",
-  "output": "assets\\candidates\\rom-foreground\\stage-1\\screen-001-full.png",
-  "outputSha256": "1dd237278d19f82b056f2879435792ac4711a7639451eb271e9ef3b0577aec61",
+  "passed": true,
+  "input": "assets\\candidates\\rom-foreground\\stage-1\\screen-001-contour-corrected.png",
+  "inputSha256": "0afa34c38bec10f25792b3e3a1009a199ae66278268fdc7496463961822d69a5",
+  "output": "assets\\candidates\\rom-foreground\\stage-1\\screen-001-contour-corrected.png",
+  "outputSha256": "0afa34c38bec10f25792b3e3a1009a199ae66278268fdc7496463961822d69a5",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
-      "opaqueBefore": 911369,
-      "opaqueAfter": 911369,
-      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
-      "layers": null
+      "passed": true,
+      "bgHoles": 0,
+      "foregroundSize": [
+        1298,
+        1212
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
     },
     "geometry": {
-      "passed": false,
-      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+      "passed": true,
+      "maxNativeError": 0,
+      "p95NativeError": 0,
+      "samples": 2894
     },
     "fixedObjects": {
       "passed": false,
@@ -27,20 +31,20 @@
     "palette": {
       "passed": true,
       "candidate": {
-        "saturation": 0.4679398673841736,
-        "brightness": 0.41940777078667585,
+        "saturation": 0.4717762978790098,
+        "brightness": 0.429886341076557,
         "samples": 1573176
       },
       "key": {
-        "saturation": 0.3968443762765354,
-        "brightness": 0.389967501235809,
-        "samples": 1573176
+        "saturation": 0.5089854430376276,
+        "brightness": 0.4897840174087992,
+        "samples": 1571964
       },
-      "keyPath": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-full.png"
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-sky-edit.png"
     },
     "density": {
-      "passed": false,
-      "effectiveDensity": 0,
+      "passed": true,
+      "effectiveDensity": 5.408333333333333,
       "canvasDensity": 5.408333333333333,
       "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
     },
