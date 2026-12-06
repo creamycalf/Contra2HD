@@ -74,9 +74,10 @@ for(const name of names){
  }
  checks.geometry={passed:false,reason:'Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient.'};
  if(e.referenceMask&&e.candidateMask){
-  const a=edges(mask(read(e.referenceMask),rom.w,rom.h),rom.w,rom.h),b=edges(mask(read(e.candidateMask),rom.w,rom.h),rom.w,rom.h),da=distances(a,rom.w,rom.h),db=distances(b,rom.w,rom.h),errors=[...a.map(i=>db[i]),...b.map(i=>da[i])].sort((a,b)=>a-b);
+  const referencePixels=mask(read(e.referenceMask),rom.w,rom.h),candidatePixels=mask(read(e.candidateMask),rom.w,rom.h);
+  const a=edges(referencePixels,rom.w,rom.h),b=edges(candidatePixels,rom.w,rom.h),da=distances(a,rom.w,rom.h),db=distances(b,rom.w,rom.h),errors=[...a.map(i=>db[i]),...b.map(i=>da[i])].sort((a,b)=>a-b);
   const max=errors.at(-1)??null,p95=errors[Math.floor(errors.length*.95)]??null,overhead=[2,6].includes(stage);
-  checks.geometry={passed:errors.length===0?a.length===0&&b.length===0:max<=(overhead?3:1)&&p95<=(overhead?2:1),maxNativeError:max,p95NativeError:p95,samples:errors.length};
+  checks.geometry={passed:errors.length===0?referencePixels.every((v,i)=>v===candidatePixels[i]):max<=(overhead?3:1)&&p95<=(overhead?2:1),maxNativeError:max,p95NativeError:p95,samples:errors.length};
  }
  const review=e.fixedObjects;checks.fixedObjects={passed:!!(review?.passed&&review.candidateSha256===hash(output)&&review.reviewer&&review.notes),reason:'Hash-bound visual review of fixed-object backing required',ranges:m.backgroundObjectRects||[],fixedCandidates:m.fixedCandidates||[]};
  const color=stats(im);checks.palette={passed:color.samples>0&&color.saturation>=keyStats.saturation*.8&&color.brightness>=keyStats.brightness*.8&&color.brightness<=keyStats.brightness*1.2,candidate:color,key:keyStats,keyPath:key};
