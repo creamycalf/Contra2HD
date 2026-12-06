@@ -45,9 +45,39 @@
     "prompt": "stage5-screen-010. One full opaque1298x1212 next-generation 2.5D game scene. Image1 strict original terrain layout, Image2 stage key light, Image3 industrial metal rendering. Preserve exact coordinates of all platform top edges and wall contours, dimensions, positions and counts. Original green blocks are huge military green steel cargo containers with pale ribbed metal walking tops, NOT rock, moss or grass. Render emerald enamel, deep navy shadow, dimensional seams, worn golden corner highlights, varied metal detail.  Original black space becomes recessed dim blue violet cavern with distant industrial hints, no ledges resembling extra platforms, no pure black void. Generate foreground and distance together with matching light. No people, enemies, turrets, bosses, HUD or text markings. Do not add platforms or alter heights. Same orthographic side-view camera; no wallpaper repetition."
   },
   "pending": [
-    "落脚/墙界校正与拆层补画"
+    "按原版轮廓初拆完成，背景16像素局部补画与边缘审看待修"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-010-delivery-check.json",
   "deliveryPassed": false,
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-010-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-010-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-010-full.png",
+    "fullSceneSha256": "74db5f986f4428045a6d65552bddbc77d6e1d22728006df165966a6c78f06a8d",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-010-native-solid-mask.png",
+    "ownershipSha256": "5cf90ab53103e1e7a28daef05a57c369e6874c11c7cb18a3b9f861882569fe42",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-010-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 16,
+    "status": "待遮罩局部补画",
+    "maskProvenance": {
+      "classification": "人工确认钢箱及其顶面；008只取下方岩角/钢箱，020只取左端地板，排除独立Boss",
+      "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
+      "rect": {
+        "x": 617,
+        "y": 205,
+        "w": 240,
+        "h": 224
+      }
+    }
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets/candidates/rom-foreground/stage-5/screen-010-native-solid-mask.png",
+    "candidateMask": "assets/candidates/rom-foreground/stage-5/screen-010-candidate-solid-mask.png"
+  }
 }
