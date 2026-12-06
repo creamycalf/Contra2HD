@@ -49,7 +49,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-7-observed.png",
-  "status": "待修：已找回首稿，待落脚校正及拆层补画",
+  "status": "待修：落脚校正、16像素遮挡补画待完成",
   "original": "assets/candidates/rom-foreground/stage-7/screen-004-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-7/screen-004-base.png",
   "coverage": 1,
@@ -69,5 +69,28 @@
     "sourceWidth": 1299,
     "sourceHeight": 1211,
     "recovered": true
+  },
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-7/screen-004-delivery-check.json",
+  "layers": {
+    "foreground": "assets/candidates/rom-foreground/stage-7/screen-004-foreground.png",
+    "background": "assets/candidates/rom-foreground/stage-7/screen-004-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-7/screen-004-generated-1.png",
+    "fullSceneSha256": "83a2b40872806864b8bd1d62b42a9110ec10920a6a38d92de0b805128cdb330e",
+    "ownershipMask": "assets/candidates/rom-foreground/stage-7/screen-004-native-ownership.png",
+    "ownershipSha256": "340426f376f046fa01576b07c2840859eedc4c232a7016be89d3291bf9a2090d",
+    "inpaintMask": "assets/candidates/rom-foreground/stage-7/screen-004-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 16,
+    "status": "待遮罩局部补画"
+  },
+  "deliveryEvidence": {
+    "density": {
+      "sourceWidth": 1299,
+      "sourceHeight": 1211
+    }
   }
 }
