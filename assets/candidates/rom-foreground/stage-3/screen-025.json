@@ -61,13 +61,17 @@
   "dynamicAssetPreparation": {
     "water": false,
     "foliage": true,
-    "status": "岩石/空区轮廓与基准不同；叶片可复用，不复用固定地形层",
-    "foliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foliage.png",
+    "status": "后段叶片层待提取/固定层补画",
+    "foliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-foliage.png",
     "foliageInpaintNativePixels": 16,
     "foliageReview": {
       "passed": true,
       "notes": "叶片缩略表已审，画布一致；排除树干、地面、平台、水；alpha<8残留已清"
     },
+    "fixedScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-fixed-scene.png",
+    "foliageReconstructed": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-foliage-reconstructed.png",
+    "fixedBackStatus": "16像素叶后补画及复合表已审；无明显黑白边/露底",
+    "notes": "复用020叶片/补画，原版结构mask保护天花板/地面，不覆盖岩石",
     "reusedFromScreen": "screen-020"
   },
   "deliveryEvidence": {
