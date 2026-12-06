@@ -79,7 +79,7 @@
   "scope": "原版布局与结构轮廓；近远一起画后拆层，黑/空区仅远景；不改玩法",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-4-coverage.png",
   "layoutAgreement": 0.9940104166666667,
-  "selected": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-contour-corrected.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-native-lines-preserved.png",
   "generation": {
     "tool": "built-in image_gen",
     "screen": "stage4-screen-013",
@@ -87,7 +87,7 @@
     "prompt": "stage4-screen-013. Full opaque 1298x1212 orthographic 2.5D game scene. Image1 mandatory exact original geometry, image2 new key lighting, image3 metal finish. Keep every wall and platform silhouette at exact normalized pixel coordinates, same thickness, lengths and count. Emerald green industrial steel structure and cobalt blue thin pipe network, deep navy dark emerald background, gold bevel highlights. Generate near and distant layers together, replace black with continuous dim industrial depth. Strong saturation, real structural volume, varied recesses and bolts, no repeating wallpaper. Remove guns and enemy objects and paint backing only; preserve actual background pipes, mesh and structural girders. No new platforms, text, people, bosses, HUD, perspective shifts. Only rendering changes, preserve original layout even if key reference differs. Thin horizontal rods remain thin, not converted to thick platforms."
   },
   "pending": [
-    "原版细横平台在新版可见顶面不清/缺失，需补回准确落脚线；不接入"
+    "原版细横线已原生保留，局部密度1；下一步审看/检查"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-4/screen-013-delivery-check.json",
   "deliveryPassed": false,
@@ -106,15 +106,16 @@
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-background.png",
-    "fullScene": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-contour-corrected.png",
-    "fullSceneSha256": "a87a3c491699ba6511b511da08e8078ceeb55aa6c27b5954d6694bbb5b680a44",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-native-lines-preserved.png",
+    "fullSceneSha256": "595d1f11d56932b3e4dc5264460f357e5607bd00a83ff79c100851e67521aa85",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-native-solid-mask.png",
-    "ownershipSha256": "8a70207aad51709d101f078f33c5a120ada4e44327b76fffe48ededff4c293dd",
+    "ownershipSha256": "019e4f55de77705af4a8e3c30236f9a9cf75c759c25d33d724d6382b917611ec",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-background-inpaint-mask.png",
     "inpaintNativePixels": 16,
     "exteriorRepairNativePixels": 16,
-    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-background-inpaint.png",
-    "featherNativePixels": 4,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-repair-background.png",
+    "featherSourcePixels": 3,
+    "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 12,
@@ -129,12 +130,20 @@
     },
     "layerReview": {
       "passed": false,
-      "reviewer": "窗口A",
-      "notes": "已看原版/分层/12像素视差，原有墙界/台面保持，后墙不露底，无黑白边或重复平台"
+      "notes": "已保留原版细横线，待重看分层，不直接提升通过"
     }
   },
   "emptySpaceReview": {
     "passed": true,
     "notes": "空区仅暗后墙与细管线，不新增可站台梁"
+  },
+  "supportRepair": {
+    "source": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-structure-repair.png",
+    "request": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-structure-repair-request.json"
+  },
+  "nativeDetailsPreserved": {
+    "mask": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-native-lines-mask.png",
+    "localDensity": 1,
+    "notes": "原版细横线按原生像素保留，不猜材质/判定；不宣称全高清"
   }
 }
