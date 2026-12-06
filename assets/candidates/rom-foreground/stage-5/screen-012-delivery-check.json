@@ -9,14 +9,18 @@
   "checks": {
     "holesAndLayers": {
       "passed": false,
-      "opaqueBefore": 1273425,
-      "opaqueAfter": 1273425,
-      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
-      "layers": null
+      "bgHoles": 0,
+      "foregroundSize": [
+        1299,
+        1211
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
     },
     "geometry": {
-      "passed": false,
-      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+      "passed": true,
+      "maxNativeError": 0,
+      "p95NativeError": 0,
+      "samples": 4444
     },
     "fixedObjects": {
       "passed": false,
