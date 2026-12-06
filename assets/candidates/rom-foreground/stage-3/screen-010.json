@@ -88,7 +88,9 @@
     "waterNativeMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-water-native-mask.png",
     "waterMaskMethod": "原版蓝色水面材质区域，仅在内部羽化0.6原生像素，平台/河岸为0；不据此推断碰撞",
     "foliage": true,
-    "status": "水遮罩已备，统一图返回后复核尺寸和对齐；叶子层待提取"
+    "status": "水遮罩已备，统一图返回后复核尺寸和对齐；叶子层待提取",
+    "foliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-foliage.png",
+    "foliageInpaintNativePixels": 16
   },
   "priorSelected": "assets/candidates/rom-foreground/stage-3/screen-010-full.png",
   "audit16": {
