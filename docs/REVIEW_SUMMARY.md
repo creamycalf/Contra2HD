@@ -6,10 +6,10 @@
 
 | 关卡 | 当前进展 | 当前 / 新版对比 |
 |---|---|---|
-| 1 | 暖金暮光、冷蓝混凝土、深红钢构；18张整屏齐，000/005两项必检通过，其余16屏待校正/拆层审看。006假梁、008放大横梁须删除；原版只定布局，自查未完成 | [005关键缩略](../assets/candidates/rom-foreground/stage-1/key-reference.jpg) / [005落脚线](../assets/candidates/rom-foreground/stage-1/screen-005-support-line-thumb.jpg) |
+| 1 | 暖金暮光、冷蓝混凝土、深红钢构；18屏首轮齐，13屏两项必检通过；003/012/016坑底、013小柱、017末屏布局待修。006/008假梁已删；接入清单排除5屏，整关尚不就绪 | [005关键缩略](../assets/candidates/rom-foreground/stage-1/key-reference.jpg) / [005落脚线](../assets/candidates/rom-foreground/stage-1/screen-005-support-line-thumb.jpg) |
 | 2 | 17屏空洞/不透明复查通过，已处理AUDIT第1条；011/012补深坑，015/016补上沿深处，004恢复既有RGB不透明。自查：未整体通过，几何/固定对象证据及部分配色仍缺；拼接纹理重复、跨屏细线留待末轮统一 | [整关缩略](../assets/candidates/rom-foreground/stage-2/world-thumbnail.png) / [17屏](../assets/candidates/rom-foreground/stage-2/contact-sheet.png) / [011三联](../assets/candidates/rom-foreground/stage-2/screen-011-delivery-comparison.png) / [012三联](../assets/candidates/rom-foreground/stage-2/screen-012-delivery-comparison.png) |
 | 3 | 明亮浓绿丛林、暖金亮边、深蓝绿阴影；26屏整屏稿齐，重复屏已复用。自查：问题：草地线高低、重复棕榈及拆层补画，必需项待修；踩坑清单：已核对 | [整关缩略](../assets/candidates/rom-foreground/stage-3/contact-sheet.jpg) / [001三联](../assets/candidates/rom-foreground/stage-3/screen-001-delivery-comparison.png) |
-| 4 | 翠绿金属、钴蓝机械、暖金亮边；20屏整屏齐，019复用018。自查：平台厚度、背景梁柱干扰、拆层待修；踩坑清单：已核对 | [整关缩略](../assets/candidates/rom-foreground/stage-4/contact-sheet.jpg) / [000三联](../assets/candidates/rom-foreground/stage-4/screen-000-delivery-comparison.png) |
+| 4 | 翠绿金属、钴蓝机械、暖金亮边；20屏整屏齐，019复用018。按AUDIT15优先拆层：000已通过，其余恢复背景中；踩坑清单：已核对 | [整关缩略](../assets/candidates/rom-foreground/stage-4/pre-split-contact-thumb.jpg) / [000拆层](../assets/candidates/rom-foreground/stage-4/screen-000-layer-review-thumb.jpg) |
 | 5 | 21/21屏两项必须检查通过；浓绿苔岩、蓝紫深处与翠绿钢箱，体积/冷暖方向保持。已处理AUDIT10：020只留原版左下地面。自查：问题为跨屏色差/接缝待末轮；005~007原版细线局部密度1已记录；踩坑清单：已核对 | [世界坐标缩略](../assets/candidates/rom-foreground/stage-5/world-thumbnail.jpg) / [21屏分层表](../assets/candidates/rom-foreground/stage-5/contact-sheet.jpg) / [020对照](../assets/candidates/rom-foreground/stage-5/screen-020-audit10-comparison-thumb.jpg) |
 | 6 | 未开始：本轮俯视地形批量处理，维持巢穴暗调 | 待本轮产出 |
 | 7 | 未开始：本轮整关批量处理；Manooki4.641/4.609满足新密度，不因低于6返工 | 待本轮产出 |
