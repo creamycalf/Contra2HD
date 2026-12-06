@@ -42,25 +42,80 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-4-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-4/screen-007-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-4/screen-007-base.png",
   "coverage": 1,
   "previewEligible": false,
   "attempts": 0,
-  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "scope": "原版布局与结构轮廓；近远一起画后拆层，黑/空区仅远景；不改玩法",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-4-coverage.png",
   "layoutAgreement": 0.990234375,
-  "selected": "assets/candidates/rom-foreground/stage-4/screen-007-full.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-contour-corrected.png",
   "generation": {
     "tool": "built-in image_gen",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-7d7d3d71-5888-4080-8171-061757841d99.png",
     "screen": "stage4-screen-007"
   },
-  "pending": [
-    "落脚校正与拆层补画"
-  ],
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-4/screen-007-delivery-check.json",
-  "deliveryPassed": false,
-  "defaultEnabled": false
+  "deliveryPassed": true,
+  "defaultEnabled": false,
+  "geometryGuide": {
+    "collisionCells": "output/masks/stage-4/mask.json",
+    "landingContours": "output/masks/landing-contours.json",
+    "physicalReference": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-rom-collision-reference.png",
+    "method": "原ROM碰撞区域/240行物理坐标；仅在相邻16像素内并入原版绿色可见金属外表面，不把蓝色背景当平台"
+  },
+  "dynamicAssetPreparation": {
+    "water": false,
+    "foliage": false,
+    "notes": "原版机械设施无水/叶，不新增"
+  },
+  "contourCorrection": {
+    "source": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-full.png",
+    "restoration": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-background-inpaint.png",
+    "method": "原ROM落脚区域和可见上表面轮廓，原版空区只用恢复背景"
+  },
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-background.png",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-contour-corrected.png",
+    "fullSceneSha256": "4199944da51d24db3ff5eb218623282c287bcf78542abf9474e42cf314a00da6",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-native-solid-mask.png",
+    "ownershipSha256": "8b82129d0cd6a993cef99023924afe14037c2fd9513341831e6d0051eab1afe6",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-background-inpaint-mask.png",
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-background-inpaint.png",
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-native-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-candidate-solid-mask.png",
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "已看原版/分层/12像素视差，背景补画不露黑或透明；原版平台顶/底和墙界与新版轮廓一致"
+    }
+  },
+  "footSupportReview": {
+    "passed": true,
+    "guide": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-rom-collision-reference.png",
+    "preview": "assets\\candidates\\rom-foreground\\stage-4\\screen-007-support-line-thumb.jpg",
+    "notes": "已叠加原ROM落脚线逐屏查看"
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "reviewer": "窗口A",
+    "notes": "原版黑/空区为暗的后墙和管线；明亮近景金属台梁仅在原版轮廓内。"
+  }
 }
