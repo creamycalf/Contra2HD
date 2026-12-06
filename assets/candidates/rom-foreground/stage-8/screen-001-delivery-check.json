@@ -1,0 +1,110 @@
+{
+  "stage": 8,
+  "id": "screen-001",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-8/screen-001-modern-material-edit.png",
+  "inputSha256": "16cf0809f48dace1084ec455b16bff277e20adc4503f7e46092646fa61399dd2",
+  "output": "assets/candidates/rom-foreground/stage-8/screen-001-modern-material-edit.png",
+  "outputSha256": "16cf0809f48dace1084ec455b16bff277e20adc4503f7e46092646fa61399dd2",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "bgHoles": 0,
+      "foregroundSize": [
+        1333,
+        1180
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 69,
+          "state": 3,
+          "code": 1,
+          "x": 400,
+          "y": 919
+        },
+        {
+          "type": 1,
+          "state": 2,
+          "code": 7,
+          "x": 308,
+          "y": 892
+        },
+        {
+          "type": 42,
+          "state": 3,
+          "code": 169,
+          "x": 296,
+          "y": 903
+        },
+        {
+          "type": 42,
+          "state": 3,
+          "code": 169,
+          "x": 305,
+          "y": 870
+        },
+        {
+          "type": 69,
+          "state": 3,
+          "code": 1,
+          "x": 304,
+          "y": 924
+        },
+        {
+          "type": 1,
+          "state": 2,
+          "code": 7,
+          "x": 308,
+          "y": 796
+        },
+        {
+          "type": 42,
+          "state": 3,
+          "code": 168,
+          "x": 283,
+          "y": 855
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.6127173859415983,
+        "brightness": 0.3170398731286313,
+        "samples": 1572940
+      },
+      "key": {
+        "saturation": 0.4573910543494315,
+        "brightness": 0.29398189818987125,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-8/screen-000-modern-key.png"
+    },
+    "density": {
+      "passed": true,
+      "effectiveDensity": 5.267857142857143,
+      "canvasDensity": 5.267857142857143,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-8/screen-001-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
