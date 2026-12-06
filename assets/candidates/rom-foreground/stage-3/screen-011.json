@@ -69,7 +69,14 @@
     "foliage": true,
     "status": "水遮罩已备，统一图返回后复核尺寸和对齐；叶子层待提取",
     "foliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-foliage.png",
-    "foliageInpaintNativePixels": 16
+    "foliageInpaintNativePixels": 16,
+    "foliageReview": {
+      "passed": true,
+      "notes": "叶片缩略表已审，画布一致；排除树干、地面、平台、水；alpha<8残留已清"
+    },
+    "fixedScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-fixed-scene.png",
+    "foliageReconstructed": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-foliage-reconstructed.png",
+    "fixedBackStatus": "已补画16原生像素；000~013复合表已审，无明显露底/树干消失/叶片错位"
   },
   "priorSelected": "assets/candidates/rom-foreground/stage-3/screen-011-full.png",
   "priorLayers": null,
