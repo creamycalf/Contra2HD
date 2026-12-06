@@ -52,5 +52,25 @@
       "sourceWidth": 1298,
       "sourceHeight": 1212
     }
-  }
+  },
+  "layers": {
+    "foreground": "assets/candidates/rom-foreground/stage-8/screen-009-foreground.png",
+    "background": "assets/candidates/rom-foreground/stage-8/screen-009-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-8/screen-009-modern-scene.png",
+    "fullSceneSha256": "f2b33ff993d7b7dc4b1189582093fc50328d1e8523864e064289c03abedac0cb",
+    "ownershipMask": "assets/candidates/rom-foreground/stage-8/screen-009-native-ownership.png",
+    "ownershipSha256": "ad60742ad9b51eb036760eb596677b1c6a7f5b7c40910faf86bfad34a0a99acc",
+    "inpaintMask": "assets/candidates/rom-foreground/stage-8/screen-009-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "exteriorRepairNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 12,
+    "status": "待遮罩局部补画"
+  },
+  "deliveryPassed": false,
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-8/screen-009-delivery-check.json",
+  "defaultEnabled": false
 }

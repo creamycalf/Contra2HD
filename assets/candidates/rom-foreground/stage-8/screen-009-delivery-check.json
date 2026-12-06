@@ -1,0 +1,75 @@
+{
+  "stage": 8,
+  "id": "screen-009",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-8/screen-009-modern-scene.png",
+  "inputSha256": "f2b33ff993d7b7dc4b1189582093fc50328d1e8523864e064289c03abedac0cb",
+  "output": "assets/candidates/rom-foreground/stage-8/screen-009-modern-scene.png",
+  "outputSha256": "f2b33ff993d7b7dc4b1189582093fc50328d1e8523864e064289c03abedac0cb",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "bgHoles": 0,
+      "foregroundSize": [
+        1298,
+        1212
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 3,
+          "state": 2,
+          "code": 50,
+          "x": 1739,
+          "y": 534
+        },
+        {
+          "type": 3,
+          "state": 2,
+          "code": 51,
+          "x": 1710,
+          "y": 534
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.4787514720460629,
+        "brightness": 0.3275706583626848,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.4573910543494315,
+        "brightness": 0.29398189818987125,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-8/screen-000-modern-key.png"
+    },
+    "density": {
+      "passed": true,
+      "effectiveDensity": 5.408333333333333,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-8/screen-009-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
