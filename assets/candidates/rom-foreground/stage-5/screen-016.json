@@ -21,7 +21,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-  "status": "未开始",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-5/screen-016-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-5/screen-016-base.png",
   "coverage": 0.9943824404761905,
@@ -29,5 +29,31 @@
   "attempts": 0,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
-  "layoutAgreement": 0.9053649594073853
+  "layoutAgreement": 0.9053649594073853,
+  "selected": "assets/candidates/rom-foreground/stage-5/screen-016-full.png",
+  "generation": {
+    "tool": "built-in image_gen",
+    "screen": "stage5-screen-016",
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-8d29d182-923e-44bb-ac00-51d4315fdda9.png",
+    "prompt": "stage5-screen-016. One full opaque1298x1212 next-generation 2.5D game background. Image1 original composition; Image2 established cave lighting; Image3 metal finish. The white/silver flying mechanical skull craft in image1 is an independent BOSS (entity type89): REMOVE IT ENTIRELY and paint continuous distant blue-violet cave depth in its place. Do NOT draw any boss, craft, floating platform, weapon or creature. Image1 has NO foreground terrain; render ONLY distant continuous cavern depth with no standable ledges or foreground objects. Deep saturated navy blue and violet cave with dimensional recessed geology and restrained distant glows, coherent with key-screen light. No pure black void, gray haze, text, people, enemies, guns, HUD. No adding platforms, beams, islands or foreground rock masses. Keep original camera framing and all genuine terrain silhouettes."
+  },
+  "pending": [
+    "整屏稿错误带入关键屏岩台，必须移除假落脚后再验收；本屏原版只有独立Boss，无结构前景"
+  ],
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-016-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-016-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-016-full.png",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-016-native-solid-mask.png",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-016-background-inpaint-mask.png",
+    "noForeground": true,
+    "inpaintRequired": false,
+    "inpaintNativePixels": 0,
+    "parallaxRatio": 0,
+    "maxParallaxNativePixels": 0,
+    "status": "待空前景和背景审看"
+  },
+  "deliveryPassed": false,
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-016-delivery-check.json",
+  "defaultEnabled": false
 }
