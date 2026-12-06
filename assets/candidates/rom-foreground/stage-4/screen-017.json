@@ -30,7 +30,7 @@
   "scope": "原版布局与结构轮廓；近远一起画后拆层，黑/空区仅远景；不改玩法",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-4-coverage.png",
   "layoutAgreement": 1,
-  "selected": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-contour-corrected.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-repair-contour-corrected.png",
   "generation": {
     "tool": "built-in image_gen",
     "screen": "stage4-screen-017",
@@ -57,15 +57,16 @@
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-background.png",
-    "fullScene": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-contour-corrected.png",
-    "fullSceneSha256": "5125a64d6763bd940df3c07b686a9e2eaae0a32758b51f15790b9ebc7d452f27",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-repair-contour-corrected.png",
+    "fullSceneSha256": "c6ea54409e3f06e7176b30f3176b45983b1bd2344a24b2d478ae0cdb7f2013d6",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-native-solid-mask.png",
     "ownershipSha256": "1b930c30ba3e34649a23399e0537b12abae6f1f41281df14e99d30f5090f1a29",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-background-inpaint-mask.png",
     "inpaintNativePixels": 16,
     "exteriorRepairNativePixels": 16,
-    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-background-inpaint.png",
-    "featherNativePixels": 4,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-repair-background.png",
+    "featherSourcePixels": 3,
+    "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 12,
@@ -80,12 +81,15 @@
     },
     "layerReview": {
       "passed": false,
-      "reviewer": "窗口A",
-      "notes": "已看原版/分层/12像素视差，原有墙界/台面保持，后墙不露底，无黑白边或重复平台"
+      "notes": "修图待支撑线/视差审看"
     }
   },
   "emptySpaceReview": {
     "passed": true,
     "notes": "空区仅暗后墙与细管线，不新增可站台梁"
+  },
+  "supportRepair": {
+    "source": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-structure-repair.png",
+    "request": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-structure-repair-request.json"
   }
 }
