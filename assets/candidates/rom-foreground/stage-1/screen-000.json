@@ -15,7 +15,7 @@
   "original": "assets/candidates/rom-foreground/stage-1/screen-000-rom.png",
   "current": "assets/candidates/rom-foreground/stage-1/screen-000-rom.png",
   "coverage": 1,
-  "status": "待修",
+  "status": "候选",
   "previewEligible": false,
   "attempts": 1,
   "scope": "ROM structural outer contours only; generate near and far together, then split. Empty regions are distant only; no gameplay changes.",
@@ -38,18 +38,46 @@
     "notes": "原版为工业屋顶/暮色天空，无水、树冠或草丛，不凭空添加。"
   },
   "independentActorNotes": "原版开场直升机/绳索独立保留或补绘；场景不烘焙载具，当前无静态可站地形。",
-  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-full.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-sky-edit.png",
   "generation": {
     "tool": "built-in image_gen",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-68056932-9aac-4e98-a047-d46e8c83fa65.png",
     "requestMapping": "批量返回路径解析失败，原请求映射未保留；按可见结构选作复用候选，不宣称原请求归属",
     "selectionBasis": "开场错误借用了关键屏坡道，保留待编辑去除全部地形"
   },
-  "pending": [
-    "开场错误借用了关键屏坡道，保留待编辑去除全部地形",
-    "两项必须检查未通过，不计交付"
-  ],
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-1/screen-000-delivery-check.json",
-  "deliveryPassed": false,
-  "defaultEnabled": false
+  "deliveryPassed": true,
+  "defaultEnabled": false,
+  "skyCorrection": {
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-e62a6af2-1b3c-41fd-8772-1a493406ff00.png",
+    "prompt": "stage1-screen-000 REQUIRED LAYOUT CORRECTION EDIT. Image1 is a reusable candidate with WRONG architecture for this opening: erase ALL its buildings, ramps, platforms, slabs, rails and ground. Image2 original opening has NO static terrain: its helicopter and rope are independent animated actors, also OMIT them from scenery. Image3 is approved SKY/LIGHT ONLY reference. Result must be ONLY open dusk SKY and natural volumetric clouds, warm orange-gold/pink horizon at original Image2 height, deep plum/navy upper sky, cooler softer distance. NO architecture, buildings, silhouettes, foreground, slopes, walkable edges, platforms, ground, aircraft, rope, people, Boss, weapons, text or HUD anywhere. Do not copy Image1's ramp; remove every structure completely. Reinterpret pixel-art cloud patterns as natural lit volumes and atmospheric depth, do not trace pixel ornaments. Opaque1298x1212, side-view camera unchanged."
+  },
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-background.png",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-sky-edit.png",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-native-solid-mask.png",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-background-inpaint-mask.png",
+    "noForeground": true,
+    "inpaintRequired": false,
+    "inpaintNativePixels": 0,
+    "parallaxRatio": 0,
+    "maxParallaxNativePixels": 0,
+    "status": "待空前景和背景审看"
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-native-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-candidate-solid-mask.png",
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "512宽天空编辑稿已检查：无静态地形，前景全透明，背景为连续暮色天空无黑洞/假平台；直升机与绳索独立处理。"
+    }
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "reviewer": "窗口A",
+    "notes": "错误坡道和建筑均已去掉，只有天空/云，未新增可站结构。"
+  }
 }
