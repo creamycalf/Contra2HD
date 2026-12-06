@@ -44,7 +44,7 @@
     "prompt": "stage1-screen-003. One full opaque1298x1212 modern high-end2.5D side-scrolling action-game scene. Image1 EXACT original layout, Image2 approved new stage lighting/material key, Image3 render-quality/material reference. Preserve every genuine ramp slope, walkable top, wall boundary, architectural block, red support frame and railing at the original positions, sizes and outer silhouettes. Original only determines STRUCTURE, not decorative patterns. Reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace the pixel ornaments. Reinforced concrete and worn steel with real thickness, bevels, microcracks, varied stains and joints, warm gold sunset grazing light, cool navy-blue shadow faces, ambient occlusion. Deep plum/navy dusk sky with natural volumetric orange/pink clouds and air perspective, no copied pixel cloud zigzags. Near and far generated together in one coherent light. Original black/empty areas are ONLY soft dark distant sky/very faint far industrial silhouettes, NEVER new near platforms, slopes or ground. Background architectural blocks remain visibly behind the main walking route, no invented climbable roofs. Keep existing red steel only where present; no extra structures. No repeating tile wallpaper or traced window glyphs. No trees, vines, foliage, water, new buildings, people, enemies, guns, Boss, HUD or text. Clearly independent weapon bodies get backing only. Same orthographic side view, no stretch or camera change. "
   },
   "pending": [
-    "修图已补坑底但左段ROM支撑线仍高于可见底面，保留待修，继续下一屏"
+    "坑底可见上表面仍与ROM支撑线不贴合，修图保留，下一轮只平移坑底材质校准"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-1/screen-003-delivery-check.json",
   "deliveryPassed": false,
@@ -65,7 +65,8 @@
     "inpaintNativePixels": 16,
     "exteriorRepairNativePixels": 16,
     "inpaintSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-003-repair-background.png",
-    "featherNativePixels": 4,
+    "featherSourcePixels": 3,
+    "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 12,
@@ -80,8 +81,7 @@
     },
     "layerReview": {
       "passed": false,
-      "reviewer": "窗口A",
-      "notes": "支撑线缩略已审；013顶面一致/小柱已删，003坑底仍不贴合"
+      "notes": "3源像素羽化已修；坑底落脚仍待校准"
     }
   },
   "footSupportReview": {
