@@ -1,0 +1,97 @@
+{
+  "audit": 7,
+  "groups": [
+    {
+      "group": "stage-1",
+      "file": "assets/candidates/actors-b/bosses/stage-1/reuse.json",
+      "images": 7,
+      "frames": 6,
+      "defaultEnabled": false
+    },
+    {
+      "group": "stage-1-intro",
+      "file": "assets/candidates/actors-b/bosses/stage-1-intro/reuse.json",
+      "images": 1,
+      "frames": 4,
+      "defaultEnabled": false
+    },
+    {
+      "group": "stage-1-intro-storm",
+      "file": "assets/candidates/actors-b/bosses/stage-1-intro-storm/reuse.json",
+      "images": 2,
+      "frames": 2,
+      "defaultEnabled": false
+    },
+    {
+      "group": "stage-2",
+      "file": "assets/candidates/actors-b/bosses/stage-2/reuse.json",
+      "images": 3,
+      "frames": 1,
+      "defaultEnabled": false
+    },
+    {
+      "group": "stage-3",
+      "file": "assets/candidates/actors-b/bosses/stage-3/reuse.json",
+      "images": 2,
+      "frames": 1,
+      "defaultEnabled": false
+    },
+    {
+      "group": "stage-3-spider",
+      "file": "assets/candidates/actors-b/bosses/stage-3-spider/reuse.json",
+      "images": 9,
+      "frames": 9,
+      "defaultEnabled": false
+    },
+    {
+      "group": "stage-4",
+      "file": "assets/candidates/actors-b/bosses/stage-4/reuse.json",
+      "images": 2,
+      "frames": 1,
+      "defaultEnabled": false
+    },
+    {
+      "group": "stage-5",
+      "file": "assets/candidates/actors-b/bosses/stage-5/reuse.json",
+      "images": 2,
+      "frames": 5,
+      "defaultEnabled": false
+    },
+    {
+      "group": "stage-6",
+      "file": "assets/candidates/actors-b/bosses/stage-6/reuse.json",
+      "images": 3,
+      "frames": 2,
+      "defaultEnabled": false
+    },
+    {
+      "group": "stage-6-entrance",
+      "file": "assets/candidates/actors-b/bosses/stage-6-entrance/reuse.json",
+      "images": 1,
+      "frames": 1,
+      "defaultEnabled": false
+    },
+    {
+      "group": "stage-6-face",
+      "file": "assets/candidates/actors-b/bosses/stage-6-face/reuse.json",
+      "images": 4,
+      "frames": 4,
+      "defaultEnabled": false
+    },
+    {
+      "group": "stage-7",
+      "file": "assets/candidates/actors-b/bosses/stage-7/reuse.json",
+      "images": 3,
+      "frames": 1,
+      "defaultEnabled": false
+    },
+    {
+      "group": "stage-8",
+      "file": "assets/candidates/actors-b/bosses/stage-8/reuse.json",
+      "images": 3,
+      "frames": 2,
+      "defaultEnabled": false
+    }
+  ],
+  "installed": false
+}
