@@ -12,7 +12,19 @@ export function readPng(file){
 const stage=Number(process.argv[2]||2),root=`assets/candidates/rom-foreground/stage-${stage}`;
 fs.mkdirSync(root,{recursive:true});
 const source=`output/whole-level-maps/physical-solo/stage-${stage}-observed.png`,native=readPng(source);
-const screens=JSON.parse(fs.readFileSync('output/fullscreen-art-bases-clean/inventory.json')).screens.filter(s=>s.stage===stage);
+let screens=JSON.parse(fs.readFileSync('output/fullscreen-art-bases-clean/inventory.json')).screens.filter(s=>s.stage===stage);
+// Stage 1 has no old HD viewport inventory. Reuse observed camera positions; never capture again.
+if(!screens.length && stage===1){
+ const frames=JSON.parse(fs.readFileSync(`output/whole-level-maps/physical-solo/stage-${stage}-frames.json`));
+ let last=null;
+ for(const f of frames){
+  const x=Math.max(0,Math.min(native.w-240,f.cameraX+8)),y=Math.max(0,Math.min(native.h-224,f.cameraY+8));
+  if(last && Math.max(Math.abs(x-last.x),Math.abs(y-last.y))<192)continue;
+  const id=`screen-${String(screens.length).padStart(3,'0')}`;
+  screens.push({stage,id,frame:f.frame,rect:{x,y,w:240,h:224},view:'side',fixedCandidates:[],source:`${root}/${id}-rom.png`,note:'Observed ROM camera crop; prior HD viewport unavailable. Current comparison uses ROM placeholder, not an old-HD capture.'});last={x,y};
+ }
+}
+
 for(const s of screens){
  if(fs.existsSync(`${root}/${s.id}.json`))continue;
  const {x,y,w,h}=s.rect,rgba=Buffer.alloc(w*h*4);let observed=0;
