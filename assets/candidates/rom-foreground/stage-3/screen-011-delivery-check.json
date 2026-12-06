@@ -1,0 +1,80 @@
+{
+  "stage": 3,
+  "id": "screen-011",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-3/screen-011-full.png",
+  "inputSha256": "7a44530e28fac0f676bae70dbc8a8105b0304069a7aa1b098e026bbad1dad877",
+  "output": "assets/candidates/rom-foreground/stage-3/screen-011-full.png",
+  "outputSha256": "7a44530e28fac0f676bae70dbc8a8105b0304069a7aa1b098e026bbad1dad877",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "opaqueBefore": 658992,
+      "opaqueAfter": 658992,
+      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
+      "layers": null
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 2,
+          "state": 3,
+          "code": 5,
+          "x": 2355,
+          "y": 120
+        },
+        {
+          "type": 9,
+          "state": 2,
+          "code": 37,
+          "x": 2360,
+          "y": 56
+        },
+        {
+          "type": 2,
+          "state": 3,
+          "code": 5,
+          "x": 2356,
+          "y": 134
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.9454407752160014,
+        "brightness": 0.42724395493254125,
+        "samples": 1572564
+      },
+      "key": {
+        "saturation": 0.9596009337144206,
+        "brightness": 0.4198106874497415,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-3/screen-000-full.png"
+    },
+    "density": {
+      "passed": false,
+      "effectiveDensity": 0,
+      "canvasDensity": 5.196428571428571,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-3/screen-011-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
