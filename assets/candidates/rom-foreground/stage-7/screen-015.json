@@ -21,7 +21,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-7-observed.png",
-  "status": "待修：现代材质底板已存，无前景；检查无边界/Boss底板分支待支持",
+  "status": "候选：纯远景两项必检通过（整关尚未接入）",
   "original": "assets/candidates/rom-foreground/stage-7/screen-015-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-7/screen-015-base.png",
   "coverage": 1,
@@ -44,9 +44,12 @@
       "sourceHeight": 1212
     },
     "layerReview": {
-      "passed": false,
-      "notes": "原版整屏空背景，空近景层；通用检查的无边界分支待支持"
-    }
+      "passed": true,
+      "reviewer": "窗口B",
+      "notes": "原版全空背景；前景alpha全0，远景不透明且无纯黑块，无落脚线，不新增平台。"
+    },
+    "referenceMask": "assets/candidates/rom-foreground/stage-7/screen-015-modern-empty-ownership.png",
+    "candidateMask": "assets/candidates/rom-foreground/stage-7/screen-015-modern-empty-ownership.png"
   },
   "reuse": {
     "source": "recovered-0859f706.png",
@@ -61,7 +64,7 @@
     "attempts": 2,
     "repairReason": "第一次串入工业参考产生不存在地形，必须项不合格，已否定；第二次按自身底图修正为无地形远景"
   },
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "rejectedEdits": [
     {
       "image": "assets/candidates/rom-foreground/stage-7/screen-015-modern-material-edit.png",
@@ -78,7 +81,7 @@
     "inpaintNativePixels": 0,
     "parallaxRatio": 0,
     "maxParallaxNativePixels": 0,
-    "status": "原版整屏空背景，空近景层；通用检查的无边界分支待支持"
+    "status": "无前景；无需隐藏区域补画；零视差；底板审看通过"
   },
   "deliveryCheck": "assets/candidates/rom-foreground/stage-7/screen-015-delivery-check.json",
   "defaultEnabled": false

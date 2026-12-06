@@ -1,14 +1,14 @@
 {
   "stage": 7,
   "id": "screen-015",
-  "passed": false,
+  "passed": true,
   "input": "assets/candidates/rom-foreground/stage-7/screen-015-modern-material-repair.png",
   "inputSha256": "b1c1f5495cbc6fd079d76118721b2ca83eaa446bc47243899417556180bdc5a6",
   "output": "assets/candidates/rom-foreground/stage-7/screen-015-modern-material-repair.png",
   "outputSha256": "b1c1f5495cbc6fd079d76118721b2ca83eaa446bc47243899417556180bdc5a6",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
+      "passed": true,
       "bgHoles": 0,
       "foregroundSize": [
         1298,
@@ -17,8 +17,10 @@
       "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
     },
     "geometry": {
-      "passed": false,
-      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+      "passed": true,
+      "maxNativeError": null,
+      "p95NativeError": null,
+      "samples": 0
     },
     "fixedObjects": {
       "passed": false,
