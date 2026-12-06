@@ -38,7 +38,8 @@
     "prompt": "stage5-screen-015. Full opaque1298x1212 next-generation 2.5D game scene. First image is strict exact geometry, second stage light, third metal finish. Preserve EXACT top heights, widths, wall contours and positions of green steel cargo containers, pale ribbed walking tops. Emerald enamel, deep navy shadow, worn dimensional varied metal. Original black is recessed blue-violet distant cavern, no extra standable platforms. Foreground and background together same light. No enemies, guns, bosses, text, UI or people. Do not change layout or turn metal into rock."
   },
   "pending": [
-    "按原版轮廓初拆完成，背景16像素局部补画与边缘审看待修"
+    "按原版轮廓初拆完成，背景16像素局部补画与边缘审看待修",
+    "缩略审看：远景误带关键屏岩台，需按AUDIT9编辑去除假平台；结构轮廓不变"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-015-delivery-check.json",
   "deliveryPassed": false,
