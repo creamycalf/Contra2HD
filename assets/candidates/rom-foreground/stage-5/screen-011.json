@@ -28,7 +28,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-5/screen-011-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-5/screen-011-base.png",
   "coverage": 1,
@@ -37,47 +37,55 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
   "layoutAgreement": 0.6794084821428571,
-  "selected": "assets/candidates/rom-foreground/stage-5/screen-011-full.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-contour-corrected.png",
   "generation": {
     "tool": "built-in image_gen",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-1f108626-2fe9-4fd7-8971-67e08fa690e0.png",
     "screen": "stage5-screen-011",
     "brief": "绿钢货箱真实材质和连续洞窟；边界不变"
   },
-  "pending": [
-    "按原版轮廓初拆完成，背景16像素局部补画与边缘审看待修"
-  ],
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-011-delivery-check.json",
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "defaultEnabled": false,
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-011-full.png",
-    "fullSceneSha256": "9166abad893075242a1ee15e8839e383d5d445f01434884a6c1706f9f7cc3d9f",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-contour-corrected.png",
+    "fullSceneSha256": "554e88002bad310202628b4a0b8a689f8be8d5808a06e20a6910d104f1b4a6e3",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-native-solid-mask.png",
     "ownershipSha256": "0a6361f2debf46dac8989f7a7dc5329fb48ea693d4fb5b7368130f9fd6fcfc0c",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-background-inpaint-mask.png",
-    "inpaintNativePixels": 0,
-    "inpaintSource": null,
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-background-audit10.png",
     "featherNativePixels": 4,
     "colorExtension": true,
     "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 16,
-    "status": "待遮罩局部补画",
-    "maskProvenance": {
-      "classification": "已确认落地钢箱外轮廓；填实内部编号/缝线等像素装饰，按AUDIT9不将装饰纹样当作结构空洞。008仅下方连续岩角/箱体；020仅左端真实地板。",
-      "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-      "rect": {
-        "x": 626,
-        "y": 215,
-        "w": 240,
-        "h": 224
-      }
-    }
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-native-solid-mask.png",
-    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-candidate-solid-mask.png"
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-candidate-solid-mask.png",
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "已并排查看原版/校正/12像素视差有效区域，实际结构落脚对应，原版空区只为远景，遮挡带无露底或黑白边。原版未确认细线按原坐标保留。"
+    },
+    "density": {
+      "sourceWidth": 1299,
+      "sourceHeight": 1211
+    }
+  },
+  "contourCorrection": {
+    "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-full.png",
+    "backgroundRestoration": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-background-audit10.png",
+    "method": "只保留原版结构外轮廓内同源材质；外侧同图编辑恢复的远景，无新增地形"
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "reviewer": "窗口A",
+    "notes": "逐处核对原版黑/空区，无新增近景可站平台或斜坡；所有近景只在原版结构轮廓内，未确认细线仅保留原版像素位置。"
   }
 }

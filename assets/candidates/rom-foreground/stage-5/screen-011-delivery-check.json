@@ -1,14 +1,14 @@
 {
   "stage": 5,
   "id": "screen-011",
-  "passed": false,
-  "input": "assets/candidates/rom-foreground/stage-5/screen-011-full.png",
-  "inputSha256": "9166abad893075242a1ee15e8839e383d5d445f01434884a6c1706f9f7cc3d9f",
-  "output": "assets/candidates/rom-foreground/stage-5/screen-011-full.png",
-  "outputSha256": "9166abad893075242a1ee15e8839e383d5d445f01434884a6c1706f9f7cc3d9f",
+  "passed": true,
+  "input": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-contour-corrected.png",
+  "inputSha256": "554e88002bad310202628b4a0b8a689f8be8d5808a06e20a6910d104f1b4a6e3",
+  "output": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-contour-corrected.png",
+  "outputSha256": "554e88002bad310202628b4a0b8a689f8be8d5808a06e20a6910d104f1b4a6e3",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
+      "passed": true,
       "bgHoles": 0,
       "foregroundSize": [
         1299,
@@ -46,20 +46,20 @@
     "palette": {
       "passed": true,
       "candidate": {
-        "saturation": 0.7986057354281634,
-        "brightness": 0.30096537549307895,
+        "saturation": 0.7987263770826964,
+        "brightness": 0.33541025856557444,
         "samples": 1573089
       },
       "key": {
-        "saturation": 0.726582834556242,
-        "brightness": 0.29500178332925875,
+        "saturation": 0.7366739259319087,
+        "brightness": 0.3210051688117193,
         "samples": 1573176
       },
-      "keyPath": "assets/candidates/rom-foreground/stage-5/screen-000-full.png"
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-5\\screen-000-contour-corrected.png"
     },
     "density": {
-      "passed": false,
-      "effectiveDensity": 0,
+      "passed": true,
+      "effectiveDensity": 5.40625,
       "canvasDensity": 5.40625,
       "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
     },
