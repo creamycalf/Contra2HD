@@ -21,7 +21,17 @@ const m=JSON.parse(fs.readFileSync(meta,'utf8'));if([2,6].includes(m.stage))thro
 const full=read(fullFile),maskImage=read(maskFile),w=m.rect.w,h=m.rect.h;
 if(maskImage.w!==w||maskImage.h!==h)throw Error('Ownership mask must be native size');
 for(let k=3;k<full.rgba.length;k+=4)if(full.rgba[k]!==255)throw Error('Full scene must be opaque');
-const solid=Uint8Array.from({length:w*h},(_,i)=>maskImage.rgba[i*4]>127?1:0),inside=nearest(solid,w,h,0),outside=nearest(solid,w,h,1);
+const solid=Uint8Array.from({length:w*h},(_,i)=>maskImage.rgba[i*4]>127?1:0);
+// A boss-only ROM crop can contain no structural foreground after actor removal.
+if(!solid.some(Boolean)){
+ const prefix=meta.replace(/\.json$/,''),fg=Buffer.from(full.rgba),band=Buffer.alloc(full.w*full.h*4);
+ for(let k=3;k<fg.length;k+=4){fg[k]=0;band[k]=255;}
+ const foreground=prefix+'-foreground.png',background=prefix+'-background.png',editMask=prefix+'-background-inpaint-mask.png';
+ fs.writeFileSync(foreground,encodePng(full.w,full.h,fg));fs.writeFileSync(background,encodePng(full.w,full.h,full.rgba));fs.writeFileSync(editMask,encodePng(full.w,full.h,band));
+ m.layers={foreground,background,fullScene:fullFile,ownershipMask:maskFile,inpaintMask:editMask,noForeground:true,inpaintRequired:false,inpaintNativePixels:0,parallaxRatio:0,maxParallaxNativePixels:0,status:'待空前景和背景审看'};
+ m.selected=fullFile;m.previewEligible=false;m.deliveryPassed=false;fs.writeFileSync(meta,JSON.stringify(m,null,2)+'\n');console.log('Empty foreground split; background review pending');process.exit(0);
+}
+const inside=nearest(solid,w,h,0),outside=nearest(solid,w,h,1);
 const prefix=meta.replace(/\.json$/,''),fg=Buffer.from(full.rgba),bg=Buffer.from(full.rgba),band=Buffer.alloc(full.w*full.h*4),paint=paintFile?read(paintFile):null;
 if(paint&&(paint.w!==full.w||paint.h!==full.h))throw Error('Inpaint dimensions must match full scene');
 for(let y=0;y<full.h;y++)for(let x=0;x<full.w;x++){

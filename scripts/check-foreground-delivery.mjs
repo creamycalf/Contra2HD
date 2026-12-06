@@ -70,13 +70,13 @@ for(const name of names){
   const depth=e.depthReview;checks.holesAndLayers={passed:transparent===0&&!hasBlackBlock8x8&&!!(depth?.passed),transparent,pureBlack,pitSamples,largestBlackNativeComponent,hasBlackBlock8x8,reason:'Opaque screen; reviewed pit rectangles exclude cast shadows. Reject featureless pure-black rectangles >=8x8 native pixels; report connected shadows separately, since pipe crevices can form large thin networks. Recessed-depth visual review also required.'};
  }else{
   checks.holesAndLayers={passed:false,opaqueBefore,opaqueAfter,reason:'Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review',layers:m.layers||null};
-  if(m.layers){const fg=read(m.layers.foreground),bg=read(m.layers.background);let bgHoles=0;for(let k=3;k<bg.rgba.length;k+=4)if(bg.rgba[k]!==255)bgHoles++;const review=e.layerReview;checks.holesAndLayers={passed:bgHoles===0&&!!(review?.passed)&&m.layers.inpaintNativePixels>=16&&m.layers.maxParallaxNativePixels<=16&&m.layers.parallaxRatio<=.25,bgHoles,foregroundSize:[fg.w,fg.h],reason:'Visual seam and hidden-region review required; transparent pixels alone do not prove split quality'};}
+  if(m.layers){const fg=read(m.layers.foreground),bg=read(m.layers.background);let bgHoles=0;for(let k=3;k<bg.rgba.length;k+=4)if(bg.rgba[k]!==255)bgHoles++;const review=e.layerReview;checks.holesAndLayers={passed:bgHoles===0&&!!(review?.passed)&&(m.layers.inpaintNativePixels>=16||(m.layers.noForeground&&Array.from({length:fg.w*fg.h},(_,i)=>fg.rgba[i*4+3]).every(a=>a===0)))&&m.layers.maxParallaxNativePixels<=16&&m.layers.parallaxRatio<=.25,bgHoles,foregroundSize:[fg.w,fg.h],reason:'Visual seam and hidden-region review required; transparent pixels alone do not prove split quality'};}
  }
  checks.geometry={passed:false,reason:'Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient.'};
  if(e.referenceMask&&e.candidateMask){
   const a=edges(mask(read(e.referenceMask),rom.w,rom.h),rom.w,rom.h),b=edges(mask(read(e.candidateMask),rom.w,rom.h),rom.w,rom.h),da=distances(a,rom.w,rom.h),db=distances(b,rom.w,rom.h),errors=[...a.map(i=>db[i]),...b.map(i=>da[i])].sort((a,b)=>a-b);
   const max=errors.at(-1)??null,p95=errors[Math.floor(errors.length*.95)]??null,overhead=[2,6].includes(stage);
-  checks.geometry={passed:errors.length>0&&max<=(overhead?3:1)&&p95<=(overhead?2:1),maxNativeError:max,p95NativeError:p95,samples:errors.length};
+  checks.geometry={passed:errors.length===0?a.length===0&&b.length===0:max<=(overhead?3:1)&&p95<=(overhead?2:1),maxNativeError:max,p95NativeError:p95,samples:errors.length};
  }
  const review=e.fixedObjects;checks.fixedObjects={passed:!!(review?.passed&&review.candidateSha256===hash(output)&&review.reviewer&&review.notes),reason:'Hash-bound visual review of fixed-object backing required',ranges:m.backgroundObjectRects||[],fixedCandidates:m.fixedCandidates||[]};
  const color=stats(im);checks.palette={passed:color.samples>0&&color.saturation>=keyStats.saturation*.8&&color.brightness>=keyStats.brightness*.8&&color.brightness<=keyStats.brightness*1.2,candidate:color,key:keyStats,keyPath:key};
