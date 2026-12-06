@@ -13,7 +13,7 @@
   "fixedCandidates": [],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-4-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-4/screen-018-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-4/screen-018-base.png",
   "coverage": 0.9910714285714286,
@@ -22,18 +22,16 @@
   "scope": "原版布局与结构轮廓；近远一起画后拆层，黑/空区仅远景；不改玩法",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-4-coverage.png",
   "layoutAgreement": 1,
-  "selected": "assets/candidates/rom-foreground/stage-4/screen-018-full.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-4\\screen-018-contour-corrected.png",
   "generation": {
     "tool": "built-in image_gen",
     "screen": "stage4-screen-018",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-655604c4-30c1-4087-a849-eb4d22b767d8.png",
     "prompt": "stage4-screen-018. Full opaque 1298x1212 orthographic 2.5D game scene. Image1 mandatory exact original geometry, image2 key lighting, image3 metal finish. Keep every wall and platform silhouette at exact normalized pixel coordinates, same thickness, lengths and count. Emerald green industrial steel structure and cobalt blue thin pipe network, deep navy dark emerald background, gold bevel highlights. Generate near and distant layers together, replace black with continuous dim industrial depth. Strong saturation, real structural volume, varied recesses and bolts, no repeating wallpaper. Remove guns, bosses and enemy objects and paint backing only; preserve background pipes, mesh and structural girders. No new platforms, text, people, HUD, perspective shifts. Only rendering changes, preserve original layout even if key reference differs. Central area is a vast dark industrial shaft, no ledges or machinery projecting in front. Top girder and side wall fragments only at original positions."
   },
-  "pending": [
-    "落脚/墙界校正与拆层补画"
-  ],
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-4/screen-018-delivery-check.json",
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "defaultEnabled": false,
   "geometryGuide": {
     "collisionCells": "output/masks/stage-4/mask.json",
@@ -45,5 +43,39 @@
     "water": false,
     "foliage": false,
     "notes": "原版机械设施无水/叶，不新增"
+  },
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-4\\screen-018-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-4\\screen-018-background.png",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-4\\screen-018-contour-corrected.png",
+    "fullSceneSha256": "f01d4d38db3b14f4a7e8bc263826f793e48238467669d1f24f6ff5801b3cf8d7",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-018-native-solid-mask.png",
+    "ownershipSha256": "253a7d5e30fb3fa940d4ea7eb45e53c3b038348551bbf921ec594070f45c4c4f",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-018-background-inpaint-mask.png",
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-4\\screen-018-background-inpaint.png",
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-018-native-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-018-candidate-solid-mask.png",
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "已看原版/分层/12像素视差，原有墙界/台面保持，后墙不露底，无黑白边或重复平台"
+    }
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "notes": "空区仅暗后墙与细管线，不新增可站台梁"
   }
 }
