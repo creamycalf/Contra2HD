@@ -70,7 +70,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "整屏待校正拆层",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-3/screen-012-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-012-base.png",
   "coverage": 1,
@@ -89,5 +89,11 @@
       "assets/style-reference/ref-waterfall-nature.png"
     ],
     "brief": "Full opaque same-light jungle, preserve exact ROM palms/pond/cliff shapes, rich blue water, remove fixed guns, no pixel art."
-  }
+  },
+  "selected": "assets/candidates/rom-foreground/stage-3/screen-012-full.png",
+  "pending": [
+    "原有整屏已保存；落脚/空洞两项待修，末轮统一处理"
+  ],
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-012-delivery-check.json",
+  "defaultEnabled": false
 }
