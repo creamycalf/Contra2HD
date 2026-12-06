@@ -56,8 +56,35 @@
   "nextCorrection": "Top strip created by uniform translation requires local inpaint, then native contour split and edge review.",
   "selected": "assets/candidates/rom-foreground/stage-3/screen-017-full.png",
   "pending": [
-    "原有整屏已保存；落脚/空洞两项待修，末轮统一处理"
+    "拆层已导出；落脚线及16像素背景补画、接缝仍待修"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-017-delivery-check.json",
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-3/screen-017-full.png",
+    "fullSceneSha256": "6b12797733333f811597e2259cb1d0b35c57143ac8a1ab80525205ac97f7d079",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-native-solid-mask.png",
+    "ownershipSha256": "f8cad1f1873012797e70c365eba71ef33436fef045c13f00eed5551946be58c4",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 16,
+    "status": "待遮罩局部补画",
+    "maskProvenance": {
+      "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
+      "rect": {
+        "x": 3538,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "classification": "ROM alpha, industrial bridge or cliff silhouette",
+      "reviewStatus": "待轮廓和固定对象复核"
+    }
+  }
 }
