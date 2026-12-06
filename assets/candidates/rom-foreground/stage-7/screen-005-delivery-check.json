@@ -1,0 +1,89 @@
+{
+  "stage": 7,
+  "id": "screen-005",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-7/screen-005-generated-1.png",
+  "inputSha256": "1bc41c03b387db3614215017daca199e754a55a54e1d28af4804f875933e1c80",
+  "output": "assets/candidates/rom-foreground/stage-7/screen-005-generated-1.png",
+  "outputSha256": "1bc41c03b387db3614215017daca199e754a55a54e1d28af4804f875933e1c80",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "bgHoles": 0,
+      "foregroundSize": [
+        1298,
+        1212
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 3,
+          "state": 2,
+          "code": 31,
+          "x": 164,
+          "y": 972
+        },
+        {
+          "type": 3,
+          "state": 2,
+          "code": 28,
+          "x": 49,
+          "y": 1045
+        },
+        {
+          "type": 60,
+          "state": 2,
+          "code": 147,
+          "x": 117,
+          "y": 1071
+        },
+        {
+          "type": 59,
+          "state": 5,
+          "code": 17,
+          "x": 165,
+          "y": 1082
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.9533373930875085,
+        "brightness": 0.3284984231216143,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.9597504559500922,
+        "brightness": 0.29948161565954406,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-7/screen-000-generated-1.png"
+    },
+    "density": {
+      "passed": true,
+      "effectiveDensity": 5.408333333333333,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-7/screen-005-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
