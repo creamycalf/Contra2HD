@@ -1,0 +1,66 @@
+{
+  "stage": 5,
+  "id": "screen-008",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-5/screen-008-full.png",
+  "inputSha256": "c10b2201858c72af01d332a706e56f4330e4f8e2cd31015274590b9d4e898fa2",
+  "output": "assets/candidates/rom-foreground/stage-5/screen-008-full.png",
+  "outputSha256": "c10b2201858c72af01d332a706e56f4330e4f8e2cd31015274590b9d4e898fa2",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "opaqueBefore": 1137076,
+      "opaqueAfter": 1137076,
+      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
+      "layers": null
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 3,
+          "state": 2,
+          "code": 29,
+          "x": 231,
+          "y": 164
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.7436356479016066,
+        "brightness": 0.2892745131947215,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.726582834556242,
+        "brightness": 0.29500178332925875,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-5/screen-000-full.png"
+    },
+    "density": {
+      "passed": false,
+      "effectiveDensity": 0,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-5/screen-008-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}

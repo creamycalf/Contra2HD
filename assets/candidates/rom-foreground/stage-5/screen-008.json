@@ -21,13 +21,26 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-  "status": "未开始",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-5/screen-008-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-5/screen-008-base.png",
-  "coverage": 1.0,
+  "coverage": 1,
   "previewEligible": false,
   "attempts": 0,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
-  "layoutAgreement": 0.7747395833333334
+  "layoutAgreement": 0.7747395833333334,
+  "selected": "assets/candidates/rom-foreground/stage-5/screen-008-full.png",
+  "generation": {
+    "tool": "built-in image_gen",
+    "screen": "stage5-screen-008",
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-cf6b9e9d-5098-4fc1-b906-0248c779fe59.png",
+    "prompt": "stage5-screen-008. One full opaque1298x1212 next-generation 2.5D game scene. Image1 strict original terrain layout, Image2 stage key light, Image3 industrial metal rendering. Preserve exact coordinates of all platform top edges and wall contours, dimensions, positions and counts. Original green blocks are huge military green steel cargo containers with pale ribbed metal walking tops, NOT rock, moss or grass. Render emerald enamel, deep navy shadow, dimensional seams, worn golden corner highlights, varied metal detail. Keep the small left mossy rock corner as rock, container on right as metal. Original black space becomes recessed dim blue violet cavern with distant industrial hints, no ledges resembling extra platforms, no pure black void. Generate foreground and distance together with matching light. No people, enemies, turrets, bosses, HUD or text markings. Do not add platforms or alter heights. Same orthographic side-view camera; no wallpaper repetition."
+  },
+  "pending": [
+    "落脚/墙界校正与拆层补画"
+  ],
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-008-delivery-check.json",
+  "deliveryPassed": false,
+  "defaultEnabled": false
 }
