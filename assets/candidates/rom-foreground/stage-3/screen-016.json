@@ -94,5 +94,14 @@
       "classification": "ROM alpha, palms excluded above native grass band",
       "reviewStatus": "待轮廓和固定对象复核"
     }
+  },
+  "dynamicAssetPreparation": {
+    "foliage": true,
+    "foliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-foliage.png",
+    "foliageInpaintNativePixels": 16,
+    "foliageReview": {
+      "passed": true,
+      "notes": "叶片缩略表已审，画布一致；排除树干、地面、平台、水；alpha<8残留已清"
+    }
   }
 }
