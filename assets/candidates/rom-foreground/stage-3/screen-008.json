@@ -134,6 +134,16 @@
   "dynamicAssetPreparation": {
     "water": false,
     "foliage": true,
-    "status": "叶片提取中，不含树干/地面"
+    "status": "叶片提取中，不含树干/地面",
+    "foliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-foliage.png",
+    "foliageReview": {
+      "passed": true,
+      "notes": "同尺寸1298×1212，叶片/树冠透明层已查看，无树干、地面、平台；去除alpha<8不可见残留。叶片bbox止于源y502。"
+    },
+    "fixedBackStatus": "已补画16原生像素，待复合审看",
+    "fixedScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-fixed-scene.png",
+    "foliageReconstructed": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-foliage-reconstructed.png",
+    "foliageBackInpaint": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-foliage-background-inpaint.png",
+    "foliageInpaintNativePixels": 16
   }
 }
