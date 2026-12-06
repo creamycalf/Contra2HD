@@ -3,6 +3,7 @@
   "longestBlackOrWhiteRunOutputPixels": 1,
   "isolatedBlackSamples": 2,
   "samples": 28556,
-  "passed": true,
-  "isolatedWhiteSamples": 2
+  "passed": false,
+  "isolatedWhiteSamples": 2,
+  "invalidated": "Foreground ownership mask changed; prior sample counts describe superseded rectangular mask only."
 }
