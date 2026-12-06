@@ -1,0 +1,9 @@
+{
+  "method": "Uniform translation only; continuous horizontal metal rim detected at >75% samples; top gap requires local inpaint",
+  "passed": false,
+  "dyNative": 19.775577557755774,
+  "sourceLineOutput": 851,
+  "dyOutput": 107,
+  "dxOutput": 0,
+  "targetLineOutput": 958
+}

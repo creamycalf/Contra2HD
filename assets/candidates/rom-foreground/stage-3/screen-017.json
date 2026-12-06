@@ -50,5 +50,8 @@
     "tool": "built-in image_gen",
     "brief": "Full screen metal platform plus same-light jungle canyon; native platform contact y177 required.",
     "review": "Returned artifact saved; generated platform appears too high, contour correction required before split."
-  }
+  },
+  "alignmentReport": "assets/candidates/rom-foreground/stage-3/screen-017-alignment.json",
+  "alignedIntermediate": "assets/candidates/rom-foreground/stage-3/screen-017-translated.png",
+  "nextCorrection": "Top strip created by uniform translation requires local inpaint, then native contour split and edge review."
 }
