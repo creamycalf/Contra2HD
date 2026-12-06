@@ -92,7 +92,14 @@
   "dynamicAssetPreparation": {
     "water": false,
     "foliage": true,
-    "status": "后段叶片层待提取/固定层补画"
+    "status": "后段叶片层待提取/固定层补画",
+    "foliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foliage.png",
+    "foliageInpaintNativePixels": 16,
+    "foliageReview": {
+      "passed": true,
+      "notes": "叶片缩略表已审，画布一致；排除树干、地面、平台、水；alpha<8残留已清"
+    },
+    "reusedFromScreen": "screen-020"
   },
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-foreground.png",
