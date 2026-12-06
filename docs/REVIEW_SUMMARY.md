@@ -6,7 +6,7 @@
 
 | 关卡 | 当前进展 | 当前 / 新版对比 |
 |---|---|---|
-| 1 | 已进入新画法：暖金暮光、冷蓝混凝土、深红钢构；005关键稿已存，000~002回收待修，003/004/006生成中。原版只定布局；自查：未完成 | [005关键缩略](../assets/candidates/rom-foreground/stage-1/key-reference.jpg) / [ROM落脚参考](../assets/candidates/rom-foreground/stage-1/screen-005-native-geometry-review.jpg) |
+| 1 | 暖金暮光、冷蓝混凝土、深红钢构；18张整屏齐，000/005两项必检通过，其余16屏待校正/拆层审看。006假梁、008放大横梁须删除；原版只定布局，自查未完成 | [005关键缩略](../assets/candidates/rom-foreground/stage-1/key-reference.jpg) / [005落脚线](../assets/candidates/rom-foreground/stage-1/screen-005-support-line-thumb.jpg) |
 | 2 | 17屏空洞/不透明复查通过，已处理AUDIT第1条；011/012补深坑，015/016补上沿深处，004恢复既有RGB不透明。自查：未整体通过，几何/固定对象证据及部分配色仍缺；拼接纹理重复、跨屏细线留待末轮统一 | [整关缩略](../assets/candidates/rom-foreground/stage-2/world-thumbnail.png) / [17屏](../assets/candidates/rom-foreground/stage-2/contact-sheet.png) / [011三联](../assets/candidates/rom-foreground/stage-2/screen-011-delivery-comparison.png) / [012三联](../assets/candidates/rom-foreground/stage-2/screen-012-delivery-comparison.png) |
 | 3 | 明亮浓绿丛林、暖金亮边、深蓝绿阴影；26屏整屏稿齐，重复屏已复用。自查：问题：草地线高低、重复棕榈及拆层补画，必需项待修；踩坑清单：已核对 | [整关缩略](../assets/candidates/rom-foreground/stage-3/contact-sheet.jpg) / [001三联](../assets/candidates/rom-foreground/stage-3/screen-001-delivery-comparison.png) |
 | 4 | 翠绿金属、钴蓝机械、暖金亮边；20屏整屏齐，019复用018。自查：平台厚度、背景梁柱干扰、拆层待修；踩坑清单：已核对 | [整关缩略](../assets/candidates/rom-foreground/stage-4/contact-sheet.jpg) / [000三联](../assets/candidates/rom-foreground/stage-4/screen-000-delivery-comparison.png) |
