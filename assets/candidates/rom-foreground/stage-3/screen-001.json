@@ -42,13 +42,41 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "未开始",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-3/screen-001-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-001-base.png",
-  "coverage": 1.0,
+  "coverage": 1,
   "previewEligible": false,
-  "attempts": 0,
-  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "attempts": 1,
+  "scope": "整屏含远景；只换画法，玩法不变",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-3-coverage.png",
-  "layoutAgreement": 0.9969866071428571
+  "layoutAgreement": 0.9969866071428571,
+  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-full.png",
+  "generation": {
+    "tool": "built-in image_gen (prior session)",
+    "reusedSource": "assets/candidates/rom-foreground/stage-3/exec-e41480a7-b364-483d-8740-71aeacc739e6.png",
+    "assignment": "AUDIT第5条参考顺序，未重新生成"
+  },
+  "pending": [
+    "落脚线校正与背景16像素补画尚待验收"
+  ],
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-background.png",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-full.png",
+    "fullSceneSha256": "def1672950235a92ad4f2198455b97baecbd482208158973c32534a71850dc64",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-native-solid-mask.png",
+    "ownershipSha256": "ed27f59ec872a3dce6cddc1b35a5baa0041bfce13f9d9c90c678793ee3e659e4",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 16,
+    "status": "待遮罩局部补画"
+  },
+  "deliveryPassed": false,
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-001-delivery-check.json",
+  "defaultEnabled": false
 }
