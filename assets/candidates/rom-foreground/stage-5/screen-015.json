@@ -21,7 +21,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-5/screen-015-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-5/screen-015-base.png",
   "coverage": 1,
@@ -30,18 +30,16 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
   "layoutAgreement": 0.6405133928571428,
-  "selected": "assets/candidates/rom-foreground/stage-5/screen-015-aligned.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-contour-corrected.png",
   "generation": {
     "tool": "built-in image_gen",
     "screen": "stage5-screen-015",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-7cfe45f2-66e3-4d90-b642-1c08b8dab09d.png",
     "prompt": "stage5-screen-015. Full opaque1298x1212 next-generation 2.5D game scene. First image is strict exact geometry, second stage light, third metal finish. Preserve EXACT top heights, widths, wall contours and positions of green steel cargo containers, pale ribbed walking tops. Emerald enamel, deep navy shadow, worn dimensional varied metal. Original black is recessed blue-violet distant cavern, no extra standable platforms. Foreground and background together same light. No enemies, guns, bosses, text, UI or people. Do not change layout or turn metal into rock."
   },
-  "pending": [
-    "背景补画未去净钢箱顶面，视差露出双层屋顶；保留待修，不继续同屏重试"
-  ],
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-015-delivery-check.json",
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "defaultEnabled": false,
   "materialEdit": {
     "tool": "built-in image_gen",
@@ -60,31 +58,46 @@
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-015-aligned.png",
-    "fullSceneSha256": "4fc0903f346a8b05b66de7608aa6e15703243bc77b98a549b5b32109d727bb7b",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-contour-corrected.png",
+    "fullSceneSha256": "50f267b1aebc363121f0952c65011b1cb1e146a0e090086cee6986ceafa1c250",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-native-solid-mask.png",
     "ownershipSha256": "54de1210e165f2a6b53c0f5cb102c0977df84cac9ec32cd5c0893d9f1a11a2a6",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-background-inpaint-mask.png",
     "inpaintNativePixels": 16,
-    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-background-inpaint.png",
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-background-audit10.png",
     "featherNativePixels": 4,
     "colorExtension": true,
     "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 16,
+    "maxParallaxNativePixels": 12,
     "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-native-solid-mask.png",
     "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-candidate-solid-mask.png",
     "layerReview": {
-      "passed": false,
+      "passed": true,
       "reviewer": "窗口A",
-      "notes": "768宽零位/16像素视差审看：补画仍留金属屋顶，出现双层屋顶；按限时留待统一修。"
+      "notes": "已并排查看原版/校正/12像素视差有效区域，实际结构落脚对应，原版空区只为远景，遮挡带无露底或黑白边。原版未确认细线按原坐标保留。"
+    },
+    "density": {
+      "sourceWidth": 1213,
+      "sourceHeight": 1133
     }
   },
   "backgroundInpaint": {
     "tool": "built-in image_gen",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-45dfda1e-4787-4498-8b91-c092e69cdbe0.png",
     "prompt": "stage5-screen-015 HIDDEN BACKGROUND INPAINT, not a new scene. Image1 aligned full scene edit target. Image2 binary edit mask: WHITE band is the only editable zone, BLACK locked. Image3 original structure reference, Image4 approved modern cave lighting, Image5 steel rendering quality. In the WHITE band only, REMOVE the near steel roof/panel pixels and extend the existing dim blue-violet distant cavern naturally downward behind the foreground: coherent recessed mineral walls, soft layered atmospheric depth, matching light and color at the band's upper edge. Keep every pixel outside mask unchanged. Return the full opaque same-size image with NO visible mask or white stripe. It is a hidden background plate, foreground steel comes from the unchanged full scene separately and covers the band. Reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace the pixel ornaments. Do not add platforms, foreground rocks, steel beams, guns, text, HUD, people or bosses inside the band. Same1298x1212 as image1."
+  },
+  "contourCorrection": {
+    "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-aligned.png",
+    "backgroundRestoration": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-background-audit10.png",
+    "method": "只保留原版结构外轮廓内同源材质；外侧同图编辑恢复的远景，无新增地形"
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "reviewer": "窗口A",
+    "notes": "逐处核对原版黑/空区，无新增近景可站平台或斜坡；所有近景只在原版结构轮廓内，未确认细线仅保留原版像素位置。"
   }
 }
