@@ -2,17 +2,19 @@
   "stage": 7,
   "id": "screen-009",
   "passed": false,
-  "input": "assets/candidates/rom-foreground/stage-7/screen-009-generated-1.png",
-  "inputSha256": "b20ad9ca2f67d59aebb49aa9fcb6a6771a53020e58bb983707ca935fdbb4c73c",
-  "output": "assets/candidates/rom-foreground/stage-7/screen-009-generated-1.png",
-  "outputSha256": "b20ad9ca2f67d59aebb49aa9fcb6a6771a53020e58bb983707ca935fdbb4c73c",
+  "input": "assets/candidates/rom-foreground/stage-7/screen-009-modern-material-edit.png",
+  "inputSha256": "b46f66a916d7b0ac7674f1610721bbcddf72a830bc6dd5e00a744b5086354858",
+  "output": "assets/candidates/rom-foreground/stage-7/screen-009-modern-material-edit.png",
+  "outputSha256": "b46f66a916d7b0ac7674f1610721bbcddf72a830bc6dd5e00a744b5086354858",
   "checks": {
     "holesAndLayers": {
       "passed": false,
-      "opaqueBefore": 579749,
-      "opaqueAfter": 579749,
-      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
-      "layers": null
+      "bgHoles": 0,
+      "foregroundSize": [
+        1298,
+        1212
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
     },
     "geometry": {
       "passed": false,
@@ -33,18 +35,18 @@
       ]
     },
     "palette": {
-      "passed": true,
+      "passed": false,
       "candidate": {
-        "saturation": 0.9597846992518413,
-        "brightness": 0.31415486264464837,
+        "saturation": 0.843650333997633,
+        "brightness": 0.2982613839653659,
         "samples": 1573176
       },
       "key": {
-        "saturation": 0.9597504559500922,
-        "brightness": 0.29948161565954406,
+        "saturation": 0.7322965319470521,
+        "brightness": 0.23210266689779327,
         "samples": 1573176
       },
-      "keyPath": "assets/candidates/rom-foreground/stage-7/screen-000-generated-1.png"
+      "keyPath": "assets/candidates/rom-foreground/stage-7/screen-000-modern-material-edit.png"
     },
     "density": {
       "passed": true,
