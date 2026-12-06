@@ -28,12 +28,12 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "生图额度阻塞",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-3/screen-017-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-017-base.png",
   "coverage": 1,
   "previewEligible": false,
-  "attempts": 0,
+  "attempts": 1,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-3-coverage.png",
   "layoutAgreement": 0.9340959821428572,
@@ -43,5 +43,12 @@
     "type": "usage_limit_reached",
     "returnedArtifact": false,
     "note": "Batch interrupted after 018/019 returned; isolated 017 retry confirmed quota exhaustion. Do not invent or assign an image."
+  },
+  "generatedFull": "assets/candidates/rom-foreground/stage-3/screen-017-full.png",
+  "generationFailureResolved": true,
+  "generation": {
+    "tool": "built-in image_gen",
+    "brief": "Full screen metal platform plus same-light jungle canyon; native platform contact y177 required.",
+    "review": "Returned artifact saved; generated platform appears too high, contour correction required before split."
   }
 }
