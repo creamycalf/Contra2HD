@@ -84,7 +84,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-6-observed.png",
-  "status": "候选待交付复核",
+  "status": "待修：重复屏复用010，待按011墙界复核",
   "original": "assets/candidates/rom-foreground/stage-6/screen-011-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-6/screen-011-base.png",
   "coverage": 1,
@@ -93,7 +93,7 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-6-coverage.png",
   "layoutAgreement": 0.5161086309523809,
-  "selected": "assets\\candidates\\rom-foreground\\stage-6\\screen-011-aligned.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-6\\screen-010-aligned.png",
   "deliveryPassed": false,
   "defaultEnabled": false,
   "generation": {
@@ -109,12 +109,6 @@
     ],
     "scope": "全屏不透明；此前连接失败无图，本次为首张实际产物"
   },
-  "deliveryEvidence": {
-    "density": {
-      "sourceWidth": 1298,
-      "sourceHeight": 1212
-    }
-  },
   "deliveryCheck": "assets/candidates/rom-foreground/stage-6/screen-011-delivery-check.json",
   "checks": [
     "assets\\candidates\\rom-foreground\\stage-6\\screen-011-check-1.json",
@@ -127,5 +121,11 @@
     "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
     "status": "边缘带已重绘并复核"
   },
-  "reviewLimitations": "原版遮罩校正及边缘重绘不自动等同实际视觉轮廓合格；旧wall-layer检查不作为完成依据。"
+  "reviewLimitations": "旧011独立生成及独立校正证据不适用于当前复用图；以各屏实际边界为准。",
+  "previousSelected": "assets\\candidates\\rom-foreground\\stage-6\\screen-011-aligned.png",
+  "reuse": {
+    "sourceScreen": "screen-010",
+    "generationSource": "assets/candidates/rom-foreground/stage-6/screen-010-generated-1.png",
+    "reason": "AUDIT第6条：010=011，只复用一张；后续按011原版墙界校正"
+  }
 }
