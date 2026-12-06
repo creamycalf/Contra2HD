@@ -1,6 +1,6 @@
 {
   "audit": 10,
-  "status": "待Boss阶段补齐本体",
+  "status": "完整骷髅本体及头部/胸盘候选已复用补齐，离线017原生合成已审看，未接入",
   "scene": "assets/candidates/rom-foreground/stage-7/screen-017.json",
   "sceneRect": {
     "x": 8,
@@ -18,5 +18,13 @@
     "与017场景世界坐标、色调、光照对齐，避免Boss位置空白",
     "原版骨堆若属于Boss部件，随本体恢复，不添加蓝色泡泡可站地面"
   ],
-  "installed": false
+  "installed": false,
+  "alignment": "bosses/stage-7/scene-017-alignment.json",
+  "composite": "bosses/stage-7/scene-017-native-composite-complete.png",
+  "bodyNativeOffset": {
+    "x": 0,
+    "y": 8
+  },
+  "bodyChrMatch": 0.9886132574217161,
+  "headAndCoreChrMatch": 1
 }

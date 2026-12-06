@@ -1,0 +1,56 @@
+{
+  "method": "ROM CHR signatures and palette exact RGB fit against original screen-017, no gameplay or collision changes",
+  "dx": 0,
+  "dy": 8,
+  "score": 0.9886132574217161,
+  "hit": 4862,
+  "samples": 4918,
+  "bodySource": "public/hdpack/bosses/stage-7/body-0-v2.png",
+  "bodyCandidate": "assets/candidates/actors-b/bosses/stage-7/body-0-v2-reuse.png",
+  "scene": "assets/candidates/rom-foreground/stage-7/screen-017-modern-material-edit.png",
+  "bodyNativeWidth": 240,
+  "bodyNativeHeight": 208,
+  "installed": false,
+  "parts": [
+    {
+      "kind": "head",
+      "cell": 0,
+      "image": "assets/candidates/actors-b/bosses/stage-7/parts-v2-reuse.png",
+      "score": 1,
+      "hit": 2521,
+      "samples": 2521,
+      "sourceRect": {
+        "x": 0,
+        "y": 2,
+        "width": 512,
+        "height": 508
+      },
+      "targetRect": {
+        "x": 88,
+        "y": 8,
+        "width": 64,
+        "height": 64
+      }
+    },
+    {
+      "kind": "core",
+      "cell": 3,
+      "image": "assets/candidates/actors-b/bosses/stage-7/parts-v2-reuse.png",
+      "score": 1,
+      "hit": 3298,
+      "samples": 3298,
+      "sourceRect": {
+        "x": 0,
+        "y": 515,
+        "width": 512,
+        "height": 508
+      },
+      "targetRect": {
+        "x": 88,
+        "y": 73,
+        "width": 64,
+        "height": 63
+      }
+    }
+  ]
+}
