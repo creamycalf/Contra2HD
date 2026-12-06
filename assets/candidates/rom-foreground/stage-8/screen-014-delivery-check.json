@@ -1,0 +1,82 @@
+{
+  "stage": 8,
+  "id": "screen-014",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-8/screen-014-modern-scene.png",
+  "inputSha256": "78abdabd0a929a983f9163de2fabf7c20039858e9e68b19bc795e9c3edfef928",
+  "output": "assets/candidates/rom-foreground/stage-8/screen-014-modern-scene.png",
+  "outputSha256": "78abdabd0a929a983f9163de2fabf7c20039858e9e68b19bc795e9c3edfef928",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "bgHoles": 0,
+      "foregroundSize": [
+        1298,
+        1212
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 3,
+          "state": 7,
+          "code": 20,
+          "x": 2552,
+          "y": 630
+        },
+        {
+          "type": 3,
+          "state": 2,
+          "code": 50,
+          "x": 2422,
+          "y": 661
+        },
+        {
+          "type": 73,
+          "state": 4,
+          "code": 0,
+          "x": 2561,
+          "y": 511
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.46619475760820495,
+        "brightness": 0.31266531688108967,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.4573910543494315,
+        "brightness": 0.29398189818987125,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-8/screen-000-modern-key.png"
+    },
+    "density": {
+      "passed": true,
+      "effectiveDensity": 5.408333333333333,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-8/screen-014-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
