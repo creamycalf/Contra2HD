@@ -122,19 +122,12 @@
     "foliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-foliage.png",
     "foliageRequest": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-foliage-request.json",
     "foliageReview": {
-      "passed": false,
-      "dimensionsMatch": true,
-      "alphaBbox": [
-        0,
-        0,
-        1298,
-        495
-      ],
-      "notes": "已去除alpha<8残留；待叶片表审看，不含树干/地面/平台"
+      "passed": true,
+      "notes": "叶片缩略表已审，画布一致；排除树干、地面、平台、水；alpha<8残留已清"
     },
     "foliageInpaintNativePixels": 16,
     "fixedScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-fixed-scene.png",
     "foliageReconstructed": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-foliage-reconstructed.png",
-    "fixedBackStatus": "已补画16原生像素，待复合审看"
+    "fixedBackStatus": "已补画16原生像素；000~013复合表已审，无明显露底/树干消失/叶片错位"
   }
 }
