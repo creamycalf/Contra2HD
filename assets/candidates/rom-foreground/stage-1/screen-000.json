@@ -14,16 +14,42 @@
   "note": "Observed ROM camera crop; prior HD viewport unavailable. Current comparison uses ROM placeholder, not an old-HD capture.",
   "original": "assets/candidates/rom-foreground/stage-1/screen-000-rom.png",
   "current": "assets/candidates/rom-foreground/stage-1/screen-000-rom.png",
-  "coverage": 1.0,
-  "status": "未开始",
+  "coverage": 1,
+  "status": "待修",
   "previewEligible": false,
-  "attempts": 0,
+  "attempts": 1,
   "scope": "ROM structural outer contours only; generate near and far together, then split. Empty regions are distant only; no gameplay changes.",
   "referenceCoverage": {
     "source": "output/whole-level-maps/physical-solo/stage-1-coverage.png",
-    "observedRatio": 1.0,
+    "observedRatio": 1,
     "note": "完整观测"
   },
   "foregroundAlphaRatio": 0.3283110119047619,
-  "coverageSource": "output/whole-level-maps/physical-solo/stage-1-coverage.png"
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-1-coverage.png",
+  "geometryGuide": {
+    "collisionCells": "output/masks/stage-1/mask.json",
+    "landingContours": "output/masks/landing-contours.json",
+    "physicalReference": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-rom-collision-reference.png",
+    "method": "原ROM落脚曲线与240行物理坐标；近景再含原版可见平台上表面，不用RGB推断碰撞。背景建筑不充作落脚。"
+  },
+  "dynamicAssetPreparation": {
+    "water": false,
+    "foliage": false,
+    "notes": "原版为工业屋顶/暮色天空，无水、树冠或草丛，不凭空添加。"
+  },
+  "independentActorNotes": "原版开场直升机/绳索独立保留或补绘；场景不烘焙载具，当前无静态可站地形。",
+  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-full.png",
+  "generation": {
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-68056932-9aac-4e98-a047-d46e8c83fa65.png",
+    "requestMapping": "批量返回路径解析失败，原请求映射未保留；按可见结构选作复用候选，不宣称原请求归属",
+    "selectionBasis": "开场错误借用了关键屏坡道，保留待编辑去除全部地形"
+  },
+  "pending": [
+    "开场错误借用了关键屏坡道，保留待编辑去除全部地形",
+    "两项必须检查未通过，不计交付"
+  ],
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-1/screen-000-delivery-check.json",
+  "deliveryPassed": false,
+  "defaultEnabled": false
 }
