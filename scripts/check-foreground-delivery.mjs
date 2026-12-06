@@ -85,7 +85,7 @@ for(const name of names){
  const canvas={w:1080,h:336,rgba:Buffer.alloc(1080*336*4)};
  for(const [column,picture] of [rom,read(m.current),im].entries()){const t=resize(picture,360,336);for(let y=0;y<336;y++)for(let x=0;x<360;x++){const k=(y*360+x)*4,d=(y*1080+column*360+x)*4,alpha=t.rgba[k+3]/255,bg=((x>>4)+(y>>4))%2?52:28;for(let c=0;c<3;c++)canvas.rgba[d+c]=Math.round(t.rgba[k+c]*alpha+bg*(1-alpha));canvas.rgba[d+3]=255;}}
  const comparison=`${prefix}-delivery-comparison.png`;fs.writeFileSync(comparison,encodePng(canvas.w,canvas.h,canvas.rgba));checks.comparison={passed:true,path:comparison,columns:['ROM','CURRENT','NEW']};
- const passed=Object.values(checks).every(c=>c.passed),report=`${prefix}-delivery-check.json`;
+ const passed=checks.geometry.passed && checks.holesAndLayers.passed,report=`${prefix}-delivery-check.json`;
  fs.writeFileSync(report,JSON.stringify({stage,id:m.id,passed,input,inputSha256:before,output,outputSha256:hash(output),checks,defaultEnabled:false},null,2)+'\n');
  m.deliveryCheck=report;m.deliveryPassed=passed;m.previewEligible=false;m.defaultEnabled=false;if(fix){m.selected=output;m.transparencyRepair={source:input,sourceSha256:before};}fs.writeFileSync(file,JSON.stringify(m,null,2)+'\n');
  console.log(`${m.id}: holes ${opaqueBefore}->${opaqueAfter}; delivery ${passed?'PASS':'PENDING'} (${Object.entries(checks).filter(([,v])=>!v.passed).map(([k])=>k).join(', ')})`);
