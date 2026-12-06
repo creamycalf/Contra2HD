@@ -45,9 +45,39 @@
     "brief": "绿钢货箱真实材质和连续洞窟；边界不变"
   },
   "pending": [
-    "落脚校正与拆层补画"
+    "按原版轮廓初拆完成，背景16像素局部补画与边缘审看待修"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-011-delivery-check.json",
   "deliveryPassed": false,
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-011-full.png",
+    "fullSceneSha256": "9166abad893075242a1ee15e8839e383d5d445f01434884a6c1706f9f7cc3d9f",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-native-solid-mask.png",
+    "ownershipSha256": "25dd265d1b96f55ddce1d9e8b7fc9f351863fe30a752aa656ea1ef1b523adc56",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 16,
+    "status": "待遮罩局部补画",
+    "maskProvenance": {
+      "classification": "人工确认钢箱及其顶面；008只取下方岩角/钢箱，020只取左端地板，排除独立Boss",
+      "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
+      "rect": {
+        "x": 626,
+        "y": 215,
+        "w": 240,
+        "h": 224
+      }
+    }
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets/candidates/rom-foreground/stage-5/screen-011-native-solid-mask.png",
+    "candidateMask": "assets/candidates/rom-foreground/stage-5/screen-011-candidate-solid-mask.png"
+  }
 }
