@@ -56,7 +56,7 @@
     "fullScene": "assets/candidates/rom-foreground/stage-5/screen-010-full.png",
     "fullSceneSha256": "74db5f986f4428045a6d65552bddbc77d6e1d22728006df165966a6c78f06a8d",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-010-native-solid-mask.png",
-    "ownershipSha256": "5cf90ab53103e1e7a28daef05a57c369e6874c11c7cb18a3b9f861882569fe42",
+    "ownershipSha256": "8e468e2c3b12268428303d06863b4fd1adcda7d52057feeb16c30667adac786c",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-010-background-inpaint-mask.png",
     "inpaintNativePixels": 0,
     "inpaintSource": null,
@@ -66,7 +66,7 @@
     "maxParallaxNativePixels": 16,
     "status": "待遮罩局部补画",
     "maskProvenance": {
-      "classification": "人工确认钢箱及其顶面；008只取下方岩角/钢箱，020只取左端地板，排除独立Boss",
+      "classification": "已确认落地钢箱外轮廓；填实内部编号/缝线等像素装饰，按AUDIT9不将装饰纹样当作结构空洞。008仅下方连续岩角/箱体；020仅左端真实地板。",
       "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
       "rect": {
         "x": 617,
@@ -77,7 +77,7 @@
     }
   },
   "deliveryEvidence": {
-    "referenceMask": "assets/candidates/rom-foreground/stage-5/screen-010-native-solid-mask.png",
-    "candidateMask": "assets/candidates/rom-foreground/stage-5/screen-010-candidate-solid-mask.png"
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-010-native-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-010-candidate-solid-mask.png"
   }
 }
