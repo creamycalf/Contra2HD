@@ -2,19 +2,17 @@
   "stage": 3,
   "id": "screen-003",
   "passed": false,
-  "input": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-full.png",
-  "inputSha256": "2fda5fa860b2dce98a7252b4bc58f53cae748e42fa88ecc5bc9f7b3d1d6072b1",
-  "output": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-full.png",
-  "outputSha256": "2fda5fa860b2dce98a7252b4bc58f53cae748e42fa88ecc5bc9f7b3d1d6072b1",
+  "input": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-audit16-unified.png",
+  "inputSha256": "865b2e0d8fa519fd96fe6873d517884e1d0517ef1aa3fdaa39fc55e94f5c78c3",
+  "output": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-audit16-unified.png",
+  "outputSha256": "865b2e0d8fa519fd96fe6873d517884e1d0517ef1aa3fdaa39fc55e94f5c78c3",
   "checks": {
     "holesAndLayers": {
       "passed": false,
-      "bgHoles": 0,
-      "foregroundSize": [
-        1298,
-        1212
-      ],
-      "reason": "Hash-bound visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
+      "opaqueBefore": 688190,
+      "opaqueAfter": 688190,
+      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
+      "layers": null
     },
     "geometry": {
       "passed": false,
@@ -58,16 +56,16 @@
     "palette": {
       "passed": true,
       "candidate": {
-        "saturation": 0.9653343455034901,
-        "brightness": 0.4033679913357999,
+        "saturation": 0.8398860130439018,
+        "brightness": 0.286003857116024,
         "samples": 1573176
       },
       "key": {
-        "saturation": 0.9596009337144206,
-        "brightness": 0.4198106874497415,
+        "saturation": 0.8643243658612508,
+        "brightness": 0.2998338517804184,
         "samples": 1573176
       },
-      "keyPath": "assets/candidates/rom-foreground/stage-3/screen-000-full.png"
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-audit16-unified.png"
     },
     "density": {
       "passed": false,

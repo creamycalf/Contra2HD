@@ -51,16 +51,26 @@
   "scope": "整屏含远景；只换画法，玩法不变",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-3-coverage.png",
   "layoutAgreement": 0.9969866071428571,
-  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-full.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-audit16-unified.png",
   "generation": {
     "tool": "built-in image_gen (prior session)",
     "reusedSource": "assets/candidates/rom-foreground/stage-3/exec-480f42d2-8eef-4cbc-af74-3523a8a4df7d.png",
     "assignment": "AUDIT第5条参考顺序，未重新生成"
   },
   "pending": [
-    "落脚线校正与背景16像素补画尚待验收"
+    "材质/光照统一图已存；待叶片层、固定层补画、落脚/分层复核"
   ],
-  "layers": {
+  "deliveryPassed": false,
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-003-delivery-check.json",
+  "defaultEnabled": false,
+  "priorSelected": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-full.png",
+  "audit16": {
+    "phase": "统一稿已保存待审",
+    "request": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-audit16-request.json",
+    "referenceStyle": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-audit16-unified.png",
+    "notes": "各自现有图编辑，结构不动；待缩略审看、叶片层/水mask与分层"
+  },
+  "priorLayers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-background.png",
     "fullScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-full.png",
@@ -75,8 +85,5 @@
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 16,
     "status": "待遮罩局部补画"
-  },
-  "deliveryPassed": false,
-  "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-003-delivery-check.json",
-  "defaultEnabled": false
+  }
 }
