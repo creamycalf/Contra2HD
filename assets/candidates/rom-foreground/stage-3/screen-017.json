@@ -28,7 +28,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "候选",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-3/screen-017-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-017-base.png",
   "coverage": 1,
@@ -53,5 +53,11 @@
   },
   "alignmentReport": "assets/candidates/rom-foreground/stage-3/screen-017-alignment.json",
   "alignedIntermediate": "assets/candidates/rom-foreground/stage-3/screen-017-translated.png",
-  "nextCorrection": "Top strip created by uniform translation requires local inpaint, then native contour split and edge review."
+  "nextCorrection": "Top strip created by uniform translation requires local inpaint, then native contour split and edge review.",
+  "selected": "assets/candidates/rom-foreground/stage-3/screen-017-full.png",
+  "pending": [
+    "原有整屏已保存；落脚/空洞两项待修，末轮统一处理"
+  ],
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-017-delivery-check.json",
+  "defaultEnabled": false
 }

@@ -1,0 +1,73 @@
+{
+  "stage": 3,
+  "id": "screen-017",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-3/screen-017-full.png",
+  "inputSha256": "6b12797733333f811597e2259cb1d0b35c57143ac8a1ab80525205ac97f7d079",
+  "output": "assets/candidates/rom-foreground/stage-3/screen-017-full.png",
+  "outputSha256": "6b12797733333f811597e2259cb1d0b35c57143ac8a1ab80525205ac97f7d079",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "opaqueBefore": 1235573,
+      "opaqueAfter": 1235573,
+      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
+      "layers": null
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 3,
+          "state": 2,
+          "code": 30,
+          "x": 3551,
+          "y": 167
+        },
+        {
+          "type": 78,
+          "state": 2,
+          "code": 0,
+          "x": 3530,
+          "y": 152
+        }
+      ]
+    },
+    "palette": {
+      "passed": false,
+      "candidate": {
+        "saturation": 0.7532956464650346,
+        "brightness": 0.28831310599019233,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.9596009337144206,
+        "brightness": 0.4198106874497415,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-3/screen-000-full.png"
+    },
+    "density": {
+      "passed": false,
+      "effectiveDensity": 0,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-3/screen-017-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
