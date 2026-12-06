@@ -95,6 +95,9 @@
       "passed": true,
       "notes": "叶片缩略表已审，画布一致；排除树干、地面、平台、水；alpha<8残留已清"
     },
+    "fixedScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-fixed-scene.png",
+    "foliageReconstructed": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foliage-reconstructed.png",
+    "fixedBackStatus": "16像素叶后补画及复合表已审；无明显黑白边/露底",
     "reusedFromScreen": "screen-020"
   },
   "layers": {
