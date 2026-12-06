@@ -2,10 +2,10 @@
   "stage": 7,
   "id": "screen-013",
   "passed": false,
-  "input": "assets/candidates/rom-foreground/stage-7/screen-013-modern-material-edit.png",
-  "inputSha256": "8c33bd2dc9b06c435cf8535c985a2a0a7c76a2ec6c5545ab31dbc4299bf0c73a",
-  "output": "assets/candidates/rom-foreground/stage-7/screen-013-modern-material-edit.png",
-  "outputSha256": "8c33bd2dc9b06c435cf8535c985a2a0a7c76a2ec6c5545ab31dbc4299bf0c73a",
+  "input": "assets/candidates/rom-foreground/stage-7/screen-013-blue-floor-masked.png",
+  "inputSha256": "07b8c13b1347a950da117ccbfb3cbb7058059f3d042ef681983d526fead3cb02",
+  "output": "assets/candidates/rom-foreground/stage-7/screen-013-blue-floor-masked.png",
+  "outputSha256": "07b8c13b1347a950da117ccbfb3cbb7058059f3d042ef681983d526fead3cb02",
   "checks": {
     "holesAndLayers": {
       "passed": false,
@@ -44,8 +44,8 @@
     "palette": {
       "passed": true,
       "candidate": {
-        "saturation": 0.7482447567650843,
-        "brightness": 0.2600575735539599,
+        "saturation": 0.7729945807902598,
+        "brightness": 0.241808582652292,
         "samples": 1573176
       },
       "key": {
