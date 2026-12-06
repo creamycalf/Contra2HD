@@ -36,3 +36,8 @@
 ## 第15条接入候选与旧图回退
 第5关21屏原版输入开机回放完成，模拟器状态只读、0脚本错误；实机审看存在转向/Boss IRQ段错接、矩形色差和地形缺口，退回旧图，不以静态必检通过冒充实机验收。其他关当前未具备接入条件，详见actors-b/integration-status-b.json。所有关预览默认关闭，旧图流程保留。
 [第5关实机缩略图](../assets/candidates/actors-b/stage5-runtime/contact.png) / [整关长图](../assets/candidates/actors-b/stage3-runtime/stage-5-preflight-world.png)。后续每关必须先整关长图再试接。
+
+## AUDIT第14条候选修复
+第6关两张本体已编辑补完整骨刺/透明轮廓，原图眼窝/下颌整张平移缩放对齐，六眼状态仍使用原绑定。自然边缘不触画布边，无方形黑底。四列为三种眼状态、移除本体后的连续底图：[原生尺寸离线合成](../assets/candidates/actors-b/bosses/stage-6/audit14-native-states.png)。未接6关，实机完好/连爆/摧毁仍待验，不能用离线合成冒充。
+第3关堡垒已加丛林绿反光、苔藓、水渍、锈迹与上下受光差，原图alpha和画布尺寸锁定：[材质前后](../assets/candidates/actors-b/bosses/stage-3/audit14-weather-review.png)。其余Boss不返工。
+第7关015～017无前景纯底板已复跑现有交付脚本，两项必须检查通过；整关未通过、未接入。

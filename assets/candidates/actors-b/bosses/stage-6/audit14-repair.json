@@ -1,0 +1,208 @@
+{
+  "audit": 14,
+  "status": "候选：完整尖刺、自然透明轮廓和两本体六眼部状态离线合成已审看；无矩形/切顶。6关尚未接入，不等于实机验收",
+  "states": [
+    {
+      "state": 0,
+      "source": "assets/candidates/actors-b/bosses/stage-6/jagger-0-v2-reuse-scene.png",
+      "candidate": "assets/candidates/actors-b/bosses/stage-6/jagger-0-audit14-complete.png",
+      "sha256": "5db73dd0c6d054160a5e5099f6b6b208cc8dc7df387b7a1298001d540e6cdadd",
+      "size": [
+        1254,
+        1254
+      ],
+      "alphaBounds": {
+        "minX": 122,
+        "minY": 6,
+        "maxX": 1130,
+        "maxY": 1240
+      },
+      "opaqueBorderPixels": 0,
+      "visualReview": "audit14-edit-review.png：完整顶部尖刺，无直切顶，无矩形底，天然轮廓透明",
+      "installed": false,
+      "aligned": "assets/candidates/actors-b/bosses/stage-6/jagger-0-audit14-aligned.png",
+      "registration": {
+        "method": "整张仿射平移/缩放；红色眼窝重心左右锚点及下颌y1240对齐，无网格变形",
+        "scaleX": 0.9337333450358434,
+        "scaleY": 0.938158797963141,
+        "offsetX": 40.06464360277619,
+        "offsetY": 76.68309052570521,
+        "targetEyes": [
+          {
+            "x": 422.05620037816885,
+            "y": 637.0109146949904
+          },
+          {
+            "x": 807.7240913519371,
+            "y": 619.1040918987165
+          }
+        ],
+        "candidateEyes": [
+          {
+            "x": 409.1013337011426,
+            "y": 590.3277748435269
+          },
+          {
+            "x": 822.139909461724,
+            "y": 585.1116368386969
+          }
+        ]
+      }
+    },
+    {
+      "state": 1,
+      "source": "assets/candidates/actors-b/bosses/stage-6/jagger-1-v2-reuse-scene.png",
+      "candidate": "assets/candidates/actors-b/bosses/stage-6/jagger-1-audit14-complete.png",
+      "sha256": "4d0290326eac80c7c5f4728929b0affbc7688f18d13bc8af526bac7c25fdf69b",
+      "size": [
+        1254,
+        1254
+      ],
+      "alphaBounds": {
+        "minX": 128,
+        "minY": 6,
+        "maxX": 1126,
+        "maxY": 1241
+      },
+      "opaqueBorderPixels": 0,
+      "visualReview": "audit14-edit-review.png：完整顶部尖刺，无直切顶，无矩形底，天然轮廓透明",
+      "installed": false,
+      "aligned": "assets/candidates/actors-b/bosses/stage-6/jagger-1-audit14-aligned.png",
+      "registration": {
+        "method": "整张仿射平移/缩放；红色眼窝重心左右锚点及下颌y1240对齐，无网格变形",
+        "scaleX": 0.9579497189135144,
+        "scaleY": 0.9478581554198456,
+        "offsetX": 28.522521973807784,
+        "offsetY": 64.65588727939144,
+        "targetEyes": [
+          {
+            "x": 423.2123663666863,
+            "y": 636.6261279879395
+          },
+          {
+            "x": 818.0417877932028,
+            "y": 613.8106006114352
+          }
+        ],
+        "candidateEyes": [
+          {
+            "x": 412.01519933689946,
+            "y": 592.1504923162024
+          },
+          {
+            "x": 824.1761025984229,
+            "y": 590.6477435063289
+          }
+        ]
+      }
+    }
+  ],
+  "eyes": "现有jagger-eyes-v2-reuse-scene.png沿用，未重新生成",
+  "constraints": "原版帧/尺寸/锚点/碰撞不变；修正版不得直接覆盖正式图；先计算眼窝与原绑定的偏差",
+  "eyeParts": [
+    {
+      "cell": 0,
+      "kind": "left-eye",
+      "image": "assets/candidates/actors-b/bosses/stage-6/jagger-eyes-v2-reuse-scene.png",
+      "sourceRect": {
+        "x": 5,
+        "y": 4,
+        "w": 503,
+        "h": 506
+      },
+      "targetRect": {
+        "x": 32,
+        "y": 40,
+        "w": 16,
+        "h": 16
+      }
+    },
+    {
+      "cell": 1,
+      "kind": "right-eye",
+      "image": "assets/candidates/actors-b/bosses/stage-6/jagger-eyes-v2-reuse-scene.png",
+      "sourceRect": {
+        "x": 515,
+        "y": 4,
+        "w": 504,
+        "h": 506
+      },
+      "targetRect": {
+        "x": 64,
+        "y": 40,
+        "w": 16,
+        "h": 16
+      }
+    },
+    {
+      "cell": 2,
+      "kind": "left-eye",
+      "image": "assets/candidates/actors-b/bosses/stage-6/jagger-eyes-v2-reuse-scene.png",
+      "sourceRect": {
+        "x": 5,
+        "y": 516,
+        "w": 504,
+        "h": 507
+      },
+      "targetRect": {
+        "x": 32,
+        "y": 40,
+        "w": 16,
+        "h": 16
+      }
+    },
+    {
+      "cell": 3,
+      "kind": "right-eye",
+      "image": "assets/candidates/actors-b/bosses/stage-6/jagger-eyes-v2-reuse-scene.png",
+      "sourceRect": {
+        "x": 515,
+        "y": 515,
+        "w": 504,
+        "h": 508
+      },
+      "targetRect": {
+        "x": 64,
+        "y": 40,
+        "w": 16,
+        "h": 16
+      }
+    },
+    {
+      "cell": 4,
+      "kind": "left-eye",
+      "image": "assets/candidates/actors-b/bosses/stage-6/jagger-eyes-v2-reuse-scene.png",
+      "sourceRect": {
+        "x": 5,
+        "y": 1028,
+        "w": 504,
+        "h": 506
+      },
+      "targetRect": {
+        "x": 32,
+        "y": 40,
+        "w": 16,
+        "h": 16
+      }
+    },
+    {
+      "cell": 5,
+      "kind": "right-eye",
+      "image": "assets/candidates/actors-b/bosses/stage-6/jagger-eyes-v2-reuse-scene.png",
+      "sourceRect": {
+        "x": 515,
+        "y": 1028,
+        "w": 504,
+        "h": 506
+      },
+      "targetRect": {
+        "x": 64,
+        "y": 40,
+        "w": 16,
+        "h": 16
+      }
+    }
+  ],
+  "nativeSceneReview": "audit14-native-states.png",
+  "installed": false
+}

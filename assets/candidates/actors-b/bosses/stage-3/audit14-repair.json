@@ -1,0 +1,11 @@
+{
+  "audit": 14,
+  "source": "assets/candidates/actors-b/bosses/stage-3/fortress-hull-v3-reuse-scene.png",
+  "edit": "assets/candidates/actors-b/bosses/stage-3/fortress-audit14-weathered.png",
+  "candidate": "assets/candidates/actors-b/bosses/stage-3/fortress-audit14-alpha-locked.png",
+  "alphaUnchanged": true,
+  "dimensionsUnchanged": true,
+  "installed": false,
+  "status": "候选：丛林反光/苔藓/水渍/锈迹材质编辑完成，原图alpha逐像素保留；待新统一场景实机验收",
+  "review": "audit14-weather-review.png"
+}
