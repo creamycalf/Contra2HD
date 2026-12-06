@@ -24,12 +24,6 @@
       ]
     },
     {
-      "id": "screen-013",
-      "reason": [
-        "原版没有的两处小柱仍在前景，须删除；当前不接入"
-      ]
-    },
-    {
       "id": "screen-016",
       "reason": [
         "坑底可见上表面与原ROM支撑线不符，末轮校准"
@@ -228,6 +222,22 @@
       "source": "assets/candidates/rom-foreground/stage-1/screen-011-contour-corrected.png",
       "sourceFrame": 2657,
       "sourceSha256": "dab199f23310ab34f84dfdd56f5a195f826c034bcbea6bb1f154685846eb8e61",
+      "mandatoryChecksPassed": true
+    },
+    {
+      "id": "screen-013",
+      "rect": {
+        "x": 2386,
+        "y": 344,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-preview-b/screen-013-far.png",
+      "near": "/hdpack/scenes/stage-1-preview-b/screen-013-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-013-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-013-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-013-repair-contour-corrected.png",
+      "sourceFrame": 7537,
       "mandatoryChecksPassed": true
     },
     {
