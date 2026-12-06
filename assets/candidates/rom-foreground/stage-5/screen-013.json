@@ -66,9 +66,39 @@
     "prompt": "stage5-screen-013. Full opaque1298x1212 next-generation 2.5D game scene. First image is strict exact geometry, second stage light, third metal finish. Preserve EXACT top heights, widths, wall contours and positions of green steel cargo containers, pale ribbed walking tops. Emerald enamel, deep navy shadow, worn dimensional varied metal. Original black is recessed blue-violet distant cavern, no extra standable platforms. Foreground and background together same light. No enemies, guns, bosses, text, UI or people. Do not change layout or turn metal into rock."
   },
   "pending": [
-    "落脚/墙界校正与拆层补画"
+    "按原版轮廓初拆完成，背景16像素局部补画与边缘审看待修"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-013-delivery-check.json",
   "deliveryPassed": false,
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-013-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-013-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-013-full.png",
+    "fullSceneSha256": "6ddf342fd68fbdacca6d961071e0905908a31c58e8100d8395438716e8d628f3",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-013-native-solid-mask.png",
+    "ownershipSha256": "5ee031de4816a7e567f45e37159909fee2c60bfc89a7c09362749cd9406b3409",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-013-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 16,
+    "status": "待遮罩局部补画",
+    "maskProvenance": {
+      "classification": "人工确认钢箱及其顶面；008只取下方岩角/钢箱，020只取左端地板，排除独立Boss",
+      "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
+      "rect": {
+        "x": 875,
+        "y": 387,
+        "w": 240,
+        "h": 224
+      }
+    }
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets/candidates/rom-foreground/stage-5/screen-013-native-solid-mask.png",
+    "candidateMask": "assets/candidates/rom-foreground/stage-5/screen-013-candidate-solid-mask.png"
+  }
 }
