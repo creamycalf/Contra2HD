@@ -14,16 +14,39 @@
   "note": "Observed ROM camera crop; prior HD viewport unavailable. Current comparison uses ROM placeholder, not an old-HD capture.",
   "original": "assets/candidates/rom-foreground/stage-1/screen-010-rom.png",
   "current": "assets/candidates/rom-foreground/stage-1/screen-010-rom.png",
-  "coverage": 1.0,
-  "status": "未开始",
+  "coverage": 1,
+  "status": "待修",
   "previewEligible": false,
-  "attempts": 0,
+  "attempts": 1,
   "scope": "ROM structural outer contours only; generate near and far together, then split. Empty regions are distant only; no gameplay changes.",
   "referenceCoverage": {
     "source": "output/whole-level-maps/physical-solo/stage-1-coverage.png",
-    "observedRatio": 1.0,
+    "observedRatio": 1,
     "note": "完整观测"
   },
   "foregroundAlphaRatio": 0.6282366071428571,
-  "coverageSource": "output/whole-level-maps/physical-solo/stage-1-coverage.png"
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-1-coverage.png",
+  "geometryGuide": {
+    "collisionCells": "output/masks/stage-1/mask.json",
+    "landingContours": "output/masks/landing-contours.json",
+    "physicalReference": "assets\\candidates\\rom-foreground\\stage-1\\screen-010-rom-collision-reference.png",
+    "method": "原ROM落脚曲线与240行物理坐标；近景再含原版可见平台上表面，不用RGB推断碰撞。背景建筑不充作落脚。"
+  },
+  "dynamicAssetPreparation": {
+    "water": false,
+    "foliage": false,
+    "notes": "原版为工业屋顶/暮色天空，无水、树冠或草丛，不凭空添加。"
+  },
+  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-010-full.png",
+  "generation": {
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-bfa3c63b-7def-4532-afe5-efdadef178a3.png",
+    "prompt": "stage1-screen-010. One full opaque1298x1212 modern high-end2.5D side-scrolling action-game scene. Image1 EXACT original layout, Image2 approved new stage lighting/material key, Image3 render-quality/material reference. Preserve every genuine ramp slope, walkable top, wall boundary, architectural block, red support frame and railing at the original positions, sizes and outer silhouettes. Original only determines STRUCTURE, not decorative patterns. Reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace the pixel ornaments. Reinforced concrete and worn steel with real thickness, bevels, microcracks, varied stains and joints, warm gold sunset grazing light, cool navy-blue shadow faces, ambient occlusion. Deep plum/navy dusk sky with natural volumetric orange/pink clouds and air perspective, no copied pixel cloud zigzags. Near and far generated together in one coherent light. Original black/empty areas are ONLY soft dark distant sky/very faint far industrial silhouettes, NEVER new near platforms, slopes or ground. Background architectural blocks remain visibly behind the main walking route, no invented climbable roofs. Keep existing red steel only where present; no extra structures. No repeating tile wallpaper or traced window glyphs. No trees, vines, foliage, water, new buildings, people, enemies, guns, Boss, HUD or text. Clearly independent weapon bodies get backing only. Same orthographic side view, no stretch or camera change. "
+  },
+  "pending": [
+    "整屏已保存，待ROM支撑线/轮廓校正、拆层和空区审看"
+  ],
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-1/screen-010-delivery-check.json",
+  "deliveryPassed": false,
+  "defaultEnabled": false
 }
