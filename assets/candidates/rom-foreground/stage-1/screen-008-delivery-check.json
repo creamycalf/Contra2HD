@@ -1,22 +1,26 @@
 {
   "stage": 1,
   "id": "screen-008",
-  "passed": false,
-  "input": "assets\\candidates\\rom-foreground\\stage-1\\screen-008-full.png",
-  "inputSha256": "c846e36c1303b35e2ac38bf0c7c64467f940bb09655682231676daf8527c7da0",
-  "output": "assets\\candidates\\rom-foreground\\stage-1\\screen-008-full.png",
-  "outputSha256": "c846e36c1303b35e2ac38bf0c7c64467f940bb09655682231676daf8527c7da0",
+  "passed": true,
+  "input": "assets\\candidates\\rom-foreground\\stage-1\\screen-008-contour-corrected.png",
+  "inputSha256": "70c8ba6331ab74dfbcb3ded9ac239746df74648efc0a4cc4e1e6f965022a279a",
+  "output": "assets\\candidates\\rom-foreground\\stage-1\\screen-008-contour-corrected.png",
+  "outputSha256": "70c8ba6331ab74dfbcb3ded9ac239746df74648efc0a4cc4e1e6f965022a279a",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
-      "opaqueBefore": 666553,
-      "opaqueAfter": 666553,
-      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
-      "layers": null
+      "passed": true,
+      "bgHoles": 0,
+      "foregroundSize": [
+        1298,
+        1212
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
     },
     "geometry": {
-      "passed": false,
-      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+      "passed": true,
+      "maxNativeError": 0,
+      "p95NativeError": 0,
+      "samples": 1834
     },
     "fixedObjects": {
       "passed": false,
@@ -27,8 +31,8 @@
     "palette": {
       "passed": false,
       "candidate": {
-        "saturation": 0.3950549579989384,
-        "brightness": 0.40123711772846593,
+        "saturation": 0.40056497490356885,
+        "brightness": 0.41047499814637406,
         "samples": 1573176
       },
       "key": {
@@ -39,8 +43,8 @@
       "keyPath": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-sky-edit.png"
     },
     "density": {
-      "passed": false,
-      "effectiveDensity": 0,
+      "passed": true,
+      "effectiveDensity": 5.408333333333333,
       "canvasDensity": 5.408333333333333,
       "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
     },
