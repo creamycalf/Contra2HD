@@ -13,7 +13,7 @@
   "fixedCandidates": [],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-5/screen-019-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-5/screen-019-base.png",
   "coverage": 0.9966517857142857,
@@ -22,18 +22,16 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
   "layoutAgreement": 0.883016050765211,
-  "selected": "assets/candidates/rom-foreground/stage-5/screen-019-material-edit.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-contour-corrected.png",
   "generation": {
     "tool": "built-in image_gen",
     "screen": "stage5-screen-019",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-d390ffea-b66f-4950-9c46-ee6f89d60aae.png",
     "prompt": "stage5-screen-019. One full opaque1298x1212 next-generation 2.5D game background. Image1 original composition; Image2 established cave lighting; Image3 metal finish. The white/silver flying mechanical skull craft in image1 is an independent BOSS (entity type89): REMOVE IT ENTIRELY and paint continuous distant blue-violet cave depth in its place. Do NOT draw any boss, craft, floating platform, weapon or creature. Keep original green steel cargo container floor strip along bottom at exact original y coordinate. Deep saturated navy blue and violet cave with dimensional recessed geology and restrained distant glows, coherent with key-screen light. No pure black void, gray haze, text, people, enemies, guns, HUD. No adding platforms, beams, islands or foreground rock masses. Keep original camera framing and all genuine terrain silhouettes."
   },
-  "pending": [
-    "新材质已按原版轮廓重拆；待16像素背景补画与接缝审看"
-  ],
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-019-delivery-check.json",
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "defaultEnabled": false,
   "materialEdit": {
     "tool": "built-in image_gen",
@@ -44,31 +42,41 @@
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-019-material-edit.png",
-    "fullSceneSha256": "ebc4d1793080ebb8d877b92e11669e24c92d26e2bd8c32e3224a8977b9bb347e",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-contour-corrected.png",
+    "fullSceneSha256": "04b39cbb98b12b620abb84b458f5395234e873c67e91d24eb6b88b2a62d3a055",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-native-solid-mask.png",
     "ownershipSha256": "c17cfaf37c2dd6eb7b526dc2a07c33d14228e81985f707decf824e7ab8ac2dce",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-background-inpaint-mask.png",
-    "inpaintNativePixels": 0,
-    "inpaintSource": null,
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-background-audit10.png",
     "featherNativePixels": 4,
     "colorExtension": true,
     "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 16,
-    "status": "待遮罩局部补画",
-    "maskProvenance": {
-      "classification": "已确认落地钢箱外轮廓；填实内部编号/缝线等像素装饰，按AUDIT9不将装饰纹样当作结构空洞。008仅下方连续岩角/箱体；020仅左端真实地板。",
-      "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-      "rect": {
-        "x": 1288,
-        "y": 432,
-        "w": 240,
-        "h": 224
-      }
-    }
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-native-solid-mask.png",
-    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-candidate-solid-mask.png"
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-candidate-solid-mask.png",
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "已并排查看原版/校正/12像素视差有效区域，实际结构落脚对应，原版空区只为远景，遮挡带无露底或黑白边。原版未确认细线按原坐标保留。"
+    },
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    }
+  },
+  "contourCorrection": {
+    "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-material-edit.png",
+    "backgroundRestoration": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-background-audit10.png",
+    "method": "只保留原版结构外轮廓内同源材质；外侧同图编辑恢复的远景，无新增地形"
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "reviewer": "窗口A",
+    "notes": "逐处核对原版黑/空区，无新增近景可站平台或斜坡；所有近景只在原版结构轮廓内，未确认细线仅保留原版像素位置。"
   }
 }
