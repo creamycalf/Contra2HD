@@ -98,6 +98,6 @@
     "foliageInpaintNativePixels": 16,
     "fixedScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-fixed-scene.png",
     "foliageReconstructed": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-foliage-reconstructed.png",
-    "fixedBackStatus": "已补画16原生像素；000~013复合表已审，无明显露底/树干消失/叶片错位"
+    "fixedBackStatus": "16像素叶后补画及复合表已审；无明显黑白边/露底"
   }
 }
