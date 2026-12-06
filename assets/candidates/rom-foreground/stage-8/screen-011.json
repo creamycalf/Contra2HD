@@ -81,5 +81,23 @@
     "edits": 1,
     "key": "screen-000-modern-key.png"
   },
-  "deliveryPassed": false
+  "deliveryPassed": false,
+  "layers": {
+    "foreground": "assets/candidates/rom-foreground/stage-8/screen-011-foreground.png",
+    "background": "assets/candidates/rom-foreground/stage-8/screen-011-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-8/screen-011-modern-material-edit.png",
+    "fullSceneSha256": "ce9bc68d988c26e8f0081e175bce5bc739be33a67ab2652f565ce2277c5d3ba4",
+    "ownershipMask": "assets/candidates/rom-foreground/stage-8/screen-011-native-ownership.png",
+    "ownershipSha256": "53ac3cc6b2a4b5d278124a012708f7f72603409645a5c82e7856bcccd8ec973a",
+    "inpaintMask": "assets/candidates/rom-foreground/stage-8/screen-011-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 16,
+    "status": "待遮罩局部补画"
+  },
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-8/screen-011-delivery-check.json",
+  "defaultEnabled": false
 }
