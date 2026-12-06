@@ -13,7 +13,7 @@
   "fixedCandidates": [],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-3/screen-023-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-023-base.png",
   "coverage": 1,
@@ -22,19 +22,27 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-3-coverage.png",
   "layoutAgreement": 0.7779575892857142,
-  "selected": "assets/candidates/rom-foreground/stage-3/screen-023-full.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-audit16-contour-corrected.png",
   "reuse": {
     "stage": 3,
     "screen": "screen-019",
     "reason": "AUDIT第6条原版重复屏；各屏边界仍独立校正"
   },
-  "pending": [
-    "拆层已导出；落脚线及16像素背景补画、接缝仍待修"
-  ],
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-023-delivery-check.json",
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "defaultEnabled": false,
-  "layers": {
+  "priorSelected": "assets/candidates/rom-foreground/stage-3/screen-023-full.png",
+  "audit16": {
+    "phase": "岩石统一及两项必检通过；叶片素材另备",
+    "base": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-full.png",
+    "sourceNativeGroundTop": 142,
+    "targetNativeGroundTop": 152,
+    "translationNativeY": 10,
+    "notes": "不翻转/不拉伸；24基准岩石平移到原版天花板，25右侧原版空区只留远景",
+    "backgroundRestoration": "assets\\candidates\\rom-foreground\\stage-3\\audit16-rock-base-background-inpaint.png"
+  },
+  "priorLayers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-background.png",
     "fullScene": "assets/candidates/rom-foreground/stage-3/screen-023-full.png",
@@ -60,5 +68,49 @@
       "classification": "ROM alpha, industrial bridge or cliff silhouette",
       "reviewStatus": "待轮廓和固定对象复核"
     }
+  },
+  "dynamicAssetPreparation": {
+    "water": false,
+    "foliage": true,
+    "status": "后段叶片层待提取/固定层补画"
+  },
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-background.png",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-audit16-contour-corrected.png",
+    "fullSceneSha256": "218d7c45aca61b49072c902b4b1a7f11cf644a2c948d696f32b9f6be6608529c",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-native-solid-mask.png",
+    "ownershipSha256": "0f974681849091356e1a0a20aad17827e8ea050a676a6d10f105927c8a91d936",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-background-inpaint-mask.png",
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-3\\audit16-rock-base-background-inpaint.png",
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-native-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-candidate-solid-mask.png",
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "已看统一7屏表及019/024/025原版/分层/12像素视差；原版顶/底/墙界一致，补画不露底，无黑白边或重复近景；地面基准草缘142平移至原ROM落脚152。"
+    }
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "notes": "原版空区只画远景；024仅原有天花板，025右侧8像素为空远景，无额外可站结构"
+  },
+  "footSupportReview": {
+    "passed": true,
+    "source": "output/masks/stage-3/mask.json",
+    "notes": "原ROM地面碰撞首行为本屏y152；可见草缘校准到152；024天花板依原版轮廓，无拉伸。"
   }
 }
