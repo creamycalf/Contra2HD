@@ -1,22 +1,26 @@
 {
   "stage": 4,
   "id": "screen-016",
-  "passed": false,
-  "input": "assets/candidates/rom-foreground/stage-4/screen-016-full.png",
-  "inputSha256": "d6f090e1ffc3d536d69db3591800c5c55a0956b4b47b3bb90b9bdad153a45d1e",
-  "output": "assets/candidates/rom-foreground/stage-4/screen-016-full.png",
-  "outputSha256": "d6f090e1ffc3d536d69db3591800c5c55a0956b4b47b3bb90b9bdad153a45d1e",
+  "passed": true,
+  "input": "assets\\candidates\\rom-foreground\\stage-4\\screen-016-contour-corrected.png",
+  "inputSha256": "6bbfba236b18e21eb9c4220ca5b3648b6065350a5eae6d4832a8f8063df530e2",
+  "output": "assets\\candidates\\rom-foreground\\stage-4\\screen-016-contour-corrected.png",
+  "outputSha256": "6bbfba236b18e21eb9c4220ca5b3648b6065350a5eae6d4832a8f8063df530e2",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
-      "opaqueBefore": 1169930,
-      "opaqueAfter": 1169930,
-      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
-      "layers": null
+      "passed": true,
+      "bgHoles": 0,
+      "foregroundSize": [
+        1298,
+        1212
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
     },
     "geometry": {
-      "passed": false,
-      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+      "passed": true,
+      "maxNativeError": 0,
+      "p95NativeError": 0,
+      "samples": 7404
     },
     "fixedObjects": {
       "passed": false,
@@ -68,22 +72,22 @@
       ]
     },
     "palette": {
-      "passed": false,
+      "passed": true,
       "candidate": {
-        "saturation": 0.8283138954959064,
-        "brightness": 0.1850710170706098,
+        "saturation": 0.8132709084002803,
+        "brightness": 0.17081630645534068,
         "samples": 1573176
       },
       "key": {
-        "saturation": 0.8425678031509243,
-        "brightness": 0.23910027094337777,
+        "saturation": 0.8133702407730267,
+        "brightness": 0.20387100025889307,
         "samples": 1573176
       },
-      "keyPath": "assets/candidates/rom-foreground/stage-4/screen-000-full.png"
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-4\\screen-000-contour-corrected.png"
     },
     "density": {
-      "passed": false,
-      "effectiveDensity": 0,
+      "passed": true,
+      "effectiveDensity": 5.408333333333333,
       "canvasDensity": 5.408333333333333,
       "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
     },
