@@ -10,6 +10,19 @@ const canvas=$<HTMLCanvasElement>('game-canvas'),overlay=$('start-overlay'),star
 const status=$('asset-status'),pause=$<HTMLButtonElement>('btn-pause'),audio=$<HTMLButtonElement>('btn-audio'),debug=$('debug-panel'),debugOutput=$('debug-output');
 const nes=new NesCore(),renderer=new NativeHdRenderer(canvas,nes);
 const sceneButton=$<HTMLButtonElement>('btn-scenes');
+const artPreviewButton=document.createElement('button');
+artPreviewButton.textContent='新版美术预览：关';
+artPreviewButton.id='btn-art-preview';sceneButton.after(artPreviewButton);
+artPreviewButton.onclick=async()=>{
+ artPreviewButton.disabled=true;
+ try{
+  if(!renderer.stage3Preview.enabled)await renderer.stage3Preview.ensureReady();
+  renderer.stage3Preview.enabled=!renderer.stage3Preview.enabled;
+  artPreviewButton.textContent=renderer.stage3Preview.enabled?'新版美术预览：第3关':'新版美术预览：关';
+  renderer.render();
+ }catch(error){status.textContent=String(error);}
+ finally{artPreviewButton.disabled=false;}
+};
 const stageSelect=$<HTMLSelectElement>('trial-stage'),stageEnter=$<HTMLButtonElement>('btn-stage-enter');
 const brightness=$<HTMLInputElement>('scene-brightness');
 function applyBrightness(){canvas.style.filter=renderer.mode==='hd'?`brightness(${Number(brightness.value)/100})`:'none';$('scene-brightness-value').textContent=brightness.value+'%';}

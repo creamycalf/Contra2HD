@@ -16,6 +16,7 @@ import { NativeSceneRenderer } from './NativeSceneRenderer';
 import { NativeBossRenderer } from './NativeBossRenderer';
 import { NativeHudRenderer } from './NativeHudRenderer';
 import { NativeBackgroundEffectsRenderer } from './NativeBackgroundEffectsRenderer';
+import { NativeStage3ArtPreview } from './NativeStage3ArtPreview';
 export type RenderMode='hd'|'classic'|'split';
 interface FrameArt {code:number;cell:number;nativeBounds:{x:number;y:number;width:number;height:number};chrPattern?:{tile:number;signature:string}[];recoil?:boolean}
 interface Page {kind:'player'|'enemy'|'shared'|'native';image:string;columns:number;rows:number;player?:number;palette?:number;frames:FrameArt[]}
@@ -30,6 +31,7 @@ export class NativeHdRenderer {
  public plasmaEnabled=new URLSearchParams(location.search).get('plasma')==='v2';
  public readonly menu=new NativeMenuRenderer();
  public readonly worldScenes=new NativeWorldSceneRenderer();
+ public readonly stage3Preview=new NativeStage3ArtPreview();
  public readonly terrain=new NativeTerrainRenderer();
  public readonly worldProps=new NativeWorldPropRenderer();
  public readonly fade=new NativeFadeRenderer();
@@ -120,14 +122,19 @@ export class NativeHdRenderer {
   const fading=this.mode==='hd'&&this.fade.render(c,this.core,w,h);
   if(!fading){
    this.base(this.core.presentation.pixels);
-   this.depth.render(c,this.core,w,h);
-   this.scenes.render(c,this.core,this.depth,w,h);
-   this.worldScenes.render(c,this.core,this.depth,w,h);
-   this.terrain.render(c,this.core,w,h);
-    this.bosses.render(c,this.core,this.depth,w,h,this.worldScenes);
-   this.arenaBands.render(c,this.core,this.depth,w,h);
+   const preview=this.stage3Preview.enabled&&this.stage3Preview.ready&&s.stage===2;
+   if(preview)this.stage3Preview.render(c,this.core,this.depth,w,h);
+   else{
+    this.depth.render(c,this.core,w,h);
+    this.scenes.render(c,this.core,this.depth,w,h);
+    this.worldScenes.render(c,this.core,this.depth,w,h);
+    this.terrain.render(c,this.core,w,h);
+   }
+   const activeWorld=preview?this.stage3Preview:this.worldScenes;
+   this.bosses.render(c,this.core,this.depth,w,h,activeWorld);
+   if(!preview)this.arenaBands.render(c,this.core,this.depth,w,h);
     this.backgroundEffects.render(c,this.core,w,h,this.depth);
-   this.worldProps.render(c,this.core,this.worldScenes,w,h,this.depth);
+   this.worldProps.render(c,this.core,activeWorld,w,h,this.depth);
    if(this.mode==='hd')this.fade.capture(this.canvas,this.core);
   }
   c.scale(w/256,h/240);c.beginPath();c.rect(8,8,240,224);c.clip();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
