@@ -30,7 +30,7 @@
     "prompt": "stage5-screen-020. One full opaque1298x1212 next-generation 2.5D game background. Image1 original composition; Image2 established cave lighting; Image3 metal finish. The white/silver flying mechanical skull craft in image1 is an independent BOSS (entity type89): REMOVE IT ENTIRELY and paint continuous distant blue-violet cave depth in its place. Do NOT draw any boss, craft, floating platform, weapon or creature. Keep only the tiny green steel cargo-floor fragment at lower left, exact original geometry; remove the mechanical craft at lower right. Deep saturated navy blue and violet cave with dimensional recessed geology and restrained distant glows, coherent with key-screen light. No pure black void, gray haze, text, people, enemies, guns, HUD. No adding platforms, beams, islands or foreground rock masses. Keep original camera framing and all genuine terrain silhouettes."
   },
   "pending": [
-    "新材质已按原版轮廓重拆；待16像素背景补画与接缝审看"
+    "AUDIT9材质编辑已完成，但误加全宽底部岩壁，必须移除；已两轮，按限时转末轮修，不在此反复生成。"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-020-delivery-check.json",
   "deliveryPassed": false,
@@ -47,7 +47,7 @@
     "fullScene": "assets/candidates/rom-foreground/stage-5/screen-020-material-edit.png",
     "fullSceneSha256": "38f3be8597b7995a67f32f1c593208193d024af486bc2fe486830e451e57cc0e",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-020-native-solid-mask.png",
-    "ownershipSha256": "6ad6e0a518c394a6a82c2004fa320e69309e7e2197126bf3abadcb51d37c6c01",
+    "ownershipSha256": "d27db04d25feaeda945369ad534a5800518022da33c718f664c5bb752320ecbd",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-020-background-inpaint-mask.png",
     "inpaintNativePixels": 0,
     "inpaintSource": null,
@@ -55,7 +55,17 @@
     "colorExtension": true,
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 16,
-    "status": "待遮罩局部补画"
+    "status": "待遮罩局部补画",
+    "maskProvenance": {
+      "classification": "已确认落地钢箱外轮廓；填实内部编号/缝线等像素装饰，按AUDIT9不将装饰纹样当作结构空洞。008仅下方连续岩角/箱体；020仅左端真实地板。",
+      "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
+      "rect": {
+        "x": 1458,
+        "y": 432,
+        "w": 240,
+        "h": 224
+      }
+    }
   },
   "deliveryEvidence": {
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-020-native-solid-mask.png",
