@@ -21,7 +21,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-7-observed.png",
-  "status": "待修：落脚校正、16像素遮挡补画待完成",
+  "status": "待修：原图一次现代材质光影编辑已存，结构及分层待校正",
   "original": "assets/candidates/rom-foreground/stage-7/screen-008-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-7/screen-008-base.png",
   "coverage": 1,
@@ -30,7 +30,7 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-7-coverage.png",
   "layoutAgreement": 0.5475446428571429,
-  "selected": "assets/candidates/rom-foreground/stage-7/screen-008-generated-1.png",
+  "selected": "assets/candidates/rom-foreground/stage-7/screen-008-modern-material-edit.png",
   "generation": {
     "tool": "built-in image_gen (previous window B)",
     "cacheSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24699-bd99-7021-ba99-be4d7f2a6da5\\exec-0e2bbc2e-e49d-4acf-a35d-43a5e38db2ba.png",
@@ -41,28 +41,22 @@
     "recovered": true
   },
   "deliveryPassed": false,
-  "deliveryCheck": "assets/candidates/rom-foreground/stage-7/screen-008-delivery-check.json",
   "defaultEnabled": false,
-  "layers": {
-    "foreground": "assets/candidates/rom-foreground/stage-7/screen-008-foreground.png",
-    "background": "assets/candidates/rom-foreground/stage-7/screen-008-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-7/screen-008-generated-1.png",
-    "fullSceneSha256": "6828c31cf36359e675ec8e31a665656f2348c97a719a743b0d9852ef89e07b46",
-    "ownershipMask": "assets/candidates/rom-foreground/stage-7/screen-008-native-ownership.png",
-    "ownershipSha256": "2511432ac73eac5cc3d3f89e67bd6190600dc4f8c3979021c8e74801d8e0bd2e",
-    "inpaintMask": "assets/candidates/rom-foreground/stage-7/screen-008-background-inpaint-mask.png",
-    "inpaintNativePixels": 0,
-    "inpaintSource": null,
-    "featherNativePixels": 4,
-    "colorExtension": true,
-    "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 16,
-    "status": "待遮罩局部补画"
-  },
   "deliveryEvidence": {
     "density": {
       "sourceWidth": 1298,
       "sourceHeight": 1212
     }
+  },
+  "previousSelected": "assets/candidates/rom-foreground/stage-7/screen-008-generated-1.png",
+  "materialLightingEdit": {
+    "source": "assets/candidates/rom-foreground/stage-7/screen-008-generated-1.png",
+    "output": "assets/candidates/rom-foreground/stage-7/screen-008-modern-material-edit.png",
+    "sha256": "4dfadae68db1289d1865db6cbdacffc243874f63e49e01e8b38da977cb6fb71b",
+    "edits": 1,
+    "key": "screen-006-modern-key.png",
+    "audit": 10,
+    "sourceWidth": 1298,
+    "sourceHeight": 1212
   }
 }
