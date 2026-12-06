@@ -76,5 +76,27 @@
   },
   "pending": [
     "材质/光照统一图已存；待叶片层、固定层补画、落脚/分层复核"
-  ]
+  ],
+  "dynamicAssetPreparation": {
+    "water": false,
+    "foliage": true,
+    "foliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-foliage.png",
+    "foliageRequest": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-foliage-request.json",
+    "foliageReview": {
+      "passed": false,
+      "dimensionsMatch": true,
+      "alphaBbox": [
+        0,
+        0,
+        1298,
+        508
+      ],
+      "notes": "已去除alpha<8残留；待叶片表审看，不含树干/地面/平台"
+    },
+    "fixedScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-fixed-scene.png",
+    "foliageReconstructed": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-foliage-reconstructed.png",
+    "foliageBackInpaint": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-foliage-background-inpaint.png",
+    "foliageInpaintNativePixels": 16,
+    "fixedBackStatus": "已补画16原生像素，待复合审看"
+  }
 }
