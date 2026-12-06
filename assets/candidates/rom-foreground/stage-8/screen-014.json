@@ -1,0 +1,63 @@
+{
+  "id": "screen-014",
+  "stage": 8,
+  "frame": 82154,
+  "key": "8/11/2/3",
+  "rect": {
+    "x": 2352,
+    "y": 486,
+    "w": 240,
+    "h": 224
+  },
+  "view": "side",
+  "fixedCandidates": [
+    {
+      "type": 3,
+      "state": 7,
+      "code": 20,
+      "x": 2552,
+      "y": 630
+    },
+    {
+      "type": 3,
+      "state": 2,
+      "code": 50,
+      "x": 2422,
+      "y": 661
+    },
+    {
+      "type": 73,
+      "state": 4,
+      "code": 0,
+      "x": 2561,
+      "y": 511
+    }
+  ],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-8-observed.png",
+  "status": "待修：现代材质整屏已存，落脚校正及分层待完成",
+  "original": "assets/candidates/rom-foreground/stage-8/screen-014-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-8/screen-014-base.png",
+  "coverage": 0.8514880952380952,
+  "previewEligible": false,
+  "attempts": 1,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-8-coverage.png",
+  "layoutAgreement": 0.8831265291855994,
+  "selected": "assets/candidates/rom-foreground/stage-8/screen-014-modern-scene.png",
+  "generation": {
+    "tool": "built-in image_gen",
+    "source": "assets/candidates/rom-foreground/stage-8/screen-014-modern-scene.png",
+    "sha256": "78abdabd0a929a983f9163de2fabf7c20039858e9e68b19bc795e9c3edfef928",
+    "sourceWidth": 1298,
+    "sourceHeight": 1212,
+    "key": "screen-000-modern-key.png",
+    "specification": "一之二，原版只定布局，不定画法"
+  },
+  "deliveryEvidence": {
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    }
+  }
+}
