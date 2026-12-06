@@ -30,7 +30,8 @@
     "prompt": "stage5-screen-020. One full opaque1298x1212 next-generation 2.5D game background. Image1 original composition; Image2 established cave lighting; Image3 metal finish. The white/silver flying mechanical skull craft in image1 is an independent BOSS (entity type89): REMOVE IT ENTIRELY and paint continuous distant blue-violet cave depth in its place. Do NOT draw any boss, craft, floating platform, weapon or creature. Keep only the tiny green steel cargo-floor fragment at lower left, exact original geometry; remove the mechanical craft at lower right. Deep saturated navy blue and violet cave with dimensional recessed geology and restrained distant glows, coherent with key-screen light. No pure black void, gray haze, text, people, enemies, guns, HUD. No adding platforms, beams, islands or foreground rock masses. Keep original camera framing and all genuine terrain silhouettes."
   },
   "pending": [
-    "按原版轮廓初拆完成，背景16像素局部补画与边缘审看待修"
+    "按原版轮廓初拆完成，背景16像素局部补画与边缘审看待修",
+    "缩略审看：远景误带关键屏岩台，需按AUDIT9编辑去除假平台；结构轮廓不变"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-020-delivery-check.json",
   "deliveryPassed": false,
