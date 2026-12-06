@@ -73,7 +73,7 @@
   },
   "deliveryEvidence": {
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-003-native-solid-mask.png",
-    "candidateMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-003-missing-geometry-review.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-003-candidate-solid-mask.png",
     "density": {
       "sourceWidth": 1298,
       "sourceHeight": 1212
