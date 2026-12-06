@@ -13,7 +13,7 @@
   "fixedCandidates": [],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "整屏候选待拆层",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-3/screen-000-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-000-base.png",
   "coverage": 1,
@@ -44,15 +44,25 @@
     "fullScene": "assets/candidates/rom-foreground/stage-3/screen-000-full.png",
     "fullSceneSha256": "37d364bcba9399de36eb0e3ee06cd58843e5ab21dc9ececc08106396aa5951f4",
     "ownershipMask": "assets/candidates/rom-foreground/stage-3/screen-000-native-solid-mask.png",
-    "ownershipSha256": "a6d6b0176f2f8362b6dd801676f569d45028347fbaaffbe28c13d671fad1cf45",
+    "ownershipSha256": "a0979614d9b01feded09ddbd9a004c2eb854ecaa10ce8e3070ebd2e3c41e0672",
     "inpaintMask": "assets/candidates/rom-foreground/stage-3/screen-000-background-inpaint-mask.png",
-    "inpaintNativePixels": 16,
-    "inpaintSource": "assets/candidates/rom-foreground/stage-3/screen-000-background-inpaint.png",
+    "inpaintNativePixels": 0,
+    "inpaintSource": null,
     "featherNativePixels": 4,
     "colorExtension": true,
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 16,
-    "status": "待接缝和补画审看"
+    "status": "原版轮廓已重拆，需按新遮罩补画并重新验收",
+    "maskProvenance": {
+      "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
+      "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "classification": "Manually identified grass terrain only at native y>=152; exact source alpha preserves bottom contour and palette-zero holes, palms classified as background decoration."
+    }
   },
   "deliveryPassed": false,
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-000-delivery-check.json",
