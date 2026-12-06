@@ -49,7 +49,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-5/screen-012-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-5/screen-012-base.png",
   "coverage": 0.9999069940476191,
@@ -58,45 +58,56 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
   "layoutAgreement": 0.8076830062319784,
-  "selected": "assets/candidates/rom-foreground/stage-5/screen-012-full.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-5\\screen-012-contour-corrected.png",
   "reuse": {
     "screen": "screen-009",
     "reason": "AUDIT第6条重复屏只生成一次"
   },
-  "pending": [
-    "按原版轮廓初拆完成，背景16像素局部补画与边缘审看待修"
-  ],
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-012-delivery-check.json",
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "defaultEnabled": false,
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-012-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-012-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-012-full.png",
-    "fullSceneSha256": "995b6cbb1f9f94a220ea6c4453c3df56684627fa94e6d294a42db88eef89d74a",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-5\\screen-012-contour-corrected.png",
+    "fullSceneSha256": "92a63b720b134ee352a30dbb95303df1338f386a7d92359e2e4e6846a39f1f90",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-012-native-solid-mask.png",
     "ownershipSha256": "e9102a10fc075eef0f5201c15b76a73377bb2faff5e8129f1954219f0e815bc2",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-012-background-inpaint-mask.png",
-    "inpaintNativePixels": 0,
-    "inpaintSource": null,
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-5\\screen-009-background-inpaint.png",
     "featherNativePixels": 4,
     "colorExtension": true,
     "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 16,
-    "status": "待遮罩局部补画",
-    "maskProvenance": {
-      "classification": "已确认落地钢箱外轮廓；填实内部编号/缝线等像素装饰，按AUDIT9不将装饰纹样当作结构空洞。008仅下方连续岩角/箱体；020仅左端真实地板。",
-      "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-      "rect": {
-        "x": 834,
-        "y": 311,
-        "w": 240,
-        "h": 224
-      }
-    }
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-012-native-solid-mask.png",
-    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-012-candidate-solid-mask.png"
-  }
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-012-candidate-solid-mask.png",
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "已打开同源修复背景及局部拆层/12像素视差缩略；原版轮廓外无多余金属台面，背景完整无黑块，轮廓内外16像素补画覆盖，无黑白边；世界拼接末轮检查。"
+    },
+    "density": {
+      "sourceWidth": 1299,
+      "sourceHeight": 1211
+    }
+  },
+  "contourCorrection": {
+    "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-012-full.png",
+    "backgroundRestoration": "assets\\candidates\\rom-foreground\\stage-5\\screen-009-background-inpaint.png",
+    "method": "原版外轮廓遮罩校正：仅结构mask内保留原整屏钢箱材质，mask外使用同一整屏编辑恢复的远景；清除全部越界金属，不增加结构"
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "reviewer": "窗口A",
+    "notes": "原版空区金属顶面已全部清除，只有雾层后的蓝紫洞壁、远处工厂管线，未见新增近景落脚。"
+  },
+  "observations": [
+    "遮罩校正后钢箱顶面表现可在末轮材质统一时优化；实际落脚边界按原版，当前不为此反复生成。"
+  ]
 }
