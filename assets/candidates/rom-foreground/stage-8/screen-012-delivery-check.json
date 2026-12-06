@@ -1,0 +1,68 @@
+{
+  "stage": 8,
+  "id": "screen-012",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-8/screen-012-modern-scene.png",
+  "inputSha256": "0f0d7eb7163e46d0b403f43a71229fc4e27eb5c5a903b27c91a2eecbbb8f28d1",
+  "output": "assets/candidates/rom-foreground/stage-8/screen-012-modern-scene.png",
+  "outputSha256": "0f0d7eb7163e46d0b403f43a71229fc4e27eb5c5a903b27c91a2eecbbb8f28d1",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "bgHoles": 0,
+      "foregroundSize": [
+        1299,
+        1211
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 3,
+          "state": 2,
+          "code": 50,
+          "x": 2123,
+          "y": 423
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.48964268937476413,
+        "brightness": 0.2633126886776675,
+        "samples": 1573089
+      },
+      "key": {
+        "saturation": 0.4573910543494315,
+        "brightness": 0.29398189818987125,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-8/screen-000-modern-key.png"
+    },
+    "density": {
+      "passed": true,
+      "effectiveDensity": 5.40625,
+      "canvasDensity": 5.40625,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-8/screen-012-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
