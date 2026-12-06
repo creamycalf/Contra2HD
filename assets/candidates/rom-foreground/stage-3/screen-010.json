@@ -76,10 +76,26 @@
     ],
     "brief": "Full opaque same-light jungle, preserve exact ROM palms/pond/cliff shapes, rich blue water, remove fixed guns, no pixel art."
   },
-  "selected": "assets/candidates/rom-foreground/stage-3/screen-010-full.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-audit16-unified.png",
   "pending": [
-    "原有整屏已保存；落脚/空洞两项待修，末轮统一处理"
+    "材质/光照统一图已存；待叶片层、固定层补画、落脚/分层复核"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-010-delivery-check.json",
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "dynamicAssetPreparation": {
+    "water": true,
+    "waterMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-water-mask.png",
+    "waterNativeMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-water-native-mask.png",
+    "waterMaskMethod": "原版蓝色水面材质区域，仅在内部羽化0.6原生像素，平台/河岸为0；不据此推断碰撞",
+    "foliage": true,
+    "status": "水遮罩已备，统一图返回后复核尺寸和对齐；叶子层待提取"
+  },
+  "priorSelected": "assets/candidates/rom-foreground/stage-3/screen-010-full.png",
+  "audit16": {
+    "phase": "统一稿已保存待审",
+    "request": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-audit16-request.json",
+    "referenceStyle": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-audit16-unified.png",
+    "notes": "各自现有图编辑，结构不动；待缩略审看、叶片层/水mask与分层"
+  },
+  "priorLayers": null
 }
