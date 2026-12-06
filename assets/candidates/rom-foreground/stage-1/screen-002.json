@@ -14,16 +14,41 @@
   "note": "Observed ROM camera crop; prior HD viewport unavailable. Current comparison uses ROM placeholder, not an old-HD capture.",
   "original": "assets/candidates/rom-foreground/stage-1/screen-002-rom.png",
   "current": "assets/candidates/rom-foreground/stage-1/screen-002-rom.png",
-  "coverage": 1.0,
-  "status": "未开始",
+  "coverage": 1,
+  "status": "待修",
   "previewEligible": false,
-  "attempts": 0,
+  "attempts": 1,
   "scope": "ROM structural outer contours only; generate near and far together, then split. Empty regions are distant only; no gameplay changes.",
   "referenceCoverage": {
     "source": "output/whole-level-maps/physical-solo/stage-1-coverage.png",
-    "observedRatio": 1.0,
+    "observedRatio": 1,
     "note": "完整观测"
   },
   "foregroundAlphaRatio": 0.4882254464285714,
-  "coverageSource": "output/whole-level-maps/physical-solo/stage-1-coverage.png"
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-1-coverage.png",
+  "geometryGuide": {
+    "collisionCells": "output/masks/stage-1/mask.json",
+    "landingContours": "output/masks/landing-contours.json",
+    "physicalReference": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-rom-collision-reference.png",
+    "method": "原ROM落脚曲线与240行物理坐标；近景再含原版可见平台上表面，不用RGB推断碰撞。背景建筑不充作落脚。"
+  },
+  "dynamicAssetPreparation": {
+    "water": false,
+    "foliage": false,
+    "notes": "原版为工业屋顶/暮色天空，无水、树冠或草丛，不凭空添加。"
+  },
+  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-full.png",
+  "generation": {
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-48ddd5c5-10ca-476f-aac3-2e49437b0dcd.png",
+    "requestMapping": "批量返回路径解析失败，原请求映射未保留；按可见结构选作复用候选，不宣称原请求归属",
+    "selectionBasis": "单根主立柱与原版002结构最接近，按既有候选复用，待校正"
+  },
+  "pending": [
+    "单根主立柱与原版002结构最接近，按既有候选复用，待校正",
+    "两项必须检查未通过，不计交付"
+  ],
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-1/screen-002-delivery-check.json",
+  "deliveryPassed": false,
+  "defaultEnabled": false
 }
