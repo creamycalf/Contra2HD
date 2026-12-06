@@ -13,7 +13,7 @@
   "fixedCandidates": [],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-7-observed.png",
-  "status": "待修：原图一次现代材质光影编辑已存，结构及分层待校正",
+  "status": "待修：蓝色底部假地形局部修正已存；原平台锁定；落脚/分层待校正",
   "original": "assets/candidates/rom-foreground/stage-7/screen-014-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-7/screen-014-base.png",
   "coverage": 1,
@@ -22,7 +22,7 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-7-coverage.png",
   "layoutAgreement": 0.8278087797619048,
-  "selected": "assets/candidates/rom-foreground/stage-7/screen-014-modern-material-edit.png",
+  "selected": "assets/candidates/rom-foreground/stage-7/screen-014-blue-floor-masked.png",
   "generation": {
     "source": "assets/candidates/rom-foreground/stage-7/screen-014-generated-1.png",
     "sha256": "02fe6d30989202022f938acf2d02c1d34a22df30b5e3e8cc710917607e09335e",
@@ -36,7 +36,7 @@
       "sourceHeight": 1178
     }
   },
-  "previousSelected": "assets/candidates/rom-foreground/stage-7/screen-014-generated-1.png",
+  "previousSelected": "assets/candidates/rom-foreground/stage-7/screen-014-modern-material-edit.png",
   "materialLightingEdit": {
     "source": "assets/candidates/rom-foreground/stage-7/screen-014-generated-1.png",
     "output": "assets/candidates/rom-foreground/stage-7/screen-014-modern-material-edit.png",
@@ -48,11 +48,21 @@
     "sourceHeight": 1178
   },
   "deliveryPassed": false,
+  "defaultEnabled": false,
+  "blueFloorRepair": {
+    "source": "assets/candidates/rom-foreground/stage-7/screen-014-modern-material-edit.png",
+    "edit": "assets/candidates/rom-foreground/stage-7/screen-014-blue-floor-repair.png",
+    "output": "assets/candidates/rom-foreground/stage-7/screen-014-blue-floor-masked.png",
+    "changedPixels": 290681,
+    "mask": "审看确认底部22%中的蓝色假地形/远景区域，仅作艺术删除蒙版，不作为碰撞或几何证据；红色/橙色平台像素与上部原稿锁定",
+    "sha256": "747528784377ddc12b5a563746e14b976bed46c38c3df85c81ad2293ad32608c",
+    "status": "假底部地形局部修正完成，真实落脚/隐藏分层仍待校正"
+  },
   "layers": {
     "foreground": "assets/candidates/rom-foreground/stage-7/screen-014-foreground.png",
     "background": "assets/candidates/rom-foreground/stage-7/screen-014-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-7/screen-014-modern-material-edit.png",
-    "fullSceneSha256": "86afe509e519f77252c3ffbff6b2b862bdd0b72863e951f8d1810f39e5fcf452",
+    "fullScene": "assets/candidates/rom-foreground/stage-7/screen-014-blue-floor-masked.png",
+    "fullSceneSha256": "747528784377ddc12b5a563746e14b976bed46c38c3df85c81ad2293ad32608c",
     "ownershipMask": "assets/candidates/rom-foreground/stage-7/screen-014-native-ownership.png",
     "ownershipSha256": "858f77ee11e9e3fd4e1373b9f62ae1a8efafa40e0391bddf1cb7ed515e95cc6b",
     "inpaintMask": "assets/candidates/rom-foreground/stage-7/screen-014-background-inpaint-mask.png",
@@ -65,6 +75,5 @@
     "maxParallaxNativePixels": 12,
     "status": "待遮罩局部补画"
   },
-  "deliveryCheck": "assets/candidates/rom-foreground/stage-7/screen-014-delivery-check.json",
-  "defaultEnabled": false
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-7/screen-014-delivery-check.json"
 }
