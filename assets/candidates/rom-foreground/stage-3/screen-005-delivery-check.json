@@ -1,0 +1,80 @@
+{
+  "stage": 3,
+  "id": "screen-005",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-3/screen-005-full.png",
+  "inputSha256": "be54eeb13db4ff892247184f083e1c4a4a4ae8fc6db1d72fff111a1c34e58354",
+  "output": "assets/candidates/rom-foreground/stage-3/screen-005-full.png",
+  "outputSha256": "be54eeb13db4ff892247184f083e1c4a4a4ae8fc6db1d72fff111a1c34e58354",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "opaqueBefore": 685123,
+      "opaqueAfter": 685123,
+      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
+      "layers": null
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 3,
+          "state": 2,
+          "code": 28,
+          "x": 1051,
+          "y": 167
+        },
+        {
+          "type": 3,
+          "state": 2,
+          "code": 28,
+          "x": 1144,
+          "y": 167
+        },
+        {
+          "type": 3,
+          "state": 2,
+          "code": 27,
+          "x": 1063,
+          "y": 167
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.9636664103389608,
+        "brightness": 0.40641021480037753,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.9596009337144206,
+        "brightness": 0.4198106874497415,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-3/screen-000-full.png"
+    },
+    "density": {
+      "passed": false,
+      "effectiveDensity": 0,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-3/screen-005-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
