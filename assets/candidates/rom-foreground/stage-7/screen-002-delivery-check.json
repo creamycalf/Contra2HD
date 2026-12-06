@@ -2,10 +2,10 @@
   "stage": 7,
   "id": "screen-002",
   "passed": false,
-  "input": "assets/candidates/rom-foreground/stage-7/screen-002-generated-1.png",
-  "inputSha256": "7e0120bc2edfdb30fe41c323c1a68d3012ca233f5ff57d584ff41c7c18ccd919",
-  "output": "assets/candidates/rom-foreground/stage-7/screen-002-generated-1.png",
-  "outputSha256": "7e0120bc2edfdb30fe41c323c1a68d3012ca233f5ff57d584ff41c7c18ccd919",
+  "input": "assets/candidates/rom-foreground/stage-7/screen-002-modern-material-edit.png",
+  "inputSha256": "41d113b042fee7e8d20b121548942ec74ccb51b142698bc6fda282d6e9b9f54e",
+  "output": "assets/candidates/rom-foreground/stage-7/screen-002-modern-material-edit.png",
+  "outputSha256": "41d113b042fee7e8d20b121548942ec74ccb51b142698bc6fda282d6e9b9f54e",
   "checks": {
     "holesAndLayers": {
       "passed": false,
@@ -14,7 +14,7 @@
         1298,
         1212
       ],
-      "reason": "Hash-bound visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
     },
     "geometry": {
       "passed": false,
@@ -27,18 +27,18 @@
       "fixedCandidates": []
     },
     "palette": {
-      "passed": true,
+      "passed": false,
       "candidate": {
-        "saturation": 0.9587385064534977,
-        "brightness": 0.3578103249001227,
+        "saturation": 0.7738504508004596,
+        "brightness": 0.2862199230893141,
         "samples": 1573176
       },
       "key": {
-        "saturation": 0.9597504559500922,
-        "brightness": 0.29948161565954406,
+        "saturation": 0.7322965319470521,
+        "brightness": 0.23210266689779327,
         "samples": 1573176
       },
-      "keyPath": "assets/candidates/rom-foreground/stage-7/screen-000-generated-1.png"
+      "keyPath": "assets/candidates/rom-foreground/stage-7/screen-000-modern-material-edit.png"
     },
     "density": {
       "passed": true,
