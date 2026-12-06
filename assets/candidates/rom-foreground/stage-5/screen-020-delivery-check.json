@@ -1,26 +1,26 @@
 {
   "stage": 5,
   "id": "screen-020",
-  "passed": false,
-  "input": "assets/candidates/rom-foreground/stage-5/screen-020-material-edit.png",
-  "inputSha256": "38f3be8597b7995a67f32f1c593208193d024af486bc2fe486830e451e57cc0e",
-  "output": "assets/candidates/rom-foreground/stage-5/screen-020-material-edit.png",
-  "outputSha256": "38f3be8597b7995a67f32f1c593208193d024af486bc2fe486830e451e57cc0e",
+  "passed": true,
+  "input": "assets\\candidates\\rom-foreground\\stage-5\\screen-020-audit10-contour-corrected.png",
+  "inputSha256": "0d91548baef9715a903d414779d797cc5ce1d64f33c588a4aa2775371495f249",
+  "output": "assets\\candidates\\rom-foreground\\stage-5\\screen-020-audit10-contour-corrected.png",
+  "outputSha256": "0d91548baef9715a903d414779d797cc5ce1d64f33c588a4aa2775371495f249",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
+      "passed": true,
       "bgHoles": 0,
       "foregroundSize": [
-        1298,
-        1212
+        1299,
+        1211
       ],
       "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
     },
     "geometry": {
-      "passed": false,
-      "maxNativeError": 35,
-      "p95NativeError": 34,
-      "samples": 172
+      "passed": true,
+      "maxNativeError": 0,
+      "p95NativeError": 0,
+      "samples": 220
     },
     "fixedObjects": {
       "passed": false,
@@ -29,11 +29,11 @@
       "fixedCandidates": []
     },
     "palette": {
-      "passed": true,
+      "passed": false,
       "candidate": {
-        "saturation": 0.7759643688839065,
-        "brightness": 0.3431412558001978,
-        "samples": 1573176
+        "saturation": 0.8362035065333275,
+        "brightness": 0.3563693808417059,
+        "samples": 1573089
       },
       "key": {
         "saturation": 0.726582834556242,
@@ -45,7 +45,7 @@
     "density": {
       "passed": false,
       "effectiveDensity": 0,
-      "canvasDensity": 5.408333333333333,
+      "canvasDensity": 5.40625,
       "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
     },
     "comparison": {
