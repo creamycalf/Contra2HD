@@ -101,9 +101,39 @@
     "prompt": "stage5-screen-003. One full opaque 1298x1212 orthographic side-view next-generation 2.5D game scene. Image1 strict original layout; image2 stage original key composition/palette; image3 dimensional rock rendering style ONLY, do not add its waterfall. Lock all diagonal slopes, horizontal ledges, island sizes and exact positions to image1. Lush saturated emerald moss over rugged cool blue-purple rocky cave ledges, warm subtle rim highlights, deep cobalt violet cavern depth in original black gaps. Near rocks and distant cavern generated together with matching light. Keep original dim cave atmosphere, saturated dark blues and purples not flat gray. Rocks have natural different forms, angular fractures, recesses, moist glints and true volume, never uniform repeating wallpaper. Do not alter slope angles or add/remove islands. Round white fixed gun objects in original must be removed, paint continuous rock backing at their locations. No guns, people, enemies, bosses, text, HUD. No added water or plants beyond original moss. Background must not resemble standable foreground platforms."
   },
   "pending": [
-    "落脚/墙界校正与拆层补画"
+    "岩层外轮廓初拆；仍待实际落脚线审看、局部背景补画及边缘无黑边检查"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-003-delivery-check.json",
   "deliveryPassed": false,
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-003-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-003-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-003-full.png",
+    "fullSceneSha256": "9a4246caa99537350e91bc7235b8db619acb568b906e8a128cab84eba801a03c",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-003-native-solid-mask.png",
+    "ownershipSha256": "07507f30e729ac43ab34a192316a1c7345039ef7a1ecb08c3d51763c0ad80a33",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-003-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 16,
+    "status": "待遮罩局部补画",
+    "maskProvenance": {
+      "classification": "缩略已确认灰岩+绿苔为实物岩层，蓝紫云纹为远景；对已识别材质取轮廓并填内部封闭纹样裂缝，不据此推断ROM碰撞；固定枪体处为连续岩层底板",
+      "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
+      "rect": {
+        "x": 8,
+        "y": 958,
+        "w": 240,
+        "h": 224
+      }
+    }
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-003-native-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-003-candidate-solid-mask.png"
+  }
 }
