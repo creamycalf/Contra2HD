@@ -1,0 +1,598 @@
+{
+  "audit": 7,
+  "installed": false,
+  "framesAndAnchorsUnchanged": true,
+  "pages": [
+    {
+      "source": "public/hdpack/actors/soldiers-side-green-v1.png",
+      "candidate": "assets/candidates/actors-b/soldiers-side-green-reuse.png",
+      "width": 1254,
+      "height": 1254,
+      "sourceSha256": "f0f893648b34511665313105945cd3508ddea63cb257bdc927e69bef33bea97a",
+      "candidateSha256": "6d3b700a63b45d7daa794b10d80931463834c94bf664047a9cb07d5bc1ddd0bf",
+      "changedAlphaPixels": 0,
+      "fringePixelsColorExtended": 239429,
+      "bindings": {
+        "kind": "enemy",
+        "image": "assets/candidates/actors-b/soldiers-side-green-reuse.png",
+        "columns": 4,
+        "rows": 4,
+        "palette": 3,
+        "frames": [
+          {
+            "code": 27,
+            "cell": 0,
+            "name": "soldier running",
+            "nativeBounds": {
+              "x": -12,
+              "y": -15,
+              "width": 19,
+              "height": 32
+            }
+          },
+          {
+            "code": 28,
+            "cell": 1,
+            "name": "soldier running",
+            "nativeBounds": {
+              "x": -11,
+              "y": -14,
+              "width": 16,
+              "height": 32
+            }
+          },
+          {
+            "code": 29,
+            "cell": 2,
+            "name": "soldier running",
+            "nativeBounds": {
+              "x": -9,
+              "y": -15,
+              "width": 15,
+              "height": 32
+            }
+          },
+          {
+            "code": 30,
+            "cell": 3,
+            "name": "soldier running",
+            "nativeBounds": {
+              "x": -12,
+              "y": -15,
+              "width": 18,
+              "height": 32
+            }
+          },
+          {
+            "code": 31,
+            "cell": 4,
+            "name": "soldier running",
+            "nativeBounds": {
+              "x": -6,
+              "y": -15,
+              "width": 13,
+              "height": 32
+            }
+          },
+          {
+            "code": 32,
+            "cell": 5,
+            "name": "soldier jumping",
+            "nativeBounds": {
+              "x": -10,
+              "y": -17,
+              "width": 17,
+              "height": 32
+            }
+          },
+          {
+            "code": 33,
+            "cell": 6,
+            "name": "soldier with weapon",
+            "nativeBounds": {
+              "x": -8,
+              "y": -15,
+              "width": 16,
+              "height": 32
+            }
+          },
+          {
+            "code": 34,
+            "cell": 7,
+            "name": "unused soldier prone",
+            "nativeBounds": {
+              "x": -16,
+              "y": 2,
+              "width": 31,
+              "height": 15
+            }
+          },
+          {
+            "code": 35,
+            "cell": 8,
+            "name": "soldier aiming angled up",
+            "nativeBounds": {
+              "x": -9,
+              "y": -15,
+              "width": 17,
+              "height": 32
+            }
+          },
+          {
+            "code": 36,
+            "cell": 9,
+            "name": "soldier with weapon",
+            "nativeBounds": {
+              "x": -9,
+              "y": -15,
+              "width": 17,
+              "height": 32
+            }
+          },
+          {
+            "code": 37,
+            "cell": 10,
+            "name": "soldier aiming angled down",
+            "nativeBounds": {
+              "x": -9,
+              "y": -14,
+              "width": 16,
+              "height": 31
+            }
+          },
+          {
+            "code": 38,
+            "cell": 11,
+            "name": "sandbag sniper",
+            "nativeBounds": {
+              "x": -16,
+              "y": 0,
+              "width": 32,
+              "height": 17
+            }
+          },
+          {
+            "code": 39,
+            "cell": 12,
+            "name": "grenade thrower",
+            "nativeBounds": {
+              "x": -10,
+              "y": -15,
+              "width": 24,
+              "height": 32
+            }
+          },
+          {
+            "code": 40,
+            "cell": 13,
+            "name": "grenade thrower",
+            "nativeBounds": {
+              "x": -10,
+              "y": -21,
+              "width": 17,
+              "height": 38
+            }
+          },
+          {
+            "code": 55,
+            "cell": 14,
+            "name": "soldier in water",
+            "nativeBounds": {
+              "x": -6,
+              "y": -15,
+              "width": 13,
+              "height": 16
+            }
+          },
+          {
+            "code": 56,
+            "cell": 15,
+            "name": "soldier in water",
+            "nativeBounds": {
+              "x": -7,
+              "y": -14,
+              "width": 13,
+              "height": 16
+            }
+          }
+        ]
+      },
+      "method": "原图HSV饱和/对比提亮，绿色衣料轻微补绿；低alpha边缘RGB从最近不透明像素扩色，alpha逐像素完全保留",
+      "status": "候选，待实际游戏尺寸审看"
+    },
+    {
+      "source": "public/hdpack/actors/soldiers-side-red-v1.png",
+      "candidate": "assets/candidates/actors-b/soldiers-side-red-reuse.png",
+      "width": 1254,
+      "height": 1254,
+      "sourceSha256": "3637640d94da35ead1eb97ba638302622dc14fa1428338eefd2bb4c932c8b10d",
+      "candidateSha256": "4d495a51ac05e6612719a94cd5417b8e6a75d4bedb2ee428f080248cd5eae008",
+      "changedAlphaPixels": 0,
+      "fringePixelsColorExtended": 165152,
+      "bindings": {
+        "kind": "enemy",
+        "image": "assets/candidates/actors-b/soldiers-side-red-reuse.png",
+        "columns": 4,
+        "rows": 4,
+        "palette": 1,
+        "frames": [
+          {
+            "code": 27,
+            "cell": 0,
+            "name": "soldier running",
+            "nativeBounds": {
+              "x": -12,
+              "y": -15,
+              "width": 19,
+              "height": 32
+            }
+          },
+          {
+            "code": 28,
+            "cell": 1,
+            "name": "soldier running",
+            "nativeBounds": {
+              "x": -11,
+              "y": -14,
+              "width": 16,
+              "height": 32
+            }
+          },
+          {
+            "code": 29,
+            "cell": 2,
+            "name": "soldier running",
+            "nativeBounds": {
+              "x": -9,
+              "y": -15,
+              "width": 15,
+              "height": 32
+            }
+          },
+          {
+            "code": 30,
+            "cell": 3,
+            "name": "soldier running",
+            "nativeBounds": {
+              "x": -12,
+              "y": -15,
+              "width": 18,
+              "height": 32
+            }
+          },
+          {
+            "code": 31,
+            "cell": 4,
+            "name": "soldier running",
+            "nativeBounds": {
+              "x": -6,
+              "y": -15,
+              "width": 13,
+              "height": 32
+            }
+          },
+          {
+            "code": 32,
+            "cell": 5,
+            "name": "soldier jumping",
+            "nativeBounds": {
+              "x": -10,
+              "y": -17,
+              "width": 17,
+              "height": 32
+            }
+          },
+          {
+            "code": 33,
+            "cell": 6,
+            "name": "soldier with weapon",
+            "nativeBounds": {
+              "x": -8,
+              "y": -15,
+              "width": 16,
+              "height": 32
+            }
+          },
+          {
+            "code": 34,
+            "cell": 7,
+            "name": "unused soldier prone",
+            "nativeBounds": {
+              "x": -16,
+              "y": 2,
+              "width": 31,
+              "height": 15
+            }
+          },
+          {
+            "code": 35,
+            "cell": 8,
+            "name": "soldier aiming angled up",
+            "nativeBounds": {
+              "x": -9,
+              "y": -15,
+              "width": 17,
+              "height": 32
+            }
+          },
+          {
+            "code": 36,
+            "cell": 9,
+            "name": "soldier with weapon",
+            "nativeBounds": {
+              "x": -9,
+              "y": -15,
+              "width": 17,
+              "height": 32
+            }
+          },
+          {
+            "code": 37,
+            "cell": 10,
+            "name": "soldier aiming angled down",
+            "nativeBounds": {
+              "x": -9,
+              "y": -14,
+              "width": 16,
+              "height": 31
+            }
+          },
+          {
+            "code": 38,
+            "cell": 11,
+            "name": "sandbag sniper",
+            "nativeBounds": {
+              "x": -16,
+              "y": 0,
+              "width": 32,
+              "height": 17
+            }
+          },
+          {
+            "code": 39,
+            "cell": 12,
+            "name": "grenade thrower",
+            "nativeBounds": {
+              "x": -10,
+              "y": -15,
+              "width": 24,
+              "height": 32
+            }
+          },
+          {
+            "code": 40,
+            "cell": 13,
+            "name": "grenade thrower",
+            "nativeBounds": {
+              "x": -10,
+              "y": -21,
+              "width": 17,
+              "height": 38
+            }
+          },
+          {
+            "code": 55,
+            "cell": 14,
+            "name": "soldier in water",
+            "nativeBounds": {
+              "x": -6,
+              "y": -15,
+              "width": 13,
+              "height": 16
+            }
+          },
+          {
+            "code": 56,
+            "cell": 15,
+            "name": "soldier in water",
+            "nativeBounds": {
+              "x": -7,
+              "y": -14,
+              "width": 13,
+              "height": 16
+            }
+          }
+        ]
+      },
+      "method": "原图HSV饱和/对比提亮，绿色衣料轻微补绿；低alpha边缘RGB从最近不透明像素扩色，alpha逐像素完全保留",
+      "status": "候选，待实际游戏尺寸审看"
+    },
+    {
+      "source": "public/hdpack/actors/soldiers-overhead-green-v1.png",
+      "candidate": "assets/candidates/actors-b/soldiers-overhead-green-reuse.png",
+      "width": 1254,
+      "height": 1254,
+      "sourceSha256": "2e85bc5c191b63ffaa61884ef54187dbfd1afed604a990a148c9b6b35b05b765",
+      "candidateSha256": "93c69a8d292688c60d510919ae61b27223031534f313eed5e75d6320dd48c8dc",
+      "changedAlphaPixels": 0,
+      "fringePixelsColorExtended": 180064,
+      "bindings": {
+        "kind": "enemy",
+        "image": "assets/candidates/actors-b/soldiers-overhead-green-reuse.png",
+        "columns": 4,
+        "rows": 4,
+        "palette": 3,
+        "frames": [
+          {
+            "code": 59,
+            "cell": 0,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -6,
+              "y": -13,
+              "width": 12,
+              "height": 29
+            }
+          },
+          {
+            "code": 60,
+            "cell": 1,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -6,
+              "y": -13,
+              "width": 12,
+              "height": 29
+            }
+          },
+          {
+            "code": 61,
+            "cell": 2,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -6,
+              "y": -12,
+              "width": 12,
+              "height": 28
+            }
+          },
+          {
+            "code": 62,
+            "cell": 3,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -6,
+              "y": -13,
+              "width": 12,
+              "height": 29
+            }
+          },
+          {
+            "code": 63,
+            "cell": 4,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -9,
+              "y": -13,
+              "width": 15,
+              "height": 29
+            }
+          },
+          {
+            "code": 64,
+            "cell": 5,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -9,
+              "y": -12,
+              "width": 15,
+              "height": 28
+            }
+          },
+          {
+            "code": 65,
+            "cell": 6,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -9,
+              "y": -13,
+              "width": 16,
+              "height": 27
+            }
+          },
+          {
+            "code": 66,
+            "cell": 7,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -6,
+              "y": -13,
+              "width": 13,
+              "height": 27
+            }
+          },
+          {
+            "code": 67,
+            "cell": 8,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -6,
+              "y": -12,
+              "width": 13,
+              "height": 28
+            }
+          },
+          {
+            "code": 68,
+            "cell": 9,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -6,
+              "y": -13,
+              "width": 13,
+              "height": 28
+            }
+          },
+          {
+            "code": 69,
+            "cell": 10,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -9,
+              "y": -13,
+              "width": 16,
+              "height": 27
+            }
+          },
+          {
+            "code": 70,
+            "cell": 11,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -9,
+              "y": -12,
+              "width": 16,
+              "height": 27
+            }
+          },
+          {
+            "code": 71,
+            "cell": 12,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -9,
+              "y": -13,
+              "width": 17,
+              "height": 27
+            }
+          },
+          {
+            "code": 72,
+            "cell": 13,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -6,
+              "y": -15,
+              "width": 14,
+              "height": 30
+            }
+          },
+          {
+            "code": 73,
+            "cell": 14,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -6,
+              "y": -14,
+              "width": 14,
+              "height": 30
+            }
+          },
+          {
+            "code": 74,
+            "cell": 15,
+            "name": "overhead soldier",
+            "nativeBounds": {
+              "x": -6,
+              "y": -15,
+              "width": 14,
+              "height": 30
+            }
+          }
+        ]
+      },
+      "method": "原图HSV饱和/对比提亮，绿色衣料轻微补绿；低alpha边缘RGB从最近不透明像素扩色，alpha逐像素完全保留",
+      "status": "候选，待实际游戏尺寸审看"
+    }
+  ]
+}
