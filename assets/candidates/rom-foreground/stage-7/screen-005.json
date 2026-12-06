@@ -53,7 +53,7 @@
   "layoutAgreement": 1,
   "defaultEnabled": false,
   "deliveryPassed": false,
-  "selected": "assets/candidates/rom-foreground/stage-7/screen-005-generated-1.png",
+  "selected": "assets/candidates/rom-foreground/stage-7/screen-005-aligned-b.png",
   "generation": {
     "tool": "built-in image_gen (previous window B)",
     "cacheSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24699-bd99-7021-ba99-be4d7f2a6da5\\exec-b159e81a-7517-4d45-8fb5-679ed6cd8b23.png",
@@ -67,8 +67,8 @@
   "layers": {
     "foreground": "assets/candidates/rom-foreground/stage-7/screen-005-foreground.png",
     "background": "assets/candidates/rom-foreground/stage-7/screen-005-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-7/screen-005-generated-1.png",
-    "fullSceneSha256": "1bc41c03b387db3614215017daca199e754a55a54e1d28af4804f875933e1c80",
+    "fullScene": "assets/candidates/rom-foreground/stage-7/screen-005-aligned-b.png",
+    "fullSceneSha256": "597c80cdf79ccbe229087920a3a24358d4ce2eb7094b26176d3dba97124bbbfc",
     "ownershipMask": "assets/candidates/rom-foreground/stage-7/screen-005-native-ownership.png",
     "ownershipSha256": "fb87302a82c936c09b0c333975c16b1eac9612ffe2e6c167dcae5253862aa4bd",
     "inpaintMask": "assets/candidates/rom-foreground/stage-7/screen-005-background-inpaint-mask.png",
