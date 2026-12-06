@@ -58,7 +58,7 @@
   "scope": "原版布局与结构轮廓；近远一起画后拆层，黑/空区仅远景；不改玩法",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-4-coverage.png",
   "layoutAgreement": 1,
-  "selected": "assets\\candidates\\rom-foreground\\stage-4\\screen-004-contour-corrected.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-4\\screen-004-repair-contour-corrected.png",
   "generation": {
     "tool": "built-in image_gen",
     "screen": "stage4-screen-004",
@@ -89,15 +89,16 @@
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-4\\screen-004-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-4\\screen-004-background.png",
-    "fullScene": "assets\\candidates\\rom-foreground\\stage-4\\screen-004-contour-corrected.png",
-    "fullSceneSha256": "b445730eb079986d793cd1806018abbe54eccb6d991398349f119fae371878d4",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-4\\screen-004-repair-contour-corrected.png",
+    "fullSceneSha256": "a8394203115b7e03b61ce559846bab44337f031e313c966762fc000b82f1bbe5",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-004-native-solid-mask.png",
     "ownershipSha256": "8b6bee7bfd5f3839a2f27fe94ee94c64a8be4e920429992a75ee8064117f82ae",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-004-background-inpaint-mask.png",
     "inpaintNativePixels": 16,
     "exteriorRepairNativePixels": 16,
-    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-4\\screen-004-background-inpaint.png",
-    "featherNativePixels": 4,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-4\\screen-004-repair-background.png",
+    "featherSourcePixels": 3,
+    "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 12,
@@ -112,8 +113,7 @@
     },
     "layerReview": {
       "passed": false,
-      "reviewer": "窗口A",
-      "notes": "已看原版/分层/12像素视差，背景补画不露黑或透明；坑底支撑线左段尚不贴合可见顶面"
+      "notes": "修图待支撑线/视差审看"
     }
   },
   "footSupportReview": {
@@ -126,5 +126,9 @@
     "passed": false,
     "reviewer": "窗口A",
     "notes": "原版黑/空区为暗的后墙和管线；明亮近景金属台梁仅在原版轮廓内。"
+  },
+  "supportRepair": {
+    "source": "assets\\candidates\\rom-foreground\\stage-4\\screen-004-structure-repair.png",
+    "request": "assets\\candidates\\rom-foreground\\stage-4\\screen-004-structure-repair-request.json"
   }
 }
