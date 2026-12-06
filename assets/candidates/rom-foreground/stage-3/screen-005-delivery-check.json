@@ -2,10 +2,10 @@
   "stage": 3,
   "id": "screen-005",
   "passed": false,
-  "input": "assets/candidates/rom-foreground/stage-3/screen-005-full.png",
-  "inputSha256": "be54eeb13db4ff892247184f083e1c4a4a4ae8fc6db1d72fff111a1c34e58354",
-  "output": "assets/candidates/rom-foreground/stage-3/screen-005-full.png",
-  "outputSha256": "be54eeb13db4ff892247184f083e1c4a4a4ae8fc6db1d72fff111a1c34e58354",
+  "input": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-audit16-unified.png",
+  "inputSha256": "3b0870579ff390365ce4f0de1b050617c154f3bb1acf6b64093da9af60a243d2",
+  "output": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-audit16-unified.png",
+  "outputSha256": "3b0870579ff390365ce4f0de1b050617c154f3bb1acf6b64093da9af60a243d2",
   "checks": {
     "holesAndLayers": {
       "passed": false,
@@ -49,16 +49,16 @@
     "palette": {
       "passed": true,
       "candidate": {
-        "saturation": 0.9636664103389608,
-        "brightness": 0.40641021480037753,
+        "saturation": 0.8503005807263562,
+        "brightness": 0.2891993411712323,
         "samples": 1573176
       },
       "key": {
-        "saturation": 0.9596009337144206,
-        "brightness": 0.4198106874497415,
+        "saturation": 0.8643243658612508,
+        "brightness": 0.2998338517804184,
         "samples": 1573176
       },
-      "keyPath": "assets/candidates/rom-foreground/stage-3/screen-000-full.png"
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-audit16-unified.png"
     },
     "density": {
       "passed": false,
