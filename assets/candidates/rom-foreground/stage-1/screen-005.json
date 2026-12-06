@@ -15,9 +15,9 @@
   "original": "assets/candidates/rom-foreground/stage-1/screen-005-rom.png",
   "current": "assets/candidates/rom-foreground/stage-1/screen-005-rom.png",
   "coverage": 1.0,
-  "status": "未开始",
+  "status": "待修",
   "previewEligible": false,
-  "attempts": 0,
+  "attempts": 1,
   "scope": "ROM structural outer contours only; generate near and far together, then split. Empty regions are distant only; no gameplay changes.",
   "referenceCoverage": {
     "source": "output/whole-level-maps/physical-solo/stage-1-coverage.png",
@@ -25,5 +25,14 @@
     "note": "完整观测"
   },
   "foregroundAlphaRatio": 0.6466889880952381,
-  "coverageSource": "output/whole-level-maps/physical-solo/stage-1-coverage.png"
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-1-coverage.png",
+  "generation": {
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-54263d2b-cd0c-407a-b219-1bbcb52e2f5d.png",
+    "prompt": "stage1-screen-005 KEY SCREEN. One full opaque1298x1212 modern high-end2.5D side-scrolling action-game scene. Image1 is the original EXACT structural layout, Image2 the stage key original palette/layout, Image3 reference for physical material quality ONLY. Keep every ramp slope, walkable top, wall boundary, rooftop block silhouette, building count/size/position and support exactly where Image1 puts it. ONLY the drawing changes. Original gray architecture becomes solid reinforced concrete and weathered steel, with chamfered thickness, microcracks, chipped corners, believable panel joints, warm sunset grazing light, cool blue/navy shadow faces, cast shadows and ambient occlusion. Reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace the pixel ornaments. Color is hue direction, not flat NES palette. Cloud zigzags become naturally varied volumetric dusk clouds: warm burnt-gold/pink horizon, deep plum/navy sky, distant areas darker/cooler with atmospheric depth. Original black/empty areas are ONLY dark distant sky/very faint far industrial silhouettes, NEVER additional near platforms, ramps or solid ground. Generate near architecture and distant sky together in one coherent light. Walkable concrete tops must be easy to read at original exact heights. Original red rails/supports stay only where present, as worn dark red steel; do not invent extra scaffolding. No repetitive tile wallpaper, no copied pixel brick/window ornaments. No new trees, foliage, vines, water, platforms or buildings. No people, enemies, gun barrels, Boss, HUD or text. Fixed weapon bodies should have backing only; retain actual terrain geometry. Same orthographic side-view framing, no perspective shift or stretching."
+  },
+  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-005-full.png",
+  "pending": [
+    "整屏关键稿已保存，按原版ROM落脚/可见边缘校正及拆层"
+  ]
 }
