@@ -49,7 +49,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-5/screen-006-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-5/screen-006-base.png",
   "coverage": 1,
@@ -58,47 +58,71 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
   "layoutAgreement": 0.974609375,
-  "selected": "assets/candidates/rom-foreground/stage-5/screen-006-full.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-native-details-preserved.png",
   "generation": {
     "tool": "built-in image_gen",
     "screen": "stage5-screen-006",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-f3322931-0469-4ec5-a5f4-5940d2db96ae.png",
     "prompt": "stage5-screen-006. One full opaque 1298x1212 orthographic side-view next-generation 2.5D game scene. Image1 strict original layout; image2 stage original key composition/palette; image3 dimensional rock rendering style ONLY, do not add its waterfall. Lock all diagonal slopes, horizontal ledges, island sizes and exact positions to image1. Saturated emerald moss over rugged cool blue-purple rocky cave ledges, subtle warm rim highlights, deep cobalt violet cavern depth in original black gaps. Near rocks and distant cavern generated together with matching light. Preserve dim cave atmosphere; saturated dark blues and purples, no flat gray. Rocks have natural varied forms, angular fractures, recesses, moist glints and true volume, no uniform wallpaper. Do not alter slope angles, add islands, or stretch scene. Round white gun objects must be removed, paint rock backing only. No guns, people, enemies, bosses, text, HUD. No water or new plants beyond original moss. Distant cavern must be visually recessed with no horizontal ledges resembling standable platforms."
   },
-  "pending": [
-    "岩层外轮廓初拆；仍待实际落脚线审看、局部背景补画及边缘无黑边检查"
-  ],
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-006-delivery-check.json",
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "defaultEnabled": false,
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-006-full.png",
-    "fullSceneSha256": "bd23acc03d6dcbedf6ca83e5a0ac9c2690dd6571d75cbcac8c9e8a87ec38a7e7",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-native-details-preserved.png",
+    "fullSceneSha256": "1956bda111a7cb115b0c015d9b3962a2bd7104e12ca6d2e56deb71db403ac753",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-native-solid-mask.png",
     "ownershipSha256": "c6395bd4e47cdeb3f95b632ad6c2612ac0c9fb1981938fa185d58191736e8184",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-background-inpaint-mask.png",
-    "inpaintNativePixels": 0,
-    "inpaintSource": null,
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-background-audit10.png",
     "featherNativePixels": 4,
     "colorExtension": true,
     "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 16,
-    "status": "待遮罩局部补画",
-    "maskProvenance": {
-      "classification": "缩略已确认灰岩+绿苔为实物岩层，蓝紫云纹为远景；对已识别材质取轮廓并填内部封闭纹样裂缝，不据此推断ROM碰撞；固定枪体处为连续岩层底板",
-      "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-      "rect": {
-        "x": 8,
-        "y": 382,
-        "w": 240,
-        "h": 224
-      }
-    }
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-native-solid-mask.png",
-    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-candidate-solid-mask.png"
-  }
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-candidate-solid-mask.png",
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "已并排查看原版/校正/12像素视差有效区域，实际结构落脚对应，原版空区只为远景，遮挡带无露底或黑白边。原版未确认细线按原坐标保留。"
+    },
+    "density": {
+      "sourceWidth": 240,
+      "sourceHeight": 224
+    }
+  },
+  "contourCorrection": {
+    "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-full.png",
+    "backgroundRestoration": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-background-audit10.png",
+    "method": "只保留原版结构外轮廓内同源材质；外侧同图编辑恢复的远景，无新增地形"
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "reviewer": "窗口A",
+    "notes": "逐处核对原版黑/空区，无新增近景可站平台或斜坡；所有近景只在原版结构轮廓内，未确认细线仅保留原版像素位置。"
+  },
+  "nativeDetailsPreserved": {
+    "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
+    "rect": {
+      "x": 8,
+      "y": 382,
+      "w": 240,
+      "h": 224
+    },
+    "mask": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-native-details-mask.png",
+    "pixels": 424,
+    "classification": "未确认的原版细线；按未知对象保留原图，不猜测为桥、平台或敌人，不增加任何原版空区结构",
+    "density": 1
+  },
+  "observations": [
+    "少量未确认细线保留原版，局部有效密度1；主体为高清材质，密度项只记录。"
+  ]
 }
