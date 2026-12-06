@@ -36,9 +36,36 @@
     "screen": "stage3-screen-024"
   },
   "pending": [
-    "落脚校正与拆层补画"
+    "拆层已导出；落脚线及16像素背景补画、接缝仍待修"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-024-delivery-check.json",
   "deliveryPassed": false,
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-3/screen-024-full.png",
+    "fullSceneSha256": "8f816ea11295937f8b16f137021d377cc4cfa60d45dd66789a926c64e71f27c5",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-native-solid-mask.png",
+    "ownershipSha256": "92f1a3f1add2006465a3a84e446f06d1404ac3a6480195cfc0ddb2fe093fdcc9",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 16,
+    "status": "待遮罩局部补画",
+    "maskProvenance": {
+      "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
+      "rect": {
+        "x": 4872,
+        "y": 194,
+        "w": 240,
+        "h": 224
+      },
+      "classification": "ROM alpha, industrial bridge or cliff silhouette",
+      "reviewStatus": "待轮廓和固定对象复核"
+    }
+  }
 }
