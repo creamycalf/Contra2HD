@@ -63,13 +63,26 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-  "status": "未开始",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-5/screen-004-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-5/screen-004-base.png",
-  "coverage": 1.0,
+  "coverage": 1,
   "previewEligible": false,
   "attempts": 0,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
-  "layoutAgreement": 0.9079985119047619
+  "layoutAgreement": 0.9079985119047619,
+  "selected": "assets/candidates/rom-foreground/stage-5/screen-004-full.png",
+  "generation": {
+    "tool": "built-in image_gen",
+    "screen": "stage5-screen-004",
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-8a3e0b1a-0830-4434-852b-489122f9fdb4.png",
+    "prompt": "stage5-screen-004. One full opaque 1298x1212 orthographic side-view next-generation 2.5D game scene. Image1 strict original layout; image2 stage original key composition/palette; image3 dimensional rock rendering style ONLY, do not add its waterfall. Lock all diagonal slopes, horizontal ledges, island sizes and exact positions to image1. Saturated emerald moss over rugged cool blue-purple rocky cave ledges, subtle warm rim highlights, deep cobalt violet cavern depth in original black gaps. Near rocks and distant cavern generated together with matching light. Preserve dim cave atmosphere; saturated dark blues and purples, no flat gray. Rocks have natural varied forms, angular fractures, recesses, moist glints and true volume, no uniform wallpaper. Do not alter slope angles, add islands, or stretch scene. Round white gun objects must be removed, paint rock backing only. No guns, people, enemies, bosses, text, HUD. No water or new plants beyond original moss. Distant cavern must be visually recessed with no horizontal ledges resembling standable platforms."
+  },
+  "pending": [
+    "落脚/墙界校正与拆层补画"
+  ],
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-004-delivery-check.json",
+  "deliveryPassed": false,
+  "defaultEnabled": false
 }
