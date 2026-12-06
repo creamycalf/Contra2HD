@@ -49,7 +49,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-7-observed.png",
-  "status": "待修：落脚校正、16像素遮挡补画待完成",
+  "status": "待修：补画合成完成，视差仍有重影及落脚待校正",
   "original": "assets/candidates/rom-foreground/stage-7/screen-004-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-7/screen-004-base.png",
   "coverage": 1,
@@ -79,18 +79,22 @@
     "ownershipMask": "assets/candidates/rom-foreground/stage-7/screen-004-native-ownership.png",
     "ownershipSha256": "340426f376f046fa01576b07c2840859eedc4c232a7016be89d3291bf9a2090d",
     "inpaintMask": "assets/candidates/rom-foreground/stage-7/screen-004-background-inpaint-mask.png",
-    "inpaintNativePixels": 0,
-    "inpaintSource": null,
+    "inpaintNativePixels": 16,
+    "inpaintSource": "assets/candidates/rom-foreground/stage-7/screen-004-background-inpaint-fit.png",
     "featherNativePixels": 4,
     "colorExtension": true,
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 16,
-    "status": "待遮罩局部补画"
+    "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
     "density": {
       "sourceWidth": 1299,
       "sourceHeight": 1211
+    },
+    "layerReview": {
+      "passed": false,
+      "notes": "parallax-review-004-007-b.png：±8视差仍有细碎前景重影"
     }
   }
 }
