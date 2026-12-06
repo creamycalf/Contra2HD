@@ -1,0 +1,490 @@
+{
+  "stage": 3,
+  "enabled": false,
+  "audit": 16,
+  "status": "统一画稿/叶片与水遮罩已备；000~018地形拆层必检待复核，未宣称全关通过",
+  "coordinateSpace": "native-camera",
+  "foliageInpaintNativePixels": 16,
+  "screens": [
+    {
+      "id": "screen-000",
+      "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质/光照统一图已存；待叶片层、固定层补画、落脚/分层复核"
+      ]
+    },
+    {
+      "id": "screen-001",
+      "rect": {
+        "x": 210,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质/光照统一图已存；待叶片层、固定层补画、落脚/分层复核"
+      ]
+    },
+    {
+      "id": "screen-002",
+      "rect": {
+        "x": 418,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质/光照统一图已存；待叶片层、固定层补画、落脚/分层复核"
+      ]
+    },
+    {
+      "id": "screen-003",
+      "rect": {
+        "x": 626,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质/光照统一图已存；待叶片层、固定层补画、落脚/分层复核"
+      ]
+    },
+    {
+      "id": "screen-004",
+      "rect": {
+        "x": 834,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质/光照统一图已存；待叶片层、固定层补画、落脚/分层复核"
+      ]
+    },
+    {
+      "id": "screen-005",
+      "rect": {
+        "x": 1042,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质/光照统一图已存；待叶片层、固定层补画、落脚/分层复核"
+      ]
+    },
+    {
+      "id": "screen-006",
+      "rect": {
+        "x": 1250,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质/光照统一图已存；待叶片层、固定层补画、落脚/分层复核"
+      ]
+    },
+    {
+      "id": "screen-007",
+      "rect": {
+        "x": 1458,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质/光照统一图已存；待叶片层、固定层补画、落脚/分层复核"
+      ]
+    },
+    {
+      "id": "screen-008",
+      "rect": {
+        "x": 1666,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "统一样稿已保存；叶片层与固定层背后补画待做，拆层/落脚必检待复核"
+      ]
+    },
+    {
+      "id": "screen-009",
+      "rect": {
+        "x": 1874,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-foliage.png",
+      "waterMaskSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-water-mask.png",
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "统一图已存，待分层/落脚复核"
+      ]
+    },
+    {
+      "id": "screen-010",
+      "rect": {
+        "x": 2082,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-foliage.png",
+      "waterMaskSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-water-mask.png",
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质/光照统一图已存；待叶片层、固定层补画、落脚/分层复核"
+      ]
+    },
+    {
+      "id": "screen-011",
+      "rect": {
+        "x": 2290,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-foliage.png",
+      "waterMaskSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-water-mask.png",
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "统一图已存，待分层/落脚复核"
+      ]
+    },
+    {
+      "id": "screen-012",
+      "rect": {
+        "x": 2498,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-foliage.png",
+      "waterMaskSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-water-mask.png",
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "统一图已存，待分层/落脚复核"
+      ]
+    },
+    {
+      "id": "screen-013",
+      "rect": {
+        "x": 2706,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-013-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-013-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-013-foliage.png",
+      "waterMaskSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-013-water-mask.png",
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "统一图已存，待分层/落脚复核"
+      ]
+    },
+    {
+      "id": "screen-014",
+      "rect": {
+        "x": 2914,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-014-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "重复屏统一稿已复用，待分层/叶片/落脚复核"
+      ]
+    },
+    {
+      "id": "screen-015",
+      "rect": {
+        "x": 3122,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-015-audit16-unified.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": null,
+      "farSource": null,
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "重复屏统一稿已复用，待分层/叶片/落脚复核"
+      ]
+    },
+    {
+      "id": "screen-016",
+      "rect": {
+        "x": 3330,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets/candidates/rom-foreground/stage-3/screen-016-full.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-foreground.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-background.png",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "拆层已导出；落脚线及16像素背景补画、接缝仍待修"
+      ]
+    },
+    {
+      "id": "screen-017",
+      "rect": {
+        "x": 3538,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets/candidates/rom-foreground/stage-3/screen-017-full.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-foreground.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-background.png",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "拆层已导出；落脚线及16像素背景补画、接缝仍待修"
+      ]
+    },
+    {
+      "id": "screen-018",
+      "rect": {
+        "x": 3746,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets/candidates/rom-foreground/stage-3/screen-018-full.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-foreground.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-background.png",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "拆层已导出；落脚线及16像素背景补画、接缝仍待修"
+      ]
+    },
+    {
+      "id": "screen-019",
+      "rect": {
+        "x": 3954,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-audit16-contour-corrected.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-foreground.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-background.png",
+      "mandatoryChecksPassed": true,
+      "pending": []
+    },
+    {
+      "id": "screen-020",
+      "rect": {
+        "x": 4162,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-audit16-contour-corrected.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foreground.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-background.png",
+      "mandatoryChecksPassed": true,
+      "pending": []
+    },
+    {
+      "id": "screen-021",
+      "rect": {
+        "x": 4370,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-021-audit16-contour-corrected.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-021-foreground.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-021-background.png",
+      "mandatoryChecksPassed": true,
+      "pending": []
+    },
+    {
+      "id": "screen-022",
+      "rect": {
+        "x": 4578,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-022-audit16-contour-corrected.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-022-foreground.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-022-background.png",
+      "mandatoryChecksPassed": true,
+      "pending": []
+    },
+    {
+      "id": "screen-023",
+      "rect": {
+        "x": 4786,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-audit16-contour-corrected.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-foreground.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-background.png",
+      "mandatoryChecksPassed": true,
+      "pending": []
+    },
+    {
+      "id": "screen-024",
+      "rect": {
+        "x": 4872,
+        "y": 194,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-audit16-contour-corrected.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-foreground.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-background.png",
+      "mandatoryChecksPassed": true,
+      "pending": []
+    },
+    {
+      "id": "screen-025",
+      "rect": {
+        "x": 4872,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-audit16-contour-corrected.png",
+      "fixedSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-fixed-scene.png",
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-foliage.png",
+      "waterMaskSource": null,
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-foreground.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-background.png",
+      "mandatoryChecksPassed": true,
+      "pending": []
+    }
+  ]
+}
