@@ -16,9 +16,11 @@ artPreviewButton.id='btn-art-preview';sceneButton.after(artPreviewButton);
 artPreviewButton.onclick=async()=>{
  artPreviewButton.disabled=true;
  try{
-  if(!renderer.stage3Preview.enabled)await renderer.stage3Preview.ensureReady();
-  renderer.stage3Preview.enabled=!renderer.stage3Preview.enabled;
-  artPreviewButton.textContent=renderer.stage3Preview.enabled?'新版美术预览：第3关':'新版美术预览：关';
+  const stage=(nes.nativeScene.scene?.stage??Number(stageSelect.value)-1)+1;
+  const preview=renderer.previewForStage(stage);if(!preview)throw Error('本关尚未通过接入检查，继续使用旧图');
+  if(!preview.enabled)await preview.ensureReady();
+  preview.enabled=!preview.enabled;
+  artPreviewButton.textContent=preview.enabled?`新版美术预览：第${stage}关`:'新版美术预览：关';
   renderer.render();
  }catch(error){status.textContent=String(error);artPreviewButton.textContent='新版美术预览：本关暂用旧图';}
  finally{artPreviewButton.disabled=false;}

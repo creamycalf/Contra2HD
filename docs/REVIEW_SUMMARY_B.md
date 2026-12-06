@@ -32,3 +32,7 @@
 
 ## 第3关动态样片（待确认）
 [10秒水流与树冠样片](../assets/candidates/actors-b/stage3-runtime/dynamic-demo/stage3-water-foliage-10s.mp4)：水流只在原水区遮罩内叠加，叶子分组刚性微摆，树干/地面/岸边固定；用统一前009画稿，只确认运动方式，不代表新画法通过。隐藏叶后背景局部补画已保存。录制固定原版输入帧、仅推进装饰时钟，模拟器状态未变；正式读取原版atmosphereFrame，暂停不动。样片未确认，动态未正式铺开。
+
+## 第15条接入候选与旧图回退
+第5关21屏原版输入开机回放完成，模拟器状态只读、0脚本错误；实机审看存在转向/Boss IRQ段错接、矩形色差和地形缺口，退回旧图，不以静态必检通过冒充实机验收。其他关当前未具备接入条件，详见actors-b/integration-status-b.json。所有关预览默认关闭，旧图流程保留。
+[第5关实机缩略图](../assets/candidates/actors-b/stage5-runtime/contact.png) / [整关长图](../assets/candidates/actors-b/stage3-runtime/stage-5-preflight-world.png)。后续每关必须先整关长图再试接。

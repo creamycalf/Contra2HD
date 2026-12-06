@@ -27,11 +27,11 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private spriteCanvas=document.createElement('canvas');
  private spritePixels:ImageData;
  private flowCanvas=document.createElement('canvas');
- constructor(){super();this.spriteCanvas.width=256;this.spriteCanvas.height=240;this.spritePixels=this.spriteCanvas.getContext('2d')!.createImageData(256,240);}
+ constructor(public readonly stage=3){super();this.spriteCanvas.width=256;this.spriteCanvas.height=240;this.spritePixels=this.spriteCanvas.getContext('2d')!.createImageData(256,240);}
  async ensureReady():Promise<void>{
   if(this.loading)return this.loading;
   this.loading=(async()=>{
-   const response=await fetch('/hdpack/scenes/stage-3-preview-b/manifest.json');
+   const response=await fetch(`/hdpack/scenes/stage-${this.stage}-preview-b/manifest.json`);
    if(!response.ok)throw Error('第3关预览清单加载失败');
    const manifest=await response.json();
    if(!this.allowUnreviewedForAudit&&manifest.styleReview?.status!=='passed')throw Error('本关画稿尚未通过整关风格检查，继续使用旧图');
@@ -53,7 +53,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    }
    // Authored once from ROM water tiles, not classified by colour each frame.
    for(const p of this.pieces){if(!/^screen-0(09|1[0-3])$/.test(p.id))continue;
-    const response=await fetch(`/hdpack/scenes/stage-3-preview-b/${p.id}-water-mask.png`);
+    if(this.stage!==3)continue;
+    const response=await fetch(`/hdpack/scenes/stage-${this.stage}-preview-b/${p.id}-water-mask.png`);
     if(!response.ok||!response.headers.get('content-type')?.includes('image'))continue;
     const image=new Image();image.src=URL.createObjectURL(await response.blob());await image.decode();
     const c=document.createElement('canvas');c.width=p.rect.w;c.height=p.rect.h;const cc=c.getContext('2d',{willReadFrequently:true})!;cc.drawImage(image,0,0,c.width,c.height);
@@ -111,7 +112,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   ctx.drawImage(this.flowCanvas,r.x-cx,r.y-cy,r.w,r.h);
  }
  override render(ctx:CanvasRenderingContext2D,core:NesCore,_depth:NativeDepthRenderer,w:number,h:number):void{
-  if(!this.enabled||!this.ready||core.nativeScene.scene?.stage!==2)return;
+  if(!this.enabled||!this.ready||core.nativeScene.scene?.stage!==this.stage-1)return;
   this.paint(ctx,core,w,h);
   this.occlusionDiagnostics=[];
   // Preserve only OAM pixels for actors whose HD replacement is not available.
@@ -167,7 +168,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   c.putImageData(pixels,0,0);cache.set(piece.id,canvas);return canvas;
  }
  override renderKnownObjectBackdrop(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number,rect:Rect,_depth?:NativeDepthRenderer):boolean{
-  if(!this.enabled||!this.ready||core.nativeScene.scene?.stage!==2)return false;
+  if(!this.enabled||!this.ready||core.nativeScene.scene?.stage!==this.stage-1)return false;
   this.paint(ctx,core,w,h,rect);return true;
  }
 }

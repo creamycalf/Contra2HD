@@ -32,6 +32,8 @@ export class NativeHdRenderer {
  public readonly menu=new NativeMenuRenderer();
  public readonly worldScenes=new NativeWorldSceneRenderer();
  public readonly stage3Preview=new NativeStage3ArtPreview();
+ public readonly stage5Preview=new NativeStage3ArtPreview(5);
+ public previewForStage(stage:number){return stage===3?this.stage3Preview:stage===5?this.stage5Preview:undefined;}
  public readonly terrain=new NativeTerrainRenderer();
  public readonly worldProps=new NativeWorldPropRenderer();
  public readonly fade=new NativeFadeRenderer();
@@ -122,19 +124,20 @@ export class NativeHdRenderer {
   const fading=this.mode==='hd'&&this.fade.render(c,this.core,w,h);
   if(!fading){
    this.base(this.core.presentation.pixels);
-   const preview=this.stage3Preview.enabled&&this.stage3Preview.ready&&s.stage===2;
-   if(preview)this.stage3Preview.render(c,this.core,this.depth,w,h);
+   const candidate=this.previewForStage(s.stage+1);
+   const preview=candidate?.enabled&&candidate.ready?candidate:undefined;
+   if(preview)preview.render(c,this.core,this.depth,w,h);
    else{
     this.depth.render(c,this.core,w,h);
     this.scenes.render(c,this.core,this.depth,w,h);
     this.worldScenes.render(c,this.core,this.depth,w,h);
     this.terrain.render(c,this.core,w,h);
    }
-   const activeWorld=preview?this.stage3Preview:this.worldScenes;
+   const activeWorld=preview||this.worldScenes;
    this.bosses.render(c,this.core,this.depth,w,h,activeWorld);
    if(!preview)this.arenaBands.render(c,this.core,this.depth,w,h);
     this.backgroundEffects.render(c,this.core,w,h,this.depth);
-   this.worldProps.imageTransform=preview?(image,x,y,nativeHeight)=>this.stage3Preview.enemyImage(image,{x,y},nativeHeight):undefined;
+   this.worldProps.imageTransform=preview?(image,x,y,nativeHeight)=>preview.enemyImage(image,{x,y},nativeHeight):undefined;
    this.worldProps.render(c,this.core,activeWorld,w,h,this.depth);
    if(this.mode==='hd')this.fade.capture(this.canvas,this.core);
   }

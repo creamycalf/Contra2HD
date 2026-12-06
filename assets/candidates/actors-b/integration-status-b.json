@@ -1,0 +1,49 @@
+{
+  "audit": 15,
+  "defaultEnabled": false,
+  "acceptedNewStages": [],
+  "stages": [
+    {
+      "stage": 3,
+      "status": "old",
+      "reason": "AUDIT16风格长图拒绝；A统一稿已备，但000～018地形/分层必检未通过；敌人遮挡调色已修，保留技术预览与10秒样片"
+    },
+    {
+      "stage": 5,
+      "status": "old",
+      "reason": "21屏开机原版输入回放完成，转向/IRQ段错接、矩形色差与地形缺口，不安全小修；候选gate拒绝"
+    },
+    {
+      "stage": 8,
+      "status": "old",
+      "reason": "现代材质25屏齐，实际落脚与隐藏分层必须项未通过"
+    },
+    {
+      "stage": 7,
+      "status": "old",
+      "reason": "18屏现代编辑齐，原版不存在的蓝色底部块/实际边界和隐藏分层未修"
+    },
+    {
+      "stage": 1,
+      "status": "old",
+      "reason": "A交付integration-manifest stageReady=false，排除5屏，不能拼成完整新关"
+    },
+    {
+      "stage": 4,
+      "status": "old",
+      "reason": "A正处理3统一稿，4关交付分层/接入数据尚未齐"
+    },
+    {
+      "stage": 2,
+      "status": "old",
+      "reason": "俯视关按顺序最后，地板统一编辑后再验"
+    },
+    {
+      "stage": 6,
+      "status": "old",
+      "reason": "俯视最后；AUDIT14 jagger顶部截断与矩形底先修，实际墙界未通过"
+    }
+  ],
+  "serverRunning": false,
+  "scope": "阶段版本保留现有可从头到尾的原版流程；没有任何候选被标为最终交付。未推送/未打正式包。"
+}
