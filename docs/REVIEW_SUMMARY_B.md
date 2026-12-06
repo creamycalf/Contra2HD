@@ -29,3 +29,6 @@
 - 水中敌人：[前](../assets/candidates/actors-b/stage3-runtime/audit16/frame-24168-before.png) / [后](../assets/candidates/actors-b/stage3-runtime/audit16/frame-24168-after.png)。3个水兵各恢复144原生像素水面遮挡，只露头肩。
 - 固定炮台：[前](../assets/candidates/actors-b/stage3-runtime/audit16/frame-21658-before.png) / [后](../assets/candidates/actors-b/stage3-runtime/audit16/frame-21658-after.png)。调色只作用物体，底板不套矩形滤镜。
 - [整关长图](../assets/candidates/actors-b/stage3-runtime/audit16-world-native.png) / [缩略图](../assets/candidates/actors-b/stage3-runtime/audit16-world-thumbnail.png)：风格检查不通过，交A统一；第3关保持旧图，仅保留审查候选。未通过风格门槛不会进入普通试玩，已浏览器验证。
+
+## 第3关动态样片（待确认）
+[10秒水流与树冠样片](../assets/candidates/actors-b/stage3-runtime/dynamic-demo/stage3-water-foliage-10s.mp4)：水流只在原水区遮罩内叠加，叶子分组刚性微摆，树干/地面/岸边固定；用统一前009画稿，只确认运动方式，不代表新画法通过。隐藏叶后背景局部补画已保存。录制固定原版输入帧、仅推进装饰时钟，模拟器状态未变；正式读取原版atmosphereFrame，暂停不动。样片未确认，动态未正式铺开。

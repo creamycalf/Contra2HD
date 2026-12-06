@@ -23,6 +23,9 @@ artPreviewButton.onclick=async()=>{
  }catch(error){status.textContent=String(error);artPreviewButton.textContent='新版美术预览：本关暂用旧图';}
  finally{artPreviewButton.disabled=false;}
 };
+const ambientPreviewButton=document.createElement('button');
+ambientPreviewButton.id='btn-art-ambient';ambientPreviewButton.textContent='环境动态样片：关';artPreviewButton.after(ambientPreviewButton);
+ambientPreviewButton.onclick=()=>{renderer.stage3Preview.animationEnabled=!renderer.stage3Preview.animationEnabled;ambientPreviewButton.textContent=renderer.stage3Preview.animationEnabled?'环境动态样片：开':'环境动态样片：关';renderer.render();};
 const stageSelect=$<HTMLSelectElement>('trial-stage'),stageEnter=$<HTMLButtonElement>('btn-stage-enter');
 const brightness=$<HTMLInputElement>('scene-brightness');
 function applyBrightness(){canvas.style.filter=renderer.mode==='hd'?`brightness(${Number(brightness.value)/100})`:'none';$('scene-brightness-value').textContent=brightness.value+'%';}

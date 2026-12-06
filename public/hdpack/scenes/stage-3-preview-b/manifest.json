@@ -144,7 +144,18 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-009-near.png",
       "source": "assets/candidates/rom-foreground/stage-3/screen-009-full.png",
       "sourceSha256": "ac856f0c2da9b8e0328e018f91a76dcff54a7674e3de40a77458245756040224",
-      "sourceFrame": 23960
+      "sourceFrame": 23960,
+      "demo": {
+        "fixedFar": "/hdpack/scenes/stage-3-preview-b/screen-009-far-canopy-fixed.png",
+        "fixedNear": "/hdpack/scenes/stage-3-preview-b/screen-009-near-canopy-fixed.png",
+        "foliage": "/hdpack/scenes/stage-3-preview-b/screen-009-foliage.png",
+        "water": "/hdpack/scenes/stage-3-preview-b/screen-009-water-mask.png",
+        "canopyHeight": 92,
+        "groups": 8,
+        "maxMotionNativePixels": 1,
+        "approval": "样片待用户确认，未正式铺开",
+        "sourceSha256": "ac856f0c2da9b8e0328e018f91a76dcff54a7674e3de40a77458245756040224"
+      }
     },
     {
       "id": "screen-010",

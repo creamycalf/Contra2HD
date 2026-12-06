@@ -1,0 +1,75 @@
+{
+  "initial": {
+    "defaultOff": true,
+    "pieces": 26
+  },
+  "scope": "Power-on original controller replay only; no state/RAM writes. Art screenshots require visual review; not gameplay acceptance.",
+  "results": [
+    {
+      "frame": 23960,
+      "stage": 3,
+      "routine": 3,
+      "sub": 0,
+      "camera": {
+        "x": 1865,
+        "y": 0
+      },
+      "pieces": [
+        "screen-008",
+        "screen-009",
+        "screen-010"
+      ],
+      "readOnly": true,
+      "players": [
+        {
+          "x": 128,
+          "y": 150,
+          "code": 29,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "code": 0,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "bossParts": 0,
+      "props": [],
+      "enemies": [
+        {
+          "type": 3,
+          "code": 28,
+          "state": 5,
+          "x": 201,
+          "y": 154
+        },
+        {
+          "type": 3,
+          "code": 31,
+          "state": 2,
+          "x": 45,
+          "y": 167
+        },
+        {
+          "type": 3,
+          "code": 32,
+          "state": 2,
+          "x": 40,
+          "y": 60
+        },
+        {
+          "type": 3,
+          "code": 32,
+          "state": 2,
+          "x": 68,
+          "y": 157
+        }
+      ],
+      "fade": false
+    }
+  ],
+  "errors": [],
+  "serverClosedOnExit": true
+}

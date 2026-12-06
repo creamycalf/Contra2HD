@@ -1,0 +1,5 @@
+{
+  "readOnly": true,
+  "duration": 10,
+  "clock": "固定输入帧的独立装饰时钟样片；正式读取原版atmosphereFrame"
+}

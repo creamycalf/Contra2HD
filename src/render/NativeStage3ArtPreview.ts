@@ -5,7 +5,8 @@ import type {NativeActor} from '../emu/NativeSceneReader';
 import type {OamTile} from './NativeMetasprites';
 
 interface Rect{x:number;y:number;w:number;h:number}
-interface Piece{id:string;rect:Rect;far:string;near:string;farImage:HTMLImageElement;nearImage:HTMLImageElement;ambient:{rgb:number[];lightX:number;luma:number}}
+interface Demo{fixedFar:string;fixedNear:string;foliage:string;water:string;canopyHeight:number;groups:number;farImage:HTMLImageElement;nearImage:HTMLImageElement;foliageImage:HTMLImageElement;waterImage:HTMLImageElement}
+interface Piece{id:string;rect:Rect;far:string;near:string;farImage:HTMLImageElement;nearImage:HTMLImageElement;ambient:{rgb:number[];lightX:number;luma:number};demo?:Demo}
 
 /** Opt-in, direct world-coordinate artwork. No mesh or sampled-image deformation. */
 export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
@@ -25,6 +26,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private loading:Promise<void>|null=null;
  private spriteCanvas=document.createElement('canvas');
  private spritePixels:ImageData;
+ private flowCanvas=document.createElement('canvas');
  constructor(){super();this.spriteCanvas.width=256;this.spriteCanvas.height=240;this.spritePixels=this.spriteCanvas.getContext('2d')!.createImageData(256,240);}
  async ensureReady():Promise<void>{
   if(this.loading)return this.loading;
@@ -45,6 +47,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
      const sc=sample.getContext('2d',{willReadFrequently:true})!;sc.drawImage(farImage,0,0,16,16);
      const rgba=sc.getImageData(0,0,16,16).data,rgb=[0,0,0];let left=0,right=0;
      for(let i=0;i<256;i++){for(let c=0;c<3;c++)rgb[c]+=rgba[i*4+c]/256;const v=rgba[i*4]+rgba[i*4+1]+rgba[i*4+2];if(i%16<8)left+=v;else right+=v;}
+     if(p.demo){const d=p.demo;d.farImage=new Image();d.nearImage=new Image();d.foliageImage=new Image();d.waterImage=new Image();d.farImage.src=d.fixedFar;d.nearImage.src=d.fixedNear;d.foliageImage.src=d.foliage;d.waterImage.src=d.water;await Promise.all([d.farImage.decode(),d.nearImage.decode(),d.foliageImage.decode(),d.waterImage.decode()]);}
      return {...p,farImage,nearImage,ambient:{rgb,lightX:left>=right?-1:1,luma:rgb.reduce((a,b)=>a+b,0)/3}};
     }));this.pieces.push(...batch);
    }
@@ -82,11 +85,30 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    }
    ctx.save();ctx.beginPath();ctx.rect(left-cx,top-cy,right-left,bottom-top);ctx.clip();
    // Both layers use the same native coordinates; nonzero parallax is withheld.
-   ctx.drawImage(p.farImage,r.x-cx,r.y-cy,r.w,r.h);
-   ctx.drawImage(p.nearImage,r.x-cx,r.y-cy,r.w,r.h);
+   const demo=this.animationEnabled?p.demo:undefined;
+   ctx.drawImage(demo?demo.farImage:p.farImage,r.x-cx,r.y-cy,r.w,r.h);
+   ctx.drawImage(demo?demo.nearImage:p.nearImage,r.x-cx,r.y-cy,r.w,r.h);
+   if(demo)this.drawDemo(ctx,p,core.nativeScene.atmosphereFrame,cx,cy);
    ctx.restore();this.drawnPieces.push(p.id);
   }
   ctx.restore();
+ }
+ private drawDemo(ctx:CanvasRenderingContext2D,p:Piece,frame:number,cx:number,cy:number):void{
+  const d=p.demo!,r=p.rect,seconds=frame/60,cell=r.w/d.groups;
+  for(let i=0;i<d.groups;i++){
+   const pivotX=r.x+(i+.5)*cell-cx,pivotY=r.y+80-cy;
+   const angle=Math.sin(seconds*2*Math.PI/(3.8+i*.19)+i*1.13)*.009;
+   ctx.save();ctx.translate(pivotX,pivotY);ctx.rotate(angle);
+   ctx.drawImage(d.foliageImage,i*d.foliageImage.width/d.groups,0,d.foliageImage.width/d.groups,d.canopyHeight/r.h*d.foliageImage.height,-cell/2,-80,cell,d.canopyHeight);ctx.restore();
+  }
+  if(this.flowCanvas.width!==r.w||this.flowCanvas.height!==r.h){this.flowCanvas.width=r.w;this.flowCanvas.height=r.h;}
+  const c=this.flowCanvas.getContext('2d')!;c.clearRect(0,0,r.w,r.h);c.globalCompositeOperation='source-over';
+  for(let layer=0;layer<2;layer++)for(let i=0;i<32;i++){
+   const x=((i*47+seconds*(layer?7:12))%(r.w+32))-16,y=145+(i*19+layer*7)%78;
+   c.strokeStyle=layer?'rgba(129,216,241,.16)':'rgba(216,242,248,.13)';c.lineWidth=.35;c.beginPath();c.moveTo(x,y);c.lineTo(x+8+(i%7),y+.45*Math.sin(seconds+i));c.stroke();
+  }
+  c.globalCompositeOperation='destination-in';c.drawImage(d.waterImage,0,0,r.w,r.h);c.globalCompositeOperation='source-over';
+  ctx.drawImage(this.flowCanvas,r.x-cx,r.y-cy,r.w,r.h);
  }
  override render(ctx:CanvasRenderingContext2D,core:NesCore,_depth:NativeDepthRenderer,w:number,h:number):void{
   if(!this.enabled||!this.ready||core.nativeScene.scene?.stage!==2)return;

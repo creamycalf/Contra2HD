@@ -2,6 +2,9 @@
   "audit": 13,
   "startedAtMs": 1796554952259,
   "timeLimitMs": 10800000,
-  "status": "implementation",
-  "assets": 26
+  "status": "technical-preview-and-demo-complete; art-style-gate-rejected; retain-old-stage",
+  "assets": 26,
+  "artAcceptancePassed": false,
+  "dynamicSample": "assets/candidates/actors-b/stage3-runtime/dynamic-demo/stage3-water-foliage-10s.mp4",
+  "elapsedMinutes": 212
 }
