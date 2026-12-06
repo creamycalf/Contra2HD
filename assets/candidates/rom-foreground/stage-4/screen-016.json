@@ -56,13 +56,26 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-4-observed.png",
-  "status": "未开始",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-4/screen-016-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-4/screen-016-base.png",
-  "coverage": 1.0,
+  "coverage": 1,
   "previewEligible": false,
   "attempts": 0,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-4-coverage.png",
-  "layoutAgreement": 0.9978980654761904
+  "layoutAgreement": 0.9978980654761904,
+  "selected": "assets/candidates/rom-foreground/stage-4/screen-016-full.png",
+  "generation": {
+    "tool": "built-in image_gen",
+    "screen": "stage4-screen-016",
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-487d2cc0-d135-4d41-89d7-395b87a80a67.png",
+    "prompt": "stage4-screen-016. Full opaque 1298x1212 orthographic 2.5D game scene. Image1 mandatory exact original geometry, image2 key lighting, image3 metal finish. Keep every wall and platform silhouette at exact normalized pixel coordinates, same thickness, lengths and count. Emerald green industrial steel structure and cobalt blue thin pipe network, deep navy dark emerald background, gold bevel highlights. Generate near and distant layers together, replace black with continuous dim industrial depth. Strong saturation, real structural volume, varied recesses and bolts, no repeating wallpaper. Remove guns, bosses and enemy objects and paint backing only; preserve background pipes, mesh and structural girders. No new platforms, text, people, HUD, perspective shifts. Only rendering changes, preserve original layout even if key reference differs. "
+  },
+  "pending": [
+    "落脚/墙界校正与拆层补画"
+  ],
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-4/screen-016-delivery-check.json",
+  "deliveryPassed": false,
+  "defaultEnabled": false
 }
