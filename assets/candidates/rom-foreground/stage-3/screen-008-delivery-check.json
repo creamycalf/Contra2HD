@@ -2,10 +2,10 @@
   "stage": 3,
   "id": "screen-008",
   "passed": false,
-  "input": "assets/candidates/rom-foreground/stage-3/screen-008-full.png",
-  "inputSha256": "1f9875e90e96f438b2d478dff8146e50cec61813557d35a3aa24fc1c17aec1eb",
-  "output": "assets/candidates/rom-foreground/stage-3/screen-008-full.png",
-  "outputSha256": "1f9875e90e96f438b2d478dff8146e50cec61813557d35a3aa24fc1c17aec1eb",
+  "input": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-audit16-unified.png",
+  "inputSha256": "c28eaec5ce04a88497d0d41c56e66d4733bb05b272a91c17a6c8e9bdcd9b0359",
+  "output": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-audit16-unified.png",
+  "outputSha256": "c28eaec5ce04a88497d0d41c56e66d4733bb05b272a91c17a6c8e9bdcd9b0359",
   "checks": {
     "holesAndLayers": {
       "passed": false,
@@ -82,10 +82,10 @@
       ]
     },
     "palette": {
-      "passed": true,
+      "passed": false,
       "candidate": {
-        "saturation": 0.9602959814978728,
-        "brightness": 0.3863296573932252,
+        "saturation": 0.8099148544084706,
+        "brightness": 0.2722249941850018,
         "samples": 1573176
       },
       "key": {

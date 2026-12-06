@@ -90,13 +90,21 @@
     ],
     "brief": "Full opaque jungle, exact ROM arrangement, foreground and background unified, fixed guns removed; bright emerald and golden rims."
   },
-  "selected": "assets/candidates/rom-foreground/stage-3/screen-008-full.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-audit16-unified.png",
   "pending": [
-    "拆层已导出；落脚线及16像素背景补画、接缝仍待修"
+    "统一样稿已保存；叶片层与固定层背后补画待做，拆层/落脚必检待复核"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-008-delivery-check.json",
   "defaultEnabled": false,
-  "layers": {
+  "priorSelected": "assets/candidates/rom-foreground/stage-3/screen-008-full.png",
+  "audit16": {
+    "phase": "统一样稿已保存/已审看",
+    "referenceStyle": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-full.png",
+    "comparison": "assets\\candidates\\rom-foreground\\stage-3\\audit16-unified-sample-thumb.jpg",
+    "request": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-audit16-request.json",
+    "notes": "008现有图编辑，雾、纵深、侧上光、暗绿草地；保留树位/地面布局；未接入"
+  },
+  "priorLayers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-background.png",
     "fullScene": "assets/candidates/rom-foreground/stage-3/screen-008-full.png",
@@ -122,5 +130,10 @@
       "classification": "ROM alpha, palms excluded above native grass band",
       "reviewStatus": "待轮廓和固定对象复核"
     }
+  },
+  "dynamicAssetPreparation": {
+    "water": false,
+    "foliage": true,
+    "status": "叶片提取中，不含树干/地面"
   }
 }
