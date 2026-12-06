@@ -1,0 +1,22 @@
+{
+  "audit": 10,
+  "status": "待Boss阶段补齐本体",
+  "scene": "assets/candidates/rom-foreground/stage-7/screen-017.json",
+  "sceneRect": {
+    "x": 8,
+    "y": 3112,
+    "w": 240,
+    "h": 224
+  },
+  "originalReference": "assets/candidates/rom-foreground/stage-7/screen-017-rom.png",
+  "sceneCandidate": "assets/candidates/rom-foreground/stage-7/screen-017-modern-material-edit.png",
+  "sourceManifest": "public/hdpack/bosses/stage-7/manifest.json",
+  "requirements": [
+    "先复用已有高清骷髅Boss，按原版调色去毛边后再判断是否需生图",
+    "Boss本体单独一张完整对象，包含骷髅/手臂/胸腔/底部骨堆，不把本体烘焙进场景",
+    "完好/受损/连爆/摧毁状态与原版帧和锚点保持一致",
+    "与017场景世界坐标、色调、光照对齐，避免Boss位置空白",
+    "原版骨堆若属于Boss部件，随本体恢复，不添加蓝色泡泡可站地面"
+  ],
+  "installed": false
+}
