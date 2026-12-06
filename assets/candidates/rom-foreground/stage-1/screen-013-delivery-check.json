@@ -1,14 +1,14 @@
 {
   "stage": 1,
   "id": "screen-013",
-  "passed": false,
-  "input": "assets\\candidates\\rom-foreground\\stage-1\\screen-013-contour-corrected.png",
-  "inputSha256": "a721d60d6348046d8bee94bf5cc33036b0d76e620c245c56aeef4066fa1ae389",
-  "output": "assets\\candidates\\rom-foreground\\stage-1\\screen-013-contour-corrected.png",
-  "outputSha256": "a721d60d6348046d8bee94bf5cc33036b0d76e620c245c56aeef4066fa1ae389",
+  "passed": true,
+  "input": "assets\\candidates\\rom-foreground\\stage-1\\screen-013-repair-contour-corrected.png",
+  "inputSha256": "c1bd8587447b08c164d40cea69909c485d41b16a873064b61d171b865294aa9d",
+  "output": "assets\\candidates\\rom-foreground\\stage-1\\screen-013-repair-contour-corrected.png",
+  "outputSha256": "c1bd8587447b08c164d40cea69909c485d41b16a873064b61d171b865294aa9d",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
+      "passed": true,
       "bgHoles": 0,
       "foregroundSize": [
         1298,
@@ -31,8 +31,8 @@
     "palette": {
       "passed": false,
       "candidate": {
-        "saturation": 0.4211809923797235,
-        "brightness": 0.36393272677054234,
+        "saturation": 0.42574342345672206,
+        "brightness": 0.3681229513768887,
         "samples": 1573176
       },
       "key": {
