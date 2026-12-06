@@ -20,7 +20,7 @@
       "passed": true,
       "maxNativeError": 0,
       "p95NativeError": 0,
-      "samples": 6080
+      "samples": 688
     },
     "fixedObjects": {
       "passed": false,
