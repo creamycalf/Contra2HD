@@ -17,10 +17,10 @@
       "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
     },
     "geometry": {
-      "passed": true,
-      "maxNativeError": 0,
-      "p95NativeError": 0,
-      "samples": 124
+      "passed": false,
+      "maxNativeError": 35,
+      "p95NativeError": 34,
+      "samples": 172
     },
     "fixedObjects": {
       "passed": false,

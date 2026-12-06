@@ -30,7 +30,7 @@
     "prompt": "stage5-screen-020. One full opaque1298x1212 next-generation 2.5D game background. Image1 original composition; Image2 established cave lighting; Image3 metal finish. The white/silver flying mechanical skull craft in image1 is an independent BOSS (entity type89): REMOVE IT ENTIRELY and paint continuous distant blue-violet cave depth in its place. Do NOT draw any boss, craft, floating platform, weapon or creature. Keep only the tiny green steel cargo-floor fragment at lower left, exact original geometry; remove the mechanical craft at lower right. Deep saturated navy blue and violet cave with dimensional recessed geology and restrained distant glows, coherent with key-screen light. No pure black void, gray haze, text, people, enemies, guns, HUD. No adding platforms, beams, islands or foreground rock masses. Keep original camera framing and all genuine terrain silhouettes."
   },
   "pending": [
-    "AUDIT9材质编辑已完成，但误加全宽底部岩壁，必须移除；已两轮，按限时转末轮修，不在此反复生成。"
+    "AUDIT10修正图返回中；真实地面范围0,192至66,224，旧遮罩截短问题已纠正，待新图重拆"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-020-delivery-check.json",
   "deliveryPassed": false,
@@ -70,5 +70,9 @@
   "deliveryEvidence": {
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-020-native-solid-mask.png",
     "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-020-candidate-solid-mask.png"
+  },
+  "emptySpaceReview": {
+    "passed": false,
+    "notes": "旧稿存在原版空区的额外斜坡/整条地面，已请求删除；不得凭旧alpha遮罩认为通过。"
   }
 }
