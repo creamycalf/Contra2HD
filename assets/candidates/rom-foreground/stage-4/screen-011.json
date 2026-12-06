@@ -48,7 +48,7 @@
   "coverage": 1,
   "previewEligible": false,
   "attempts": 0,
-  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "scope": "原版布局与结构轮廓；近远一起画后拆层，黑/空区仅远景；不改玩法",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-4-coverage.png",
   "layoutAgreement": 0.9946800595238096,
   "selected": "assets/candidates/rom-foreground/stage-4/screen-011-full.png",
@@ -63,5 +63,16 @@
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-4/screen-011-delivery-check.json",
   "deliveryPassed": false,
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "geometryGuide": {
+    "collisionCells": "output/masks/stage-4/mask.json",
+    "landingContours": "output/masks/landing-contours.json",
+    "physicalReference": "assets\\candidates\\rom-foreground\\stage-4\\screen-011-rom-collision-reference.png",
+    "method": "原ROM碰撞区域/240行物理坐标；仅在相邻16像素内并入原版绿色可见金属外表面，不把蓝色背景当平台"
+  },
+  "dynamicAssetPreparation": {
+    "water": false,
+    "foliage": false,
+    "notes": "原版机械设施无水/叶，不新增"
+  }
 }
