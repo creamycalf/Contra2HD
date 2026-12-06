@@ -22,7 +22,7 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
   "layoutAgreement": 0.883016050765211,
-  "selected": "assets/candidates/rom-foreground/stage-5/screen-019-full.png",
+  "selected": "assets/candidates/rom-foreground/stage-5/screen-019-material-edit.png",
   "generation": {
     "tool": "built-in image_gen",
     "screen": "stage5-screen-019",
@@ -30,17 +30,22 @@
     "prompt": "stage5-screen-019. One full opaque1298x1212 next-generation 2.5D game background. Image1 original composition; Image2 established cave lighting; Image3 metal finish. The white/silver flying mechanical skull craft in image1 is an independent BOSS (entity type89): REMOVE IT ENTIRELY and paint continuous distant blue-violet cave depth in its place. Do NOT draw any boss, craft, floating platform, weapon or creature. Keep original green steel cargo container floor strip along bottom at exact original y coordinate. Deep saturated navy blue and violet cave with dimensional recessed geology and restrained distant glows, coherent with key-screen light. No pure black void, gray haze, text, people, enemies, guns, HUD. No adding platforms, beams, islands or foreground rock masses. Keep original camera framing and all genuine terrain silhouettes."
   },
   "pending": [
-    "按原版轮廓初拆完成，背景16像素局部补画与边缘审看待修",
-    "缩略审看：远景误带关键屏岩台，需按AUDIT9编辑去除假平台；结构轮廓不变"
+    "新材质已按原版轮廓重拆；待16像素背景补画与接缝审看"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-019-delivery-check.json",
   "deliveryPassed": false,
   "defaultEnabled": false,
+  "materialEdit": {
+    "tool": "built-in image_gen",
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-f0dfa5f9-380b-497e-9378-89a9443eb866.png",
+    "prompt": "stage5-screen-019 MATERIAL AND LIGHTING EDIT. Image1 existing full scene to edit, image2 original STRUCTURAL OUTLINES ONLY, image3 approved modern cave depth/light reference, image4 steel material/render-quality reference. KEEP the original genuine steel container silhouettes, ground/platform heights and outer contours EXACTLY as image2. REMOVE ALL mossy floating islands copied into the background of image1; these are false platforms. Only genuine terrain is the low green cargo-container floor strip across bottom. Green cargo containers must remain steel with ribbed walkable metal tops, not stone or grass. Reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace the pixel ornaments. Colors are hue direction only: emerald enamel with material color variation, dimensional panels, bent bevel glints, varied rubbed metal, warm reflected light on tops and cool blue-violet shadow faces, contact occlusion. Do not trace original numbers or repeat decorative tiles. Recessed distant cave should have layered real geology, darker cooler distant planes and volumetric mist like image3, NO standable ledges or foreground islands behind containers. Near/distant parts same coherent light. Must look like a modern high-end 2.5D game, not sharpened pixel art. No text, UI, enemies, bosses, turrets, people. Opaque1298x1212.",
+    "audit": 9
+  },
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-019-full.png",
-    "fullSceneSha256": "8d2c25d60ae3b180970045910cbc35d3a38e4867560c3f89334abb4ba42dffbb",
+    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-019-material-edit.png",
+    "fullSceneSha256": "ebc4d1793080ebb8d877b92e11669e24c92d26e2bd8c32e3224a8977b9bb347e",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-native-solid-mask.png",
     "ownershipSha256": "a75fe2070474b33feb4d44fc62427248b6d8710e9c2e1c76ccebfef4ac3e8258",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-background-inpaint-mask.png",
@@ -50,20 +55,10 @@
     "colorExtension": true,
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 16,
-    "status": "待遮罩局部补画",
-    "maskProvenance": {
-      "classification": "人工确认钢箱及其顶面；008只取下方岩角/钢箱，020只取左端地板，排除独立Boss",
-      "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-      "rect": {
-        "x": 1288,
-        "y": 432,
-        "w": 240,
-        "h": 224
-      }
-    }
+    "status": "待遮罩局部补画"
   },
   "deliveryEvidence": {
-    "referenceMask": "assets/candidates/rom-foreground/stage-5/screen-019-native-solid-mask.png",
-    "candidateMask": "assets/candidates/rom-foreground/stage-5/screen-019-candidate-solid-mask.png"
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-native-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-candidate-solid-mask.png"
   }
 }
