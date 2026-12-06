@@ -13,7 +13,7 @@
   "fixedCandidates": [],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-7-observed.png",
-  "status": "完整画面候选；拆层补画否定待重绘",
+  "status": "待修：原图一次现代材质光影编辑已存，结构及分层待校正",
   "original": "assets/candidates/rom-foreground/stage-7/screen-001-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-7/screen-001-base.png",
   "coverage": 1,
@@ -22,7 +22,7 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-7-coverage.png",
   "layoutAgreement": 1,
-  "selected": "assets/candidates/rom-foreground/stage-7/screen-001-generated-1.png",
+  "selected": "assets/candidates/rom-foreground/stage-7/screen-001-modern-material-edit.png",
   "deliveryPassed": false,
   "defaultEnabled": false,
   "generation": {
@@ -49,22 +49,15 @@
       "notes": "split-parallax-review.png中0/±8/16像素检查发现重复前景，不能作为无缝远景交付。"
     }
   },
-  "layers": {
-    "foreground": "assets/candidates/rom-foreground/stage-7/screen-001-foreground.png",
-    "background": "assets/candidates/rom-foreground/stage-7/screen-001-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-7/screen-001-generated-1.png",
-    "fullSceneSha256": "0fb0820cbebbfcc2ecc5fd57956b17a8c2063a140a3892e5f6a9369e9b9b993f",
-    "ownershipMask": "assets/candidates/rom-foreground/stage-7/screen-001-native-ownership.png",
-    "ownershipSha256": "185479cd9be07e60799563da5c157371a7bc3c2ab8b9b642b8121d48adaa961d",
-    "inpaintMask": "assets/candidates/rom-foreground/stage-7/screen-001-background-inpaint-mask.png",
-    "inpaintNativePixels": 16,
-    "inpaintSource": "assets/candidates/rom-foreground/stage-7/screen-001-background-inpaint.png",
-    "featherNativePixels": 4,
-    "colorExtension": true,
-    "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 16,
-    "status": "首版遮挡带含重复前景，未通过视差审看；修正调用额度拒绝"
-  },
-  "generationBlocked": "HTTP 429 usage_limit_reached；详见generation-errors.json",
-  "deliveryCheck": "assets/candidates/rom-foreground/stage-7/screen-001-delivery-check.json"
+  "previousSelected": "assets/candidates/rom-foreground/stage-7/screen-001-generated-1.png",
+  "materialLightingEdit": {
+    "source": "assets/candidates/rom-foreground/stage-7/screen-001-generated-1.png",
+    "output": "assets/candidates/rom-foreground/stage-7/screen-001-modern-material-edit.png",
+    "sha256": "a2f14f786dacaf8d01630d0c3ebc54e9fc25defd5649314e0250ebca553269ac",
+    "edits": 1,
+    "key": "screen-006-modern-key.png",
+    "audit": 10,
+    "sourceWidth": 1300,
+    "sourceHeight": 1210
+  }
 }
