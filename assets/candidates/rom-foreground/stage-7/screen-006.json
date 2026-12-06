@@ -21,7 +21,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-7-observed.png",
-  "status": "待修：补画合成完成，视差仍有重影及落脚待校正",
+  "status": "待修：现代2.5D关键屏画法通过，结构及分层待校正",
   "original": "assets/candidates/rom-foreground/stage-7/screen-006-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-7/screen-006-base.png",
   "coverage": 1,
@@ -32,7 +32,7 @@
   "layoutAgreement": 1,
   "defaultEnabled": false,
   "deliveryPassed": false,
-  "selected": "assets/candidates/rom-foreground/stage-7/screen-006-aligned-b.png",
+  "selected": "assets/candidates/rom-foreground/stage-7/screen-006-modern-key.png",
   "generation": {
     "tool": "built-in image_gen (previous window B)",
     "cacheSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24699-bd99-7021-ba99-be4d7f2a6da5\\exec-58f86e49-c178-4056-9f9b-d59dce4d9f2e.png",
@@ -41,23 +41,6 @@
     "sourceWidth": 1298,
     "sourceHeight": 1212,
     "recovered": true
-  },
-  "deliveryCheck": "assets/candidates/rom-foreground/stage-7/screen-006-delivery-check.json",
-  "layers": {
-    "foreground": "assets/candidates/rom-foreground/stage-7/screen-006-foreground.png",
-    "background": "assets/candidates/rom-foreground/stage-7/screen-006-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-7/screen-006-aligned-b.png",
-    "fullSceneSha256": "c3fc1bdcd840d1354e7fc18af3fa8cf9737f1bc9c837f7ea3ea395061b0d53fe",
-    "ownershipMask": "assets/candidates/rom-foreground/stage-7/screen-006-native-ownership.png",
-    "ownershipSha256": "d5a983170457bd1ea0b36ac2a6200aaef4bc311024ee961197c0ab3cc72ca332",
-    "inpaintMask": "assets/candidates/rom-foreground/stage-7/screen-006-background-inpaint-mask.png",
-    "inpaintNativePixels": 16,
-    "inpaintSource": "assets/candidates/rom-foreground/stage-7/screen-006-background-inpaint-fit.png",
-    "featherNativePixels": 4,
-    "colorExtension": true,
-    "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 16,
-    "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
     "density": {
@@ -68,5 +51,16 @@
       "passed": false,
       "notes": "parallax-review-004-007-b.png：±8视差仍有细碎前景重影"
     }
+  },
+  "previousSelected": "assets/candidates/rom-foreground/stage-7/screen-006-aligned-b.png",
+  "materialLightingEdit": {
+    "source": "assets/candidates/rom-foreground/stage-7/screen-006-generated-1.png",
+    "output": "assets/candidates/rom-foreground/stage-7/screen-006-modern-key.png",
+    "sha256": "cd765bba4a79adb0dcc5644c72abb2f4c8b7f38fa113e451577ce33b2472ec5c",
+    "edits": 1,
+    "audit": 10,
+    "sourceWidth": 1298,
+    "sourceHeight": 1212,
+    "styleReview": "screen-006-modern-key-review.png：现代2.5D材质/体积/光影方向自检通过；结构及分层待校正"
   }
 }
