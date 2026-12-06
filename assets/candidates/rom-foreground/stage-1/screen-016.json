@@ -37,14 +37,14 @@
     "foliage": false,
     "notes": "原版为工业屋顶/暮色天空，无水、树冠或草丛，不凭空添加。"
   },
-  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-contour-corrected.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-repair-contour-corrected.png",
   "generation": {
     "tool": "built-in image_gen",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-fa2bc3d7-c493-4e9f-a021-6f836a27f196.png",
     "prompt": "stage1-screen-016. One full opaque1298x1212 modern high-end2.5D side-scrolling action-game scene. Image1 EXACT original layout, Image2 approved new stage lighting/material key, Image3 render-quality/material reference. Preserve every genuine ramp slope, walkable top, wall boundary, architectural block, red support frame and railing at the original positions, sizes and outer silhouettes. Original only determines STRUCTURE, not decorative patterns. Reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace the pixel ornaments. Reinforced concrete and worn steel with real thickness, bevels, microcracks, varied stains and joints, warm gold sunset grazing light, cool navy-blue shadow faces, ambient occlusion. Deep plum/navy dusk sky with natural volumetric orange/pink clouds and air perspective, no copied pixel cloud zigzags. Near and far generated together in one coherent light. Original black/empty areas are ONLY soft dark distant sky/very faint far industrial silhouettes, NEVER new near platforms, slopes or ground. Background architectural blocks remain visibly behind the main walking route, no invented climbable roofs. Keep existing red steel only where present; no extra structures. No repeating tile wallpaper or traced window glyphs. No trees, vines, foliage, water, new buildings, people, enemies, guns, Boss, HUD or text. Clearly independent weapon bodies get backing only. Same orthographic side view, no stretch or camera change. "
   },
   "pending": [
-    "坑底可见上表面与原ROM支撑线不符，末轮校准"
+    "坑底可见上表面仍与ROM支撑线不贴合，修图保留，下一轮只平移坑底材质校准"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-1/screen-016-delivery-check.json",
   "deliveryPassed": false,
@@ -57,15 +57,16 @@
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-background.png",
-    "fullScene": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-contour-corrected.png",
-    "fullSceneSha256": "94daa9363d8c13ba2b0448f72cff395632b5959631a53a44e637cfeec2c8dbf4",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-repair-contour-corrected.png",
+    "fullSceneSha256": "4ce2355999eabf157a53e580a8a180a198985543be880a60a7c2812edbfbf1bb",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-native-solid-mask.png",
     "ownershipSha256": "b4644a22ab6eb927017d09f5d0c4bdc28c195352910288fdcf077796a74617b3",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-background-inpaint-mask.png",
     "inpaintNativePixels": 16,
     "exteriorRepairNativePixels": 16,
-    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-background-inpaint.png",
-    "featherNativePixels": 4,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-repair-background.png",
+    "featherSourcePixels": 3,
+    "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 12,
@@ -80,19 +81,20 @@
     },
     "layerReview": {
       "passed": false,
-      "reviewer": "窗口A",
-      "notes": "已看原版/分层/12像素视差，背景补画不露黑或透明；坑底支撑线左段尚不贴合可见顶面"
+      "notes": "3源像素羽化已修；坑底落脚仍待校准"
     }
   },
   "footSupportReview": {
     "passed": false,
-    "guide": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-rom-collision-reference.png",
-    "preview": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-support-line-thumb.jpg",
-    "notes": "已叠加原ROM落脚线逐屏查看"
+    "preview": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-repair-support-thumb.jpg"
   },
   "emptySpaceReview": {
     "passed": true,
     "reviewer": "窗口A",
     "notes": "天空仅云光，原有远景构架保留；未添加近景平台。坑底按原版轮廓。"
+  },
+  "supportRepair": {
+    "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-support-repair.png",
+    "request": "assets\\candidates\\rom-foreground\\stage-1\\screen-016-support-repair-request.json"
   }
 }
