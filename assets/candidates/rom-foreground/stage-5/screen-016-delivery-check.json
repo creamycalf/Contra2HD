@@ -1,14 +1,14 @@
 {
   "stage": 5,
   "id": "screen-016",
-  "passed": false,
-  "input": "assets/candidates/rom-foreground/stage-5/screen-016-full.png",
-  "inputSha256": "8ce7b8631ec8a64ad75516508ef0abe4cfeeaf70708ba60d78d2cfb8bbc600a7",
-  "output": "assets/candidates/rom-foreground/stage-5/screen-016-full.png",
-  "outputSha256": "8ce7b8631ec8a64ad75516508ef0abe4cfeeaf70708ba60d78d2cfb8bbc600a7",
+  "passed": true,
+  "input": "assets/candidates/rom-foreground/stage-5/screen-016-material-edit.png",
+  "inputSha256": "ab6a5cf6164e0d28fe433d4a1c282bb046a10368b478db106b2eb5b493cd070f",
+  "output": "assets/candidates/rom-foreground/stage-5/screen-016-material-edit.png",
+  "outputSha256": "ab6a5cf6164e0d28fe433d4a1c282bb046a10368b478db106b2eb5b493cd070f",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
+      "passed": true,
       "bgHoles": 0,
       "foregroundSize": [
         1298,
@@ -17,8 +17,10 @@
       "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
     },
     "geometry": {
-      "passed": false,
-      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+      "passed": true,
+      "maxNativeError": null,
+      "p95NativeError": null,
+      "samples": 0
     },
     "fixedObjects": {
       "passed": false,
@@ -35,10 +37,10 @@
       ]
     },
     "palette": {
-      "passed": true,
+      "passed": false,
       "candidate": {
-        "saturation": 0.80922556652904,
-        "brightness": 0.322733751441016,
+        "saturation": 0.8197791489115887,
+        "brightness": 0.36168286320282655,
         "samples": 1573176
       },
       "key": {

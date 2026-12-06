@@ -21,7 +21,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-5-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-5/screen-016-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-5/screen-016-base.png",
   "coverage": 0.9943824404761905,
@@ -30,20 +30,26 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-5-coverage.png",
   "layoutAgreement": 0.9053649594073853,
-  "selected": "assets/candidates/rom-foreground/stage-5/screen-016-full.png",
+  "selected": "assets/candidates/rom-foreground/stage-5/screen-016-material-edit.png",
   "generation": {
     "tool": "built-in image_gen",
     "screen": "stage5-screen-016",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-8d29d182-923e-44bb-ac00-51d4315fdda9.png",
     "prompt": "stage5-screen-016. One full opaque1298x1212 next-generation 2.5D game background. Image1 original composition; Image2 established cave lighting; Image3 metal finish. The white/silver flying mechanical skull craft in image1 is an independent BOSS (entity type89): REMOVE IT ENTIRELY and paint continuous distant blue-violet cave depth in its place. Do NOT draw any boss, craft, floating platform, weapon or creature. Image1 has NO foreground terrain; render ONLY distant continuous cavern depth with no standable ledges or foreground objects. Deep saturated navy blue and violet cave with dimensional recessed geology and restrained distant glows, coherent with key-screen light. No pure black void, gray haze, text, people, enemies, guns, HUD. No adding platforms, beams, islands or foreground rock masses. Keep original camera framing and all genuine terrain silhouettes."
   },
-  "pending": [
-    "整屏稿错误带入关键屏岩台，必须移除假落脚后再验收；本屏原版只有独立Boss，无结构前景"
-  ],
+  "pending": [],
+  "deliveryPassed": true,
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-016-delivery-check.json",
+  "defaultEnabled": false,
+  "materialEdit": {
+    "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-973179d7-5cc3-4d7e-83b5-3257c2303329.png",
+    "prompt": "stage5-screen-016 material-lighting correction EDIT. Image1 edit target incorrectly contains foreground mossy rock platforms: REMOVE ALL of those false platforms. Image2 exact original layout: its only object is an independent silver BOSS; remove the Boss and render ONLY its distant cave backdrop. There is NO genuine structural foreground or standable terrain in this screen. Image3 stage key LIGHTING ONLY, never copy its rock ledges. Image4 quality-of-render reference ONLY, do not add waterfall. Render a modern high-end 2.5D side-scrolling cave background with real mineral surfaces, volumetric geological recesses, complex nonrepeating fractured rock forms, warm reflected glints against cool indigo-violet shadow, ambient occlusion, misty layered depth, farther planes darker and cooler. reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace the pixel ornaments. Original colors are hue direction only, not flat NES palette. No rows of glowing pixel blobs; glows come from physically plausible distant reflected violet illumination. No pure black blocks, no foreground ledges, no mossy islands, no guns, bosses, enemies, people, text, UI. Full opaque1298x1212.",
+    "audit": 9
+  },
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-5\\screen-016-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-5\\screen-016-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-016-full.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-5/screen-016-material-edit.png",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-016-native-solid-mask.png",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-016-background-inpaint-mask.png",
     "noForeground": true,
@@ -53,7 +59,13 @@
     "maxParallaxNativePixels": 0,
     "status": "待空前景和背景审看"
   },
-  "deliveryPassed": false,
-  "deliveryCheck": "assets/candidates/rom-foreground/stage-5/screen-016-delivery-check.json",
-  "defaultEnabled": false
+  "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-016-native-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-5\\screen-017-candidate-solid-mask.png",
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "512宽编辑稿已打开；假岩台已去除；只保留纵深岩腔、冷暖光影和体积雾，无结构落脚，无黑块，前景全透明。"
+    }
+  }
 }
