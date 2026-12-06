@@ -2,19 +2,17 @@
   "stage": 3,
   "id": "screen-002",
   "passed": false,
-  "input": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-full.png",
-  "inputSha256": "d048194ebf7aaf9b46cf1de878c8cf9e5a1e958613ab0a45be150d7768abf049",
-  "output": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-full.png",
-  "outputSha256": "d048194ebf7aaf9b46cf1de878c8cf9e5a1e958613ab0a45be150d7768abf049",
+  "input": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-audit16-unified.png",
+  "inputSha256": "aaf1b29f7c9c609f30140144264fbb0faa888f2ebb08309d579300f4689d3b9a",
+  "output": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-audit16-unified.png",
+  "outputSha256": "aaf1b29f7c9c609f30140144264fbb0faa888f2ebb08309d579300f4689d3b9a",
   "checks": {
     "holesAndLayers": {
       "passed": false,
-      "bgHoles": 0,
-      "foregroundSize": [
-        1298,
-        1212
-      ],
-      "reason": "Hash-bound visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
+      "opaqueBefore": 694773,
+      "opaqueAfter": 694773,
+      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
+      "layers": null
     },
     "geometry": {
       "passed": false,
@@ -65,16 +63,16 @@
     "palette": {
       "passed": true,
       "candidate": {
-        "saturation": 0.9612510979695428,
-        "brightness": 0.39637886271193723,
+        "saturation": 0.8312464788803327,
+        "brightness": 0.3021182252830223,
         "samples": 1573176
       },
       "key": {
-        "saturation": 0.9596009337144206,
-        "brightness": 0.4198106874497415,
+        "saturation": 0.8643243658612508,
+        "brightness": 0.2998338517804184,
         "samples": 1573176
       },
-      "keyPath": "assets/candidates/rom-foreground/stage-3/screen-000-full.png"
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-audit16-unified.png"
     },
     "density": {
       "passed": false,
