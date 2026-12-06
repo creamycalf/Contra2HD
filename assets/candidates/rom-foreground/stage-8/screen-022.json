@@ -1,0 +1,63 @@
+{
+  "id": "screen-022",
+  "stage": 8,
+  "frame": 85702,
+  "key": "8/16/2/3",
+  "rect": {
+    "x": 3330,
+    "y": 488,
+    "w": 240,
+    "h": 224
+  },
+  "view": "side",
+  "fixedCandidates": [
+    {
+      "type": 3,
+      "state": 2,
+      "code": 49,
+      "x": 3368,
+      "y": 663
+    },
+    {
+      "type": 3,
+      "state": 2,
+      "code": 52,
+      "x": 3384,
+      "y": 663
+    },
+    {
+      "type": 109,
+      "state": 2,
+      "code": 0,
+      "x": 3322,
+      "y": 616
+    }
+  ],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-8-observed.png",
+  "status": "待修：现代材质整屏已存，落脚校正及分层待完成",
+  "original": "assets/candidates/rom-foreground/stage-8/screen-022-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-8/screen-022-base.png",
+  "coverage": 1,
+  "previewEligible": false,
+  "attempts": 1,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-8-coverage.png",
+  "layoutAgreement": 0.5893415178571428,
+  "selected": "assets/candidates/rom-foreground/stage-8/screen-022-modern-scene.png",
+  "generation": {
+    "tool": "built-in image_gen",
+    "source": "assets/candidates/rom-foreground/stage-8/screen-022-modern-scene.png",
+    "sha256": "e302213aef272f81df49025818dd4a1b5aa697ddafafafbb991391da8e94b074",
+    "sourceWidth": 1298,
+    "sourceHeight": 1212,
+    "key": "screen-000-modern-key.png",
+    "specification": "一之二，原版只定布局，不定画法"
+  },
+  "deliveryEvidence": {
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    }
+  }
+}
