@@ -62,5 +62,23 @@
     "sourceWidth": 1298,
     "sourceHeight": 1212,
     "styleReview": "screen-006-modern-key-review.png：现代2.5D材质/体积/光影方向自检通过；结构及分层待校正"
-  }
+  },
+  "layers": {
+    "foreground": "assets/candidates/rom-foreground/stage-7/screen-006-foreground.png",
+    "background": "assets/candidates/rom-foreground/stage-7/screen-006-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-7/screen-006-modern-key.png",
+    "fullSceneSha256": "cd765bba4a79adb0dcc5644c72abb2f4c8b7f38fa113e451577ce33b2472ec5c",
+    "ownershipMask": "assets/candidates/rom-foreground/stage-7/screen-006-native-ownership.png",
+    "ownershipSha256": "d5a983170457bd1ea0b36ac2a6200aaef4bc311024ee961197c0ab3cc72ca332",
+    "inpaintMask": "assets/candidates/rom-foreground/stage-7/screen-006-background-inpaint-mask.png",
+    "inpaintNativePixels": 0,
+    "exteriorRepairNativePixels": 0,
+    "inpaintSource": null,
+    "featherNativePixels": 4,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 12,
+    "status": "待遮罩局部补画"
+  },
+  "deliveryCheck": "assets/candidates/rom-foreground/stage-7/screen-006-delivery-check.json"
 }
