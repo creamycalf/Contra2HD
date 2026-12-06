@@ -21,16 +21,25 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-7-observed.png",
-  "status": "未开始：额度拒绝，无生成图",
+  "status": "待修：已找回首稿，待落脚校正及拆层补画",
   "original": "assets/candidates/rom-foreground/stage-7/screen-007-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-7/screen-007-base.png",
-  "coverage": 1.0,
+  "coverage": 1,
   "previewEligible": false,
-  "attempts": 0,
+  "attempts": 1,
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-7-coverage.png",
   "layoutAgreement": 0.9468191964285714,
-  "generationBlocked": "HTTP 429 usage_limit_reached；详见generation-errors.json",
   "defaultEnabled": false,
-  "deliveryPassed": false
+  "deliveryPassed": false,
+  "selected": "assets/candidates/rom-foreground/stage-7/screen-007-generated-1.png",
+  "generation": {
+    "tool": "built-in image_gen (previous window B)",
+    "cacheSource": "C:\\Users\\lxx\\.codex\\generated_images\\01a24699-bd99-7021-ba99-be4d7f2a6da5\\exec-dd7ae0e1-c9c2-4b85-a58c-cec6dfa532dc.png",
+    "source": "assets/candidates/rom-foreground/stage-7/screen-007-generated-1.png",
+    "sha256": "c0b272b6b75eb65f27dceb3d8ed3380c2f96c2710964eeea0f5946db8c448e7a",
+    "sourceWidth": 1298,
+    "sourceHeight": 1212,
+    "recovered": true
+  }
 }
