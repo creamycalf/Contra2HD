@@ -1,0 +1,51 @@
+{
+  "id": "screen-015",
+  "stage": 7,
+  "frame": 73373,
+  "key": "7/0/15/3",
+  "rect": {
+    "x": 8,
+    "y": 2892,
+    "w": 240,
+    "h": 224
+  },
+  "view": "side",
+  "fixedCandidates": [
+    {
+      "type": 81,
+      "state": 2,
+      "code": 1,
+      "x": 120,
+      "y": 3102
+    }
+  ],
+  "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
+  "source": "output/whole-level-maps/physical-solo/stage-7-observed.png",
+  "status": "待修：首稿已存，待落脚校正及拆层补画",
+  "original": "assets/candidates/rom-foreground/stage-7/screen-015-rom.png",
+  "current": "output/fullscreen-art-bases-clean/stage-7/screen-015-base.png",
+  "coverage": 1,
+  "previewEligible": false,
+  "attempts": 0,
+  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-7-coverage.png",
+  "layoutAgreement": 1,
+  "selected": "assets/candidates/rom-foreground/stage-7/screen-015-generated-1.png",
+  "generation": {
+    "source": "assets/candidates/rom-foreground/stage-7/screen-015-generated-1.png",
+    "sha256": "a9594c94d11d5568140694ac8310a9d7bdfe06ebc070fa5648d899e43b8c708f",
+    "sourceWidth": 1298,
+    "sourceHeight": 1212,
+    "tool": "reuse recovered cave backdrop"
+  },
+  "deliveryEvidence": {
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    }
+  },
+  "reuse": {
+    "source": "recovered-0859f706.png",
+    "reason": "原版整屏纯黑无落脚线，复用深色洞穴填深处，不新增地形；检查无边界分支待处理"
+  }
+}
