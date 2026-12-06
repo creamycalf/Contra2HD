@@ -12,6 +12,8 @@ export function readPng(file){
 const stage=Number(process.argv[2]||2),root=`assets/candidates/rom-foreground/stage-${stage}`;
 fs.mkdirSync(root,{recursive:true});
 const source=`output/whole-level-maps/physical-solo/stage-${stage}-observed.png`,native=readPng(source);
+const coverageSource=`output/whole-level-maps/physical-solo/stage-${stage}-coverage.png`;
+const coverageMask=fs.existsSync(coverageSource)?readPng(coverageSource):null;
 let screens=JSON.parse(fs.readFileSync('output/fullscreen-art-bases-clean/inventory.json')).screens.filter(s=>s.stage===stage);
 // Stage 1 has no old HD viewport inventory. Reuse observed camera positions; never capture again.
 if(!screens.length && stage===1){
@@ -27,9 +29,9 @@ if(!screens.length && stage===1){
 
 for(const s of screens){
  if(fs.existsSync(`${root}/${s.id}.json`))continue;
- const {x,y,w,h}=s.rect,rgba=Buffer.alloc(w*h*4);let observed=0;
- for(let j=0;j<h;j++)for(let i=0;i<w;i++){const k=(j*w+i)*4,q=((y+j)*native.w+x+i)*4;if(x+i<native.w&&y+j<native.h){native.rgba.copy(rgba,k,q,q+4);if(rgba[k+3])observed++;}}
+ const {x,y,w,h}=s.rect,rgba=Buffer.alloc(w*h*4);let observed=0,foregroundAlpha=0;
+ for(let j=0;j<h;j++)for(let i=0;i<w;i++){const k=(j*w+i)*4,q=((y+j)*native.w+x+i)*4;if(x+i<native.w&&y+j<native.h){native.rgba.copy(rgba,k,q,q+4);if(rgba[k+3])foregroundAlpha++;if((coverageMask?.rgba[q+3]??rgba[k+3])>0)observed++;}}
  fs.writeFileSync(`${root}/${s.id}-rom.png`,encodePng(w,h,rgba));
- fs.writeFileSync(`${root}/${s.id}.json`,JSON.stringify({...s,source,original:`${root}/${s.id}-rom.png`,current:s.source,coverage:observed/(w*h),status:'未开始',previewEligible:false,attempts:0,scope:'ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.'},null,2)+'\n');
+ fs.writeFileSync(`${root}/${s.id}.json`,JSON.stringify({...s,source,original:`${root}/${s.id}-rom.png`,current:s.source,coverage:observed/(w*h),foregroundAlphaRatio:foregroundAlpha/(w*h),coverageSource,status:'未开始',previewEligible:false,attempts:0,scope:'ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. Generate one coherent near/far full scene, then split; original empty space is distant only. No gameplay changes.'},null,2)+'\n');
 }
 console.log(JSON.stringify({stage,screens:screens.length,root}));

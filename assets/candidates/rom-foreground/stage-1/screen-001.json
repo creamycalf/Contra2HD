@@ -1,0 +1,29 @@
+{
+  "stage": 1,
+  "id": "screen-001",
+  "frame": 481,
+  "rect": {
+    "x": 38,
+    "y": 688,
+    "w": 240,
+    "h": 224
+  },
+  "view": "side",
+  "fixedCandidates": [],
+  "source": "output/whole-level-maps/physical-solo/stage-1-observed.png",
+  "note": "Observed ROM camera crop; prior HD viewport unavailable. Current comparison uses ROM placeholder, not an old-HD capture.",
+  "original": "assets/candidates/rom-foreground/stage-1/screen-001-rom.png",
+  "current": "assets/candidates/rom-foreground/stage-1/screen-001-rom.png",
+  "coverage": 1.0,
+  "status": "未开始",
+  "previewEligible": false,
+  "attempts": 0,
+  "scope": "ROM structural outer contours only; generate near and far together, then split. Empty regions are distant only; no gameplay changes.",
+  "referenceCoverage": {
+    "source": "output/whole-level-maps/physical-solo/stage-1-coverage.png",
+    "observedRatio": 1.0,
+    "note": "完整观测"
+  },
+  "foregroundAlphaRatio": 0.4207403273809524,
+  "coverageSource": "output/whole-level-maps/physical-solo/stage-1-coverage.png"
+}
