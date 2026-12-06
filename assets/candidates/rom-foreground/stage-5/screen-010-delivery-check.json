@@ -1,0 +1,73 @@
+{
+  "stage": 5,
+  "id": "screen-010",
+  "passed": false,
+  "input": "assets/candidates/rom-foreground/stage-5/screen-010-full.png",
+  "inputSha256": "74db5f986f4428045a6d65552bddbc77d6e1d22728006df165966a6c78f06a8d",
+  "output": "assets/candidates/rom-foreground/stage-5/screen-010-full.png",
+  "outputSha256": "74db5f986f4428045a6d65552bddbc77d6e1d22728006df165966a6c78f06a8d",
+  "checks": {
+    "holesAndLayers": {
+      "passed": false,
+      "opaqueBefore": 1091656,
+      "opaqueAfter": 1091656,
+      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
+      "layers": null
+    },
+    "geometry": {
+      "passed": false,
+      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+    },
+    "fixedObjects": {
+      "passed": false,
+      "reason": "Hash-bound visual review of fixed-object backing required",
+      "ranges": [],
+      "fixedCandidates": [
+        {
+          "type": 3,
+          "state": 2,
+          "code": 32,
+          "x": 703,
+          "y": 289
+        },
+        {
+          "type": 88,
+          "state": 3,
+          "code": 0,
+          "x": 664,
+          "y": 328
+        }
+      ]
+    },
+    "palette": {
+      "passed": true,
+      "candidate": {
+        "saturation": 0.6929435239385198,
+        "brightness": 0.3179073640163175,
+        "samples": 1573176
+      },
+      "key": {
+        "saturation": 0.726582834556242,
+        "brightness": 0.29500178332925875,
+        "samples": 1573176
+      },
+      "keyPath": "assets/candidates/rom-foreground/stage-5/screen-000-full.png"
+    },
+    "density": {
+      "passed": false,
+      "effectiveDensity": 0,
+      "canvasDensity": 5.408333333333333,
+      "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
+    },
+    "comparison": {
+      "passed": true,
+      "path": "assets/candidates/rom-foreground/stage-5/screen-010-delivery-comparison.png",
+      "columns": [
+        "ROM",
+        "CURRENT",
+        "NEW"
+      ]
+    }
+  },
+  "defaultEnabled": false
+}
