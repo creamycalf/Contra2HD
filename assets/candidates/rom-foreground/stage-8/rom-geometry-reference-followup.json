@@ -1,0 +1,115 @@
+{
+  "stage": 8,
+  "files": [
+    "output/masks/stage-8/mask.json",
+    "output/masks/stage-8/collision-codes.bin",
+    "public/hdpack/candidates/terrain/landing-contours.json",
+    "output/whole-level-maps/physical-solo/stage-8-frames.json"
+  ],
+  "reason": "应复用已存在ROM碰撞/落脚曲线，不能依据画稿颜色猜碰撞；源是256行逻辑布局，观测画稿是240行相机坐标，不能直接按rect裁剪。",
+  "mappingSamples": [
+    {
+      "id": "screen-004",
+      "rect": {
+        "x": 834,
+        "y": 728,
+        "w": 240,
+        "h": 224
+      },
+      "nearestObservation": {
+        "frame": 79441,
+        "cameraX": 828,
+        "cameraY": 720,
+        "mapY": 3,
+        "yScreen": 3,
+        "scroll": [
+          60,
+          0
+        ],
+        "accepted": 224,
+        "sourceTransforms": [
+          "828:768"
+        ]
+      },
+      "note": "nearest仅定位线索，非同帧映射证据；部分sourceTransforms两组，须逐扫描线确定，禁止任选一组冒充精确对应"
+    },
+    {
+      "id": "screen-005",
+      "rect": {
+        "x": 1042,
+        "y": 653,
+        "w": 240,
+        "h": 224
+      },
+      "nearestObservation": {
+        "frame": 79761,
+        "cameraX": 1035,
+        "cameraY": 645,
+        "mapY": 2,
+        "yScreen": 2,
+        "scroll": [
+          11,
+          165
+        ],
+        "accepted": 224,
+        "sourceTransforms": [
+          "1035:677",
+          "1035:693"
+        ]
+      },
+      "note": "nearest仅定位线索，非同帧映射证据；部分sourceTransforms两组，须逐扫描线确定，禁止任选一组冒充精确对应"
+    },
+    {
+      "id": "screen-006",
+      "rect": {
+        "x": 1195,
+        "y": 570,
+        "w": 240,
+        "h": 224
+      },
+      "nearestObservation": {
+        "frame": 79921,
+        "cameraX": 1183,
+        "cameraY": 572,
+        "mapY": 2,
+        "yScreen": 2,
+        "scroll": [
+          159,
+          92
+        ],
+        "accepted": 224,
+        "sourceTransforms": [
+          "1183:604",
+          "1183:620"
+        ]
+      },
+      "note": "nearest仅定位线索，非同帧映射证据；部分sourceTransforms两组，须逐扫描线确定，禁止任选一组冒充精确对应"
+    },
+    {
+      "id": "screen-007",
+      "rect": {
+        "x": 1250,
+        "y": 552,
+        "w": 240,
+        "h": 224
+      },
+      "nearestObservation": {
+        "frame": 79985,
+        "cameraX": 1244,
+        "cameraY": 544,
+        "mapY": 2,
+        "yScreen": 2,
+        "scroll": [
+          220,
+          64
+        ],
+        "accepted": 224,
+        "sourceTransforms": [
+          "1244:576",
+          "1244:592"
+        ]
+      },
+      "note": "nearest仅定位线索，非同帧映射证据；部分sourceTransforms两组，须逐扫描线确定，禁止任选一组冒充精确对应"
+    }
+  ]
+}
