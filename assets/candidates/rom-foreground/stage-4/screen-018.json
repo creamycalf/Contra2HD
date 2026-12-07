@@ -55,11 +55,12 @@
     "inpaintNativePixels": 16,
     "exteriorRepairNativePixels": 16,
     "inpaintSource": "assets\\candidates\\rom-foreground\\stage-4\\screen-018-background-inpaint.png",
-    "featherNativePixels": 4,
+    "featherSourcePixels": 3,
+    "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 12,
-    "status": "待接缝和补画审看"
+    "status": "候选；背景补画及接缝已离线审看"
   },
   "deliveryEvidence": {
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-018-native-solid-mask.png",
@@ -71,7 +72,7 @@
     "layerReview": {
       "passed": true,
       "reviewer": "窗口A",
-      "notes": "已看原版/分层/12像素视差，原有墙界/台面保持，后墙不露底，无黑白边或重复平台"
+      "notes": "改为3源像素羽化，整关表待复核；未改源图/轮廓/背景补画；本轮实际20屏分层表与世界坐标长图已复核，3源像素羽化、背景16补画/最大12视差，未改原版碰撞"
     }
   },
   "emptySpaceReview": {
