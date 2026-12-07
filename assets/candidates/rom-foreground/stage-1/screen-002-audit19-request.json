@@ -1,0 +1,11 @@
+{
+  "tool": "built-in image_gen",
+  "target": "screen-002",
+  "references": [
+    "screen-002-contour-corrected.png",
+    "screen-001-contour-corrected.png"
+  ],
+  "brief": "局部编辑左64原版像素的混凝土地面/墙面纹理接缝，保留y146落脚和结构，向001材质衔接；其他不变",
+  "output": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-audit19-edge-edit.png",
+  "status": "待局部审看"
+}

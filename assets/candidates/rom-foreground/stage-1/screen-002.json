@@ -37,7 +37,7 @@
     "foliage": false,
     "notes": "原版为工业屋顶/暮色天空，无水、树冠或草丛，不凭空添加。"
   },
-  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-contour-corrected.png",
+  "selected": "assets/candidates/rom-foreground/stage-1/screen-002-audit19-edge-local.png",
   "generation": {
     "tool": "built-in image_gen",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-48ddd5c5-10ca-476f-aac3-2e49437b0dcd.png",
@@ -46,7 +46,7 @@
   },
   "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-1/screen-002-delivery-check.json",
-  "deliveryPassed": true,
+  "deliveryPassed": false,
   "defaultEnabled": false,
   "contourCorrection": {
     "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-full.png",
@@ -54,20 +54,21 @@
     "method": "原ROM落脚区域和可见上表面轮廓，原版空区只用恢复背景"
   },
   "layers": {
-    "foreground": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-foreground.png",
-    "background": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-background.png",
-    "fullScene": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-contour-corrected.png",
-    "fullSceneSha256": "2c8b53a30c851c7f0762ead73073f8e78432ef2f3e5d7da6a6c4b8e82f3277ab",
-    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-native-solid-mask.png",
+    "foreground": "assets/candidates/rom-foreground/stage-1/screen-002-foreground.png",
+    "background": "assets/candidates/rom-foreground/stage-1/screen-002-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-1/screen-002-audit19-edge-local.png",
+    "fullSceneSha256": "fc77be1e47e60c714d12b96ae103a1ebaf469a02d6f0449581640aabb3006ca8",
+    "ownershipMask": "assets/candidates/rom-foreground/stage-1/screen-002-native-solid-mask.png",
     "ownershipSha256": "1e4fc5a1e656daed2ed9f0bd33952cdb7dbd8dc1decbcda4e7b526b093bc2fd7",
-    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-background-inpaint-mask.png",
+    "inpaintMask": "assets/candidates/rom-foreground/stage-1/screen-002-background-inpaint-mask.png",
     "inpaintNativePixels": 16,
     "exteriorRepairNativePixels": 16,
-    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-background-inpaint.png",
-    "featherNativePixels": 4,
+    "inpaintSource": "assets/candidates/rom-foreground/stage-1/screen-002-background.png",
+    "featherSourcePixels": 3,
+    "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
-    "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 12,
+    "parallaxRatio": 0,
+    "maxParallaxNativePixels": 0,
     "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
@@ -93,5 +94,19 @@
     "passed": true,
     "reviewer": "窗口A",
     "notes": "天空仅云光，原有远景构架保留；未添加近景平台。坑底按原版轮廓。"
+  },
+  "audit19": {
+    "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-contour-corrected.png",
+    "edgeEdit": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-audit19-edge-local.png",
+    "regionNative": [
+      0,
+      146,
+      64,
+      78
+    ],
+    "method": "图像模型局部编辑；只采用左缘地面/墙体，末8像素渐退，其余源像素保持",
+    "floorNativeY": 146,
+    "worldFootY": 864,
+    "runtime": "待B16:9同位置复拍"
   }
 }

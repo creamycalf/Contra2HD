@@ -74,10 +74,10 @@
       },
       "far": "/hdpack/scenes/stage-1-preview-b/screen-002-far.png",
       "near": "/hdpack/scenes/stage-1-preview-b/screen-002-near.png",
-      "farSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-background.png",
-      "nearSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-contour-corrected.png",
-      "fullSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-contour-corrected.png",
+      "farSource": "assets/candidates/rom-foreground/stage-1/screen-002-background.png",
+      "nearSource": "assets/candidates/rom-foreground/stage-1/screen-002-foreground.png",
+      "source": "assets/candidates/rom-foreground/stage-1/screen-002-audit19-edge-local.png",
+      "fullSource": "assets/candidates/rom-foreground/stage-1/screen-002-audit19-edge-local.png",
       "sourceFrame": 673,
       "mandatoryChecksPassed": true,
       "precisionBlocking": false,
@@ -85,7 +85,21 @@
       "animationReady": false,
       "trialAftercare": [],
       "foliageMode": "occlusion-only",
-      "fixedSceneSource": null
+      "fixedSceneSource": null,
+      "audit19": {
+        "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-contour-corrected.png",
+        "edgeEdit": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-audit19-edge-local.png",
+        "regionNative": [
+          0,
+          146,
+          64,
+          78
+        ],
+        "method": "图像模型局部编辑；只采用左缘地面/墙体，末8像素渐退，其余源像素保持",
+        "floorNativeY": 146,
+        "worldFootY": 864,
+        "runtime": "待B16:9同位置复拍"
+      }
     },
     {
       "id": "screen-003",

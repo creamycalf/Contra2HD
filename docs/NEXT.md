@@ -1,5 +1,6 @@
 # 窗口A进度
 日期：2026-12-07
+AUDIT18/19处理中：先1后3；1关002左缘地面/墙体已局部模型编辑，世界落脚864不动，零视差新源已交B；宽屏延伸/旧图清除/同帧16:9复拍由B执行。
 已处理AUDIT第17条窗口A分工：第3关016新暗绿棕榈、019/021/023褐灰岩统一已交；第1关4缺屏补齐。
 试玩交付：stage-3/integration-manifest.json全26屏、stage-4全20屏、stage-1全18屏；各自farSource/nearSource为最新本地文件，B复制接入。
 stage-3及stage-1清单trialReady=true/stageReady=true，excludedScreens=[]；精确检查只记录，不阻断试玩；默认关闭、视差0。
