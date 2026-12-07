@@ -1,14 +1,14 @@
 {
   "stage": 4,
   "id": "screen-013",
-  "passed": false,
-  "input": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-native-lines-preserved.png",
-  "inputSha256": "595d1f11d56932b3e4dc5264460f357e5607bd00a83ff79c100851e67521aa85",
-  "output": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-native-lines-preserved.png",
-  "outputSha256": "595d1f11d56932b3e4dc5264460f357e5607bd00a83ff79c100851e67521aa85",
+  "passed": true,
+  "input": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-background-clean-corrected.png",
+  "inputSha256": "6a137f7fbef42ace16b3ab9338bc3c89b358f127d8ea40f2485fca0d841d6456",
+  "output": "assets\\candidates\\rom-foreground\\stage-4\\screen-013-background-clean-corrected.png",
+  "outputSha256": "6a137f7fbef42ace16b3ab9338bc3c89b358f127d8ea40f2485fca0d841d6456",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
+      "passed": true,
       "bgHoles": 0,
       "foregroundSize": [
         1298,
@@ -86,10 +86,10 @@
       ]
     },
     "palette": {
-      "passed": true,
+      "passed": false,
       "candidate": {
-        "saturation": 0.8427086409354236,
-        "brightness": 0.184911237882732,
+        "saturation": 0.8448089420294913,
+        "brightness": 0.14748791678707052,
         "samples": 1573176
       },
       "key": {
