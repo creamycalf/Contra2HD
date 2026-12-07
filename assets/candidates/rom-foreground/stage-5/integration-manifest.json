@@ -9,7 +9,7 @@
   "availableMaxParallaxNativePixels": 12,
   "stageReady": true,
   "consumerContract": "兼容B第3关manifest：screens[].id/rect/far/near/source/sourceFrame；farSource/nearSource供B复制到其public新目录，A不写public或接入代码。初次接入零视差。",
-  "fallbackPolicy": "本清单不含待修屏。stageReady=false时优先整关保留旧图；是否接入由B实机关卡检查决定。",
+  "fallbackPolicy": "单屏限时小修，精确指标不阻断试玩，不因个别屏整关回退；B实机按2原版像素观感确认",
   "excludedScreens": [],
   "screens": [
     {
@@ -369,5 +369,9 @@
       "sourceSha256": "0d91548baef9715a903d414779d797cc5ce1d64f33c588a4aa2775371495f249",
       "mandatoryChecksPassed": true
     }
-  ]
+  ],
+  "trialReady": true,
+  "gameplayValidated": false,
+  "precisionBlocking": false,
+  "releaseGate": "AUDIT17试玩"
 }

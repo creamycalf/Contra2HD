@@ -5,37 +5,9 @@
   "coordinateSpace": "native-camera",
   "parallaxRatio": 0,
   "maxParallaxNativePixels": 0,
-  "stageReady": false,
-  "status": "004/005连续地板两项必检通过；其余墙界/深坑待复核，B仍保留整关旧图",
+  "stageReady": true,
+  "status": "17屏静态整屏供B最后顺序试玩；精确墙界/深坑细节试玩后再修",
   "screens": [
-    {
-      "id": "screen-004",
-      "rect": {
-        "x": 8,
-        "y": 2302,
-        "w": 240,
-        "h": 224
-      },
-      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-material-rgba.png",
-      "sourceFrame": 14133,
-      "view": "overhead",
-      "mandatoryChecksPassed": true
-    },
-    {
-      "id": "screen-005",
-      "rect": {
-        "x": 8,
-        "y": 2109,
-        "w": 240,
-        "h": 224
-      },
-      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-005-material-rgba.png",
-      "sourceFrame": 14350,
-      "view": "overhead",
-      "mandatoryChecksPassed": true
-    }
-  ],
-  "excludedScreens": [
     {
       "id": "screen-000",
       "rect": {
@@ -50,7 +22,10 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-000-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-001",
@@ -66,7 +41,10 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-001-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-002",
@@ -82,7 +60,10 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-002-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-003",
@@ -98,7 +79,42 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-003-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
+    },
+    {
+      "id": "screen-004",
+      "rect": {
+        "x": 8,
+        "y": 2302,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-material-rgba.png",
+      "sourceFrame": 14133,
+      "view": "overhead",
+      "mandatoryChecksPassed": true,
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-004-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
+    },
+    {
+      "id": "screen-005",
+      "rect": {
+        "x": 8,
+        "y": 2109,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-005-material-rgba.png",
+      "sourceFrame": 14350,
+      "view": "overhead",
+      "mandatoryChecksPassed": true,
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-005-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-006",
@@ -114,7 +130,10 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-006-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-007",
@@ -130,7 +149,10 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-007-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-008",
@@ -146,7 +168,10 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-008-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-009",
@@ -162,7 +187,10 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-009-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-010",
@@ -178,7 +206,10 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-010-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-011",
@@ -194,7 +225,10 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-011-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-012",
@@ -210,7 +244,10 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-012-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-013",
@@ -226,7 +263,10 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-013-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-014",
@@ -242,7 +282,10 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-014-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-015",
@@ -258,7 +301,10 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-015-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     },
     {
       "id": "screen-016",
@@ -274,7 +320,21 @@
       "mandatoryChecksPassed": false,
       "pending": [
         "材质图已存，行走边界与深坑必检待复核"
-      ]
+      ],
+      "full": "/hdpack/scenes/stage-2-preview-b/screen-016-full.png",
+      "precisionBlocking": false,
+      "trialAftercare": "试玩后再修：精确墙界/深坑细缝；B实机不明显悬空/陷地，2像素门槛"
     }
-  ]
+  ],
+  "excludedScreens": [],
+  "trialReady": true,
+  "gameplayValidated": false,
+  "precisionBlocking": false,
+  "releaseGate": "AUDIT17试玩",
+  "styleReview": {
+    "status": "passed",
+    "worldMap": "assets\\candidates\\rom-foreground\\stage-2\\audit17-world-full-review.png",
+    "thumbnail": "assets\\candidates\\rom-foreground\\stage-2\\audit17-world-thumbnail.jpg",
+    "scope": "试玩世界长图自查：蓝/绿金属区沿原版色相过渡，体积/磨损/光照基调一致；源图全不透明，无明显纯黑方孔或黑边，精确墙界试玩后再修"
+  }
 }
