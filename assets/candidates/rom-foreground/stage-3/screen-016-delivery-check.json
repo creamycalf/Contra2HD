@@ -2,21 +2,25 @@
   "stage": 3,
   "id": "screen-016",
   "passed": false,
-  "input": "assets/candidates/rom-foreground/stage-3/screen-016-full.png",
-  "inputSha256": "ea0fd63675cb34ca86e54e12719b4c166af9bdde8217624c5426acd55b3c82eb",
-  "output": "assets/candidates/rom-foreground/stage-3/screen-016-full.png",
-  "outputSha256": "ea0fd63675cb34ca86e54e12719b4c166af9bdde8217624c5426acd55b3c82eb",
+  "input": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-corrected.png",
+  "inputSha256": "40050a7629d922873c3d17498676b9b6c8623e2df47647f2bb4e9361b3f31744",
+  "output": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-corrected.png",
+  "outputSha256": "40050a7629d922873c3d17498676b9b6c8623e2df47647f2bb4e9361b3f31744",
   "checks": {
     "holesAndLayers": {
       "passed": false,
-      "opaqueBefore": 1025332,
-      "opaqueAfter": 1025332,
-      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
-      "layers": null
+      "bgHoles": 0,
+      "foregroundSize": [
+        1298,
+        1212
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
     },
     "geometry": {
-      "passed": false,
-      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+      "passed": true,
+      "maxNativeError": 0,
+      "p95NativeError": 0,
+      "samples": 5418
     },
     "fixedObjects": {
       "passed": false,
@@ -56,20 +60,20 @@
     "palette": {
       "passed": true,
       "candidate": {
-        "saturation": 0.9195617680303066,
-        "brightness": 0.3722868572998693,
+        "saturation": 0.9272392896666894,
+        "brightness": 0.3893612791005437,
         "samples": 1573176
       },
       "key": {
-        "saturation": 0.9596009337144206,
-        "brightness": 0.4198106874497415,
+        "saturation": 0.8729420273527574,
+        "brightness": 0.3245173196290337,
         "samples": 1573176
       },
-      "keyPath": "assets/candidates/rom-foreground/stage-3/screen-000-full.png"
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-terrain-corrected.png"
     },
     "density": {
-      "passed": false,
-      "effectiveDensity": 0,
+      "passed": true,
+      "effectiveDensity": 5.408333333333333,
       "canvasDensity": 5.408333333333333,
       "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
     },

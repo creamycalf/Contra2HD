@@ -62,38 +62,29 @@
     ],
     "brief": "Full opaque same-light jungle, preserve exact ROM palms/pond/cliff shapes, rich blue water, remove fixed guns, no pixel art."
   },
-  "selected": "assets/candidates/rom-foreground/stage-3/screen-016-full.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-corrected.png",
   "pending": [
-    "拆层已导出；落脚线及16像素背景补画、接缝仍待修"
+    "原版短桥缺失，待修"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-016-delivery-check.json",
   "defaultEnabled": false,
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-3/screen-016-full.png",
-    "fullSceneSha256": "ea0fd63675cb34ca86e54e12719b4c166af9bdde8217624c5426acd55b3c82eb",
-    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-native-solid-mask.png",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-corrected.png",
+    "fullSceneSha256": "40050a7629d922873c3d17498676b9b6c8623e2df47647f2bb4e9361b3f31744",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-solid-mask.png",
     "ownershipSha256": "e03443215d166a50cff6fbfa21eabe69bc16b223f37797b44758fcfc3b62f0fc",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-background-inpaint-mask.png",
-    "inpaintNativePixels": 0,
-    "inpaintSource": null,
-    "featherNativePixels": 4,
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-background-normalized.png",
+    "featherSourcePixels": 3,
+    "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
     "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 16,
-    "status": "待遮罩局部补画",
-    "maskProvenance": {
-      "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-      "rect": {
-        "x": 3330,
-        "y": 8,
-        "w": 240,
-        "h": 224
-      },
-      "classification": "ROM alpha, palms excluded above native grass band",
-      "reviewStatus": "待轮廓和固定对象复核"
-    }
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
   },
   "dynamicAssetPreparation": {
     "foliage": true,
@@ -106,5 +97,17 @@
     "fixedScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-fixed-scene.png",
     "foliageReconstructed": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-foliage-reconstructed.png",
     "fixedBackStatus": "16像素叶后补画及复合表已审；无明显黑白边/露底"
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-candidate-solid-mask.png",
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": false,
+      "notes": "原版短桥缺失，待修"
+    }
   }
 }
