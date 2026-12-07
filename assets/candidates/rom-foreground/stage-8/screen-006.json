@@ -49,7 +49,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-8-observed.png",
-  "status": "待修：按新画法一次材质光影编辑已存，待结构/分层校正",
+  "status": "待修：空洞/分层审看通过；精确落脚仍未核验",
   "original": "assets/candidates/rom-foreground/stage-8/screen-006-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-8/screen-006-base.png",
   "coverage": 0.9965773809523809,
@@ -58,7 +58,7 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-8-coverage.png",
   "layoutAgreement": 0.9671121397640735,
-  "selected": "assets/candidates/rom-foreground/stage-8/screen-006-modern-material-edit.png",
+  "selected": "assets/candidates/rom-foreground/stage-8/screen-006-edge-final.png",
   "generation": {
     "tool": "built-in image_gen",
     "source": "assets/candidates/rom-foreground/stage-8/screen-006-generated-1.png",
@@ -70,6 +70,11 @@
     "density": {
       "sourceWidth": 1298,
       "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口B",
+      "notes": "005-007-parallax-review.png：0/±12有效区域已看，隐藏背景连续不透明，无明显黑白边/重复骨桥；精确落脚仍待原版坐标对应核验。"
     }
   },
   "previousSelected": "assets/candidates/rom-foreground/stage-8/screen-006-generated-1.png",
@@ -85,19 +90,40 @@
   "layers": {
     "foreground": "assets/candidates/rom-foreground/stage-8/screen-006-foreground.png",
     "background": "assets/candidates/rom-foreground/stage-8/screen-006-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-8/screen-006-modern-material-edit.png",
-    "fullSceneSha256": "83a2b284736b04c8fe89a504877ec463300486b46b65d889fd73b221021eb905",
-    "ownershipMask": "assets/candidates/rom-foreground/stage-8/screen-006-native-ownership.png",
-    "ownershipSha256": "4567d8abd4076910ef1581de33bfdeb71cb63814546b19bf45f25c42534e534e",
+    "fullScene": "assets/candidates/rom-foreground/stage-8/screen-006-edge-final.png",
+    "fullSceneSha256": "58e53680cb8696c121c78b6840a05d956a0d83a1950c4eed7cc350980c5052be",
+    "ownershipMask": "assets/candidates/rom-foreground/stage-8/screen-006-structural-ownership.png",
+    "ownershipSha256": "04f1da4a5c01c172526e9337e730349513e8826ddb20f4c7854713080576ae9a",
     "inpaintMask": "assets/candidates/rom-foreground/stage-8/screen-006-background-inpaint-mask.png",
-    "inpaintNativePixels": 0,
-    "inpaintSource": null,
-    "featherNativePixels": 4,
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets/candidates/rom-foreground/stage-8/screen-006-hidden-backing-fit.png",
+    "featherSourcePixels": 3,
+    "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
     "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 16,
-    "status": "待遮罩局部补画"
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
   },
   "deliveryCheck": "assets/candidates/rom-foreground/stage-8/screen-006-delivery-check.json",
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "contourCorrection": {
+    "source": "原现代材质原图",
+    "background": "assets/candidates/rom-foreground/stage-8/screen-006-hidden-backing.png",
+    "method": "原版骨桥实体蒙版保留；同张原现代图骨质像素就近扩色修边，不推断碰撞、不用网格变形；待边缘局部重绘",
+    "extendedPixels": 210923,
+    "maxNativeExtension": 16,
+    "status": "待边缘带重绘与实图审看"
+  },
+  "edgeRepair": {
+    "source": "assets/candidates/rom-foreground/stage-8/screen-006-contour-corrected.png",
+    "edit": "assets/candidates/rom-foreground/stage-8/screen-006-edge-repaint.png",
+    "output": "assets/candidates/rom-foreground/stage-8/screen-006-edge-final.png",
+    "outsideBandLocked": true,
+    "status": "待实际合成审看"
+  },
+  "structuralMaskReview": {
+    "status": "外轮廓草稿，不作为精确落脚通过证据",
+    "method": "原版品红骨桥的内部装饰空隙仅用于材质外轮廓草拟；不可按此推断碰撞。已找到output/masks/stage-8 ROM collision及landing-contours，需先解决逻辑256行/相机240行的源坐标映射"
+  }
 }
