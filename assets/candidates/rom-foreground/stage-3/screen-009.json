@@ -49,7 +49,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-3/screen-009-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-009-base.png",
   "coverage": 1,
@@ -59,7 +59,7 @@
   "coverageSource": "output/whole-level-maps/physical-solo/stage-3-coverage.png",
   "layoutAgreement": 0.8101748511904762,
   "generatedFull": "assets/candidates/rom-foreground/stage-3/screen-009-full.png",
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "generation": {
     "tool": "built-in image_gen",
     "references": [
@@ -69,10 +69,8 @@
     ],
     "brief": "Full opaque same-light jungle, preserve exact ROM palms/pond/cliff shapes, rich blue water, remove fixed guns, no pixel art."
   },
-  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-audit16-unified.png",
-  "pending": [
-    "统一图已存，待分层/落脚复核"
-  ],
+  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-terrain-corrected.png",
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-009-delivery-check.json",
   "defaultEnabled": false,
   "dynamicAssetPreparation": {
@@ -97,5 +95,40 @@
   "audit16": {
     "phase": "统一稿已保存",
     "request": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-audit16-request.json"
+  },
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-background.png",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-terrain-corrected.png",
+    "fullSceneSha256": "c13096f25a8c3d1d13a664c3e378b6bb29aa3e7d1d5f4ddb79c860913e6a1e80",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-terrain-solid-mask.png",
+    "ownershipSha256": "1b20df9340ac4a978cacb40b634a8ef3977fb95d2db15e7b44036b859375eef5",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-background-inpaint-mask.png",
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-terrain-background-normalized.png",
+    "featherSourcePixels": 3,
+    "featherNativePixels": 0.5546995377503852,
+    "colorExtension": true,
+    "parallaxRatio": 0.25,
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-terrain-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-candidate-solid-mask.png",
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "已看原版/分层/12像素视差：草地轮廓一致，补画连续，无露底/黑白边/重复地面"
+    }
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "notes": "原版空区仅原有树木和远景，不添近平台"
   }
 }
