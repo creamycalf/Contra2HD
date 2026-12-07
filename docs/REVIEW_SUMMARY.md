@@ -6,7 +6,7 @@
 
 | 关卡 | 当前进展 | 当前 / 新版对比 |
 |---|---|---|
-| 1 | AUDIT17：18屏全量试玩交付，4坑底已补、012/017浮条已清，012天空霓虹线删除；自查：试玩长图光照/材质一致，无明显纯黑孔/黑边。坑底底侧和细缝试玩后再修，B实机落脚待验证。踩坑清单已核对 | [试玩整关](../assets/candidates/rom-foreground/stage-1/audit17-world-thumbnail.jpg) / [18屏分层](../assets/candidates/rom-foreground/stage-1/audit17-contact-sheet.jpg) |
+| 1 | AUDIT22整关母图候选：连续晚霞一整层，建筑源RGB/近景落脚材质保留，楼体下方缺画区补侧墙；竖向开场从同一母图裁出，排除旧独立天空补块。自查：长图已看，最终实机由B一次复拍；新远景密度如实记清单，非最终画质验收。踩坑清单已核对 | [整关母图](../assets/candidates/rom-foreground/stage-1/audit22-world-final-thumb.jpg) / [16:9世界框](../assets/candidates/rom-foreground/stage-1/audit22-world-16x9-frames-thumb.jpg) |
 | 2 | AUDIT17：17屏现代金属整屏静态试玩交付，清单不再排除精确墙界待修屏；自查：世界长图蓝/绿区按原版过渡，材质/磨损/体积基调一致，源图全不透明，无明显纯黑孔/黑边。墙界/深坑细缝试玩后再修；坦克Boss由B独立接入，实机待验。踩坑清单已核对 | [试玩长图](../assets/candidates/rom-foreground/stage-2/audit17-world-thumbnail.jpg) / [17屏](../assets/candidates/rom-foreground/stage-2/audit17-contact-sheet.jpg) |
 | 3 | AUDIT17：全26屏试玩交付，016暗绿棕榈、018岩台及019/021/023褐灰岩统一；视差0，叶片/水遮罩供静态遮挡；自查：试玩整关绿/青雾和材质基调可接，无明显纯黑孔/黑边，前段棕榈形态重复/窄岸/精确细缝试玩后再修，B实机落脚待验证。踩坑清单已核对 | [试玩整关](../assets/candidates/rom-foreground/stage-3/audit17-world-thumbnail.jpg) / [26屏分层](../assets/candidates/rom-foreground/stage-3/audit17-contact-sheet.jpg) |
 | 4 | 20/20屏两项必检通过；004假横架已删，013~015细线原生保留（局部密度1），017四块台面按ROM参考独立平移/等比缩放，格栅误入近景已剔除。全关3源像素羽化、16补画/最大12视差；世界长图画法/亮度/金属材质基本一致。清单stageReady=true，候选默认关闭，交B试玩，未安装。踩坑清单已核对 | [20屏分层表](../assets/candidates/rom-foreground/stage-4/contact-sheet.jpg) / [世界长图](../assets/candidates/rom-foreground/stage-4/world-thumbnail.jpg) / [017对照](../assets/candidates/rom-foreground/stage-4/screen-017-platforms-aligned-review-thumb.jpg) |

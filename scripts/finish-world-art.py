@@ -11,12 +11,12 @@ for e in mf['screens']:
   q=e['rect'];im=Image.open(f).convert('L').resize((q['w'],q['h']),Image.Resampling.NEAREST);layer=Image.new('L',(W,H));layer.paste(im,(q['x']-r['x'],q['y']-r['y']));geo=ImageChops.lighter(geo,layer)
 protected=np.array(geo)>128;final=raw.copy();fill=Image.open(d/'audit22-world-edit.png').convert('RGB').resize(size,Image.Resampling.LANCZOS);missing=Image.fromarray(unknown.astype('uint8')*255).resize(size,Image.Resampling.NEAREST);final.paste(fill,(0,0),missing)
 if stage==1:
- matte=np.array(Image.open(d/'audit22-world-sky-matte.png').convert('L').resize((W,H),Image.Resampling.NEAREST));black=(matte<128)&~unknown;visited=black&protected;queue=deque(np.flatnonzero(visited.ravel()).tolist());flat=black.ravel();v=visited.ravel()
- while queue:
-  j=queue.popleft();y,x=divmod(j,W)
-  for k in ([j-1] if x else [])+([j+1] if x+1<W else [])+([j-W] if y else [])+([j+W] if y+1<H else []):
-   if flat[k] and not v[k]:v[k]=True;queue.append(k)
- sky=(~visited)&~unknown&~protected;sm=Image.fromarray(sky.astype('uint8')*255).resize(size,Image.Resampling.NEAREST);skyfile=d/'audit22-sky-continuous.png';skyim=Image.open(skyfile).convert('RGB').resize(size,Image.Resampling.LANCZOS);final.paste(skyim,(0,0),sm);sm.save(d/'audit22-sky-world-mask.png');c['skyLayer']=dict(source=str(skyfile),worldRect=r,mask=str(d/'audit22-sky-world-mask.png'),method='one continuous panorama across entire world, original architecture foreground preserved',effectiveDensity=Image.open(skyfile).width/W)
+ alpha=np.array(Image.open(d/'audit22-architecture-cutout.png').convert('RGBA').getchannel('A').resize((W,H),Image.Resampling.LANCZOS));arch=alpha>16
+ ground=np.full(W,np.nan)
+ for x in range(W):
+  rows=np.flatnonzero(protected[:,x])
+  if len(rows):ground[x]=rows[0]
+ good=np.flatnonzero(np.isfinite(ground));ground=np.interp(np.arange(W),good,ground[good]);sky=(~arch)&~protected&((~unknown)|(np.arange(H)[:,None]<ground[None,:]));sm=Image.fromarray(sky.astype('uint8')*255).resize(size,Image.Resampling.NEAREST);skyfile=d/'audit22-sky-continuous.png';skyim=Image.open(skyfile).convert('RGB').resize(size,Image.Resampling.LANCZOS);final.paste(skyim,(0,0),sm);sm.save(d/'audit22-sky-world-mask.png');c['skyLayer']=dict(source=str(skyfile),worldRect=r,mask=str(d/'audit22-sky-world-mask.png'),method='one continuous panorama across original sky AND missing sky; architecture alpha protected; no per-screen sky rectangles',effectiveDensity=Image.open(skyfile).width/W)
 # Preserve exact source RGB for all originally-owned collision material.
 final.paste(raw,(0,0),geo.resize(size,Image.Resampling.NEAREST));f=d/'audit22-world-final.png';final.save(f);c['source']=str(f);c['status']='candidate world master; B offline16:9 review then one game replay';c['noGeometryChanges']=True;c['grayVoidFillDensity']=Image.open(d/'audit22-world-edit.png').width/W;c['precisionBlocking']=False
 if stage==1:

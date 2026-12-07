@@ -1,0 +1,216 @@
+{
+  "audit": 22,
+  "stage": 1,
+  "worldRect": {
+    "x": -120,
+    "y": 120,
+    "w": 3559,
+    "h": 934
+  },
+  "density": 5,
+  "source": "assets\\candidates\\rom-foreground\\stage-1\\audit22-world-final.png",
+  "coverage": "assets\\candidates\\rom-foreground\\stage-1\\audit22-world-coverage.png",
+  "method": "one world canvas, single-owner minimum-error seam, no crossfade of different structures; exact screen rects unchanged",
+  "screens": [
+    {
+      "id": "screen-000",
+      "rect": {
+        "x": 8,
+        "y": 488,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-001",
+      "rect": {
+        "x": 38,
+        "y": 688,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-002",
+      "rect": {
+        "x": 230,
+        "y": 718,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-003",
+      "rect": {
+        "x": 422,
+        "y": 718,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-004",
+      "rect": {
+        "x": 614,
+        "y": 718,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-005",
+      "rect": {
+        "x": 806,
+        "y": 684,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-006",
+      "rect": {
+        "x": 1008,
+        "y": 584,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-007",
+      "rect": {
+        "x": 1200,
+        "y": 584,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-008",
+      "rect": {
+        "x": 1402,
+        "y": 521,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-009",
+      "rect": {
+        "x": 1606,
+        "y": 472,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-010",
+      "rect": {
+        "x": 1798,
+        "y": 458,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-011",
+      "rect": {
+        "x": 1991,
+        "y": 392,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-012",
+      "rect": {
+        "x": 2183,
+        "y": 344,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-013",
+      "rect": {
+        "x": 2386,
+        "y": 344,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-014",
+      "rect": {
+        "x": 2590,
+        "y": 318,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-015",
+      "rect": {
+        "x": 2791,
+        "y": 233,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-016",
+      "rect": {
+        "x": 2991,
+        "y": 232,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-017",
+      "rect": {
+        "x": 3071,
+        "y": 232,
+        "w": 240,
+        "h": 224
+      }
+    }
+  ],
+  "status": "candidate world master; B offline16:9 review then one game replay",
+  "skyLayer": {
+    "source": "assets\\candidates\\rom-foreground\\stage-1\\audit22-sky-continuous.png",
+    "worldRect": {
+      "x": -120,
+      "y": 120,
+      "w": 3559,
+      "h": 934
+    },
+    "mask": "assets\\candidates\\rom-foreground\\stage-1\\audit22-sky-world-mask.png",
+    "method": "one continuous panorama across original sky AND missing sky; architecture alpha protected; no per-screen sky rectangles",
+    "effectiveDensity": 0.6094408541725204
+  },
+  "noGeometryChanges": true,
+  "grayVoidFillDensity": 0.609721831975274,
+  "precisionBlocking": false,
+  "verticalSegment": {
+    "source": "assets\\candidates\\rom-foreground\\stage-1\\audit22-opening-vertical.png",
+    "worldRect": {
+      "x": -120,
+      "y": 360,
+      "w": 566,
+      "h": 694
+    },
+    "density": 5
+  },
+  "review": {
+    "status": "offline candidate reviewed",
+    "wholeMap": "assets\\candidates\\rom-foreground\\stage-1\\audit22-world-final-thumb.jpg",
+    "frameOverlay": "assets\\candidates\\rom-foreground\\stage-1\\audit22-world-16x9-frames.png",
+    "notes": "全世界单一晚霞；保留原始近景轮廓/实体RGB；主长图及竖向开场来自同一母图，无独立天空块；B最终游戏内复拍待做"
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "brief": "整世界拼图统一连续晚霞和灰区建筑侧墙；结构透明分割只作天空替换mask，原图建筑RGB保留",
+    "architectureMask": "四个重叠世界区域提取，仅合并alpha不采用模型重画的建筑RGB",
+    "knownLimit": "新远景/缺画填充有效密度按grayVoidFillDensity/skyLayer.effectiveDensity记录，未将插值当作高清；后续清晰度可再提高，不阻断本轮试玩"
+  }
+}

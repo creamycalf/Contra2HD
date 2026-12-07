@@ -31,12 +31,7 @@ def add(p,extension=False):
  mask=Image.fromarray(take.astype("uint8")*255).resize((w*scale,h*scale),Image.Resampling.NEAREST);src=src.resize((w*scale,h*scale),Image.Resampling.LANCZOS);world.paste(src,(x*scale,y*scale),mask);old[take]=small[take];valid[y:y+h,x:x+w]|=take;coverage.paste(255,(x*scale,y*scale,(x+w)*scale,(y+h)*scale),mask)
 for e in screens:add(e)
 for e in ext:add(e,True)
-# Existing painted end buffers only outside real screen coverage.
-for name,sid in ([('opening','screen-000'),('landing','screen-001'),('end','screen-017')] if stage==1 else [('opening','screen-000'),('ending','screen-025')] if stage==3 else []):
- f=Path(f"public/hdpack/scenes/stage-{stage}-preview-b/seam-repair/{name}-outpaint.png")
- if f.exists():
-  r=next(p['rect'] for p in screens if p['id']==sid);er=dict(x=r['x']-120,y=r['y']-112,w=480,h=448)
-  if er['x']>=x0 and er['y']>=y0 and er['x']+480<=x1 and er['y']+448<=y1:add(dict(rect=er,source=str(f)),True)
+# Legacy independent B extension patches are deliberately excluded from this master.
 world.save(d/"audit22-world-raw.png");coverage.save(d/"audit22-world-coverage.png");preview=world.copy();preview.thumbnail((4096,4096));preview.save(d/"audit22-world-layout.png");thumb=world.copy();thumb.thumbnail((768,1200));thumb.save(d/"audit22-world-thumb.jpg",quality=93)
 contract=dict(audit=22,stage=stage,worldRect=dict(x=x0,y=y0,w=W,h=H),density=scale,source=str(d/"audit22-world-raw.png"),coverage=str(d/"audit22-world-coverage.png"),method="one world canvas, single-owner minimum-error seam, no crossfade of different structures; exact screen rects unchanged",screens=[dict(id=p['id'],rect=p['rect']) for p in screens],status="raw assembled; unified sky/fill pending" )
 (d/"world-delivery-audit22.json").write_text(json.dumps(contract,ensure_ascii=False,indent=2)+"\n",encoding="utf-8");print(stage,contract['worldRect'],world.size,flush=True)
