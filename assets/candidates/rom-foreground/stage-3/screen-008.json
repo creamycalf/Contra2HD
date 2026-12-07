@@ -158,8 +158,8 @@
     "featherSourcePixels": 3,
     "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
-    "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 12,
+    "parallaxRatio": 0,
+    "maxParallaxNativePixels": 0,
     "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
@@ -182,5 +182,11 @@
   "terrainRestoration": {
     "request": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-terrain-background-request.json",
     "featherSourcePixels": 3
+  },
+  "trialReview": {
+    "status": "ready-for-gameplay",
+    "gate": "AUDIT17:统一画法/无明显黑洞黑边/由B原版输入走关看2像素观感",
+    "precisionBlocking": false,
+    "parallaxRatio": 0
   }
 }
