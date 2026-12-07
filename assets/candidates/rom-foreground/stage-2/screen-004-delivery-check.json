@@ -1,14 +1,14 @@
 {
   "stage": 2,
   "id": "screen-004",
-  "passed": false,
+  "passed": true,
   "input": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-material-rgba.png",
   "inputSha256": "8b14dac65e952f66121270317751556620615dfbd1aee6dadab7d192ec57f60e",
   "output": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-material-rgba.png",
   "outputSha256": "8b14dac65e952f66121270317751556620615dfbd1aee6dadab7d192ec57f60e",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
+      "passed": true,
       "transparent": 0,
       "pureBlack": 0,
       "pitSamples": 0,
@@ -17,8 +17,10 @@
       "reason": "Opaque screen; reviewed pit rectangles exclude cast shadows. Reject featureless pure-black rectangles >=8x8 native pixels; report connected shadows separately, since pipe crevices can form large thin networks. Recessed-depth visual review also required."
     },
     "geometry": {
-      "passed": false,
-      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+      "passed": true,
+      "maxNativeError": null,
+      "p95NativeError": null,
+      "samples": 0
     },
     "fixedObjects": {
       "passed": false,

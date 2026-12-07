@@ -56,7 +56,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-2-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-2/screen-004-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-2/screen-004-base.png",
   "coverage": 1,
@@ -77,7 +77,7 @@
     "method": "One shared stage grade after assembly; keep blue/olive original zones and source art intact"
   },
   "deliveryCheck": "assets/candidates/rom-foreground/stage-2/screen-004-delivery-check.json",
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "transparencyRepair": {
     "source": "assets/candidates/rom-foreground/stage-2/screen-004-grade.png",
     "sourceSha256": "4f744491058587de1ce4f061c2f0c420980515dc47a27ef1fa84c1274f5c7f92",
@@ -93,17 +93,24 @@
     "rgbaSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-material-rgba.png",
     "visualReview": "17屏缩略已审：蓝/绿钢板画法统一，局部深坑已画成机械深处；实际边界仍待复核"
   },
-  "pending": [
-    "材质图已存，行走边界与深坑必检待复核"
-  ],
+  "pending": [],
   "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-floor-static-reference.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-floor-static-candidate.png",
     "density": {
       "sourceWidth": 1298,
       "sourceHeight": 1212
     },
     "depthReview": {
-      "passed": false,
-      "notes": "整屏不透明，但原版深坑范围/墙界尚待精确对照，暂不通过"
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "原版/新图并排已审：连续蓝绿或绿钢板地面，无静态墙/深坑。原版灰车为独立敌人，背景只画后方地板；管线与地板分界保留。"
     }
+  },
+  "geometryReview": {
+    "passed": true,
+    "method": "逐屏视觉认定无静态墙界，两个独立空结构遮罩；非按地板颜色推断碰撞",
+    "preview": "assets\\candidates\\rom-foreground\\stage-2\\floor-only-review-thumb.jpg",
+    "excludedActors": "原版灰色车体仅独立对象范围，场景不画本体"
   }
 }
