@@ -1,0 +1,343 @@
+{
+  "stage": 3,
+  "enabled": false,
+  "coordinateSpace": "native-camera",
+  "parallaxRatio": 0,
+  "maxParallaxNativePixels": 0,
+  "stageReady": false,
+  "styleReview": {
+    "status": "needs-review",
+    "reason": "统一图已存；7屏地形必须项未过，保留整关旧图"
+  },
+  "screens": [
+    {
+      "id": "screen-000",
+      "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-000-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-000-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-terrain-corrected.png",
+      "sourceFrame": 21345
+    },
+    {
+      "id": "screen-001",
+      "rect": {
+        "x": 210,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-001-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-001-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-terrain-corrected.png",
+      "sourceFrame": 21658
+    },
+    {
+      "id": "screen-002",
+      "rect": {
+        "x": 418,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-002-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-002-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-terrain-corrected.png",
+      "sourceFrame": 21866
+    },
+    {
+      "id": "screen-003",
+      "rect": {
+        "x": 626,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-003-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-003-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-terrain-corrected.png",
+      "sourceFrame": 22154
+    },
+    {
+      "id": "screen-004",
+      "rect": {
+        "x": 834,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-004-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-004-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-terrain-corrected.png",
+      "sourceFrame": 22474
+    },
+    {
+      "id": "screen-005",
+      "rect": {
+        "x": 1042,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-005-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-005-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-terrain-corrected.png",
+      "sourceFrame": 22682
+    },
+    {
+      "id": "screen-006",
+      "rect": {
+        "x": 1250,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-006-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-006-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-terrain-corrected.png",
+      "sourceFrame": 22890
+    },
+    {
+      "id": "screen-007",
+      "rect": {
+        "x": 1458,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-007-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-007-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-terrain-corrected.png",
+      "sourceFrame": 23319
+    },
+    {
+      "id": "screen-008",
+      "rect": {
+        "x": 1666,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-008-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-008-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-terrain-corrected.png",
+      "sourceFrame": 23752
+    },
+    {
+      "id": "screen-014",
+      "rect": {
+        "x": 2914,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-014-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-014-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-014-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-014-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-014-terrain-corrected.png",
+      "sourceFrame": 25153
+    },
+    {
+      "id": "screen-015",
+      "rect": {
+        "x": 3122,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-015-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-015-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-015-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-015-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-015-terrain-corrected.png",
+      "sourceFrame": 25365
+    },
+    {
+      "id": "screen-017",
+      "rect": {
+        "x": 3538,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-017-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-017-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-corrected.png",
+      "sourceFrame": 25885
+    },
+    {
+      "id": "screen-019",
+      "rect": {
+        "x": 3954,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-019-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-019-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-audit16-contour-corrected.png",
+      "sourceFrame": 27986
+    },
+    {
+      "id": "screen-020",
+      "rect": {
+        "x": 4162,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-020-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-020-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-audit16-contour-corrected.png",
+      "sourceFrame": 28194
+    },
+    {
+      "id": "screen-021",
+      "rect": {
+        "x": 4370,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-021-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-021-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-021-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-021-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-021-audit16-contour-corrected.png",
+      "sourceFrame": 28402
+    },
+    {
+      "id": "screen-022",
+      "rect": {
+        "x": 4578,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-022-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-022-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-022-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-022-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-022-audit16-contour-corrected.png",
+      "sourceFrame": 28610
+    },
+    {
+      "id": "screen-023",
+      "rect": {
+        "x": 4786,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-023-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-023-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-audit16-contour-corrected.png",
+      "sourceFrame": 28818
+    },
+    {
+      "id": "screen-024",
+      "rect": {
+        "x": 4872,
+        "y": 194,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-024-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-024-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-audit16-contour-corrected.png",
+      "sourceFrame": 29205
+    },
+    {
+      "id": "screen-025",
+      "rect": {
+        "x": 4872,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-preview-b/screen-025-far.png",
+      "near": "/hdpack/scenes/stage-3-preview-b/screen-025-near.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-audit16-contour-corrected.png",
+      "sourceFrame": 32785
+    }
+  ],
+  "excludedScreens": [
+    {
+      "id": "screen-009",
+      "reason": [
+        "原版窄前岸/侧岸在高清层中仍不完整，局部岸线修图保留待末轮"
+      ]
+    },
+    {
+      "id": "screen-010",
+      "reason": [
+        "原版窄前岸/侧岸在高清层中仍不完整，局部岸线修图保留待末轮"
+      ]
+    },
+    {
+      "id": "screen-011",
+      "reason": [
+        "原版窄前岸/侧岸在高清层中仍不完整，局部岸线修图保留待末轮"
+      ]
+    },
+    {
+      "id": "screen-012",
+      "reason": [
+        "原版窄前岸/侧岸在高清层中仍不完整，局部岸线修图保留待末轮"
+      ]
+    },
+    {
+      "id": "screen-013",
+      "reason": [
+        "原版窄前岸/侧岸在高清层中仍不完整，局部岸线修图保留待末轮"
+      ]
+    },
+    {
+      "id": "screen-016",
+      "reason": [
+        "原版短桥缺失，待修"
+      ]
+    },
+    {
+      "id": "screen-018",
+      "reason": [
+        "岩台顶面及接缝仍待校准"
+      ]
+    }
+  ]
+}
