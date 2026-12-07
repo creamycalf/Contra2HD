@@ -724,8 +724,9 @@
   ],
   "audit": 17,
   "worldMaster": {
-    "contract": "assets\\candidates\\rom-foreground\\stage-3\\world-delivery-audit22.json",
-    "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
+    "audit": 23,
+    "contract": "assets\\candidates\\rom-foreground\\stage-3\\world-delivery-audit23.json",
+    "source": "assets\\candidates\\rom-foreground\\stage-3\\audit23-world-final.png",
     "rect": {
       "x": -120,
       "y": -104,
@@ -733,6 +734,6 @@
       "h": 634
     },
     "density": 5,
-    "audit": 22
+    "revision": "audit23-stage3-watermouth-continuous"
   }
 }

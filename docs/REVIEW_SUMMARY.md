@@ -33,3 +33,5 @@ AUDIT22第4关后续：已在同一世界图上对竖向接缝的32原生像素�
 AUDIT22第1关最终更新：revision=audit22-continuous-sky-facade-final；原未知楼体下方统一为连续立面，未采用自动填画产生的水面/额外台阶；4个坑背墙用同一立面补成凹槽，平台顶沿及坑底原像素恢复。[最终四位置离线16:9](../assets/candidates/rom-foreground/stage-1/audit22-offline-focus-thumb.jpg)。第3关母图已交，4已覆盖路线色调候选、7/8只读检查均已交；B安装/构建与最终游戏复拍尚未替代为A结论。
 
 AUDIT23第1关：母图1249墙体与8737坑背墙/右柱按邻接建筑材质重画，轮廓2原生像素带保护；单一世界天空橙黄降低并向紫红统一。[四位置离线16:9](../assets/candidates/rom-foreground/stage-1/audit23-offline-focus-thumb.jpg)。revision=audit23-stage1-material-sky-unified，B导入/复拍待做。
+
+AUDIT23第3关：在同一世界母图上，把桥下方形水口接成有深度的湿岩河道并跨过旧图下边界，近景/桥岸外扩2原生像素保护，落脚不变。[25885离线16:9](../assets/candidates/rom-foreground/stage-3/audit23-watermouth-offline16x9-thumb.jpg)。revision=audit23-stage3-watermouth-continuous，B导入/复拍待做。
