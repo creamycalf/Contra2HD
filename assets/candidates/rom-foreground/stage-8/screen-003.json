@@ -49,7 +49,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-8-observed.png",
-  "status": "待修：一次现代材质光影编辑完成，结构/分层待校正",
+  "status": "待修：隐藏背景已补/边缘带一轮已修，合成仍有实际平台缺口；不反复修改",
   "original": "assets/candidates/rom-foreground/stage-8/screen-003-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-8/screen-003-base.png",
   "coverage": 1,
@@ -58,11 +58,16 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-8-coverage.png",
   "layoutAgreement": 0.9739955357142858,
-  "selected": "assets/candidates/rom-foreground/stage-8/screen-003-modern-material-edit.png",
+  "selected": "assets/candidates/rom-foreground/stage-8/screen-003-contour-edge-fixed.png",
   "deliveryEvidence": {
     "density": {
       "sourceWidth": 1298,
       "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": false,
+      "reviewer": "窗口B",
+      "notes": "fixed-layer-first-four-review.png：000下沿和002斜坡平台缺口明显；001/003仍有边缘细碎；未作为无缝交付"
     }
   },
   "deliveryPassed": false,
@@ -77,20 +82,42 @@
   "layers": {
     "foreground": "assets/candidates/rom-foreground/stage-8/screen-003-foreground.png",
     "background": "assets/candidates/rom-foreground/stage-8/screen-003-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-8/screen-003-modern-material-edit.png",
-    "fullSceneSha256": "afcde4b7878be8100cbbb43a8e29164a4619ab0d0923a5a014ac8f8da445f686",
-    "ownershipMask": "assets/candidates/rom-foreground/stage-8/screen-003-native-ownership.png",
-    "ownershipSha256": "f616911010ad6694aad86b39b7e6b533b7e376b14bc2856a61295d790fd1750d",
+    "fullScene": "assets/candidates/rom-foreground/stage-8/screen-003-contour-edge-fixed.png",
+    "fullSceneSha256": "1730a9b53fbdcdd68e953541006ddcb4bd3121913ca5f81c3c7250f865ef06b1",
+    "ownershipMask": "assets/candidates/rom-foreground/stage-8/screen-003-structural-ownership.png",
+    "ownershipSha256": "050a501aba78ff40d7150e5f22013db25b8d5ff1c6362e536b74c7afbae79536",
     "inpaintMask": "assets/candidates/rom-foreground/stage-8/screen-003-background-inpaint-mask.png",
-    "inpaintNativePixels": 0,
-    "exteriorRepairNativePixels": 0,
-    "inpaintSource": null,
-    "featherNativePixels": 4,
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets/candidates/rom-foreground/stage-8/screen-003-hidden-backing-fit.png",
+    "featherSourcePixels": 3,
+    "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 12,
-    "status": "待遮罩局部补画"
+    "status": "待接缝和补画审看"
   },
   "deliveryCheck": "assets/candidates/rom-foreground/stage-8/screen-003-delivery-check.json",
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "structuralMaskReview": {
+    "method": "原版材质身份：品红骨桥/外壳为前景，蓝绿触须为远景；只保留骨桥外轮廓，围闭黑色装饰花纹填实；不是碰撞推断",
+    "status": "待并排外轮廓审看，不自动当作几何通过"
+  },
+  "contourRepair": {
+    "source": "assets/candidates/rom-foreground/stage-8/screen-003-split-composite.png",
+    "edgeEdit": "assets/candidates/rom-foreground/stage-8/screen-003-edge-edit.png",
+    "selected": "assets/candidates/rom-foreground/stage-8/screen-003-contour-edge-fixed.png",
+    "changedBandPixels": 1282195,
+    "outsideBandLocked": true,
+    "status": "视觉审看失败：source/material与原版轮廓不一致，剪切不能补足；须下一轮明确整条平台实体轮廓后再用原图局部编辑"
+  },
+  "hiddenBackgroundRepair": {
+    "source": "assets/candidates/rom-foreground/stage-8/screen-003-modern-material-edit.png",
+    "background": "assets/candidates/rom-foreground/stage-8/screen-003-hidden-backing.png",
+    "sha256": "9b43b38c483cc8bd390a4276ad13f4a223f7b7d0cc1335b23e8a48bb06e5985c",
+    "edge": "assets/candidates/rom-foreground/stage-8/screen-003-edge-edit.png",
+    "edgeSha256": "2dbca15520212dd76567907ed06c879de61ad6b0f451c24f1bfeecee1f42fa07",
+    "review": "assets/candidates/rom-foreground/stage-8/fixed-layer-first-four-review.png",
+    "attempts": 1
+  }
 }
