@@ -1,14 +1,14 @@
 {
   "stage": 3,
   "id": "screen-010",
-  "passed": true,
+  "passed": false,
   "input": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-terrain-corrected.png",
   "inputSha256": "3d8b9162d1416384d3407650825724a14f8455d5d5befc59b1ddc19c7814e4ea",
   "output": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-terrain-corrected.png",
   "outputSha256": "3d8b9162d1416384d3407650825724a14f8455d5d5befc59b1ddc19c7814e4ea",
   "checks": {
     "holesAndLayers": {
-      "passed": true,
+      "passed": false,
       "bgHoles": 0,
       "foregroundSize": [
         1298,
