@@ -1,0 +1,7 @@
+{
+  "audit": 23,
+  "tool": "built-in image_gen",
+  "brief": "1249斜坡下方/8737坑墙与右柱材质局部重绘，轮廓2像素保护，单一世界天空橙黄压向紫红",
+  "worldMaster": "world-delivery-audit23.json",
+  "review": "offline only; runtime/build by B"
+}

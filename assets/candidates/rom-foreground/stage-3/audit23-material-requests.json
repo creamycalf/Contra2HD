@@ -1,0 +1,7 @@
+{
+  "audit": 23,
+  "tool": "built-in image_gen",
+  "brief": "桥下水口与下方旧图边缘接成自然河道，只采用非实体水/远景，桥岸原RGB加2像素保护",
+  "worldMaster": "world-delivery-audit23.json",
+  "review": "offline only; runtime/build by B"
+}

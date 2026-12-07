@@ -177,7 +177,7 @@
   ],
   "status": "candidate world master; B offline16:9 review then one game replay",
   "skyLayer": {
-    "source": "assets\\candidates\\rom-foreground\\stage-1\\audit22-sky-continuous.png",
+    "source": "assets\\candidates\\rom-foreground\\stage-1\\audit23-sky-continuous.png",
     "worldRect": {
       "x": -120,
       "y": 120,
@@ -186,7 +186,9 @@
     },
     "mask": "assets\\candidates\\rom-foreground\\stage-1\\audit22-sky-world-mask.png",
     "method": "one continuous panorama across original sky AND missing sky; architecture alpha protected; no per-screen sky rectangles",
-    "effectiveDensity": 0.6094408541725204
+    "effectiveDensity": 0.6094408541725204,
+    "previousSource": "assets\\candidates\\rom-foreground\\stage-1\\audit22-sky-continuous.png",
+    "renderPolicy": "already composited into23 master; same world placement only, no old orange sky overlay"
   },
   "noGeometryChanges": true,
   "grayVoidFillDensity": 0.609721831975274,
@@ -262,7 +264,8 @@
       "h": 934
     },
     "method": "one vertical factory-sidewall layer; no new floors/stairs/water; below-floor unknown regions only",
-    "effectiveDensity": 0.6139364990165777
+    "effectiveDensity": 0.6139364990165777,
+    "referenceOnly": true
   },
   "pitBackwalls": [
     {
