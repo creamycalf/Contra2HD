@@ -63,7 +63,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-8-observed.png",
-  "status": "待修：一次现代材质光影编辑完成，结构/分层待校正",
+  "status": "待修：材质缺口21像素，超边缘带，暂留原现代稿为底",
   "original": "assets/candidates/rom-foreground/stage-8/screen-004-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-8/screen-004-base.png",
   "coverage": 1,
@@ -72,7 +72,7 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-8-coverage.png",
   "layoutAgreement": 0.9582217261904762,
-  "selected": "assets/candidates/rom-foreground/stage-8/screen-004-modern-material-edit.png",
+  "selected": "assets/candidates/rom-foreground/stage-8/screen-004-contour-corrected.png",
   "generation": {
     "tool": "built-in image_gen",
     "source": "assets/candidates/rom-foreground/stage-8/screen-004-generated-1.png",
@@ -84,6 +84,11 @@
     "density": {
       "sourceWidth": 1298,
       "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": false,
+      "reviewer": "窗口B",
+      "notes": "004材质缺口最大21原生像素，超16修边范围，保留待修，不对同屏反复补图"
     }
   },
   "previousSelected": "assets/candidates/rom-foreground/stage-8/screen-004-generated-1.png",
@@ -98,20 +103,33 @@
   "layers": {
     "foreground": "assets/candidates/rom-foreground/stage-8/screen-004-foreground.png",
     "background": "assets/candidates/rom-foreground/stage-8/screen-004-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-8/screen-004-modern-material-edit.png",
-    "fullSceneSha256": "2c2ca927e48c18468dc2d253c30807a9ca5b01fec55cefb8c137ce25b8333a3d",
-    "ownershipMask": "assets/candidates/rom-foreground/stage-8/screen-004-native-ownership.png",
-    "ownershipSha256": "2614230417a74e9aaf74919aaf2910ca859fce9a01009023134eeb78b63c1963",
+    "fullScene": "assets/candidates/rom-foreground/stage-8/screen-004-contour-corrected.png",
+    "fullSceneSha256": "34f4f9fde276ec8abf9afb231ffdcab706af6c850ec514fb18cd2afd3d093edf",
+    "ownershipMask": "assets/candidates/rom-foreground/stage-8/screen-004-structural-ownership.png",
+    "ownershipSha256": "772dff0a396f992d9aef9fb6ecc08fa3821591cad03dc81a92f81b8cf26c59d0",
     "inpaintMask": "assets/candidates/rom-foreground/stage-8/screen-004-background-inpaint-mask.png",
-    "inpaintNativePixels": 0,
-    "exteriorRepairNativePixels": 0,
-    "inpaintSource": null,
-    "featherNativePixels": 4,
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets/candidates/rom-foreground/stage-8/screen-004-hidden-backing-fit.png",
+    "featherSourcePixels": 3,
+    "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
     "parallaxRatio": 0.25,
     "maxParallaxNativePixels": 12,
-    "status": "待遮罩局部补画"
+    "status": "待接缝和补画审看"
   },
   "deliveryCheck": "assets/candidates/rom-foreground/stage-8/screen-004-delivery-check.json",
-  "defaultEnabled": false
+  "defaultEnabled": false,
+  "contourCorrection": {
+    "source": "原现代材质原图",
+    "background": "assets/candidates/rom-foreground/stage-8/screen-004-hidden-backing.png",
+    "method": "原版骨桥实体蒙版保留；同张原现代图骨质像素就近扩色修边，不推断碰撞、不用网格变形；待边缘局部重绘",
+    "extendedPixels": 267800,
+    "maxNativeExtension": 21,
+    "status": "待修：材质缺口超过边缘带，不能冒充通过"
+  },
+  "structuralMaskReview": {
+    "status": "外轮廓草稿，不作为精确落脚通过证据",
+    "method": "原版品红骨桥的内部装饰空隙仅用于材质外轮廓草拟；不可按此推断碰撞。已找到output/masks/stage-8 ROM collision及landing-contours，需先解决逻辑256行/相机240行的源坐标映射"
+  }
 }
