@@ -21,7 +21,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-3/screen-018-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-018-base.png",
   "coverage": 0.9993303571428571,
@@ -41,19 +41,19 @@
     ],
     "brief": "Full opaque scene; exact original rock/metal terrain, no added foreground platforms; recessed canyon forest in same light."
   },
-  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-terrain-corrected.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-audit17-rock-unified.png",
   "pending": [
-    "岩台顶面及接缝仍待校准"
+    "试玩后再修：岩台细接缝/精确轮廓"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-018-delivery-check.json",
   "defaultEnabled": false,
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-background.png",
-    "fullScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-terrain-corrected.png",
-    "fullSceneSha256": "22d91cd023d6472fe2d598015395c889ecc52469cda824566c691ae6f2d38df7",
-    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-terrain-solid-mask.png",
-    "ownershipSha256": "e62c1620c35516fb918c9c635bba9c3091d05d0c62e4f06d2c8fa6f3d9a7410d",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-audit17-rock-unified.png",
+    "fullSceneSha256": "51afeaa3f7187340f0f08953a5aaae4f0f3f245eaf702ef6eadee395e9de1683",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-audit17-solid-mask.png",
+    "ownershipSha256": "3852d25dc168fee183b7b9946b61dda9fe7927d063c7b4c7ed10c0ec96a6323c",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-background-inpaint-mask.png",
     "inpaintNativePixels": 16,
     "exteriorRepairNativePixels": 16,
@@ -61,8 +61,8 @@
     "featherSourcePixels": 3,
     "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
-    "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 12,
+    "parallaxRatio": 0,
+    "maxParallaxNativePixels": 0,
     "status": "待接缝和补画审看"
   },
   "dynamicAssetPreparation": {
@@ -94,5 +94,28 @@
       "passed": false,
       "notes": "岩台顶面及接缝仍待校准"
     }
+  },
+  "audit17": {
+    "status": "试玩候选",
+    "rockSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-audit16-contour-corrected.png",
+    "sourceNativeRect": [
+      0,
+      152,
+      114,
+      72
+    ],
+    "targetNativeRect": [
+      126,
+      152,
+      114,
+      72
+    ],
+    "notes": "同一段岩台和019灰岩同基准，位置不变；细接缝试玩后修"
+  },
+  "trialReview": {
+    "status": "ready-for-gameplay",
+    "gate": "AUDIT17:统一画法/无明显黑洞黑边/由B原版输入走关看2像素观感",
+    "precisionBlocking": false,
+    "parallaxRatio": 0
   }
 }
