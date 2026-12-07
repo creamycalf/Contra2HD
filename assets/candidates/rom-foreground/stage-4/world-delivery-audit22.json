@@ -8,7 +8,7 @@
     "h": 3128
   },
   "density": 5,
-  "source": "assets\\candidates\\rom-foreground\\stage-4\\audit22-world-raw.png",
+  "source": "assets\\candidates\\rom-foreground\\stage-4\\audit22-world-tone.png",
   "coverage": "assets\\candidates\\rom-foreground\\stage-4\\audit22-world-coverage.png",
   "method": "one world canvas, single-owner minimum-error seam, no crossfade of different structures; exact screen rects unchanged",
   "screens": [
@@ -193,5 +193,28 @@
       }
     }
   ],
-  "status": "raw assembled; unified sky/fill pending"
+  "status": "covered-route tone candidate; no gray outside-region installation",
+  "rawSource": "assets\\candidates\\rom-foreground\\stage-4\\audit22-world-raw.png",
+  "tonePass": {
+    "method": "single world-coordinate color field around vertical join boundaries, max6percent/channel, no image displacement or dual imagery",
+    "joinWorldY": [
+      408,
+      591,
+      783,
+      975,
+      1167,
+      1356,
+      1548,
+      1743,
+      1935,
+      2126,
+      2316,
+      2506,
+      2696,
+      2888
+    ],
+    "maxChannelGain": 1.06,
+    "minChannelGain": 0.94
+  },
+  "usage": "Crop ORIGINAL screen rects only (covered route); gray outside coverage is unpainted, do not render it as new far background. This candidate does not replace existing accepted stage4 until B imports covered crops."
 }

@@ -27,3 +27,5 @@ AUDIT18/19 A局部编辑交付：第1关002左缘地砖/墙面，世界落脚864
 AUDIT21 A交付：1关000/001/017、3关000/025同图两侧各40像素扩画，中心原像素保留；1关002/017采用世界对齐左屏材质局部接缝修补；3关017原版为桥侧壁，已换湿润钢梁/凹面板，顶沿与落脚线保留。[实际采用8项](../assets/candidates/rom-foreground/stage-1/audit21-delivery-thumb.jpg)。源图及世界rect见两关wide-extensions-audit21.json，实体源见integration-manifest；本地审看无新增纯黑洞，16:9复拍/运行结论待B，非最终验收。
 
 AUDIT22后续离线检查：第4关金属基调相近，竖向亮度分段和底部转向覆盖边界待统一；第7关蓝组织/红黄骨轨至深青段明暗突变、重复纹样明显；第8关坡道/竖向段紫色亮度分段，路线外灰区未做实机通过结论。[4长图](../assets/candidates/rom-foreground/stage-4/audit22-world-thumb.jpg) / [7只读长图](../assets/candidates/rom-foreground/stage-4/audit22-stage7-world-check-thumb.jpg) / [8只读长图](../assets/candidates/rom-foreground/stage-4/audit22-stage8-world-check-thumb.jpg)。具体记录audit22-followup-review.json，7/8由B修改，A未写B素材。
+
+AUDIT22第4关后续：已在同一世界图上对竖向接缝的32原生像素邻域统一色温/明暗（单通道≤6%），位置/轮廓不动，[色调候选](../assets/candidates/rom-foreground/stage-4/audit22-world-tone-thumb.jpg)。world-delivery-audit22.json限定只裁已有屏rect，外部灰色未画区不作为交付场景，也不影响现有已接新图；非全世界覆盖验收。

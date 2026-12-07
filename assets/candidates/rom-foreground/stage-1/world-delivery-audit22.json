@@ -212,5 +212,44 @@
     "brief": "整世界拼图统一连续晚霞和灰区建筑侧墙；结构透明分割只作天空替换mask，原图建筑RGB保留",
     "architectureMask": "四个重叠世界区域提取，仅合并alpha不采用模型重画的建筑RGB",
     "knownLimit": "新远景/缺画填充有效密度按grayVoidFillDensity/skyLayer.effectiveDensity记录，未将插值当作高清；后续清晰度可再提高，不阻断本轮试玩"
-  }
+  },
+  "offlineViews": [
+    {
+      "frame": 305,
+      "camera": {
+        "x": 0,
+        "y": 480
+      },
+      "viewWidth": 426.667,
+      "viewHeight": 240
+    },
+    {
+      "frame": 600,
+      "camera": {
+        "x": 149,
+        "y": 710
+      },
+      "viewWidth": 426.667,
+      "viewHeight": 240
+    },
+    {
+      "frame": 1249,
+      "camera": {
+        "x": 798,
+        "y": 676
+      },
+      "viewWidth": 426.667,
+      "viewHeight": 240
+    },
+    {
+      "frame": 8737,
+      "camera": {
+        "x": 3063,
+        "y": 224
+      },
+      "viewWidth": 426.667,
+      "viewHeight": 240
+    }
+  ],
+  "offlineViewNote": "位置来自既有ROM捕获坐标，不把旧报告preview.camera滞后值当作本帧相机"
 }
