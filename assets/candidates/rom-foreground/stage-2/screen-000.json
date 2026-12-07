@@ -32,11 +32,12 @@
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "maskCorrection": {
-    "input": "screen-000-generated-2.png",
-    "wallMask": "screen-000-wall-mask.png",
-    "edgeBand": "screen-000-edge-band.png",
+    "input": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-rgba.png",
+    "wallMask": "screen-000-material-wall-mask.png",
+    "edgeBand": "screen-000-material-edge-band.png",
+    "output": "screen-000-material-mask-corrected.png",
     "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
-    "status": "边缘带已重绘并复核"
+    "status": "边缘带待重绘"
   },
   "stageGrade": {
     "saturation": 1.03,
