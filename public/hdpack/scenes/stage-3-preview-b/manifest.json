@@ -32,7 +32,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-000-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-terrain-corrected.png",
       "sourceFrame": 21345,
       "mandatoryChecksPassed": true,
@@ -44,7 +44,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-000-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-000-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-000-foliage.png",
+      "sourceRect": {
+        "x": 640,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-001",
@@ -58,7 +65,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-001-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-terrain-corrected.png",
       "sourceFrame": 21658,
       "mandatoryChecksPassed": true,
@@ -70,7 +77,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-001-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-001-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-001-foliage.png",
+      "sourceRect": {
+        "x": 1650,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-002",
@@ -84,7 +98,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-002-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-terrain-corrected.png",
       "sourceFrame": 21866,
       "mandatoryChecksPassed": true,
@@ -96,7 +110,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-002-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-002-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-002-foliage.png",
+      "sourceRect": {
+        "x": 2690,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-003",
@@ -110,7 +131,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-003-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-terrain-corrected.png",
       "sourceFrame": 22154,
       "mandatoryChecksPassed": true,
@@ -122,7 +143,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-003-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-003-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-003-foliage.png",
+      "sourceRect": {
+        "x": 3730,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-004",
@@ -136,7 +164,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-004-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-terrain-corrected.png",
       "sourceFrame": 22474,
       "mandatoryChecksPassed": true,
@@ -148,7 +176,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-004-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-004-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-004-foliage.png",
+      "sourceRect": {
+        "x": 4770,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-005",
@@ -162,7 +197,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-005-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-terrain-corrected.png",
       "sourceFrame": 22682,
       "mandatoryChecksPassed": true,
@@ -174,7 +209,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-005-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-005-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-005-foliage.png",
+      "sourceRect": {
+        "x": 5810,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-006",
@@ -188,7 +230,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-006-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-terrain-corrected.png",
       "sourceFrame": 22890,
       "mandatoryChecksPassed": true,
@@ -200,7 +242,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-006-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-006-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-006-foliage.png",
+      "sourceRect": {
+        "x": 6850,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-007",
@@ -214,7 +263,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-007-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-terrain-corrected.png",
       "sourceFrame": 23319,
       "mandatoryChecksPassed": true,
@@ -226,7 +275,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-007-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-007-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-007-foliage.png",
+      "sourceRect": {
+        "x": 7890,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-008",
@@ -240,7 +296,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-008-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-terrain-corrected.png",
       "sourceFrame": 23752,
       "mandatoryChecksPassed": true,
@@ -252,7 +308,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-008-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-008-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-008-foliage.png",
+      "sourceRect": {
+        "x": 8930,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-009",
@@ -266,7 +329,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-009-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-009-terrain-corrected.png",
       "sourceFrame": 23960,
       "mandatoryChecksPassed": false,
@@ -282,7 +345,14 @@
       "waterMask": "/hdpack/scenes/stage-3-preview-b/screen-009-waterMask.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-009-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-009-foliage.png",
+      "sourceRect": {
+        "x": 9970,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-010",
@@ -296,7 +366,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-010-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-010-terrain-corrected.png",
       "sourceFrame": 24168,
       "mandatoryChecksPassed": false,
@@ -312,7 +382,14 @@
       "waterMask": "/hdpack/scenes/stage-3-preview-b/screen-010-waterMask.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-010-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-010-foliage.png",
+      "sourceRect": {
+        "x": 11010,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-011",
@@ -326,7 +403,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-011-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-terrain-corrected.png",
       "sourceFrame": 24432,
       "mandatoryChecksPassed": false,
@@ -342,7 +419,14 @@
       "waterMask": "/hdpack/scenes/stage-3-preview-b/screen-011-waterMask.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-011-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-011-foliage.png",
+      "sourceRect": {
+        "x": 12050,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-012",
@@ -356,7 +440,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-012-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-terrain-corrected.png",
       "sourceFrame": 24640,
       "mandatoryChecksPassed": false,
@@ -372,7 +456,14 @@
       "waterMask": "/hdpack/scenes/stage-3-preview-b/screen-012-waterMask.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-012-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-012-foliage.png",
+      "sourceRect": {
+        "x": 13090,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-013",
@@ -386,7 +477,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-013-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-013-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-013-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-013-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-013-terrain-corrected.png",
       "sourceFrame": 24848,
       "mandatoryChecksPassed": false,
@@ -402,7 +493,14 @@
       "waterMask": "/hdpack/scenes/stage-3-preview-b/screen-013-waterMask.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-013-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-013-foliage.png",
+      "sourceRect": {
+        "x": 14130,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-014",
@@ -416,7 +514,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-014-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-014-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-014-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-014-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-014-terrain-corrected.png",
       "sourceFrame": 25153,
       "mandatoryChecksPassed": true,
@@ -428,7 +526,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-014-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-014-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-014-foliage.png",
+      "sourceRect": {
+        "x": 15170,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-015",
@@ -442,7 +547,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-015-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-015-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-015-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-015-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-015-terrain-corrected.png",
       "sourceFrame": 25365,
       "mandatoryChecksPassed": true,
@@ -454,7 +559,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-015-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-015-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-015-foliage.png",
+      "sourceRect": {
+        "x": 16210,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-016",
@@ -468,7 +580,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-016-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-audit17-unified.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-audit17-unified.png",
       "sourceFrame": 25573,
       "mandatoryChecksPassed": false,
@@ -484,7 +596,14 @@
       "waterMask": "/hdpack/scenes/stage-3-preview-b/screen-016-waterMask.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-016-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-016-foliage.png",
+      "sourceRect": {
+        "x": 17250,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-017",
@@ -498,7 +617,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-017-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-corrected.png",
       "sourceFrame": 25885,
       "mandatoryChecksPassed": true,
@@ -512,7 +631,14 @@
       "waterMask": "/hdpack/scenes/stage-3-preview-b/screen-017-waterMask.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-017-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-017-foliage.png",
+      "sourceRect": {
+        "x": 18290,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-018",
@@ -526,7 +652,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-018-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-audit17-rock-unified.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-audit17-rock-unified.png",
       "sourceFrame": 27778,
       "mandatoryChecksPassed": false,
@@ -542,7 +668,14 @@
       "waterMask": "/hdpack/scenes/stage-3-preview-b/screen-018-waterMask.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-018-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-018-foliage.png",
+      "sourceRect": {
+        "x": 19330,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-019",
@@ -556,7 +689,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-019-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-audit16-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-audit16-contour-corrected.png",
       "sourceFrame": 27986,
       "mandatoryChecksPassed": true,
@@ -568,7 +701,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-019-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-019-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-019-foliage.png",
+      "sourceRect": {
+        "x": 20370,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-020",
@@ -582,7 +722,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-020-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-audit16-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-audit16-contour-corrected.png",
       "sourceFrame": 28194,
       "mandatoryChecksPassed": true,
@@ -594,7 +734,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-020-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-020-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-020-foliage.png",
+      "sourceRect": {
+        "x": 21410,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-021",
@@ -608,7 +755,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-021-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-021-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-021-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-021-audit16-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-021-audit16-contour-corrected.png",
       "sourceFrame": 28402,
       "mandatoryChecksPassed": true,
@@ -620,7 +767,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-021-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-021-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-021-foliage.png",
+      "sourceRect": {
+        "x": 22450,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-022",
@@ -634,7 +788,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-022-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-022-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-022-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-022-audit16-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-022-audit16-contour-corrected.png",
       "sourceFrame": 28610,
       "mandatoryChecksPassed": true,
@@ -646,7 +800,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-022-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-022-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-022-foliage.png",
+      "sourceRect": {
+        "x": 23490,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-023",
@@ -660,7 +821,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-023-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-audit16-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-audit16-contour-corrected.png",
       "sourceFrame": 28818,
       "mandatoryChecksPassed": true,
@@ -672,7 +833,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-023-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-023-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-023-foliage.png",
+      "sourceRect": {
+        "x": 24530,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-024",
@@ -686,7 +854,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-024-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-audit16-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-audit16-contour-corrected.png",
       "sourceFrame": 29205,
       "mandatoryChecksPassed": true,
@@ -698,7 +866,14 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-024-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-024-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-024-foliage.png",
+      "sourceRect": {
+        "x": 24960,
+        "y": 1490,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     },
     {
       "id": "screen-025",
@@ -712,7 +887,7 @@
       "near": "/hdpack/scenes/stage-3-preview-b/screen-025-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-audit16-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
       "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-audit16-contour-corrected.png",
       "sourceFrame": 32785,
       "mandatoryChecksPassed": true,
@@ -724,278 +899,287 @@
       "foliage": "/hdpack/scenes/stage-3-preview-b/screen-025-foliage.png",
       "foliageMode": "occlusion-only",
       "fixedSceneSource": null,
-      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-025-foliage.png"
+      "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-025-foliage.png",
+      "sourceRect": {
+        "x": 24960,
+        "y": 560,
+        "w": 1200,
+        "h": 1120
+      },
+      "fallbackReason": ""
     }
   ],
   "seamAtlas": {
-    "audit": [
-      18,
-      19
-    ],
-    "featherNativePixels": 32,
+    "audit": 22,
     "density": 5,
     "tiles": [
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-0-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-0-0.png",
         "rect": {
-          "x": -112,
+          "x": -120,
           "y": -104,
-          "w": 409.6,
-          "h": 409.6
+          "w": 409.8,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-2048-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-2048-0.png",
         "rect": {
-          "x": 297.6,
+          "x": 289.4,
           "y": -104,
-          "w": 409.6,
-          "h": 409.6
+          "w": 410,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-4096-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-4096-0.png",
         "rect": {
-          "x": 707.2,
+          "x": 699,
           "y": -104,
-          "w": 409.6,
-          "h": 409.6
+          "w": 410,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-6144-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-6144-0.png",
         "rect": {
-          "x": 1116.8,
+          "x": 1108.6,
           "y": -104,
-          "w": 409.6,
-          "h": 409.6
+          "w": 410,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-8192-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-8192-0.png",
         "rect": {
-          "x": 1526.4,
+          "x": 1518.2,
           "y": -104,
-          "w": 409.6,
-          "h": 409.6
+          "w": 410,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-10240-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-10240-0.png",
         "rect": {
-          "x": 1936,
+          "x": 1927.8,
           "y": -104,
-          "w": 409.6,
-          "h": 409.6
+          "w": 410,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-12288-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-12288-0.png",
         "rect": {
-          "x": 2345.6,
+          "x": 2337.4,
           "y": -104,
-          "w": 409.6,
-          "h": 409.6
+          "w": 410,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-14336-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-14336-0.png",
         "rect": {
-          "x": 2755.2,
+          "x": 2747,
           "y": -104,
-          "w": 409.6,
-          "h": 409.6
+          "w": 410,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-16384-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-16384-0.png",
         "rect": {
-          "x": 3164.8,
+          "x": 3156.6,
           "y": -104,
-          "w": 409.6,
-          "h": 409.6
+          "w": 410,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-18432-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-18432-0.png",
         "rect": {
-          "x": 3574.4,
+          "x": 3566.2,
           "y": -104,
-          "w": 409.6,
-          "h": 409.6
+          "w": 410,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-20480-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-20480-0.png",
         "rect": {
-          "x": 3984,
+          "x": 3975.8,
           "y": -104,
-          "w": 409.6,
-          "h": 409.6
+          "w": 410,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-22528-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-22528-0.png",
         "rect": {
-          "x": 4393.6,
+          "x": 4385.4,
           "y": -104,
-          "w": 409.6,
-          "h": 409.6
+          "w": 410,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-24576-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-24576-0.png",
         "rect": {
-          "x": 4803.2,
+          "x": 4795,
           "y": -104,
-          "w": 409.6,
-          "h": 409.6
+          "w": 410,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-26624-0.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-26624-0.png",
         "rect": {
-          "x": 5212.8,
+          "x": 5204.6,
           "y": -104,
-          "w": 19.2,
-          "h": 409.6
+          "w": 35.4,
+          "h": 409.8
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-0-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-0-2048.png",
         "rect": {
-          "x": -112,
-          "y": 305.6,
-          "w": 409.6,
-          "h": 112.4
+          "x": -120,
+          "y": 305.4,
+          "w": 409.8,
+          "h": 224.6
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-2048-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-2048-2048.png",
         "rect": {
-          "x": 297.6,
-          "y": 305.6,
-          "w": 409.6,
-          "h": 112.4
+          "x": 289.4,
+          "y": 305.4,
+          "w": 410,
+          "h": 224.6
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-4096-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-4096-2048.png",
         "rect": {
-          "x": 707.2,
-          "y": 305.6,
-          "w": 409.6,
-          "h": 112.4
+          "x": 699,
+          "y": 305.4,
+          "w": 410,
+          "h": 224.6
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-6144-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-6144-2048.png",
         "rect": {
-          "x": 1116.8,
-          "y": 305.6,
-          "w": 409.6,
-          "h": 112.4
+          "x": 1108.6,
+          "y": 305.4,
+          "w": 410,
+          "h": 224.6
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-8192-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-8192-2048.png",
         "rect": {
-          "x": 1526.4,
-          "y": 305.6,
-          "w": 409.6,
-          "h": 112.4
+          "x": 1518.2,
+          "y": 305.4,
+          "w": 410,
+          "h": 224.6
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-10240-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-10240-2048.png",
         "rect": {
-          "x": 1936,
-          "y": 305.6,
-          "w": 409.6,
-          "h": 112.4
+          "x": 1927.8,
+          "y": 305.4,
+          "w": 410,
+          "h": 224.6
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-12288-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-12288-2048.png",
         "rect": {
-          "x": 2345.6,
-          "y": 305.6,
-          "w": 409.6,
-          "h": 112.4
+          "x": 2337.4,
+          "y": 305.4,
+          "w": 410,
+          "h": 224.6
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-14336-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-14336-2048.png",
         "rect": {
-          "x": 2755.2,
-          "y": 305.6,
-          "w": 409.6,
-          "h": 112.4
+          "x": 2747,
+          "y": 305.4,
+          "w": 410,
+          "h": 224.6
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-16384-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-16384-2048.png",
         "rect": {
-          "x": 3164.8,
-          "y": 305.6,
-          "w": 409.6,
-          "h": 112.4
+          "x": 3156.6,
+          "y": 305.4,
+          "w": 410,
+          "h": 224.6
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-18432-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-18432-2048.png",
         "rect": {
-          "x": 3574.4,
-          "y": 305.6,
-          "w": 409.6,
-          "h": 112.4
+          "x": 3566.2,
+          "y": 305.4,
+          "w": 410,
+          "h": 224.6
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-20480-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-20480-2048.png",
         "rect": {
-          "x": 3984,
-          "y": 305.6,
-          "w": 409.6,
-          "h": 112.4
+          "x": 3975.8,
+          "y": 305.4,
+          "w": 410,
+          "h": 224.6
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-22528-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-22528-2048.png",
         "rect": {
-          "x": 4393.6,
-          "y": 305.6,
-          "w": 409.6,
-          "h": 112.4
+          "x": 4385.4,
+          "y": 305.4,
+          "w": 410,
+          "h": 224.6
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-24576-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-24576-2048.png",
         "rect": {
-          "x": 4803.2,
-          "y": 305.6,
-          "w": 409.6,
-          "h": 112.4
+          "x": 4795,
+          "y": 305.4,
+          "w": 410,
+          "h": 224.6
         }
       },
       {
-        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-26624-2048.png",
+        "image": "/hdpack/scenes/stage-3-preview-b/world22/tile-26624-2048.png",
         "rect": {
-          "x": 5212.8,
-          "y": 305.6,
-          "w": 19.2,
-          "h": 112.4
+          "x": 5204.6,
+          "y": 305.4,
+          "w": 35.4,
+          "h": 224.6
         }
       }
     ],
     "coverage": {
-      "x": -112,
+      "x": -120,
       "y": -104,
-      "w": 5344,
-      "h": 522
+      "w": 5360,
+      "h": 634
     },
-    "source": "A最新分层，权重归一化重叠过渡；非平铺/镜像"
+    "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
+    "sourceSha256": "3f0857713c9bd0db89d944a8da859a76c679000bbafc683bcfe8601c1f67a5b2",
+    "delivery": "assets/candidates/rom-foreground/stage-3/world-delivery-audit22.json",
+    "method": "单一整关源原像素裁切，1源像素相同内容重叠防纹理分块裂线；无独立矩形再融合"
   },
-  "wideUnderlay": "/hdpack/scenes/stage-3-preview-b/seam-repair/ending-outpaint.png",
-  "wideUnderlayPolicy": "仅缺画的区域后方铺一张不平铺/不镜像的远景，等比cover裁切；实际世界图集保持世界坐标，不拉伸人物/地形"
+  "wideUnderlayPolicy": "仅缺画的区域后方铺一张不平铺/不镜像的远景，等比cover裁切；实际世界图集保持世界坐标，不拉伸人物/地形",
+  "worldMasterReview": {
+    "status": "offline-review-pending",
+    "audit": 22
+  }
 }

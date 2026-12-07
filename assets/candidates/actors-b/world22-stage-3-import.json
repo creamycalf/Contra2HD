@@ -1,0 +1,16 @@
+{
+  "stage": 3,
+  "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
+  "rect": {
+    "x": -120,
+    "y": -104,
+    "w": 5360,
+    "h": 634
+  },
+  "density": 5,
+  "tiles": 28,
+  "screens": 26,
+  "sourceSha256": "3f0857713c9bd0db89d944a8da859a76c679000bbafc683bcfe8601c1f67a5b2",
+  "imported": true,
+  "reviewPassed": false
+}
