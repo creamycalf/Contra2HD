@@ -1,0 +1,301 @@
+{
+  "stage": 2,
+  "enabled": false,
+  "view": "overhead",
+  "coordinateSpace": "native-camera",
+  "parallaxRatio": 0,
+  "maxParallaxNativePixels": 0,
+  "stageReady": false,
+  "status": "17屏材质稿齐，边界/深坑必须项待复核；B保留旧图",
+  "screens": [
+    {
+      "id": "screen-000",
+      "rect": {
+        "x": 8,
+        "y": 2888,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-colored.png",
+      "sourceFrame": 12408,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-001",
+      "rect": {
+        "x": 8,
+        "y": 2877,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-001-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-001-material-unified.png",
+      "sourceFrame": 12574,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-002",
+      "rect": {
+        "x": 8,
+        "y": 2686,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-002-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-002-material-unified.png",
+      "sourceFrame": 12839,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-003",
+      "rect": {
+        "x": 8,
+        "y": 2493,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-003-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-003-material-unified.png",
+      "sourceFrame": 13045,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-004",
+      "rect": {
+        "x": 8,
+        "y": 2302,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-material-unified.png",
+      "sourceFrame": 14133,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-005",
+      "rect": {
+        "x": 8,
+        "y": 2109,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-005-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-005-material-unified.png",
+      "sourceFrame": 14350,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-006",
+      "rect": {
+        "x": 8,
+        "y": 1917,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-006-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-006-material-unified.png",
+      "sourceFrame": 16848,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-007",
+      "rect": {
+        "x": 8,
+        "y": 1725,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-007-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-007-material-unified.png",
+      "sourceFrame": 17055,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-008",
+      "rect": {
+        "x": 8,
+        "y": 1533,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-008-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-008-material-unified.png",
+      "sourceFrame": 17255,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-009",
+      "rect": {
+        "x": 8,
+        "y": 1341,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-009-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-009-material-unified.png",
+      "sourceFrame": 17502,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-010",
+      "rect": {
+        "x": 8,
+        "y": 1149,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-010-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-010-material-unified.png",
+      "sourceFrame": 17735,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-011",
+      "rect": {
+        "x": 8,
+        "y": 957,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-011-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-011-material-unified.png",
+      "sourceFrame": 17927,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-012",
+      "rect": {
+        "x": 8,
+        "y": 765,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-012-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-012-material-unified.png",
+      "sourceFrame": 18122,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-013",
+      "rect": {
+        "x": 8,
+        "y": 573,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-013-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-013-material-unified.png",
+      "sourceFrame": 18322,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-014",
+      "rect": {
+        "x": 8,
+        "y": 381,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-014-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-014-material-unified.png",
+      "sourceFrame": 18710,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-015",
+      "rect": {
+        "x": 8,
+        "y": 248,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-015-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-015-material-unified.png",
+      "sourceFrame": 20531,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    },
+    {
+      "id": "screen-016",
+      "rect": {
+        "x": 8,
+        "y": 190,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-016-material-rgba.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-016-material-unified.png",
+      "sourceFrame": 20800,
+      "view": "overhead",
+      "mandatoryChecksPassed": false,
+      "pending": [
+        "材质图已存，行走边界与深坑必检待复核"
+      ]
+    }
+  ]
+}
