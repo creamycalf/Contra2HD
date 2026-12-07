@@ -1,0 +1,6 @@
+{
+  "screen": "screen-015",
+  "reusedFromScreen": "screen-007",
+  "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-terrain-background-inpaint.png",
+  "method": "AUDIT6重复屏复用，无新生成"
+}
