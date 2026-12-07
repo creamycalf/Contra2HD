@@ -35,7 +35,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "候选",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-3/screen-011-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-011-base.png",
   "coverage": 1,
@@ -45,7 +45,7 @@
   "coverageSource": "output/whole-level-maps/physical-solo/stage-3-coverage.png",
   "layoutAgreement": 0.7717633928571429,
   "generatedFull": "assets/candidates/rom-foreground/stage-3/screen-011-full.png",
-  "deliveryPassed": true,
+  "deliveryPassed": false,
   "generation": {
     "tool": "built-in image_gen",
     "references": [
@@ -56,7 +56,9 @@
     "brief": "Full opaque same-light jungle, preserve exact ROM palms/pond/cliff shapes, rich blue water, remove fixed guns, no pixel art."
   },
   "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-terrain-corrected.png",
-  "pending": [],
+  "pending": [
+    "窄前岸被画为水，局部岸线修图中，已撤回通过"
+  ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-011-delivery-check.json",
   "defaultEnabled": false,
   "dynamicAssetPreparation": {
@@ -108,9 +110,8 @@
       "sourceHeight": 1164
     },
     "layerReview": {
-      "passed": true,
-      "reviewer": "窗口A",
-      "notes": "已看原版/分层/12像素视差：草地轮廓一致，补画连续，无露底/黑白边/重复地面"
+      "passed": false,
+      "notes": "窄前岸被画为水，局部岸线修图中，已撤回通过"
     }
   },
   "emptySpaceReview": {
