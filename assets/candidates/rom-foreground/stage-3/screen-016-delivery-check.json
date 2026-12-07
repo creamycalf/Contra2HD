@@ -1,14 +1,14 @@
 {
   "stage": 3,
   "id": "screen-016",
-  "passed": false,
-  "input": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-corrected.png",
-  "inputSha256": "40050a7629d922873c3d17498676b9b6c8623e2df47647f2bb4e9361b3f31744",
-  "output": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-corrected.png",
-  "outputSha256": "40050a7629d922873c3d17498676b9b6c8623e2df47647f2bb4e9361b3f31744",
+  "passed": true,
+  "input": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-bridge-aligned.png",
+  "inputSha256": "f67333e9d1975fc19a2dd0e5130475d840ed9c27b222aa83f8115b5e2e9fe14f",
+  "output": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-bridge-aligned.png",
+  "outputSha256": "f67333e9d1975fc19a2dd0e5130475d840ed9c27b222aa83f8115b5e2e9fe14f",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
+      "passed": true,
       "bgHoles": 0,
       "foregroundSize": [
         1298,
@@ -20,7 +20,7 @@
       "passed": true,
       "maxNativeError": 0,
       "p95NativeError": 0,
-      "samples": 5418
+      "samples": 4944
     },
     "fixedObjects": {
       "passed": false,
@@ -60,8 +60,8 @@
     "palette": {
       "passed": true,
       "candidate": {
-        "saturation": 0.9272392896666894,
-        "brightness": 0.3893612791005437,
+        "saturation": 0.919825560979667,
+        "brightness": 0.38848665524702475,
         "samples": 1573176
       },
       "key": {

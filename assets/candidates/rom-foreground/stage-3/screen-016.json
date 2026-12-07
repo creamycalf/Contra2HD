@@ -42,7 +42,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-3/screen-016-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-016-base.png",
   "coverage": 1,
@@ -62,58 +62,120 @@
     ],
     "brief": "Full opaque same-light jungle, preserve exact ROM palms/pond/cliff shapes, rich blue water, remove fixed guns, no pixel art."
   },
-  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-corrected.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-audit17-unified.png",
   "pending": [
-    "原版短桥缺失，待修"
+    "试玩后再修：新树冠的动态叶后补画/非零视差；当前仅静态遮挡"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-016-delivery-check.json",
   "defaultEnabled": false,
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-background.png",
-    "fullScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-corrected.png",
-    "fullSceneSha256": "40050a7629d922873c3d17498676b9b6c8623e2df47647f2bb4e9361b3f31744",
-    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-solid-mask.png",
-    "ownershipSha256": "e03443215d166a50cff6fbfa21eabe69bc16b223f37797b44758fcfc3b62f0fc",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-audit17-unified.png",
+    "fullSceneSha256": "821c8556ae3575b48f655f97c52d03062e4fde2bdda738f551d25f21c65a5c1e",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-bridge-solid-mask.png",
+    "ownershipSha256": "f7f7ce6d829aad4919a9caab61ddd06d6c362af4e4816cfc5dfa1131508d5188",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-background-inpaint-mask.png",
     "inpaintNativePixels": 16,
     "exteriorRepairNativePixels": 16,
-    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-background-normalized.png",
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-audit17-hidden-backing.png",
     "featherSourcePixels": 3,
     "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
-    "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 12,
+    "parallaxRatio": 0,
+    "maxParallaxNativePixels": 0,
     "status": "待接缝和补画审看"
   },
   "dynamicAssetPreparation": {
     "foliage": true,
-    "foliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-foliage.png",
+    "foliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-audit17-palm-foliage.png",
     "foliageInpaintNativePixels": 16,
     "foliageReview": {
       "passed": true,
-      "notes": "叶片缩略表已审，画布一致；排除树干、地面、平台、水；alpha<8残留已清"
+      "notes": "新图RGBA只取实际原色，alpha来自新叶片提取；仅原版左侧棕榈冠，木干/地面/桥/远景新增叶不入遮挡；静态遮挡使用，动态补画试玩后修"
     },
-    "fixedScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-fixed-scene.png",
-    "foliageReconstructed": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-foliage-reconstructed.png",
-    "fixedBackStatus": "16像素叶后补画及复合表已审；无明显黑白边/露底",
+    "fixedScene": null,
+    "foliageReconstructed": null,
+    "fixedBackStatus": "016新树冠仅准备静态遮挡，动态叶后补画试玩后修；不使用旧亮色固定层",
     "water": true,
-    "waterMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-water-mask.png",
+    "waterMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-bridge-water-mask.png",
     "waterMaskReview": {
       "passed": true,
-      "notes": "源图/遮罩缩略表已审：白区为河流瀑布，不含树冠/雾光；原版近景向外保护3原生像素，平台/岩岸保持黑"
-    }
+      "notes": "水区沿用已审分割，显式扣除新近景外扩3原生像素；桥和岩岸不流动"
+    },
+    "previousFoliageLayer": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-bridge-foliage.png",
+    "animationReady": false,
+    "foliageMode": "occlusion-only"
   },
   "deliveryEvidence": {
-    "referenceMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-terrain-solid-mask.png",
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-bridge-solid-mask.png",
     "candidateMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-candidate-solid-mask.png",
     "density": {
       "sourceWidth": 1298,
       "sourceHeight": 1212
     },
     "layerReview": {
-      "passed": false,
-      "notes": "原版短桥缺失，待修"
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "原版/桥面归位/12像素视差已审：原有短桥和017重叠桥端可读，遮挡带连续，无黑白边/重复桥/露底"
     }
+  },
+  "bridgeAlignment": {
+    "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-full.png",
+    "sourceNativeBox": [
+      126,
+      152,
+      222,
+      168
+    ],
+    "targetNativeBox": [
+      126,
+      168,
+      222,
+      184
+    ],
+    "translationNativeY": 16,
+    "uniformScale": 1,
+    "collisionSource": "output/masks/stage-3/mask.json",
+    "worldBridgeX": [
+      3456,
+      3552
+    ],
+    "overlapBridgeEnd": {
+      "sourceScreen": "screen-017",
+      "sourceNativeBox": [
+        14,
+        0,
+        32,
+        224
+      ],
+      "targetNativeBox": [
+        222,
+        0,
+        240,
+        224
+      ],
+      "method": "同一世界坐标重叠区，仅复用017实际近景RGBA，不拼接远景"
+    }
+  },
+  "footSupportReview": {
+    "passed": true,
+    "notes": "原版短桥可见169~183，既有ROM参考平台168~184；本屏材料下移16，桥面从168起，未改碰撞；桥端复用017同世界坐标已审近景",
+    "preview": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-bridge-aligned-review-thumb.jpg"
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "notes": "只恢复原版短桥/桥端，不在原版空区添加新平台"
+  },
+  "audit17": {
+    "status": "试玩候选",
+    "styleRequest": "assets\\candidates\\rom-foreground\\stage-3\\screen-016-audit17-style-request.json",
+    "notes": "亮棕榈/草地改暗绿、雾气、体积和侧上光；短桥位置沿用已归位版本；0视差试玩，风格变化后的非零视差补画试玩后修"
+  },
+  "trialReview": {
+    "status": "ready-for-gameplay",
+    "gate": "AUDIT17:统一画法/无明显黑洞黑边/由B原版输入走关看2像素观感",
+    "precisionBlocking": false,
+    "parallaxRatio": 0
   }
 }
