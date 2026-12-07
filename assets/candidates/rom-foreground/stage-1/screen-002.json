@@ -37,7 +37,7 @@
     "foliage": false,
     "notes": "原版为工业屋顶/暮色天空，无水、树冠或草丛，不凭空添加。"
   },
-  "selected": "assets/candidates/rom-foreground/stage-1/screen-002-audit19-edge-local.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-audit21-seam-local.png",
   "generation": {
     "tool": "built-in image_gen",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-48ddd5c5-10ca-476f-aac3-2e49437b0dcd.png",
@@ -54,13 +54,13 @@
     "method": "原ROM落脚区域和可见上表面轮廓，原版空区只用恢复背景"
   },
   "layers": {
-    "foreground": "assets/candidates/rom-foreground/stage-1/screen-002-foreground.png",
-    "background": "assets/candidates/rom-foreground/stage-1/screen-002-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-1/screen-002-audit19-edge-local.png",
-    "fullSceneSha256": "fc77be1e47e60c714d12b96ae103a1ebaf469a02d6f0449581640aabb3006ca8",
+    "foreground": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-background.png",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-audit21-seam-local.png",
+    "fullSceneSha256": "b7800609d34440fbff8ff1c1ecbbe325e3b93f805ee09df926436c4a5e146297",
     "ownershipMask": "assets/candidates/rom-foreground/stage-1/screen-002-native-solid-mask.png",
     "ownershipSha256": "1e4fc5a1e656daed2ed9f0bd33952cdb7dbd8dc1decbcda4e7b526b093bc2fd7",
-    "inpaintMask": "assets/candidates/rom-foreground/stage-1/screen-002-background-inpaint-mask.png",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-background-inpaint-mask.png",
     "inpaintNativePixels": 16,
     "exteriorRepairNativePixels": 16,
     "inpaintSource": "assets/candidates/rom-foreground/stage-1/screen-002-background.png",
@@ -108,5 +108,12 @@
     "floorNativeY": 146,
     "worldFootY": 864,
     "runtime": "待B16:9同位置复拍"
+  },
+  "audit21": {
+    "previousSource": "assets/candidates/rom-foreground/stage-1/screen-002-audit19-edge-local.png",
+    "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-audit21-seam-local.png",
+    "kind": "seam",
+    "notes": "左屏世界对齐作底，局部只采用有效实体内材质，保护原接触线；生成002缺失下段黑块未采用",
+    "runtime": "pending B"
   }
 }
