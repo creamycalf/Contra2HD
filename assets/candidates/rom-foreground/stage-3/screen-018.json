@@ -75,7 +75,13 @@
     },
     "fixedScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-fixed-scene.png",
     "foliageReconstructed": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-foliage-reconstructed.png",
-    "fixedBackStatus": "16像素叶后补画及复合表已审；无明显黑白边/露底"
+    "fixedBackStatus": "16像素叶后补画及复合表已审；无明显黑白边/露底",
+    "water": true,
+    "waterMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-water-mask.png",
+    "waterMaskReview": {
+      "passed": true,
+      "notes": "源图/遮罩缩略表已审：白区为河流瀑布，不含树冠/雾光；原版近景向外保护3原生像素，平台/岩岸保持黑"
+    }
   },
   "deliveryEvidence": {
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-018-terrain-solid-mask.png",
