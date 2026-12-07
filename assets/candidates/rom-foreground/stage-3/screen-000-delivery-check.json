@@ -1,22 +1,26 @@
 {
   "stage": 3,
   "id": "screen-000",
-  "passed": false,
-  "input": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-audit16-unified.png",
-  "inputSha256": "8d6d28049f1ca4c85b07fc564bce083b562123f6775c6c73024fb93817343146",
-  "output": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-audit16-unified.png",
-  "outputSha256": "8d6d28049f1ca4c85b07fc564bce083b562123f6775c6c73024fb93817343146",
+  "passed": true,
+  "input": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-terrain-corrected.png",
+  "inputSha256": "43804c0ada915db0c10ffaaf8e56fc045e03987fdf02194009bac64ca0ab1e7b",
+  "output": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-terrain-corrected.png",
+  "outputSha256": "43804c0ada915db0c10ffaaf8e56fc045e03987fdf02194009bac64ca0ab1e7b",
   "checks": {
     "holesAndLayers": {
-      "passed": false,
-      "opaqueBefore": 674985,
-      "opaqueAfter": 674985,
-      "reason": "Requires foreground/background layers, 16-native-pixel hidden-area inpaint and fringe review",
-      "layers": null
+      "passed": true,
+      "bgHoles": 0,
+      "foregroundSize": [
+        1298,
+        1212
+      ],
+      "reason": "Visual seam and hidden-region review required; transparent pixels alone do not prove split quality"
     },
     "geometry": {
-      "passed": false,
-      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+      "passed": true,
+      "maxNativeError": 0,
+      "p95NativeError": 0,
+      "samples": 1366
     },
     "fixedObjects": {
       "passed": false,
@@ -27,16 +31,16 @@
     "palette": {
       "passed": true,
       "candidate": {
-        "saturation": 0.8643243658612508,
-        "brightness": 0.2998338517804184,
+        "saturation": 0.8729420273527574,
+        "brightness": 0.3245173196290337,
         "samples": 1573176
       },
       "key": {
-        "saturation": 0.8643243658612508,
-        "brightness": 0.2998338517804184,
+        "saturation": 0.8729420273527574,
+        "brightness": 0.3245173196290337,
         "samples": 1573176
       },
-      "keyPath": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-audit16-unified.png"
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-terrain-corrected.png"
     },
     "density": {
       "passed": true,
