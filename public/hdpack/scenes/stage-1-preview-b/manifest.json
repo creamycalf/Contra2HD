@@ -824,13 +824,16 @@
       "h": 934
     },
     "source": "assets\\candidates\\rom-foreground\\stage-1\\audit22-world-final.png",
-    "sourceSha256": "9412ef53dcf53c977b8edc17e458a3028ca54691d57613d289c3237b1e0b91ab",
+    "sourceSha256": "3003349e97c0a77d467573440f1a7e9a363cee73776e639890e6a738de9a8bed",
     "delivery": "assets/candidates/rom-foreground/stage-1/world-delivery-audit22.json",
     "method": "单一整关源原像素裁切，1源像素相同内容重叠防纹理分块裂线；无独立矩形再融合"
   },
   "wideUnderlayPolicy": "仅缺画的区域后方铺一张不平铺/不镜像的远景，等比cover裁切；实际世界图集保持世界坐标，不拉伸人物/地形",
   "worldMasterReview": {
-    "status": "offline-review-pending",
-    "audit": 22
+    "status": "installed-with-recorded-visual-limits",
+    "audit": 22,
+    "offlineAspect": "16:9",
+    "nativeGeometryChanged": false,
+    "notes": "8737坑背墙已从平紫改为阴影混凝土；边缘低密度与局部遮罩锯齿待修"
   }
 }

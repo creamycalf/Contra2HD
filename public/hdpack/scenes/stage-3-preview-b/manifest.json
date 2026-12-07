@@ -1179,7 +1179,10 @@
   },
   "wideUnderlayPolicy": "仅缺画的区域后方铺一张不平铺/不镜像的远景，等比cover裁切；实际世界图集保持世界坐标，不拉伸人物/地形",
   "worldMasterReview": {
-    "status": "offline-review-pending",
-    "audit": 22
+    "status": "installed-with-recorded-visual-limits",
+    "audit": 22,
+    "offlineAspect": "16:9",
+    "nativeGeometryChanged": false,
+    "notes": "21345错贴远景硬边消除；32785草沿小接缝待修"
   }
 }
