@@ -75,7 +75,7 @@
     "visualReview": "17屏缩略已审：蓝/绿钢板画法统一，局部深坑已画成机械深处；实际边界仍待复核"
   },
   "pending": [
-    "材质图已存，行走边界与深坑必检待复核"
+    "墙界分割类别需确认，尚未通过；不按模糊遮罩改形"
   ],
   "deliveryEvidence": {
     "density": {
@@ -85,6 +85,12 @@
     "depthReview": {
       "passed": false,
       "notes": "整屏不透明，但原版深坑范围/墙界尚待精确对照，暂不通过"
-    }
+    },
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-2\\screen-003-body-reference-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-2\\screen-003-body-candidate-mask.png"
+  },
+  "geometryMeasurement": {
+    "method": "实际图独立分割；仅闭合1原生像素细缝/填封闭内孔，不把装饰线当外轮廓；待逐屏审看",
+    "ambiguousReference": false
   }
 }
