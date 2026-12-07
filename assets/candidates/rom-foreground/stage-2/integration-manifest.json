@@ -6,8 +6,36 @@
   "parallaxRatio": 0,
   "maxParallaxNativePixels": 0,
   "stageReady": false,
-  "status": "17屏材质稿齐，边界/深坑必须项待复核；B保留旧图",
+  "status": "004/005连续地板两项必检通过；其余墙界/深坑待复核，B仍保留整关旧图",
   "screens": [
+    {
+      "id": "screen-004",
+      "rect": {
+        "x": 8,
+        "y": 2302,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-material-rgba.png",
+      "sourceFrame": 14133,
+      "view": "overhead",
+      "mandatoryChecksPassed": true
+    },
+    {
+      "id": "screen-005",
+      "rect": {
+        "x": 8,
+        "y": 2109,
+        "w": 240,
+        "h": 224
+      },
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-005-material-rgba.png",
+      "sourceFrame": 14350,
+      "view": "overhead",
+      "mandatoryChecksPassed": true
+    }
+  ],
+  "excludedScreens": [
     {
       "id": "screen-000",
       "rect": {
@@ -16,8 +44,7 @@
         "w": 240,
         "h": 224
       },
-      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-colored.png",
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-edge-corrected.png",
       "sourceFrame": 12408,
       "view": "overhead",
       "mandatoryChecksPassed": false,
@@ -34,7 +61,6 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-001-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-001-material-unified.png",
       "sourceFrame": 12574,
       "view": "overhead",
       "mandatoryChecksPassed": false,
@@ -51,7 +77,6 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-002-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-002-material-unified.png",
       "sourceFrame": 12839,
       "view": "overhead",
       "mandatoryChecksPassed": false,
@@ -68,42 +93,7 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-003-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-003-material-unified.png",
       "sourceFrame": 13045,
-      "view": "overhead",
-      "mandatoryChecksPassed": false,
-      "pending": [
-        "材质图已存，行走边界与深坑必检待复核"
-      ]
-    },
-    {
-      "id": "screen-004",
-      "rect": {
-        "x": 8,
-        "y": 2302,
-        "w": 240,
-        "h": 224
-      },
-      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-material-unified.png",
-      "sourceFrame": 14133,
-      "view": "overhead",
-      "mandatoryChecksPassed": false,
-      "pending": [
-        "材质图已存，行走边界与深坑必检待复核"
-      ]
-    },
-    {
-      "id": "screen-005",
-      "rect": {
-        "x": 8,
-        "y": 2109,
-        "w": 240,
-        "h": 224
-      },
-      "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-005-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-005-material-unified.png",
-      "sourceFrame": 14350,
       "view": "overhead",
       "mandatoryChecksPassed": false,
       "pending": [
@@ -119,7 +109,6 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-006-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-006-material-unified.png",
       "sourceFrame": 16848,
       "view": "overhead",
       "mandatoryChecksPassed": false,
@@ -136,7 +125,6 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-007-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-007-material-unified.png",
       "sourceFrame": 17055,
       "view": "overhead",
       "mandatoryChecksPassed": false,
@@ -153,7 +141,6 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-008-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-008-material-unified.png",
       "sourceFrame": 17255,
       "view": "overhead",
       "mandatoryChecksPassed": false,
@@ -170,7 +157,6 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-009-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-009-material-unified.png",
       "sourceFrame": 17502,
       "view": "overhead",
       "mandatoryChecksPassed": false,
@@ -187,7 +173,6 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-010-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-010-material-unified.png",
       "sourceFrame": 17735,
       "view": "overhead",
       "mandatoryChecksPassed": false,
@@ -204,7 +189,6 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-011-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-011-material-unified.png",
       "sourceFrame": 17927,
       "view": "overhead",
       "mandatoryChecksPassed": false,
@@ -221,7 +205,6 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-012-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-012-material-unified.png",
       "sourceFrame": 18122,
       "view": "overhead",
       "mandatoryChecksPassed": false,
@@ -238,7 +221,6 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-013-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-013-material-unified.png",
       "sourceFrame": 18322,
       "view": "overhead",
       "mandatoryChecksPassed": false,
@@ -255,7 +237,6 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-014-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-014-material-unified.png",
       "sourceFrame": 18710,
       "view": "overhead",
       "mandatoryChecksPassed": false,
@@ -272,7 +253,6 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-015-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-015-material-unified.png",
       "sourceFrame": 20531,
       "view": "overhead",
       "mandatoryChecksPassed": false,
@@ -289,7 +269,6 @@
         "h": 224
       },
       "fullSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-016-material-rgba.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-2\\screen-016-material-unified.png",
       "sourceFrame": 20800,
       "view": "overhead",
       "mandatoryChecksPassed": false,
