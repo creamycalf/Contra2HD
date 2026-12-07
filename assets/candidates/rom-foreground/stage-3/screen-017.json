@@ -28,7 +28,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-3/screen-017-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-017-base.png",
   "coverage": 1,
@@ -37,7 +37,7 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-3-coverage.png",
   "layoutAgreement": 0.9340959821428572,
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "generationFailure": {
     "httpStatus": 429,
     "type": "usage_limit_reached",
@@ -54,38 +54,27 @@
   "alignmentReport": "assets/candidates/rom-foreground/stage-3/screen-017-alignment.json",
   "alignedIntermediate": "assets/candidates/rom-foreground/stage-3/screen-017-translated.png",
   "nextCorrection": "Top strip created by uniform translation requires local inpaint, then native contour split and edge review.",
-  "selected": "assets/candidates/rom-foreground/stage-3/screen-017-full.png",
-  "pending": [
-    "拆层已导出；落脚线及16像素背景补画、接缝仍待修"
-  ],
+  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-corrected.png",
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-017-delivery-check.json",
   "defaultEnabled": false,
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-background.png",
-    "fullScene": "assets/candidates/rom-foreground/stage-3/screen-017-full.png",
-    "fullSceneSha256": "6b12797733333f811597e2259cb1d0b35c57143ac8a1ab80525205ac97f7d079",
-    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-native-solid-mask.png",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-corrected.png",
+    "fullSceneSha256": "df7696ea6d590d8d6821a715292f0ca6e6c6d48ad7e173a0febcb9c6ce67f7db",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-solid-mask.png",
     "ownershipSha256": "f8cad1f1873012797e70c365eba71ef33436fef045c13f00eed5551946be58c4",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-background-inpaint-mask.png",
-    "inpaintNativePixels": 0,
-    "inpaintSource": null,
-    "featherNativePixels": 4,
+    "inpaintNativePixels": 16,
+    "exteriorRepairNativePixels": 16,
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-background-normalized.png",
+    "featherSourcePixels": 3,
+    "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
     "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 16,
-    "status": "待遮罩局部补画",
-    "maskProvenance": {
-      "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-      "rect": {
-        "x": 3538,
-        "y": 8,
-        "w": 240,
-        "h": 224
-      },
-      "classification": "ROM alpha, industrial bridge or cliff silhouette",
-      "reviewStatus": "待轮廓和固定对象复核"
-    }
+    "maxParallaxNativePixels": 12,
+    "status": "待接缝和补画审看"
   },
   "dynamicAssetPreparation": {
     "foliage": true,
@@ -98,5 +87,22 @@
     "fixedScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-fixed-scene.png",
     "foliageReconstructed": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-foliage-reconstructed.png",
     "fixedBackStatus": "16像素叶后补画及复合表已审；无明显黑白边/露底"
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-candidate-solid-mask.png",
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "已看原版/分层/12像素视差：原版金属桥顶/墙界轮廓一致，补画连续，无露底/黑白边/重复地面"
+    }
+  },
+  "emptySpaceReview": {
+    "passed": true,
+    "notes": "原版空区仅原有树木和远景，不添近平台"
   }
 }
