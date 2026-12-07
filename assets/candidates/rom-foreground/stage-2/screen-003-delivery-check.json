@@ -2,10 +2,10 @@
   "stage": 2,
   "id": "screen-003",
   "passed": false,
-  "input": "assets\\candidates\\rom-foreground\\stage-2\\screen-003-material-unified.png",
-  "inputSha256": "f731e28946eb69416838680bbd92bd1a5b0e106d53517d48e370b5dd7c3e73d5",
-  "output": "assets\\candidates\\rom-foreground\\stage-2\\screen-003-material-unified.png",
-  "outputSha256": "f731e28946eb69416838680bbd92bd1a5b0e106d53517d48e370b5dd7c3e73d5",
+  "input": "assets\\candidates\\rom-foreground\\stage-2\\screen-003-material-rgba.png",
+  "inputSha256": "a9d61eaf5b8796414e08e3603368f02dbbc2902fc629663905d7ce7b1a52b51f",
+  "output": "assets\\candidates\\rom-foreground\\stage-2\\screen-003-material-rgba.png",
+  "outputSha256": "a9d61eaf5b8796414e08e3603368f02dbbc2902fc629663905d7ce7b1a52b51f",
   "checks": {
     "holesAndLayers": {
       "passed": false,
@@ -53,11 +53,11 @@
         "brightness": 0.3402105888540342,
         "samples": 1573176
       },
-      "keyPath": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-colored.png"
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-rgba.png"
     },
     "density": {
-      "passed": false,
-      "effectiveDensity": 0,
+      "passed": true,
+      "effectiveDensity": 5.408333333333333,
       "canvasDensity": 5.408333333333333,
       "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
     },
