@@ -8,7 +8,28 @@ import { nativeRenderResolution } from './render/NativeRenderResolution';
 const $=<T extends HTMLElement>(id:string)=>document.getElementById(id) as T;
 const canvas=$<HTMLCanvasElement>('game-canvas'),overlay=$('start-overlay'),start=$<HTMLButtonElement>('btn-start-game'),start2=$<HTMLButtonElement>('btn-start-2p');
 const status=$('asset-status'),pause=$<HTMLButtonElement>('btn-pause'),audio=$<HTMLButtonElement>('btn-audio'),debug=$('debug-panel'),debugOutput=$('debug-output');
-const nes=new NesCore(),renderer=new NativeHdRenderer(canvas,nes);
+const nativeCanvas=document.createElement('canvas');nativeCanvas.width=1024;nativeCanvas.height=960;
+const nes=new NesCore(),renderer=new NativeHdRenderer(nativeCanvas,nes);
+let displayAspect=16/9;
+const aspectLabel=document.createElement('label');aspectLabel.className='icon-btn';aspectLabel.textContent='画面比例 ';
+const aspectSelect=document.createElement('select');aspectSelect.id='display-aspect';aspectSelect.setAttribute('aria-label','画面比例');
+aspectSelect.innerHTML='<option value="16:9">16:9</option><option value="16:10">16:10</option>';aspectLabel.append(aspectSelect);
+document.querySelector('.actions')!.prepend(aspectLabel);
+const viewport=document.querySelector<HTMLElement>('.viewport-frame')!;
+function fitViewport(){const parent=viewport.parentElement!,bounds=parent.getBoundingClientRect();const availableW=Math.max(1,bounds.width-32),availableH=Math.max(1,bounds.height-24);const width=Math.min(availableW,availableH*displayAspect);viewport.style.width=width+'px';viewport.style.height=width/displayAspect+'px';viewport.style.aspectRatio=String(displayAspect);}
+aspectSelect.onchange=()=>{displayAspect=aspectSelect.value==='16:10'?16/10:16/9;fitViewport();render();};
+function present(){
+ const bounds=canvas.getBoundingClientRect(),density=Math.min(2,window.devicePixelRatio||1),height=Math.max(480,Math.round(bounds.height*density)),width=Math.round(height*displayAspect);
+ if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;}
+ const size=nativeRenderResolution(height*256/240,height,1);if(nativeCanvas.width!==size.width||nativeCanvas.height!==size.height){nativeCanvas.width=size.width;nativeCanvas.height=size.height;}
+ renderer.render();const c=canvas.getContext('2d')!;c.fillStyle='#07141c';c.fillRect(0,0,width,height);
+ const p=renderer.previewForStage((nes.nativeScene.scene?.stage??0)+1);
+ if(renderer.mode!=='classic'&&p?.enabled&&p.ready&&nes.nativeScene.scene?.gameRoutine===4)p.renderWideBackdrop(c,nes,width,height);
+ const centralWidth=height*240/224;c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
+ if(nes.nativeScene.scene?.gameRoutine===4&&[3,4].includes(nes.nativeScene.scene.levelRoutine))c.drawImage(nativeCanvas,nativeCanvas.width*8/256,nativeCanvas.height*8/240,nativeCanvas.width*240/256,nativeCanvas.height*224/240,(width-centralWidth)/2,0,centralWidth,height);
+ else c.drawImage(nativeCanvas,(width-height*256/240)/2,0,height*256/240,height);
+ canvas.dataset.aspect=aspectSelect.value;canvas.dataset.newArt=String(!!(renderer.artPreviewEnabled&&p?.ready));
+}
 const sceneButton=$<HTMLButtonElement>('btn-scenes');
 const artPreviewButton=document.createElement('button');
 artPreviewButton.textContent='新版美术预览：关';
@@ -17,20 +38,20 @@ artPreviewButton.onclick=async()=>{
  artPreviewButton.disabled=true;
  try{
   await renderer.setArtPreview(!renderer.artPreviewEnabled);
-  artPreviewButton.textContent=renderer.artPreviewEnabled?'新版美术预览：开（八关）':'新版美术预览：关';
-  renderer.render();
+  artPreviewButton.textContent=renderer.artPreviewEnabled?'新图：已开启（八关）':'新图：已关闭';
+  present();
  }catch(error){status.textContent=String(error);artPreviewButton.textContent='新版美术预览：本关暂用旧图';}
  finally{artPreviewButton.disabled=false;}
 };
 const ambientPreviewButton=document.createElement('button');
 ambientPreviewButton.id='btn-art-ambient';ambientPreviewButton.textContent='环境动态样片：关';artPreviewButton.after(ambientPreviewButton);
-ambientPreviewButton.onclick=()=>{renderer.stage3Preview.animationEnabled=!renderer.stage3Preview.animationEnabled;ambientPreviewButton.textContent=renderer.stage3Preview.animationEnabled?'环境动态样片：开':'环境动态样片：关';renderer.render();};
+ambientPreviewButton.onclick=()=>{renderer.stage3Preview.animationEnabled=!renderer.stage3Preview.animationEnabled;ambientPreviewButton.textContent=renderer.stage3Preview.animationEnabled?'环境动态样片：开':'环境动态样片：关';present();};
 const stageSelect=$<HTMLSelectElement>('trial-stage'),stageEnter=$<HTMLButtonElement>('btn-stage-enter');
 const brightness=$<HTMLInputElement>('scene-brightness');
 function applyBrightness(){canvas.style.filter=renderer.mode==='hd'?`brightness(${Number(brightness.value)/100})`:'none';$('scene-brightness-value').textContent=brightness.value+'%';}
 brightness.oninput=applyBrightness;
 stageEnter.onclick=()=>{if(ready&&!booting)void boot(players);};
-sceneButton.onclick=()=>{renderer.worldScenes.enabled=!renderer.worldScenes.enabled;sceneButton.textContent=renderer.worldScenes.enabled?'新版场景：开':'新版场景：关';renderer.render();};
+sceneButton.hidden=true;
 let ready=false,running=false,paused=false,booting=false,players:1|2=1,frame=0,acc=0,last=0;
 let rom:ArrayBuffer,verified=false;
 const sources=new Map<string,{player:1|2;button:NesButtonName}>();
@@ -41,7 +62,7 @@ function input(source:string,player:1|2,button:NesButtonName,down:boolean){
  else {sources.delete(source);if(![...sources.values()].some(v=>v.player===player&&v.button===button))nes.buttonUp(player,button);}
 }
 function release(){for(const {player,button}of sources.values())nes.buttonUp(player,button);sources.clear();document.querySelectorAll('.t-btn.pressed').forEach(e=>e.classList.remove('pressed'));}
-function mode(value:RenderMode){renderer.mode=value;applyBrightness();document.querySelectorAll<HTMLButtonElement>('.mode-btn').forEach(b=>b.classList.toggle('active',b.dataset.mode===value));renderer.render();}
+function mode(value:RenderMode){renderer.mode=value;applyBrightness();document.querySelectorAll<HTMLButtonElement>('.mode-btn').forEach(b=>b.classList.toggle('active',b.dataset.mode===value));present();}
 document.querySelectorAll<HTMLButtonElement>('.mode-btn').forEach(b=>b.onclick=()=>mode(b.dataset.mode as RenderMode));
 mode('hd');
 window.addEventListener('keydown',e=>{
@@ -80,6 +101,7 @@ async function boot(count:1|2){
    if(i%130===0){status.textContent='正在进入'+(count===2?'双人':'单人')+'游戏…';await new Promise<void>(r=>requestAnimationFrame(()=>r()));}
   }
   if(verified){const scene=nes.nativeScene.scene;if(scene?.gameRoutine!==4||scene.levelRoutine!==3||scene.playerCount!==count)throw Error('原版菜单未进入预期模式');}
+  if(renderer.artPreviewEnabled)await renderer.previewForStage((nes.nativeScene.scene?.stage??0)+1)?.ensureReady();
   frame=frames;acc=0;last=performance.now();running=true;overlay.classList.add('hidden');pause.textContent='⏸ 暂停';render();
  }catch(error){status.textContent=String(error);overlay.classList.remove('hidden');}
  finally{nes.muted=muted;booting=false;start.disabled=start2.disabled=false;stageEnter.disabled=false;}
@@ -87,11 +109,8 @@ async function boot(count:1|2){
 start.onclick=()=>{nes.initAudio();void boot(1);};start2.onclick=()=>{nes.initAudio();void boot(2);};
 $<HTMLInputElement>('rom-input').onchange=async e=>{const file=(e.target as HTMLInputElement).files?.[0];if(!file)return;release();running=false;await load(await file.arrayBuffer());overlay.classList.remove('hidden');status.textContent=verified?renderer.status:'此 ROM 使用原版显示；尚未建立高清映射';};
 function render(){
- const bounds=canvas.getBoundingClientRect(),size=nativeRenderResolution(bounds.width,bounds.height,window.devicePixelRatio);
- if(canvas.width!==size.width||canvas.height!==size.height){canvas.width=size.width;canvas.height=size.height;}
- canvas.dataset.renderScale=String(size.scale);
- renderer.render();const s=nes.nativeScene.scene;
- status.textContent=verified?renderer.status:'当前 ROM 使用原版显示';
+ present();const s=nes.nativeScene.scene;
+ status.textContent=verified?(renderer.artPreviewEnabled?'八关新图试玩 · '+aspectSelect.value+' · 新图已开启':renderer.status):'当前 ROM 使用原版显示';
  canvas.dataset.p1Jump=String(nes.getRam()[0xae]);canvas.dataset.p1State=String(s?.players[0].state??0);
  const ram=nes.getRam(),life=(p:number)=>ram[0xca+p]?0:ram[0x53+p]+1;
  canvas.dataset.p1Lives=String(life(0));canvas.dataset.p2Lives=String(life(1));
@@ -102,8 +121,8 @@ function render(){
 }
 function tick(now:number){const delta=Math.min(50,now-last);last=now;if(running&&!paused&&!booting&&!document.hidden){acc+=delta;let stepped=false;while(acc>=1000/60){nes.stepFrame();frame++;acc-=1000/60;stepped=true;}if(stepped)render();}requestAnimationFrame(tick);}
 new ResizeObserver(()=>{if(ready)render();}).observe(canvas);
-window.addEventListener('resize',()=>{if(ready)render();});
+window.addEventListener('resize',()=>{fitViewport();if(ready)render();});
 start.disabled=start2.disabled=true;
-void(async()=>{try{const response=await fetch('/roms/superc.nes');if(!response.ok)throw Error('ROM 加载失败');await load(await response.arrayBuffer());await renderer.assetsReady;await renderer.worldScenes.load(nes,true);sceneButton.disabled=false;stageEnter.disabled=false;ready=true;start.disabled=start2.disabled=false;status.textContent=renderer.status;requestAnimationFrame(tick);}catch(error){status.textContent=String(error);}})();
+void(async()=>{try{const response=await fetch('/roms/superc.nes');if(!response.ok)throw Error('ROM 加载失败');await load(await response.arrayBuffer());await renderer.assetsReady;await renderer.worldScenes.load(nes,true);await renderer.setArtPreview(true);artPreviewButton.textContent='新图：已开启（八关）';fitViewport();present();sceneButton.disabled=false;stageEnter.disabled=false;ready=true;start.disabled=start2.disabled=false;status.textContent=renderer.status;requestAnimationFrame(tick);}catch(error){status.textContent=String(error);}})();
 
 

@@ -70,6 +70,15 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const c=core.nativeScene.scene!.camera;
   this.camera={x:c.screenX*256+c.x,y:c.screenY*240+c.y};
  }
+ /** Presentation-only side scenery; the ROM's actor activation, camera and
+  * first-fire distances are unchanged. No stretched or mirrored pixels. */
+ renderWideBackdrop(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number):void{
+  this.nativeCamera(core);const scale=h/224,viewWidth=w/scale,left=this.camera.x+128-viewWidth/2,top=this.camera.y+8;
+  ctx.save();const gradient=ctx.createLinearGradient(0,0,0,h);gradient.addColorStop(0,'#101a2d');gradient.addColorStop(1,'#071b1d');ctx.fillStyle=gradient;ctx.fillRect(0,0,w,h);ctx.scale(scale,scale);
+  for(const p of this.pieces){const r=p.rect;if(r.x+r.w<left||r.x>left+viewWidth||r.y+r.h<top||r.y>top+224||p.fallbackReason)continue;
+   ctx.drawImage(p.farImage,r.x-left,r.y-top,r.w,r.h);ctx.drawImage(p.nearImage,r.x-left,r.y-top,r.w,r.h);
+  }ctx.restore();
+ }
  private paint(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number,clip?:Rect):void{
   this.nativeCamera(core);const {x:cx,y:cy}=this.camera;
   ctx.save();ctx.scale(w/256,h/240);

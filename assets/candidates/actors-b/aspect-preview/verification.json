@@ -1,0 +1,23 @@
+{
+  "initial": "新图：已开启（八关）",
+  "results": [
+    {
+      "css": 1.779746835443038,
+      "pixels": 1.7772151898734176,
+      "aspect": "16:9",
+      "newArt": "true",
+      "stage": "1"
+    },
+    {
+      "css": 1.6015037593984962,
+      "pixels": 1.600250626566416,
+      "aspect": "16:10",
+      "newArt": "true",
+      "stage": "1"
+    }
+  ],
+  "off": "新图：已关闭",
+  "on": "新图：已开启（八关）",
+  "errors": [],
+  "serverClosed": true
+}
