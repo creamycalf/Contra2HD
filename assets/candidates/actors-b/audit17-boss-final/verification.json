@@ -1,0 +1,271 @@
+{
+  "audit": 17,
+  "initial": {
+    "defaultOff": true
+  },
+  "recordingFrames": 91844,
+  "scope": "Original power-on controller replay only, no RAM/state writes. Screenshots are trial art review, not exact geometry acceptance.",
+  "results": [
+    {
+      "frame": 59000,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 553
+      },
+      "pieces": [
+        "screen-012",
+        "screen-013",
+        "screen-014"
+      ],
+      "players": [
+        {
+          "x": 132,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "enemies": [
+        {
+          "type": 36,
+          "state": 5,
+          "x": 162,
+          "y": 64
+        }
+      ],
+      "irq": 0
+    },
+    {
+      "frame": 59500,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 240
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015"
+      ],
+      "players": [
+        {
+          "x": 179,
+          "y": 73,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 140,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "enemies": [
+        {
+          "type": 14,
+          "state": 3,
+          "x": 166,
+          "y": 48
+        },
+        {
+          "type": 97,
+          "state": 2,
+          "x": 128,
+          "y": 144
+        },
+        {
+          "type": 14,
+          "state": 3,
+          "x": 210,
+          "y": 130
+        },
+        {
+          "type": 14,
+          "state": 5,
+          "x": 219,
+          "y": 139
+        },
+        {
+          "type": 14,
+          "state": 3,
+          "x": 140,
+          "y": 48
+        },
+        {
+          "type": 100,
+          "state": 4,
+          "x": 128,
+          "y": 48
+        }
+      ],
+      "irq": 15
+    },
+    {
+      "frame": 60000,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 240
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015"
+      ],
+      "players": [
+        {
+          "x": 143,
+          "y": 70,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 140,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "enemies": [],
+      "irq": 15
+    },
+    {
+      "frame": 60500,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1,
+        "y": 240
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015"
+      ],
+      "players": [
+        {
+          "x": 185,
+          "y": 70,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 140,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "enemies": [],
+      "irq": 15
+    },
+    {
+      "frame": 61000,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 240
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015"
+      ],
+      "players": [
+        {
+          "x": 183,
+          "y": 92,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 182,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "enemies": [
+        {
+          "type": 102,
+          "state": 2,
+          "x": 105,
+          "y": 124
+        },
+        {
+          "type": 102,
+          "state": 2,
+          "x": 123,
+          "y": 120
+        },
+        {
+          "type": 102,
+          "state": 2,
+          "x": 141,
+          "y": 120
+        },
+        {
+          "type": 102,
+          "state": 2,
+          "x": 159,
+          "y": 127
+        },
+        {
+          "type": 102,
+          "state": 2,
+          "x": 172,
+          "y": 140
+        },
+        {
+          "type": 102,
+          "state": 2,
+          "x": 179,
+          "y": 157
+        },
+        {
+          "type": 102,
+          "state": 2,
+          "x": 179,
+          "y": 176
+        },
+        {
+          "type": 101,
+          "state": 8,
+          "x": 128,
+          "y": 56
+        }
+      ],
+      "irq": 15
+    }
+  ],
+  "errors": [],
+  "serverClosed": true
+}

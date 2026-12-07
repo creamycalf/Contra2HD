@@ -11,7 +11,7 @@ interface ImageCrop {image:HTMLImageElement;sx:number;sy:number;sw:number;sh:num
 export class NativeBossRenderer {
  public matchedTiles=0;public partsDrawn=0;public ready=false;
  private bodies=[...Array.from({length:8},(_,i)=>new NativeBossBodyRenderer(i+1)),new NativeBossBodyRenderer(3,'stage-3-spider'),new NativeBossBodyRenderer(6,'stage-6-face'),new NativeBossBodyRenderer(6,'stage-6-entrance'),new NativeBossBodyRenderer(1,'stage-1-intro'),new NativeBossBodyRenderer(1,'stage-1-intro-storm')];
- async load(core:NesCore):Promise<void>{await Promise.all(this.bodies.map(b=>b.load(core)));this.ready=this.bodies.some(b=>b.ready);}
+ async load(core:NesCore,trial=false):Promise<void>{await Promise.all(this.bodies.map(b=>b.load(core,trial)));this.ready=this.bodies.some(b=>b.ready);}
  render(ctx:CanvasRenderingContext2D,core:NesCore,depth:NativeDepthRenderer,width:number,height:number,world?:NativeWorldSceneRenderer):void {
   this.matchedTiles=0;this.partsDrawn=0;for(const b of this.bodies){b.render(ctx,core,depth,width,height,world);this.matchedTiles+=b.matchedTiles;this.partsDrawn+=b.partsDrawn;}
  }
@@ -25,8 +25,10 @@ class NativeBossBodyRenderer {
  private floorImage?:HTMLImageElement;
  private layer=document.createElement('canvas');private mask=document.createElement('canvas');private maskCtx:CanvasRenderingContext2D;private pixels:ImageData;
  constructor(private stage:number,private directory=`stage-${stage}`){this.mask.width=256;this.mask.height=240;this.maskCtx=this.mask.getContext('2d')!;this.pixels=this.maskCtx.createImageData(256,240);}
- async load(core:NesCore):Promise<void>{
-  const response=await fetch(`/hdpack/bosses/${this.directory}/manifest.json`);if(!response.ok||!response.headers.get('content-type')?.includes('json'))return;this.pack=await response.json();
+ async load(core:NesCore,trial=false):Promise<void>{
+  if(trial&&this.directory==='stage-1-intro-storm')return;
+  const override=trial&&[3,6].includes(this.stage)&&this.directory===`stage-${this.stage}`;
+  const response=await fetch(override?`/hdpack/scenes/stage-${this.stage}-preview-b/boss-${this.directory}.json`:`/hdpack/bosses/${this.directory}/manifest.json`);if(!response.ok||!response.headers.get('content-type')?.includes('json'))return;this.pack=await response.json();
   await Promise.all(this.pack!.frames.filter(f=>f.image).map(async f=>{const image=new Image();image.src=f.image!;await image.decode();
    if(f.cell!==undefined&&f.atlasColumns&&f.atlasRows){const crop=document.createElement('canvas'),cw=image.width/f.atlasColumns,ch=image.height/f.atlasRows;crop.width=Math.round(cw);crop.height=Math.round(ch);crop.getContext('2d')!.drawImage(image,f.cell%f.atlasColumns*cw,Math.floor(f.cell/f.atlasColumns)*ch,cw,ch,0,0,crop.width,crop.height);this.images.set(f.frame,crop);}else this.images.set(f.frame,image);
   }));
@@ -77,6 +79,7 @@ class NativeBossBodyRenderer {
   if(this.layer.width!==width||this.layer.height!==height){this.layer.width=width;this.layer.height=height;}
   const c=this.layer.getContext('2d')!,mask=this.pixels.data;mask.fill(0);c.clearRect(0,0,width,height);c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
   const backdrop=()=>{
+   if(world&&'allowUnreviewedForAudit' in world&&world.enabled&&world.renderKnownObjectBackdrop(c,core,width,height,{x:origin.x,y:origin.y,w:frame.columns*8,h:frame.rows*8},depth))return;
    // Whole continuous floor owns this approach. The independently matched
    // native boss footprint can recover its floor under the transparent hull;
    // copying the existing canvas elsewhere avoids a second floor scale.

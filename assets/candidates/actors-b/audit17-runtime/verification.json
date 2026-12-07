@@ -1,0 +1,5767 @@
+{
+  "audit": 17,
+  "initial": {
+    "defaultOff": true
+  },
+  "recordingFrames": 91844,
+  "scope": "Original power-on controller replay only, no RAM/state writes. Screenshots are trial art review, not exact geometry acceptance.",
+  "results": [
+    {
+      "frame": 305,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 480
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001"
+      ],
+      "players": [
+        {
+          "x": 119,
+          "y": 96,
+          "state": 6
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 176,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 481,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 30,
+        "y": 680
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001",
+        "screen-002"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 128,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 673,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 222,
+        "y": 710
+      },
+      "pieces": [
+        "screen-001",
+        "screen-002",
+        "screen-003"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 133,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 865,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 414,
+        "y": 710
+      },
+      "pieces": [
+        "screen-002",
+        "screen-003",
+        "screen-004"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 100,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 1057,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 606,
+        "y": 710
+      },
+      "pieces": [
+        "screen-003",
+        "screen-004",
+        "screen-005"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 158,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 1249,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 798,
+        "y": 676
+      },
+      "pieces": [
+        "screen-004",
+        "screen-005",
+        "screen-006"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 94,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 1505,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1000,
+        "y": 576
+      },
+      "pieces": [
+        "screen-005",
+        "screen-006",
+        "screen-007"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 164,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 1697,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1192,
+        "y": 576
+      },
+      "pieces": [
+        "screen-006",
+        "screen-007",
+        "screen-008"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 118,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 1905,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1394,
+        "y": 513
+      },
+      "pieces": [
+        "screen-007",
+        "screen-008",
+        "screen-009"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 120,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 2161,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1598,
+        "y": 464
+      },
+      "pieces": [
+        "screen-008",
+        "screen-009",
+        "screen-010"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 105,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 2433,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1790,
+        "y": 450
+      },
+      "pieces": [
+        "screen-009",
+        "screen-010",
+        "screen-011"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 95,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 2657,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1983,
+        "y": 384
+      },
+      "pieces": [
+        "screen-010",
+        "screen-011",
+        "screen-012"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 116,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 2849,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2175,
+        "y": 336
+      },
+      "pieces": [
+        "screen-011",
+        "screen-012",
+        "screen-013"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 164,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 7537,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2378,
+        "y": 336
+      },
+      "pieces": [
+        "screen-012",
+        "screen-013",
+        "screen-014"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 117,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 7761,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2582,
+        "y": 310
+      },
+      "pieces": [
+        "screen-013",
+        "screen-014",
+        "screen-015"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 95,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 7969,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2783,
+        "y": 225
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015",
+        "screen-016"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 162,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 8337,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2983,
+        "y": 224
+      },
+      "pieces": [
+        "screen-015",
+        "screen-016"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 130,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 8737,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3063,
+        "y": 224
+      },
+      "pieces": [
+        "screen-016"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 196,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 12408,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2880
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001",
+        "screen-002"
+      ],
+      "players": [
+        {
+          "x": 152,
+          "y": 176,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 12574,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2870
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001",
+        "screen-002"
+      ],
+      "players": [
+        {
+          "x": 118,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 12839,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2678
+      },
+      "pieces": [
+        "screen-001",
+        "screen-002",
+        "screen-003"
+      ],
+      "players": [
+        {
+          "x": 180,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 13045,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2486
+      },
+      "pieces": [
+        "screen-002",
+        "screen-003",
+        "screen-004"
+      ],
+      "players": [
+        {
+          "x": 212,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 14133,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2294
+      },
+      "pieces": [
+        "screen-003",
+        "screen-004",
+        "screen-005"
+      ],
+      "players": [
+        {
+          "x": 183,
+          "y": 57,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 2,
+          "kind": "tank",
+          "x": 64,
+          "y": 26
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 14350,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2102
+      },
+      "pieces": [
+        "screen-004",
+        "screen-005",
+        "screen-006"
+      ],
+      "players": [
+        {
+          "x": 132,
+          "y": 57,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 0,
+          "kind": "tank",
+          "x": 0,
+          "y": -22
+        },
+        {
+          "id": 0,
+          "kind": "tank",
+          "x": 128,
+          "y": -22
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 16848,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1910
+      },
+      "pieces": [
+        "screen-005",
+        "screen-006",
+        "screen-007"
+      ],
+      "players": [
+        {
+          "x": 137,
+          "y": 96,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 2,
+          "kind": "tank",
+          "x": 0,
+          "y": 170
+        },
+        {
+          "id": 2,
+          "kind": "tank",
+          "x": 128,
+          "y": 170
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 17055,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1718
+      },
+      "pieces": [
+        "screen-006",
+        "screen-007",
+        "screen-008"
+      ],
+      "players": [
+        {
+          "x": 103,
+          "y": 96,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 17255,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1526
+      },
+      "pieces": [
+        "screen-007",
+        "screen-008",
+        "screen-009"
+      ],
+      "players": [
+        {
+          "x": 120,
+          "y": 96,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 1,
+          "kind": "turret",
+          "x": 0,
+          "y": 42
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 17502,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1334
+      },
+      "pieces": [
+        "screen-008",
+        "screen-009",
+        "screen-010"
+      ],
+      "players": [
+        {
+          "x": 34,
+          "y": 96,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 4,
+          "kind": "turret",
+          "x": 64,
+          "y": 106
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 17735,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1142
+      },
+      "pieces": [
+        "screen-009",
+        "screen-010",
+        "screen-011"
+      ],
+      "players": [
+        {
+          "x": 104,
+          "y": 96,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 17927,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 950
+      },
+      "pieces": [
+        "screen-010",
+        "screen-011",
+        "screen-012"
+      ],
+      "players": [
+        {
+          "x": 104,
+          "y": 96,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 18122,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 758
+      },
+      "pieces": [
+        "screen-011",
+        "screen-012",
+        "screen-013"
+      ],
+      "players": [
+        {
+          "x": 104,
+          "y": 96,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 18322,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 566
+      },
+      "pieces": [
+        "screen-012",
+        "screen-013",
+        "screen-014"
+      ],
+      "players": [
+        {
+          "x": 103,
+          "y": 96,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 0,
+          "kind": "turret",
+          "x": 0,
+          "y": 154
+        },
+        {
+          "id": 4,
+          "kind": "turret",
+          "x": 192,
+          "y": 154
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 18710,
+      "stage": 2,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 374
+      },
+      "pieces": [
+        "screen-013",
+        "screen-014",
+        "screen-015"
+      ],
+      "players": [
+        {
+          "x": 136,
+          "y": 104,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 20531,
+      "stage": 2,
+      "routine": 4,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 240
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015",
+        "screen-016"
+      ],
+      "players": [
+        {
+          "x": 236,
+          "y": 125,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 20800,
+      "stage": 2,
+      "routine": 4,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 182
+      },
+      "pieces": [
+        "screen-015",
+        "screen-016"
+      ],
+      "players": [
+        {
+          "x": 179,
+          "y": 125,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 21345,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 0
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001"
+      ],
+      "players": [
+        {
+          "x": 72,
+          "y": 96,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 21658,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 201,
+        "y": 0
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001",
+        "screen-002"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 164,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 2,
+          "kind": "grass-turret",
+          "x": 151,
+          "y": 160
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 21866,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 409,
+        "y": 0
+      },
+      "pieces": [
+        "screen-001",
+        "screen-002",
+        "screen-003"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 133,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 22154,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 617,
+        "y": 0
+      },
+      "pieces": [
+        "screen-002",
+        "screen-003",
+        "screen-004"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 107,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 1,
+          "kind": "grass-turret",
+          "x": 183,
+          "y": 160
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 22474,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 825,
+        "y": 0
+      },
+      "pieces": [
+        "screen-003",
+        "screen-004",
+        "screen-005"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 115,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 2,
+          "kind": "grass-turret",
+          "x": -25,
+          "y": 160
+        },
+        {
+          "id": 2,
+          "kind": "grass-turret",
+          "x": 103,
+          "y": 160
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 22682,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1033,
+        "y": 0
+      },
+      "pieces": [
+        "screen-004",
+        "screen-005",
+        "screen-006"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 133,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 22890,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1241,
+        "y": 0
+      },
+      "pieces": [
+        "screen-005",
+        "screen-006",
+        "screen-007"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 107,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 0,
+          "kind": "ground-mortar",
+          "x": 199,
+          "y": 128
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 23319,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1449,
+        "y": 0
+      },
+      "pieces": [
+        "screen-006",
+        "screen-007",
+        "screen-008"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 164,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 2,
+          "kind": "ground-mortar",
+          "x": -9,
+          "y": 128
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 23752,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1657,
+        "y": 0
+      },
+      "pieces": [
+        "screen-007",
+        "screen-008",
+        "screen-009"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 164,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 23960,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1865,
+        "y": 0
+      },
+      "pieces": [
+        "screen-008",
+        "screen-009",
+        "screen-010"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 150,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 24168,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2073,
+        "y": 0
+      },
+      "pieces": [
+        "screen-009",
+        "screen-010",
+        "screen-011"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 157,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 24432,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2281,
+        "y": 0
+      },
+      "pieces": [
+        "screen-010",
+        "screen-011",
+        "screen-012"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 159,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 24640,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2489,
+        "y": 0
+      },
+      "pieces": [
+        "screen-011",
+        "screen-012",
+        "screen-013"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 177,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 24848,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2697,
+        "y": 0
+      },
+      "pieces": [
+        "screen-012",
+        "screen-013",
+        "screen-014"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 149,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 25153,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2905,
+        "y": 0
+      },
+      "pieces": [
+        "screen-013",
+        "screen-014",
+        "screen-015"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 107,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 25365,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3113,
+        "y": 0
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015",
+        "screen-016"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 164,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 25573,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3321,
+        "y": 0
+      },
+      "pieces": [
+        "screen-015",
+        "screen-016",
+        "screen-017"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 164,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 25885,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3529,
+        "y": 0
+      },
+      "pieces": [
+        "screen-016",
+        "screen-017",
+        "screen-018"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 164,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 27778,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3737,
+        "y": 0
+      },
+      "pieces": [
+        "screen-017",
+        "screen-018",
+        "screen-019"
+      ],
+      "players": [
+        {
+          "x": 212,
+          "y": 146,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 27986,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3945,
+        "y": 0
+      },
+      "pieces": [
+        "screen-018",
+        "screen-019",
+        "screen-020"
+      ],
+      "players": [
+        {
+          "x": 212,
+          "y": 146,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 28194,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4153,
+        "y": 0
+      },
+      "pieces": [
+        "screen-019",
+        "screen-020",
+        "screen-021"
+      ],
+      "players": [
+        {
+          "x": 212,
+          "y": 146,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 28402,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4361,
+        "y": 0
+      },
+      "pieces": [
+        "screen-020",
+        "screen-021",
+        "screen-022"
+      ],
+      "players": [
+        {
+          "x": 212,
+          "y": 146,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 28610,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4569,
+        "y": 0
+      },
+      "pieces": [
+        "screen-021",
+        "screen-022",
+        "screen-023"
+      ],
+      "players": [
+        {
+          "x": 212,
+          "y": 146,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 28818,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4777,
+        "y": 0
+      },
+      "pieces": [
+        "screen-022",
+        "screen-023",
+        "screen-024",
+        "screen-025"
+      ],
+      "players": [
+        {
+          "x": 212,
+          "y": 100,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 29205,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4865,
+        "y": 185
+      },
+      "pieces": [
+        "screen-023",
+        "screen-024",
+        "screen-025"
+      ],
+      "players": [
+        {
+          "x": 236,
+          "y": 186,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 690,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 8
+    },
+    {
+      "frame": 32785,
+      "stage": 3,
+      "routine": 4,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4864,
+        "y": 0
+      },
+      "pieces": [
+        "screen-023",
+        "screen-024",
+        "screen-025"
+      ],
+      "players": [
+        {
+          "x": 236,
+          "y": 149,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 8
+    },
+    {
+      "frame": 33599,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2880
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001"
+      ],
+      "players": [
+        {
+          "x": 72,
+          "y": 96,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 33958,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 201,
+        "y": 2880
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001",
+        "screen-002"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 148,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 34167,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 409,
+        "y": 2880
+      },
+      "pieces": [
+        "screen-001",
+        "screen-002",
+        "screen-003"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 91,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 34562,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 617,
+        "y": 2880
+      },
+      "pieces": [
+        "screen-002",
+        "screen-003",
+        "screen-004",
+        "screen-005"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 148,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 0,
+          "kind": "collapsible-ceiling",
+          "x": 199,
+          "y": 16
+        },
+        {
+          "id": 0,
+          "kind": "collapsible-ceiling",
+          "x": 215,
+          "y": 16
+        },
+        {
+          "id": 0,
+          "kind": "collapsible-ceiling",
+          "x": 231,
+          "y": 16
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 34899,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 2869
+      },
+      "pieces": [
+        "screen-003",
+        "screen-004",
+        "screen-005"
+      ],
+      "players": [
+        {
+          "x": 146,
+          "y": 94,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 35151,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 2674
+      },
+      "pieces": [
+        "screen-003",
+        "screen-004",
+        "screen-005",
+        "screen-006"
+      ],
+      "players": [
+        {
+          "x": 188,
+          "y": 93,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 0,
+          "kind": "shaft-rotating-gun",
+          "x": 160,
+          "y": 30
+        },
+        {
+          "id": 2,
+          "kind": "shaft-rotating-gun",
+          "x": 32,
+          "y": 30
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 35419,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 2484
+      },
+      "pieces": [
+        "screen-005",
+        "screen-006",
+        "screen-007"
+      ],
+      "players": [
+        {
+          "x": 48,
+          "y": 95,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 1,
+          "kind": "shaft-rotating-gun",
+          "x": 32,
+          "y": 220
+        },
+        {
+          "id": 1,
+          "kind": "shaft-rotating-gun",
+          "x": 160,
+          "y": 220
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 35691,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 2292
+      },
+      "pieces": [
+        "screen-006",
+        "screen-007",
+        "screen-008"
+      ],
+      "players": [
+        {
+          "x": 34,
+          "y": 94,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 0,
+          "kind": "shaft-rotating-gun",
+          "x": 128,
+          "y": 108
+        },
+        {
+          "id": 0,
+          "kind": "shaft-rotating-gun",
+          "x": 64,
+          "y": 140
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 36515,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 2103
+      },
+      "pieces": [
+        "screen-007",
+        "screen-008",
+        "screen-009"
+      ],
+      "players": [
+        {
+          "x": 38,
+          "y": 20,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 2,
+          "kind": "shaft-rotating-gun",
+          "x": 128,
+          "y": 121
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 36745,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 1911
+      },
+      "pieces": [
+        "screen-008",
+        "screen-009",
+        "screen-010"
+      ],
+      "players": [
+        {
+          "x": 200,
+          "y": 77,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 1,
+      "irq": 2
+    },
+    {
+      "frame": 37513,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 1719
+      },
+      "pieces": [
+        "screen-009",
+        "screen-010",
+        "screen-011"
+      ],
+      "players": [
+        {
+          "x": 154,
+          "y": 97,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 0,
+          "kind": "shaft-rotating-gun",
+          "x": 160,
+          "y": 25
+        },
+        {
+          "id": 1,
+          "kind": "shaft-rotating-gun",
+          "x": 64,
+          "y": 25
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 2
+    },
+    {
+      "frame": 38281,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 1527
+      },
+      "pieces": [
+        "screen-010",
+        "screen-011",
+        "screen-012"
+      ],
+      "players": [
+        {
+          "x": 145,
+          "y": 102,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 1,
+          "kind": "shaft-rotating-gun",
+          "x": 160,
+          "y": 217
+        },
+        {
+          "id": 2,
+          "kind": "shaft-rotating-gun",
+          "x": 64,
+          "y": 217
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 2
+    },
+    {
+      "frame": 38756,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 1331
+      },
+      "pieces": [
+        "screen-011",
+        "screen-012",
+        "screen-013"
+      ],
+      "players": [
+        {
+          "x": 167,
+          "y": 93,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 39594,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 1143
+      },
+      "pieces": [
+        "screen-012",
+        "screen-013",
+        "screen-014"
+      ],
+      "players": [
+        {
+          "x": 25,
+          "y": 100,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 2
+    },
+    {
+      "frame": 40362,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 951
+      },
+      "pieces": [
+        "screen-013",
+        "screen-014",
+        "screen-015"
+      ],
+      "players": [
+        {
+          "x": 133,
+          "y": 148,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 0,
+          "kind": "shaft-rotating-gun",
+          "x": 32,
+          "y": 105
+        },
+        {
+          "id": 2,
+          "kind": "shaft-rotating-gun",
+          "x": 192,
+          "y": 105
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 1,
+      "irq": 2
+    },
+    {
+      "frame": 41130,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 759
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015",
+        "screen-016"
+      ],
+      "players": [
+        {
+          "x": 112,
+          "y": 90,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 2
+    },
+    {
+      "frame": 41898,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 567
+      },
+      "pieces": [
+        "screen-015",
+        "screen-016",
+        "screen-017"
+      ],
+      "players": [
+        {
+          "x": 125,
+          "y": 90,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 2
+    },
+    {
+      "frame": 42666,
+      "stage": 4,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 375
+      },
+      "pieces": [
+        "screen-016",
+        "screen-017",
+        "screen-018",
+        "screen-019"
+      ],
+      "players": [
+        {
+          "x": 104,
+          "y": 105,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 2
+    },
+    {
+      "frame": 46636,
+      "stage": 4,
+      "routine": 4,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 768,
+        "y": 200
+      },
+      "pieces": [
+        "screen-017",
+        "screen-018",
+        "screen-019"
+      ],
+      "players": [
+        {
+          "x": 207,
+          "y": 130,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 46882,
+      "stage": 4,
+      "routine": 4,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 825,
+        "y": 200
+      },
+      "pieces": [
+        "screen-017",
+        "screen-018",
+        "screen-019"
+      ],
+      "players": [
+        {
+          "x": 159,
+          "y": 188,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 1,
+      "irq": 0
+    },
+    {
+      "frame": 47453,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1440
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001"
+      ],
+      "players": [
+        {
+          "x": 63,
+          "y": 96,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 14,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 0
+        }
+      ],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 47648,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1332
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001",
+        "screen-002"
+      ],
+      "players": [
+        {
+          "x": 139,
+          "y": 95,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 14,
+          "kind": "cliff-mechanism",
+          "x": 192,
+          "y": -4
+        },
+        {
+          "id": 14,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 108
+        },
+        {
+          "id": 0,
+          "kind": "cliff-ground-gun",
+          "x": 160,
+          "y": 60
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 49998,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1141
+      },
+      "pieces": [
+        "screen-001",
+        "screen-002",
+        "screen-003"
+      ],
+      "players": [
+        {
+          "x": 222,
+          "y": 95,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 1,
+          "kind": "cliff-mechanism",
+          "x": 224,
+          "y": 59
+        },
+        {
+          "id": 13,
+          "kind": "cliff-mechanism",
+          "x": 192,
+          "y": 187
+        },
+        {
+          "id": 14,
+          "kind": "cliff-mechanism",
+          "x": 0,
+          "y": 11
+        },
+        {
+          "id": 11,
+          "kind": "cliff-ground-gun",
+          "x": 0,
+          "y": 155
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 50503,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 951
+      },
+      "pieces": [
+        "screen-002",
+        "screen-003",
+        "screen-004"
+      ],
+      "players": [
+        {
+          "x": 59,
+          "y": 91,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 9,
+          "kind": "cliff-mechanism",
+          "x": 0,
+          "y": 201
+        },
+        {
+          "id": 14,
+          "kind": "cliff-mechanism",
+          "x": 160,
+          "y": 9
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 9,
+      "irq": 0
+    },
+    {
+      "frame": 50673,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 757
+      },
+      "pieces": [
+        "screen-003",
+        "screen-004",
+        "screen-005"
+      ],
+      "players": [
+        {
+          "x": 161,
+          "y": 73,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 6,
+          "kind": "cliff-mechanism",
+          "x": 160,
+          "y": 203
+        },
+        {
+          "id": 17,
+          "kind": "cliff-mechanism",
+          "x": 96,
+          "y": 123
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 50880,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 562
+      },
+      "pieces": [
+        "screen-004",
+        "screen-005",
+        "screen-006"
+      ],
+      "players": [
+        {
+          "x": 151,
+          "y": 63,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 51161,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 375
+      },
+      "pieces": [
+        "screen-005",
+        "screen-006",
+        "screen-007"
+      ],
+      "players": [
+        {
+          "x": 106,
+          "y": 95,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 51726,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 181
+      },
+      "pieces": [
+        "screen-006",
+        "screen-007",
+        "screen-008"
+      ],
+      "players": [
+        {
+          "x": 47,
+          "y": 93,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 52052,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 201,
+        "y": 9
+      },
+      "pieces": [
+        "screen-007",
+        "screen-008",
+        "screen-009"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 155,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 52260,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 409,
+        "y": 30
+      },
+      "pieces": [
+        "screen-008",
+        "screen-009",
+        "screen-010"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 134,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 52459,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 608,
+        "y": 192
+      },
+      "pieces": [
+        "screen-009",
+        "screen-010",
+        "screen-011",
+        "screen-012"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 131,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 52468,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 617,
+        "y": 207
+      },
+      "pieces": [
+        "screen-009",
+        "screen-010",
+        "screen-011",
+        "screen-012"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 133,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 52677,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 825,
+        "y": 303
+      },
+      "pieces": [
+        "screen-011",
+        "screen-012",
+        "screen-013"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 113,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 135,
+          "kind": "metal-roof-turret",
+          "x": 71,
+          "y": 129
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 52720,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 866,
+        "y": 379
+      },
+      "pieces": [
+        "screen-012",
+        "screen-013",
+        "screen-014"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 137,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 135,
+          "kind": "metal-roof-turret",
+          "x": 30,
+          "y": 53
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 52896,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1033,
+        "y": 379
+      },
+      "pieces": [
+        "screen-012",
+        "screen-013",
+        "screen-014",
+        "screen-015"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 114,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 53230,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1241,
+        "y": 482
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015",
+        "screen-018",
+        "screen-019"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 130,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 53366,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1241,
+        "y": 482
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015",
+        "screen-018",
+        "screen-019"
+      ],
+      "players": [
+        {
+          "x": 225,
+          "y": 188,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 11
+    },
+    {
+      "frame": 53560,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1241,
+        "y": 482
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015",
+        "screen-018",
+        "screen-019"
+      ],
+      "players": [
+        {
+          "x": 236,
+          "y": 188,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 76,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 11
+    },
+    {
+      "frame": 53584,
+      "stage": 5,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1241,
+        "y": 482
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015",
+        "screen-018",
+        "screen-019"
+      ],
+      "players": [
+        {
+          "x": 236,
+          "y": 188,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 76,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 11
+    },
+    {
+      "frame": 54437,
+      "stage": 5,
+      "routine": 4,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1241,
+        "y": 482
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015",
+        "screen-018",
+        "screen-019"
+      ],
+      "players": [
+        {
+          "x": 236,
+          "y": 188,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 54795,
+      "stage": 5,
+      "routine": 4,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1241,
+        "y": 482
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015",
+        "screen-018",
+        "screen-019"
+      ],
+      "players": [
+        {
+          "x": 159,
+          "y": 188,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 55252,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2880
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001",
+        "screen-002"
+      ],
+      "players": [
+        {
+          "x": 152,
+          "y": 173,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 55308,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2870
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001",
+        "screen-002"
+      ],
+      "players": [
+        {
+          "x": 152,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 55533,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2679
+      },
+      "pieces": [
+        "screen-001",
+        "screen-002",
+        "screen-003"
+      ],
+      "players": [
+        {
+          "x": 137,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 55741,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2486
+      },
+      "pieces": [
+        "screen-002",
+        "screen-003",
+        "screen-004"
+      ],
+      "players": [
+        {
+          "x": 168,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 55933,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2294
+      },
+      "pieces": [
+        "screen-003",
+        "screen-004",
+        "screen-005"
+      ],
+      "players": [
+        {
+          "x": 168,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 56133,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2102
+      },
+      "pieces": [
+        "screen-004",
+        "screen-005",
+        "screen-006"
+      ],
+      "players": [
+        {
+          "x": 152,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 56325,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1910
+      },
+      "pieces": [
+        "screen-005",
+        "screen-006",
+        "screen-007"
+      ],
+      "players": [
+        {
+          "x": 152,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 3,
+          "kind": "mouth-pit",
+          "x": 64,
+          "y": 138
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 56518,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1718
+      },
+      "pieces": [
+        "screen-006",
+        "screen-007",
+        "screen-008"
+      ],
+      "players": [
+        {
+          "x": 152,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 56710,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1526
+      },
+      "pieces": [
+        "screen-007",
+        "screen-008",
+        "screen-009"
+      ],
+      "players": [
+        {
+          "x": 152,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 56902,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1334
+      },
+      "pieces": [
+        "screen-008",
+        "screen-009",
+        "screen-010"
+      ],
+      "players": [
+        {
+          "x": 152,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 57126,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1142
+      },
+      "pieces": [
+        "screen-009",
+        "screen-010",
+        "screen-011"
+      ],
+      "players": [
+        {
+          "x": 155,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 57354,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 950
+      },
+      "pieces": [
+        "screen-010",
+        "screen-011",
+        "screen-012"
+      ],
+      "players": [
+        {
+          "x": 168,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 14
+    },
+    {
+      "frame": 57554,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 758
+      },
+      "pieces": [
+        "screen-011",
+        "screen-012",
+        "screen-013"
+      ],
+      "players": [
+        {
+          "x": 185,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 14
+    },
+    {
+      "frame": 58985,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 566
+      },
+      "pieces": [
+        "screen-012",
+        "screen-013",
+        "screen-014"
+      ],
+      "players": [
+        {
+          "x": 137,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 59179,
+      "stage": 6,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 374
+      },
+      "pieces": [
+        "screen-013",
+        "screen-014",
+        "screen-015"
+      ],
+      "players": [
+        {
+          "x": 132,
+          "y": 127,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 61388,
+      "stage": 6,
+      "routine": 4,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 240
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015"
+      ],
+      "players": [
+        {
+          "x": 153,
+          "y": 92,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 140,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "irq": 15
+    },
+    {
+      "frame": 62205,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 0
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001"
+      ],
+      "players": [
+        {
+          "x": 72,
+          "y": 96,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 62354,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 187
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001",
+        "screen-002"
+      ],
+      "players": [
+        {
+          "x": 169,
+          "y": 137,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 62439,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 381
+      },
+      "pieces": [
+        "screen-001",
+        "screen-002",
+        "screen-003"
+      ],
+      "players": [
+        {
+          "x": 120,
+          "y": 142,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 62562,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 568
+      },
+      "pieces": [
+        "screen-002",
+        "screen-003",
+        "screen-004"
+      ],
+      "players": [
+        {
+          "x": 149,
+          "y": 130,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 8,
+      "irq": 0
+    },
+    {
+      "frame": 63510,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 761
+      },
+      "pieces": [
+        "screen-003",
+        "screen-004",
+        "screen-005"
+      ],
+      "players": [
+        {
+          "x": 197,
+          "y": 128,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 64055,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 960
+      },
+      "pieces": [
+        "screen-004",
+        "screen-005",
+        "screen-006"
+      ],
+      "players": [
+        {
+          "x": 166,
+          "y": 130,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 64379,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1147
+      },
+      "pieces": [
+        "screen-005",
+        "screen-006",
+        "screen-007"
+      ],
+      "players": [
+        {
+          "x": 50,
+          "y": 134,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 64683,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1341
+      },
+      "pieces": [
+        "screen-006",
+        "screen-007",
+        "screen-008"
+      ],
+      "players": [
+        {
+          "x": 185,
+          "y": 128,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 65128,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1530
+      },
+      "pieces": [
+        "screen-007",
+        "screen-008",
+        "screen-009"
+      ],
+      "players": [
+        {
+          "x": 144,
+          "y": 170,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 3,
+      "irq": 0
+    },
+    {
+      "frame": 66542,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1720
+      },
+      "pieces": [
+        "screen-008",
+        "screen-009",
+        "screen-010"
+      ],
+      "players": [
+        {
+          "x": 144,
+          "y": 156,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 70078,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 1918
+      },
+      "pieces": [
+        "screen-009",
+        "screen-010",
+        "screen-011"
+      ],
+      "players": [
+        {
+          "x": 105,
+          "y": 128,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 70480,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2107
+      },
+      "pieces": [
+        "screen-010",
+        "screen-011",
+        "screen-012"
+      ],
+      "players": [
+        {
+          "x": 179,
+          "y": 131,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 71086,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2300
+      },
+      "pieces": [
+        "screen-011",
+        "screen-012",
+        "screen-013"
+      ],
+      "players": [
+        {
+          "x": 109,
+          "y": 144,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 72385,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2492
+      },
+      "pieces": [
+        "screen-012",
+        "screen-013",
+        "screen-014"
+      ],
+      "players": [
+        {
+          "x": 28,
+          "y": 140,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 73332,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2685
+      },
+      "pieces": [
+        "screen-013",
+        "screen-014",
+        "screen-015"
+      ],
+      "players": [
+        {
+          "x": 46,
+          "y": 140,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 73373,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 2879
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015",
+        "screen-016"
+      ],
+      "players": [
+        {
+          "x": 87,
+          "y": 140,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 73411,
+      "stage": 7,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 3069
+      },
+      "pieces": [
+        "screen-015",
+        "screen-016",
+        "screen-017"
+      ],
+      "players": [
+        {
+          "x": 125,
+          "y": 140,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 690,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 77710,
+      "stage": 7,
+      "routine": 4,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 3104
+      },
+      "pieces": [
+        "screen-016",
+        "screen-017"
+      ],
+      "players": [
+        {
+          "x": 120,
+          "y": 212,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 780,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 10
+    },
+    {
+      "frame": 78524,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 720
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001"
+      ],
+      "players": [
+        {
+          "x": 75,
+          "y": 96,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 78778,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 201,
+        "y": 720
+      },
+      "pieces": [
+        "screen-000",
+        "screen-001",
+        "screen-002"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 164,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 11,
+          "kind": "wadder",
+          "x": 183,
+          "y": 160
+        },
+        {
+          "id": 2,
+          "kind": "wadder",
+          "x": 87,
+          "y": 192
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 1,
+      "irq": 0
+    },
+    {
+      "frame": 78992,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 409,
+        "y": 720
+      },
+      "pieces": [
+        "screen-001",
+        "screen-002",
+        "screen-003"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 116,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 5,
+          "kind": "wadder",
+          "x": 167,
+          "y": 128
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 1,
+      "irq": 0
+    },
+    {
+      "frame": 79202,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 617,
+        "y": 720
+      },
+      "pieces": [
+        "screen-002",
+        "screen-003",
+        "screen-004"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 138,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 1,
+          "kind": "wadder",
+          "x": 183,
+          "y": 32
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 79438,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 825,
+        "y": 720
+      },
+      "pieces": [
+        "screen-003",
+        "screen-004",
+        "screen-005"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 152,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 10,
+          "kind": "wadder",
+          "x": 231,
+          "y": 96
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 8,
+      "irq": 0
+    },
+    {
+      "frame": 79758,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1033,
+        "y": 645
+      },
+      "pieces": [
+        "screen-004",
+        "screen-005",
+        "screen-006"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 123,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 10,
+          "kind": "wadder",
+          "x": 215,
+          "y": 75
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 6,
+      "irq": 0
+    },
+    {
+      "frame": 79924,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1186,
+        "y": 565
+      },
+      "pieces": [
+        "screen-005",
+        "screen-006",
+        "screen-007"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 94,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 10,
+          "kind": "wadder",
+          "x": 62,
+          "y": 155
+        },
+        {
+          "id": 15,
+          "kind": "wadder",
+          "x": 190,
+          "y": 11
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 79982,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1241,
+        "y": 544
+      },
+      "pieces": [
+        "screen-005",
+        "screen-006",
+        "screen-007",
+        "screen-008"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 120,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 15,
+          "kind": "wadder",
+          "x": 135,
+          "y": 32
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 8,
+      "irq": 0
+    },
+    {
+      "frame": 80354,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1449,
+        "y": 378
+      },
+      "pieces": [
+        "screen-007",
+        "screen-008",
+        "screen-009",
+        "screen-010"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 154,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 1,
+      "irq": 0
+    },
+    {
+      "frame": 80533,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1504,
+        "y": 375
+      },
+      "pieces": [
+        "screen-008",
+        "screen-009",
+        "screen-010"
+      ],
+      "players": [
+        {
+          "x": 163,
+          "y": 95,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 11,
+      "irq": 0
+    },
+    {
+      "frame": 80923,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1657,
+        "y": 192
+      },
+      "pieces": [
+        "screen-009",
+        "screen-010",
+        "screen-011"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 87,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 15,
+          "kind": "wadder",
+          "x": 199,
+          "y": 176
+        }
+      ],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 81484,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 1865,
+        "y": 240
+      },
+      "pieces": [
+        "screen-010",
+        "screen-011",
+        "screen-012"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 150,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 81788,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2073,
+        "y": 240
+      },
+      "pieces": [
+        "screen-011",
+        "screen-012",
+        "screen-013"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 180,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 1,
+      "irq": 0
+    },
+    {
+      "frame": 82092,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2281,
+        "y": 240
+      },
+      "pieces": [
+        "screen-012",
+        "screen-013",
+        "screen-015"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 180,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 82154,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2343,
+        "y": 479
+      },
+      "pieces": [
+        "screen-014",
+        "screen-015",
+        "screen-016"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 122,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 6
+    },
+    {
+      "frame": 82318,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2489,
+        "y": 361
+      },
+      "pieces": [
+        "screen-013",
+        "screen-014",
+        "screen-015",
+        "screen-016",
+        "screen-017"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 180,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 6
+    },
+    {
+      "frame": 82334,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2505,
+        "y": 377
+      },
+      "pieces": [
+        "screen-013",
+        "screen-014",
+        "screen-015",
+        "screen-016",
+        "screen-017"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 180,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 6
+    },
+    {
+      "frame": 84294,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2697,
+        "y": 350
+      },
+      "pieces": [
+        "screen-015",
+        "screen-016",
+        "screen-017",
+        "screen-018",
+        "screen-019"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 180,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 6
+    },
+    {
+      "frame": 84376,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2779,
+        "y": 377
+      },
+      "pieces": [
+        "screen-017",
+        "screen-018",
+        "screen-019"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 144,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 6
+    },
+    {
+      "frame": 85286,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2905,
+        "y": 240
+      },
+      "pieces": [
+        "screen-017",
+        "screen-018",
+        "screen-019",
+        "screen-020"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 180,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 85494,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3113,
+        "y": 240
+      },
+      "pieces": [
+        "screen-019",
+        "screen-020",
+        "screen-021"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 134,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 85535,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3154,
+        "y": 384
+      },
+      "pieces": [
+        "screen-020",
+        "screen-021",
+        "screen-022"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 160,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "irq": 0
+    },
+    {
+      "frame": 85702,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3321,
+        "y": 480
+      },
+      "pieces": [
+        "screen-021",
+        "screen-022",
+        "screen-023"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 180,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 85926,
+      "stage": 8,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3529,
+        "y": 480
+      },
+      "pieces": [
+        "screen-022",
+        "screen-023",
+        "screen-024"
+      ],
+      "players": [
+        {
+          "x": 128,
+          "y": 180,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 88138,
+      "stage": 8,
+      "routine": 4,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3584,
+        "y": 480
+      },
+      "pieces": [
+        "screen-023",
+        "screen-024"
+      ],
+      "players": [
+        {
+          "x": 189,
+          "y": 180,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 0
+    },
+    {
+      "frame": 91244,
+      "stage": 1,
+      "routine": 8,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3063,
+        "y": 224
+      },
+      "pieces": [
+        "screen-016"
+      ],
+      "players": [
+        {
+          "x": 0,
+          "y": 0,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 3
+    },
+    {
+      "frame": 91843,
+      "stage": 1,
+      "routine": 8,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3063,
+        "y": 224
+      },
+      "pieces": [
+        "screen-016"
+      ],
+      "players": [
+        {
+          "x": 0,
+          "y": 0,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "irq": 3
+    }
+  ],
+  "errors": [],
+  "serverClosed": true
+}

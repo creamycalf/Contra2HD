@@ -16,11 +16,8 @@ artPreviewButton.id='btn-art-preview';sceneButton.after(artPreviewButton);
 artPreviewButton.onclick=async()=>{
  artPreviewButton.disabled=true;
  try{
-  const stage=(nes.nativeScene.scene?.stage??Number(stageSelect.value)-1)+1;
-  const preview=renderer.previewForStage(stage);if(!preview)throw Error('本关尚未通过接入检查，继续使用旧图');
-  if(!preview.enabled)await preview.ensureReady();
-  preview.enabled=!preview.enabled;
-  artPreviewButton.textContent=preview.enabled?`新版美术预览：第${stage}关`:'新版美术预览：关';
+  await renderer.setArtPreview(!renderer.artPreviewEnabled);
+  artPreviewButton.textContent=renderer.artPreviewEnabled?'新版美术预览：开（八关）':'新版美术预览：关';
   renderer.render();
  }catch(error){status.textContent=String(error);artPreviewButton.textContent='新版美术预览：本关暂用旧图';}
  finally{artPreviewButton.disabled=false;}

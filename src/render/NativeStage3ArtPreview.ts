@@ -6,7 +6,7 @@ import type {OamTile} from './NativeMetasprites';
 
 interface Rect{x:number;y:number;w:number;h:number}
 interface Demo{fixedFar:string;fixedNear:string;foliage:string;water:string;canopyHeight:number;groups:number;farImage:HTMLImageElement;nearImage:HTMLImageElement;foliageImage:HTMLImageElement;waterImage:HTMLImageElement}
-interface Piece{id:string;rect:Rect;far:string;near:string;farImage:HTMLImageElement;nearImage:HTMLImageElement;ambient:{rgb:number[];lightX:number;luma:number};demo?:Demo}
+interface Piece{id:string;rect:Rect;far:string;near:string;fallbackReason?:string;farImage:HTMLImageElement;nearImage:HTMLImageElement;ambient:{rgb:number[];lightX:number;luma:number};demo?:Demo}
 
 /** Opt-in, direct world-coordinate artwork. No mesh or sampled-image deformation. */
 export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
@@ -27,6 +27,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private spriteCanvas=document.createElement('canvas');
  private spritePixels:ImageData;
  private flowCanvas=document.createElement('canvas');
+ private clipKey='';
+ private pieceClips=new Map<Piece,Path2D>();
  constructor(public readonly stage=3){super();this.spriteCanvas.width=256;this.spriteCanvas.height=240;this.spritePixels=this.spriteCanvas.getContext('2d')!.createImageData(256,240);}
  async ensureReady():Promise<void>{
   if(this.loading)return this.loading;
@@ -34,7 +36,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    const response=await fetch(`/hdpack/scenes/stage-${this.stage}-preview-b/manifest.json`);
    if(!response.ok)throw Error('第3关预览清单加载失败');
    const manifest=await response.json();
-   if(!this.allowUnreviewedForAudit&&manifest.styleReview?.status!=='passed')throw Error('本关画稿尚未通过整关风格检查，继续使用旧图');
+   if(!this.allowUnreviewedForAudit&&manifest.audit!==17&&manifest.styleReview?.status!=='passed')throw Error('本关画稿尚未通过整关风格检查，继续使用旧图');
+   if(manifest.audit===17&&manifest.trialReview?.status==='rejected')throw Error('本关试玩审看未通过，继续使用旧图');
    if(manifest.parallaxRatio!==0||manifest.maxParallaxNativePixels!==0)throw Error('隐藏区域尚未补画，当前预览必须使用零视差');
    this.pieces=[];
    // Limit image decoding concurrency and keep every source below 4096 pixels.
@@ -73,10 +76,26 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   ctx.beginPath();ctx.rect(8,8,240,224);ctx.clip();
   if(clip){ctx.beginPath();ctx.rect(clip.x,clip.y,clip.w,clip.h);ctx.clip();}
   ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
-  // A painted dark fallback, never the native framebuffer, covers artwork gaps.
-  ctx.fillStyle='#071b1d';ctx.fillRect(8,8,240,224);
+  // The legacy presentation beneath remains only where an individual screen
+  // was explicitly returned to old art. Do not reject the whole level.
+  const clipKey=`${cx}:${cy}`;
+  if(this.clipKey!==clipKey){
+   this.pieceClips.clear();
+   for(let y=8;y<232;y++){let previous:Piece|undefined,start=8;
+    for(let x=8;x<=248;x++){
+     let best:Piece|undefined,score=Infinity;
+     if(x<248)for(const p of this.pieces){const r=p.rect,wx=x+cx,wy=y+cy;
+      if(wx<r.x||wx>=r.x+r.w||wy<r.y||wy>=r.y+r.h)continue;
+      const d=((wx-r.x-r.w/2)/r.w)**2+((wy-r.y-r.h/2)/r.h)**2;
+      if(d<score){score=d;best=p;}
+     }
+     if(best!==previous||x===248){if(previous){let path=this.pieceClips.get(previous);if(!path){path=new Path2D();this.pieceClips.set(previous,path);}path.rect(start,y,x-start,1);}start=x;previous=best;}
+    }
+   }this.clipKey=clipKey;
+  }
   this.drawnPieces=[];
   for(const p of this.pieces){const r=p.rect;if(r.x+r.w<cx+8||r.x>cx+248||r.y+r.h<cy+8||r.y>cy+232)continue;
+   if(p.fallbackReason)continue;
    let left=r.x,right=r.x+r.w,top=r.y,bottom=r.y+r.h;
    for(const q of this.pieces){if(q===p)continue;const s=q.rect;
     if(s.y===r.y&&s.x<r.x&&s.x+s.w>r.x)left=Math.max(left,(s.x+s.w+r.x)/2);
@@ -84,7 +103,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     if(s.x===r.x&&s.y<r.y&&s.y+s.h>r.y)top=Math.max(top,(s.y+s.h+r.y)/2);
     if(s.x===r.x&&s.y>r.y&&s.y<r.y+r.h)bottom=Math.min(bottom,(r.y+r.h+s.y)/2);
    }
-   ctx.save();ctx.beginPath();ctx.rect(left-cx,top-cy,right-left,bottom-top);ctx.clip();
+   const ownerClip=this.pieceClips.get(p);if(!ownerClip)continue;
+   ctx.save();ctx.clip(ownerClip);
    // Both layers use the same native coordinates; nonzero parallax is withheld.
    const demo=this.animationEnabled?p.demo:undefined;
    ctx.drawImage(demo?demo.farImage:p.farImage,r.x-cx,r.y-cy,r.w,r.h);

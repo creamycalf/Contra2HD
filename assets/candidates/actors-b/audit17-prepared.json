@@ -1,0 +1,44 @@
+[
+  {
+    "stage": 3,
+    "screens": 26,
+    "fallbacks": []
+  },
+  {
+    "stage": 4,
+    "screens": 20,
+    "fallbacks": []
+  },
+  {
+    "stage": 7,
+    "screens": 18,
+    "fallbacks": []
+  },
+  {
+    "stage": 8,
+    "screens": 25,
+    "fallbacks": []
+  },
+  {
+    "stage": 1,
+    "screens": 18,
+    "fallbacks": [
+      "screen-017"
+    ]
+  },
+  {
+    "stage": 5,
+    "screens": 21,
+    "fallbacks": []
+  },
+  {
+    "stage": 2,
+    "screens": 17,
+    "fallbacks": []
+  },
+  {
+    "stage": 6,
+    "screens": 16,
+    "fallbacks": []
+  }
+]

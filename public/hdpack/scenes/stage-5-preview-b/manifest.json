@@ -2,15 +2,23 @@
   "stage": 5,
   "enabled": false,
   "coordinateSpace": "native-camera",
-  "view": "side",
   "parallaxRatio": 0,
   "maxParallaxNativePixels": 0,
-  "availableHiddenInpaintNativePixels": 16,
-  "availableMaxParallaxNativePixels": 12,
-  "stageReady": true,
-  "consumerContract": "兼容B第3关manifest：screens[].id/rect/far/near/source/sourceFrame；farSource/nearSource供B复制到其public新目录，A不写public或接入代码。初次接入零视差。",
-  "fallbackPolicy": "整关旧图，保留候选数据；普通预览不允许打开，待IRQ/场景相机小修方案确认后重验",
-  "excludedScreens": [],
+  "audit": 17,
+  "trialReview": {
+    "status": "playable-trial",
+    "criteria": [
+      "整关长图风格一致",
+      "无纯黑空洞/黑边",
+      "实机站位无明显超过2原生像素偏差"
+    ],
+    "exactGeometryBlocksTrial": false,
+    "notes": "第17条试玩：精确落脚/密度/隐藏区补画只记录，不阻断；零视差保持完整画稿；局部待修在试玩后继续",
+    "scope": "第17条试玩门槛：八关开机输入回放，精确几何/扩色不阻断，局部色差试玩后再修",
+    "exactGeometryAcceptance": false,
+    "localFallback": "Boss IRQ0b及退场仅用旧场景，普通路段新图，避免转向/独立滚屏错接"
+  },
+  "splitPolicy": "零视差试玩保留整屏同光照画稿；近景暂空，严密独立拆层待试玩后修，不能作为分层验收",
   "screens": [
     {
       "id": "screen-000",
@@ -22,12 +30,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-000-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-000-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-000-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-000-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-000-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-000-contour-corrected.png",
       "sourceFrame": 47453,
       "sourceSha256": "7adc7cb4463f79166b774ad8b17764ffb2edbd415cc03bbb67f537824046516a",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-001",
@@ -39,12 +48,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-001-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-001-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-001-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-001-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-001-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-001-contour-corrected.png",
       "sourceFrame": 47648,
       "sourceSha256": "b8e14888023748cec8aa7e0dacd517f1dd3b35d28641e02411f1feacdca2c91a",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-002",
@@ -56,12 +66,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-002-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-002-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-002-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-002-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-002-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-002-contour-corrected.png",
       "sourceFrame": 49998,
       "sourceSha256": "e5e8498bf45128d7e3517182a73ca9e98ee66307f14f875bb54a3816f7d7d25a",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-003",
@@ -73,12 +84,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-003-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-003-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-003-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-003-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-003-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-003-contour-corrected.png",
       "sourceFrame": 50503,
       "sourceSha256": "8462531f8404e56411eb37d3225f53af441d62e2cae931269e0ef7d14b2e3b45",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-004",
@@ -90,12 +102,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-004-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-004-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-004-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-004-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-004-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-004-contour-corrected.png",
       "sourceFrame": 50673,
       "sourceSha256": "6226c3fab2998feb84d50f13d57f4531940d4b55eed1460ed50e5048f7ef7104",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-005",
@@ -107,12 +120,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-005-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-005-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-005-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-005-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-005-native-details-preserved.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-005-native-details-preserved.png",
       "sourceFrame": 50880,
       "sourceSha256": "3542cbe9da2869787de14cfc1b09db4b6698ea9c51ab51626e879d6a369b2d0e",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-006",
@@ -124,12 +138,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-006-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-006-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-006-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-006-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-006-native-details-preserved.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-006-native-details-preserved.png",
       "sourceFrame": 51161,
       "sourceSha256": "1956bda111a7cb115b0c015d9b3962a2bd7104e12ca6d2e56deb71db403ac753",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-007",
@@ -141,12 +156,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-007-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-007-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-007-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-007-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-007-native-details-preserved.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-007-native-details-preserved.png",
       "sourceFrame": 51726,
       "sourceSha256": "07bf452d9009b568c697f4f778cc8dfe52610fe7ebda7bf18cbf212354704cb8",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-008",
@@ -158,12 +174,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-008-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-008-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-008-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-008-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-008-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-008-contour-corrected.png",
       "sourceFrame": 52052,
       "sourceSha256": "d2fbbf82e4bba130538b6d990dd2ba4f7ac7b95b2f92a7651cfbd85da23424f0",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-009",
@@ -175,12 +192,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-009-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-009-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-009-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-009-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-009-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-009-contour-corrected.png",
       "sourceFrame": 52260,
       "sourceSha256": "b48d2e35b5619e62b0e2b453db56f45d862fa5b3e7d0c35f8ae9287cf38e93a9",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-010",
@@ -192,12 +210,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-010-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-010-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-010-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-010-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-010-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-010-contour-corrected.png",
       "sourceFrame": 52459,
       "sourceSha256": "0515685d7ed420003e67245c0523400c70a4ed8d9eb4201c04966ca81eef0123",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-011",
@@ -209,12 +228,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-011-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-011-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-011-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-011-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-011-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-011-contour-corrected.png",
       "sourceFrame": 52468,
       "sourceSha256": "554e88002bad310202628b4a0b8a689f8be8d5808a06e20a6910d104f1b4a6e3",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-012",
@@ -226,12 +246,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-012-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-012-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-012-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-012-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-012-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-012-contour-corrected.png",
       "sourceFrame": 52677,
       "sourceSha256": "92a63b720b134ee352a30dbb95303df1338f386a7d92359e2e4e6846a39f1f90",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-013",
@@ -243,12 +264,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-013-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-013-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-013-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-013-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-013-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-013-contour-corrected.png",
       "sourceFrame": 52720,
       "sourceSha256": "eac104bab6e5bfac709e60315a6c968a4ab9ecd03022af7c45522353d0909f6e",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-014",
@@ -260,12 +282,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-014-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-014-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-014-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-014-foreground.png",
       "source": "assets/candidates/rom-foreground/stage-5/screen-014-aligned.png",
       "sourceFrame": 52896,
       "sourceSha256": "a85059ed7810d992b1b6fef8233330d37dd398b97ff1d4ec8971e73be3cec76a",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-015",
@@ -277,12 +300,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-015-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-015-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-015-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-015-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-015-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-015-contour-corrected.png",
       "sourceFrame": 53230,
       "sourceSha256": "50f267b1aebc363121f0952c65011b1cb1e146a0e090086cee6986ceafa1c250",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-016",
@@ -294,12 +318,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-016-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-016-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-016-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-016-foreground.png",
       "source": "assets/candidates/rom-foreground/stage-5/screen-016-material-edit.png",
       "sourceFrame": 53366,
-      "sourceSha256": null,
-      "mandatoryChecksPassed": true
+      "sourceSha256": "ab6a5cf6164e0d28fe433d4a1c282bb046a10368b478db106b2eb5b493cd070f",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-017",
@@ -311,12 +336,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-017-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-017-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-017-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-017-foreground.png",
       "source": "assets/candidates/rom-foreground/stage-5/screen-017-full.png",
       "sourceFrame": 53560,
-      "sourceSha256": null,
-      "mandatoryChecksPassed": true
+      "sourceSha256": "0e50ec3f5f7cfeaa8b490539983a3650ce593575f117c3289a1c75b9604c9d11",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-018",
@@ -328,12 +354,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-018-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-018-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-018-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-018-foreground.png",
       "source": "assets/candidates/rom-foreground/stage-5/screen-018-full.png",
       "sourceFrame": 53584,
-      "sourceSha256": null,
-      "mandatoryChecksPassed": true
+      "sourceSha256": "0e50ec3f5f7cfeaa8b490539983a3650ce593575f117c3289a1c75b9604c9d11",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-019",
@@ -345,12 +372,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-019-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-019-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-019-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-019-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-019-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-019-contour-corrected.png",
       "sourceFrame": 54437,
       "sourceSha256": "04b39cbb98b12b620abb84b458f5395234e873c67e91d24eb6b88b2a62d3a055",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     },
     {
       "id": "screen-020",
@@ -362,24 +390,13 @@
       },
       "far": "/hdpack/scenes/stage-5-preview-b/screen-020-far.png",
       "near": "/hdpack/scenes/stage-5-preview-b/screen-020-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-5/screen-020-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-5/screen-020-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-5/screen-020-audit10-contour-corrected.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-5\\screen-020-audit10-contour-corrected.png",
       "sourceFrame": 54795,
       "sourceSha256": "0d91548baef9715a903d414779d797cc5ce1d64f33c588a4aa2775371495f249",
-      "mandatoryChecksPassed": true
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": false
     }
-  ],
-  "styleReview": {
-    "status": "rejected",
-    "reviewer": "窗口B",
-    "scope": "整关世界坐标长图：蓝紫洞穴与岩石材质基调一致，逐屏亮度差及局部接缝待实机检查，非最终美术验收",
-    "worldMap": "assets/candidates/actors-b/stage3-runtime/stage-5-preflight-world.png",
-    "thumbnail": "assets/candidates/actors-b/stage3-runtime/stage-5-preflight-thumb.png",
-    "runtimeFindings": [
-      "转向滚动与Boss IRQ段相机/画稿所有权不同，出现矩形错接和色差块",
-      "53230～53584 Boss段显示半截对象与不同底板",
-      "不能以21屏静态遮罩通过替代实机站位/接缝验收"
-    ]
-  }
+  ]
 }

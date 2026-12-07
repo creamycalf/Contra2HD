@@ -1,0 +1,473 @@
+{
+  "stage": 8,
+  "enabled": false,
+  "coordinateSpace": "native-camera",
+  "parallaxRatio": 0,
+  "maxParallaxNativePixels": 0,
+  "audit": 17,
+  "trialReview": {
+    "status": "playable-trial",
+    "criteria": [
+      "整关长图风格一致",
+      "无纯黑空洞/黑边",
+      "实机站位无明显超过2原生像素偏差"
+    ],
+    "exactGeometryBlocksTrial": false,
+    "notes": "第17条试玩：精确落脚/密度/隐藏区补画只记录，不阻断；零视差保持完整画稿；局部待修在试玩后继续",
+    "scope": "第17条试玩门槛：八关开机输入回放，精确几何/扩色不阻断，局部色差试玩后再修",
+    "exactGeometryAcceptance": false
+  },
+  "splitPolicy": "零视差试玩保留整屏同光照画稿；近景暂空，严密独立拆层待试玩后修，不能作为分层验收",
+  "screens": [
+    {
+      "id": "screen-000",
+      "rect": {
+        "x": 8,
+        "y": 728,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-000-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-000-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-000-modern-key.png",
+      "sourceFrame": 78524,
+      "sourceSha256": "5e213f708621b9c48e4d201e9c4d8466afaad9bb569844933bb0eaf583c9f0a5",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-001",
+      "rect": {
+        "x": 210,
+        "y": 728,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-001-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-001-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-001-modern-material-edit.png",
+      "sourceFrame": 78778,
+      "sourceSha256": "16cf0809f48dace1084ec455b16bff277e20adc4503f7e46092646fa61399dd2",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-002",
+      "rect": {
+        "x": 418,
+        "y": 728,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-002-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-002-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-002-modern-material-edit.png",
+      "sourceFrame": 78992,
+      "sourceSha256": "24d2a1e9e3488401589cb557a741f6b2868f04db7da4b1bf2b86b7042967d87f",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-003",
+      "rect": {
+        "x": 626,
+        "y": 728,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-003-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-003-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-003-modern-material-edit.png",
+      "sourceFrame": 79202,
+      "sourceSha256": "afcde4b7878be8100cbbb43a8e29164a4619ab0d0923a5a014ac8f8da445f686",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-004",
+      "rect": {
+        "x": 834,
+        "y": 728,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-004-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-004-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-004-modern-material-edit.png",
+      "sourceFrame": 79438,
+      "sourceSha256": "2c2ca927e48c18468dc2d253c30807a9ca5b01fec55cefb8c137ce25b8333a3d",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-005",
+      "rect": {
+        "x": 1042,
+        "y": 653,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-005-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-005-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-005-modern-material-edit.png",
+      "sourceFrame": 79758,
+      "sourceSha256": "1827a2576bddacf8624c3b014ac1e5f2140b427ca865b188a234b37c60f2fdb3",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-006",
+      "rect": {
+        "x": 1195,
+        "y": 570,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-006-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-006-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-006-modern-material-edit.png",
+      "sourceFrame": 79924,
+      "sourceSha256": "83a2b284736b04c8fe89a504877ec463300486b46b65d889fd73b221021eb905",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-007",
+      "rect": {
+        "x": 1250,
+        "y": 552,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-007-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-007-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-007-modern-material-edit.png",
+      "sourceFrame": 79982,
+      "sourceSha256": "55286966baee23ae1c6dfed39c3be3900caf67fb80713fba00bd47c270cc6026",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-008",
+      "rect": {
+        "x": 1458,
+        "y": 386,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-008-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-008-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-008-modern-scene.png",
+      "sourceFrame": 80354,
+      "sourceSha256": "dacadc5b20aaa02164867236e99392d2795d764877f982b53372481c871ea8b9",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-009",
+      "rect": {
+        "x": 1512,
+        "y": 382,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-009-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-009-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-009-modern-scene.png",
+      "sourceFrame": 80533,
+      "sourceSha256": "f2b33ff993d7b7dc4b1189582093fc50328d1e8523864e064289c03abedac0cb",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-010",
+      "rect": {
+        "x": 1666,
+        "y": 200,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-010-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-010-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-010-modern-material-edit.png",
+      "sourceFrame": 80923,
+      "sourceSha256": "3183a0779a3d34b38c56333a5c40dbae7820cb663fb3bd6b8e637ba5ea513da3",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-011",
+      "rect": {
+        "x": 1874,
+        "y": 248,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-011-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-011-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-011-modern-material-edit.png",
+      "sourceFrame": 81484,
+      "sourceSha256": "ce9bc68d988c26e8f0081e175bce5bc739be33a67ab2652f565ce2277c5d3ba4",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-012",
+      "rect": {
+        "x": 2082,
+        "y": 248,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-012-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-012-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-012-modern-scene.png",
+      "sourceFrame": 81788,
+      "sourceSha256": "0f0d7eb7163e46d0b403f43a71229fc4e27eb5c5a903b27c91a2eecbbb8f28d1",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-013",
+      "rect": {
+        "x": 2290,
+        "y": 248,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-013-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-013-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-013-modern-scene.png",
+      "sourceFrame": 82092,
+      "sourceSha256": "dfc7e7096b1119a6cd4f376474024e637d5ae2e8b9f77589b49f1835409b07fb",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-014",
+      "rect": {
+        "x": 2352,
+        "y": 486,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-014-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-014-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-014-modern-scene.png",
+      "sourceFrame": 82154,
+      "sourceSha256": "78abdabd0a929a983f9163de2fabf7c20039858e9e68b19bc795e9c3edfef928",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-015",
+      "rect": {
+        "x": 2498,
+        "y": 370,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-015-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-015-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-015-modern-scene.png",
+      "sourceFrame": 82318,
+      "sourceSha256": "ffd0d535fe63b1d3a6d73583366c3bbe2560e8d79cc5b6cbe6c58369c849e002",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-016",
+      "rect": {
+        "x": 2514,
+        "y": 386,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-016-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-016-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-016-modern-scene.png",
+      "sourceFrame": 82334,
+      "sourceSha256": "9d30603cdca147ba5128da1083150ef5157aade6bd9e749c1afa45775f46bbda",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-017",
+      "rect": {
+        "x": 2706,
+        "y": 358,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-017-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-017-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-017-modern-scene.png",
+      "sourceFrame": 84294,
+      "sourceSha256": "0d4ccbeead18c71ec462ce7501b61a1c55f43af255e8b6d9e8f128501f51ce43",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-018",
+      "rect": {
+        "x": 2788,
+        "y": 386,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-018-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-018-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-018-modern-scene.png",
+      "sourceFrame": 84376,
+      "sourceSha256": "aba08cc589617f31252ac4746078ed468149705b2d1f4e7ab4962ba2a36da6b5",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-019",
+      "rect": {
+        "x": 2914,
+        "y": 248,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-019-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-019-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-019-modern-scene.png",
+      "sourceFrame": 85286,
+      "sourceSha256": "94d8830fb9cf05fd85e92dac835b5dc4652f382801ed85dcf0965a28895f39a0",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-020",
+      "rect": {
+        "x": 3122,
+        "y": 248,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-020-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-020-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-020-modern-scene.png",
+      "sourceFrame": 85494,
+      "sourceSha256": "1d0e724d8c5832bb776ba611b5380948d92054935474ee6923ed0795f1f3dc56",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-021",
+      "rect": {
+        "x": 3163,
+        "y": 397,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-021-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-021-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-021-modern-scene.png",
+      "sourceFrame": 85535,
+      "sourceSha256": "8bbe94964d2655579618b5205726893192b62d7e9afdf1cce8f7b4fb9be8533f",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-022",
+      "rect": {
+        "x": 3330,
+        "y": 488,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-022-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-022-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-022-modern-scene.png",
+      "sourceFrame": 85702,
+      "sourceSha256": "e302213aef272f81df49025818dd4a1b5aa697ddafafafbb991391da8e94b074",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-023",
+      "rect": {
+        "x": 3538,
+        "y": 488,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-023-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-023-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-023-modern-scene.png",
+      "sourceFrame": 85926,
+      "sourceSha256": "be83c2dceaa701cea21b9293eb346fd073ee12aa6d780c5a0a6b497278013be2",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    },
+    {
+      "id": "screen-024",
+      "rect": {
+        "x": 3592,
+        "y": 488,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-8-preview-b/screen-024-far.png",
+      "near": "/hdpack/scenes/stage-8-preview-b/screen-024-near.png",
+      "source": "assets/candidates/rom-foreground/stage-8/screen-024-modern-scene.png",
+      "sourceFrame": 88138,
+      "sourceSha256": "659e20bfb7d2a147bc1abf0aed2646547d69d980053d402d9bbf1e5b1d61fcc7",
+      "fallbackReason": "",
+      "trialOnly": true,
+      "splitPending": true,
+      "exactGeometryPending": true
+    }
+  ]
+}

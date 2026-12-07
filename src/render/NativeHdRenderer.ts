@@ -33,7 +33,15 @@ export class NativeHdRenderer {
  public readonly worldScenes=new NativeWorldSceneRenderer();
  public readonly stage3Preview=new NativeStage3ArtPreview();
  public readonly stage5Preview=new NativeStage3ArtPreview(5);
- public previewForStage(stage:number){return stage===3?this.stage3Preview:stage===5?this.stage5Preview:undefined;}
+ private readonly otherPreviews=new Map([1,2,4,6,7,8].map(stage=>[stage,new NativeStage3ArtPreview(stage)]));
+ public artPreviewEnabled=false;
+ private previewLoading=new Set<number>();
+ public previewForStage(stage:number){return stage===3?this.stage3Preview:stage===5?this.stage5Preview:this.otherPreviews.get(stage);}
+ public async setArtPreview(enabled:boolean){
+  if(enabled){const stage=(this.core.nativeScene.scene?.stage??0)+1;await this.previewForStage(stage)?.ensureReady();await this.prepareTrialBosses();}
+  this.artPreviewEnabled=enabled;
+  for(let stage=1;stage<=8;stage++)this.previewForStage(stage)!.enabled=enabled;
+ }
  public readonly terrain=new NativeTerrainRenderer();
  public readonly worldProps=new NativeWorldPropRenderer();
  public readonly fade=new NativeFadeRenderer();
@@ -42,6 +50,9 @@ export class NativeHdRenderer {
  public readonly depth=new NativeDepthRenderer();
  public readonly scenes=new NativeSceneRenderer();
  public readonly bosses=new NativeBossRenderer();
+ public readonly trialBosses=new NativeBossRenderer();
+ private trialBossesReady=false;
+ public async prepareTrialBosses(){if(!this.trialBossesReady){await this.trialBosses.load(this.core,true);this.trialBossesReady=true;}}
  public readonly backgroundEffects=new NativeBackgroundEffectsRenderer();
  public readonly hud:NativeHudRenderer;
  private ctx:CanvasRenderingContext2D;
@@ -125,18 +136,24 @@ export class NativeHdRenderer {
   if(!fading){
    this.base(this.core.presentation.pixels);
    const candidate=this.previewForStage(s.stage+1);
-   const preview=candidate?.enabled&&candidate.ready?candidate:undefined;
-   if(preview)preview.render(c,this.core,this.depth,w,h);
-   else{
+   if(this.artPreviewEnabled&&candidate&&!candidate.ready&&!this.previewLoading.has(s.stage)){
+    this.previewLoading.add(s.stage);void candidate.ensureReady().catch(error=>{this.status=String(error);}).finally(()=>this.previewLoading.delete(s.stage));
+   }
+   // Cliff Boss IRQ moves independently of its fixed arena. Until that path
+   // is authored, only this arena uses legacy art; normal stage 5 stays new.
+   const oldCliffArena=s.stage===4&&(this.core.nativeScene.ram[0x27]===11||s.levelRoutine===4);
+   const preview=candidate?.enabled&&candidate.ready&&!oldCliffArena?candidate:undefined;
+   {
     this.depth.render(c,this.core,w,h);
     this.scenes.render(c,this.core,this.depth,w,h);
     this.worldScenes.render(c,this.core,this.depth,w,h);
     this.terrain.render(c,this.core,w,h);
    }
+   if(preview)preview.render(c,this.core,this.depth,w,h);
    const activeWorld=preview||this.worldScenes;
-   this.bosses.render(c,this.core,this.depth,w,h,activeWorld);
+   (preview&&this.trialBossesReady?this.trialBosses:this.bosses).render(c,this.core,this.depth,w,h,activeWorld);
    if(!preview)this.arenaBands.render(c,this.core,this.depth,w,h);
-    this.backgroundEffects.render(c,this.core,w,h,this.depth);
+   if(!(preview&&s.stage===0))this.backgroundEffects.render(c,this.core,w,h,this.depth);
    this.worldProps.imageTransform=preview?(image,x,y,nativeHeight)=>preview.enemyImage(image,{x,y},nativeHeight):undefined;
    this.worldProps.render(c,this.core,activeWorld,w,h,this.depth);
    if(this.mode==='hd')this.fade.capture(this.canvas,this.core);

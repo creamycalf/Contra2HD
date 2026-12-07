@@ -48,3 +48,11 @@
 第8关000～003补隐藏远景/轮廓边缘修复一轮已保存，实际合成审看不通过：000下沿及002斜坡有平台材质缺口；001/003仍边缘细碎，不能以alpha遮罩一致充当材质完整。四屏待修，不接入；避免重复补画请求。[修后/原版缩略对照](../assets/candidates/rom-foreground/stage-8/fixed-layer-first-four-review.png)。后续应先人工确认整条骨桥实体外轮廓，再从原现代稿局部修，不沿原像素装饰切孔。
 
 第8关004～007修复一轮：004缺口最大21像素超出边缘带，待修；005～007已补隐藏远景并只重绘边缘带。[原版/修后](../assets/candidates/rom-foreground/stage-8/004-007-final-repair-review.png) / [零及正负12像素视差](../assets/candidates/rom-foreground/stage-8/005-007-parallax-review.png)。005～007空洞分层审看通过，精确落脚没有可信参考对应，继续待修，不接入。已找到ROM碰撞和落脚曲线现有文件；须先核对逻辑/相机坐标，再测，不能直接裁剪或以纹理颜色推断。
+
+## 第17条八关试玩预览
+已处理AUDIT第17条窗口B分工。1/2/3/4/6/7/8用新图；5普通路段新图，Boss IRQ与退场局部旧图。八关开机原版输入163检查点到结尾，全部只读且0脚本错误；最新1/3/4/2素材与Boss重点22帧复测0错误。开关默认关闭，开启后跨关自动沿用，能关闭回旧图。
+[1～3初轮](../assets/candidates/actors-b/audit17-runtime/first-stages-review.png) / [4～7初轮](../assets/candidates/actors-b/audit17-runtime/middle-stages-review.png) / [第8关与结尾](../assets/candidates/actors-b/audit17-runtime/final-stage-ending-review.png) / [最新素材与修后Boss重点](../assets/candidates/actors-b/audit17-final-focus/final-review.png)。
+坦克19000～19900存活阶段本体已实际加载156图块，20800为退场；骷髅当前新底板合成已实际加载。1开场旧天空块已消除；3关016右侧亮度细缝/局部站线试玩后再修。7/8零视差先保留完整画稿，不以不合格遮罩挖洞；严格拆层交付不宣称通过。精确落脚/扩色/密度仅记录，未阻断试玩。
+本地启动：assets/candidates/actors-b/start-trial-preview.cmd；所有检查服务器关闭，未推送/打正式包。
+
+[第6关存活阶段重点](../assets/candidates/actors-b/audit17-boss-final/review.png)：5点开机输入回放0错误，Boss图块实际加载，状态细节试玩后继续修。构建与开关UI均通过，服务器关闭。
