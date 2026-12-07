@@ -92,7 +92,7 @@
   },
   "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-terrain-corrected.png",
   "pending": [
-    "窄前岸被画为水，局部岸线修图中，已撤回通过"
+    "原版窄前岸/侧岸在高清层中仍不完整，局部岸线修图保留待末轮"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-012-delivery-check.json",
   "defaultEnabled": false,
@@ -141,7 +141,7 @@
     },
     "layerReview": {
       "passed": false,
-      "notes": "窄前岸被画为水，局部岸线修图中，已撤回通过"
+      "notes": "原版窄前岸/侧岸在高清层中仍不完整，局部岸线修图保留待末轮"
     }
   }
 }
