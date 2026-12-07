@@ -57,7 +57,8 @@
     "request": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-colored-request.json",
     "status": "现代钢板材质图已存，待边界/深坑审看",
     "rgbaSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-rgba.png",
-    "visualReview": "17屏缩略已审：蓝/绿钢板画法统一，局部深坑已画成机械深处；实际边界仍待复核"
+    "visualReview": "17屏缩略已审：蓝/绿钢板画法统一，局部深坑已画成机械深处；实际边界仍待复核",
+    "boundaryReview": "原版破边/斜面与独立新图分割有偏差，待校准；不以相同alpha冒充通过"
   },
   "pending": [
     "材质图已存，行走边界与深坑必检待复核"
@@ -70,6 +71,8 @@
     "depthReview": {
       "passed": false,
       "notes": "整屏不透明，但原版深坑范围/墙界尚待精确对照，暂不通过"
-    }
+    },
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-reference-wall-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-candidate-wall-mask.png"
   }
 }

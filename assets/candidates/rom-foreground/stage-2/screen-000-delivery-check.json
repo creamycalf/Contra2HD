@@ -18,7 +18,9 @@
     },
     "geometry": {
       "passed": false,
-      "reason": "Actual structural ownership masks required; old material-color and detached wall-layer reports are insufficient."
+      "maxNativeError": 8,
+      "p95NativeError": 5,
+      "samples": 1459
     },
     "fixedObjects": {
       "passed": false,
