@@ -204,8 +204,8 @@
     "featherSourcePixels": 3,
     "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
-    "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 12,
+    "parallaxRatio": 0,
+    "maxParallaxNativePixels": 0,
     "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
@@ -224,5 +224,11 @@
   "emptySpaceReview": {
     "passed": true,
     "notes": "原版空区仅原有树木和远景，不添近平台"
+  },
+  "trialReview": {
+    "status": "ready-for-gameplay",
+    "gate": "AUDIT17:统一画法/无明显黑洞黑边/由B原版输入走关看2像素观感",
+    "precisionBlocking": false,
+    "parallaxRatio": 0
   }
 }
