@@ -3,9 +3,9 @@
   "id": "screen-013",
   "passed": false,
   "input": "assets\\candidates\\rom-foreground\\stage-3\\screen-013-terrain-corrected.png",
-  "inputSha256": "61cf80af235761230e629824e569de0e1ce8351f49ec6558cef701c38f1563c0",
+  "inputSha256": "36278ba49ecbac080c54a654d4782d67e8adb0b82620d775dbaad9a5866f676d",
   "output": "assets\\candidates\\rom-foreground\\stage-3\\screen-013-terrain-corrected.png",
-  "outputSha256": "61cf80af235761230e629824e569de0e1ce8351f49ec6558cef701c38f1563c0",
+  "outputSha256": "36278ba49ecbac080c54a654d4782d67e8adb0b82620d775dbaad9a5866f676d",
   "checks": {
     "holesAndLayers": {
       "passed": false,
@@ -88,8 +88,8 @@
     "palette": {
       "passed": true,
       "candidate": {
-        "saturation": 0.7897149136295315,
-        "brightness": 0.27991549155000434,
+        "saturation": 0.7919572435406688,
+        "brightness": 0.28139056428161136,
         "samples": 1573176
       },
       "key": {
