@@ -70,7 +70,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-2-observed.png",
-  "status": "候选",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-2/screen-008-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-2/screen-008-base.png",
   "coverage": 1,
@@ -98,7 +98,7 @@
     "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
     "status": "边缘带已重绘并复核"
   },
-  "selected": "assets/candidates/rom-foreground/stage-2/screen-008-grade.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-2\\screen-008-material-unified.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "stageGrade": {
@@ -114,24 +114,13 @@
     "superseded": "23:10 revision: opaque depth inpaint required"
   },
   "deliveryRevision": "2026-12-05 23:10",
-  "deliveryEvidence": {
-    "depthInpaintWorldRects": [
-      [
-        8,
-        848,
-        240,
-        272
-      ]
-    ],
-    "density": {
-      "sourceWidth": 1299,
-      "sourceHeight": 1211
-    },
-    "depthReview": {
-      "passed": true,
-      "candidateSha256": "be0b330637eddabc4c82a664d073d8eb6ed6334eb0b90c762427ca756fa6edd9",
-      "reviewer": "window-A",
-      "notes": "Reviewed ROM world map: open shaft y848..1119; y800..847 is cliff crevice shading, not void. Large shaft voids in 011/012 locally inpainted; other palette-zero regions are floor cast shadows or surface detail, preserved opaque."
-    }
-  }
+  "priorSelected": "assets/candidates/rom-foreground/stage-2/screen-008-grade.png",
+  "materialEdit": {
+    "candidate": "assets\\candidates\\rom-foreground\\stage-2\\screen-008-material-unified.png",
+    "request": "assets\\candidates\\rom-foreground\\stage-2\\screen-008-material-request.json",
+    "status": "现代钢板材质图已存，待边界/深坑审看"
+  },
+  "pending": [
+    "材质图已存，行走边界与深坑必检待复核"
+  ]
 }
