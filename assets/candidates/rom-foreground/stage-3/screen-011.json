@@ -57,7 +57,7 @@
   },
   "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-terrain-corrected.png",
   "pending": [
-    "窄前岸被画为水，局部岸线修图中，已撤回通过"
+    "原版窄前岸/侧岸在高清层中仍不完整，局部岸线修图保留待末轮"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-011-delivery-check.json",
   "defaultEnabled": false,
@@ -88,7 +88,7 @@
     "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-background.png",
     "fullScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-terrain-corrected.png",
-    "fullSceneSha256": "f064a1454a59273e56ede88cc5b519e74538e88c25b5a8721c0e24cba5471cb7",
+    "fullSceneSha256": "a2993eb86164def845aca0c26b607eb94aafdd1fe55fcc31b8708654f882b879",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-terrain-solid-mask.png",
     "ownershipSha256": "b84617aefbd1b33412d389b3ccc5fe895422aa3d980469c3bc8ec1a75e3cb70f",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-011-background-inpaint-mask.png",
@@ -111,7 +111,7 @@
     },
     "layerReview": {
       "passed": false,
-      "notes": "窄前岸被画为水，局部岸线修图中，已撤回通过"
+      "notes": "原版窄前岸/侧岸在高清层中仍不完整，局部岸线修图保留待末轮"
     }
   },
   "emptySpaceReview": {
