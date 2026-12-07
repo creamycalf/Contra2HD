@@ -21,7 +21,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-4-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-4/screen-017-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-4/screen-017-base.png",
   "coverage": 1,
@@ -30,18 +30,16 @@
   "scope": "原版布局与结构轮廓；近远一起画后拆层，黑/空区仅远景；不改玩法",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-4-coverage.png",
   "layoutAgreement": 1,
-  "selected": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-repair-contour-corrected.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-platforms-aligned.png",
   "generation": {
     "tool": "built-in image_gen",
     "screen": "stage4-screen-017",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-798a8da6-0692-4624-bf6d-cc8df6584ede.png",
     "prompt": "stage4-screen-017. Full opaque 1298x1212 orthographic 2.5D game scene. Image1 mandatory exact original geometry, image2 key lighting, image3 metal finish. Keep every wall and platform silhouette at exact normalized pixel coordinates, same thickness, lengths and count. Emerald green industrial steel structure and cobalt blue thin pipe network, deep navy dark emerald background, gold bevel highlights. Generate near and distant layers together, replace black with continuous dim industrial depth. Strong saturation, real structural volume, varied recesses and bolts, no repeating wallpaper. Remove guns, bosses and enemy objects and paint backing only; preserve background pipes, mesh and structural girders. No new platforms, text, people, HUD, perspective shifts. Only rendering changes, preserve original layout even if key reference differs. "
   },
-  "pending": [
-    "拆层后重复构架/平台残影，固定背景需修；不接入"
-  ],
+  "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-4/screen-017-delivery-check.json",
-  "deliveryPassed": false,
+  "deliveryPassed": true,
   "defaultEnabled": false,
   "geometryGuide": {
     "collisionCells": "output/masks/stage-4/mask.json",
@@ -57,14 +55,14 @@
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-background.png",
-    "fullScene": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-repair-contour-corrected.png",
-    "fullSceneSha256": "c6ea54409e3f06e7176b30f3176b45983b1bd2344a24b2d478ae0cdb7f2013d6",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-platforms-aligned.png",
+    "fullSceneSha256": "725a518ee11d70d26be125a5f553c6bbebdba78c5a8f3e3f6621d6785f1b5827",
     "ownershipMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-native-solid-mask.png",
-    "ownershipSha256": "1b930c30ba3e34649a23399e0537b12abae6f1f41281df14e99d30f5090f1a29",
+    "ownershipSha256": "656fbb5eadda6efb90e70624ca8a94d75d6550d569fcf46292161629a363aadd",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-background-inpaint-mask.png",
     "inpaintNativePixels": 16,
     "exteriorRepairNativePixels": 16,
-    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-repair-background.png",
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-platform-background.png",
     "featherSourcePixels": 3,
     "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
@@ -76,20 +74,141 @@
     "referenceMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-native-solid-mask.png",
     "candidateMask": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-candidate-solid-mask.png",
     "density": {
-      "sourceWidth": 1298,
-      "sourceHeight": 1212
+      "sourceWidth": 1182.2092511013216,
+      "sourceHeight": 1103.8810572687223
     },
     "layerReview": {
-      "passed": false,
-      "notes": "修图待支撑线/视差审看"
+      "passed": true,
+      "reviewer": "窗口A",
+      "notes": "原版四段台面与ROM参考129/161/177/193逐段对照；各台面等比缩放/平移后顶面可读，无平台空缺、重复构架、黑白边或视差露底"
     }
   },
   "emptySpaceReview": {
     "passed": true,
-    "notes": "空区仅暗后墙与细管线，不新增可站台梁"
+    "notes": "原版空区仅暗的后墙/管线，背景新增亮横架和重复近景已删"
   },
   "supportRepair": {
     "source": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-structure-repair.png",
     "request": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-structure-repair-request.json"
+  },
+  "ownershipCorrection": {
+    "source": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-rom-collision-reference.png",
+    "method": "逐段对照原版平台与既有ROM物理参考，去除旧RGB扩展误收的平台上方格栅亮点；只变近景分层遮罩，不写碰撞",
+    "platformReferenceRuns": {
+      "x50": [
+        [
+          129,
+          145
+        ],
+        [
+          177,
+          193
+        ]
+      ],
+      "x130": [
+        [
+          129,
+          145
+        ],
+        [
+          161,
+          177
+        ]
+      ],
+      "x165": [
+        [
+          129,
+          145
+        ],
+        [
+          161,
+          177
+        ],
+        [
+          193,
+          209
+        ]
+      ]
+    }
+  },
+  "backgroundCleanup": {
+    "priorSelected": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-repair-contour-corrected.png",
+    "plate": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-background-clean-normalized.png",
+    "request": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-background-clean-request.json"
+  },
+  "platformPlacement": {
+    "method": "各独立台面刚性平移/等比缩放，不拉伸整图/不网格变形；末行RGB延展仅补台面底侧不计高清密度",
+    "source": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-structure-repair.png",
+    "pieces": [
+      {
+        "sourceNativeBox": [
+          16,
+          100,
+          169,
+          115
+        ],
+        "targetNativeBox": [
+          16,
+          129,
+          184,
+          145
+        ],
+        "uniformScale": 1.097944377267231,
+        "trailingRowExtensionSourcePixels": 0
+      },
+      {
+        "sourceNativeBox": [
+          119,
+          125,
+          224,
+          141
+        ],
+        "targetNativeBox": [
+          120,
+          161,
+          224,
+          177
+        ],
+        "uniformScale": 0.9911816578483245,
+        "trailingRowExtensionSourcePixels": 1
+      },
+      {
+        "sourceNativeBox": [
+          16,
+          137,
+          85,
+          153
+        ],
+        "targetNativeBox": [
+          16,
+          177,
+          88,
+          193
+        ],
+        "uniformScale": 1.0428954423592494,
+        "trailingRowExtensionSourcePixels": 0
+      },
+      {
+        "sourceNativeBox": [
+          152,
+          155,
+          184,
+          171
+        ],
+        "targetNativeBox": [
+          152,
+          193,
+          184,
+          209
+        ],
+        "uniformScale": 1,
+        "trailingRowExtensionSourcePixels": 1
+      }
+    ]
+  },
+  "footSupportReview": {
+    "passed": true,
+    "method": "原版已显示结构轮廓逐屏对照；017另逐段ROM参考，原生未知细线不推断碰撞",
+    "preview": "assets\\candidates\\rom-foreground\\stage-4\\screen-017-platforms-aligned-review-thumb.jpg"
   }
 }
