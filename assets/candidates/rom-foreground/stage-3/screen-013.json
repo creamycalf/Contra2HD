@@ -70,7 +70,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-3-observed.png",
-  "status": "待修",
+  "status": "候选",
   "original": "assets/candidates/rom-foreground/stage-3/screen-013-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-3/screen-013-base.png",
   "coverage": 1,
@@ -92,7 +92,7 @@
   },
   "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-013-terrain-corrected.png",
   "pending": [
-    "原版窄前岸/侧岸在高清层中仍不完整，局部岸线修图保留待末轮"
+    "试玩后再修：岸边/前景绿穗细节；水床与陆岸不凭颜色混同，不把水补成新平台"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-013-delivery-check.json",
   "defaultEnabled": false,
@@ -133,8 +133,8 @@
     "featherSourcePixels": 3,
     "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
-    "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 12,
+    "parallaxRatio": 0,
+    "maxParallaxNativePixels": 0,
     "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
@@ -148,5 +148,11 @@
       "passed": false,
       "notes": "原版窄前岸/侧岸在高清层中仍不完整，局部岸线修图保留待末轮"
     }
+  },
+  "trialReview": {
+    "status": "ready-for-gameplay",
+    "gate": "AUDIT17:统一画法/无明显黑洞黑边/由B原版输入走关看2像素观感",
+    "precisionBlocking": false,
+    "parallaxRatio": 0
   }
 }
