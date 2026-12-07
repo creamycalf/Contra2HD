@@ -373,5 +373,11 @@
   "trialReady": true,
   "gameplayValidated": false,
   "precisionBlocking": false,
-  "releaseGate": "AUDIT17试玩"
+  "releaseGate": "AUDIT17试玩",
+  "audit": 17,
+  "styleReview": {
+    "status": "passed",
+    "thumbnail": "assets/candidates/rom-foreground/stage-5/world-thumbnail.jpg",
+    "scope": "试玩长图已审，蓝紫岩洞基调基本一致；跨屏色差/细接缝试玩后再修；IRQ转向正确性由B实机确认"
+  }
 }

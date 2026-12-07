@@ -336,5 +336,6 @@
     "worldMap": "assets\\candidates\\rom-foreground\\stage-2\\audit17-world-full-review.png",
     "thumbnail": "assets\\candidates\\rom-foreground\\stage-2\\audit17-world-thumbnail.jpg",
     "scope": "试玩世界长图自查：蓝/绿金属区沿原版色相过渡，体积/磨损/光照基调一致；源图全不透明，无明显纯黑方孔或黑边，精确墙界试玩后再修"
-  }
+  },
+  "audit": 17
 }

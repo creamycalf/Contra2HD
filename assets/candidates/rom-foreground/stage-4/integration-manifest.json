@@ -393,5 +393,6 @@
   "gameplayValidated": false,
   "precisionBlocking": false,
   "releaseGate": "AUDIT17试玩",
-  "fallbackPolicy": "单屏限时小修，精确指标不阻断试玩，不因个别屏整关回退；B实机按2原版像素观感确认"
+  "fallbackPolicy": "单屏限时小修，精确指标不阻断试玩，不因个别屏整关回退；B实机按2原版像素观感确认",
+  "audit": 17
 }
