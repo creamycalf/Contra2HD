@@ -67,3 +67,8 @@
 第3关已复制A最新017局部图，默认显示亮度100%；远景不平铺、中央与宽屏共享图集，演员单独覆盖，不再两次画场景。
 - [21345](../assets/candidates/actors-b/audit19-stage3/stage-3-frame-21345.png) / [23752](../assets/candidates/actors-b/audit19-stage3/stage-3-frame-23752.png) / [25573](../assets/candidates/actors-b/audit19-stage3/stage-3-frame-25573.png) / [25885](../assets/candidates/actors-b/audit19-stage3/stage-3-frame-25885.png) / [32785](../assets/candidates/actors-b/audit19-stage3/stage-3-frame-32785.png)。21345源图配色与32785重复问题已改善；开头宽屏错图接边、017平铁板仍待A，未声称18/19整条完成。
 AUDIT21要求先提交再构建已执行；接下来的复拍统一参数脚本，不再新建每条脚本。
+
+## 第21条A新增素材接入后复拍
+已复制A同屏扩画与1关002/017实体接边、3关017桥侧壁，停止不同砖缝半透明重叠；原尺寸复拍后仍有延伸矩形色差，按AUDIT22转整关长图方法，不继续逐补块复拍。
+第1关：[305](../assets/candidates/actors-b/audit21-stage1/stage-1-frame-305.png) / [600](../assets/candidates/actors-b/audit21-stage1/stage-1-frame-600.png) / [1249](../assets/candidates/actors-b/audit21-stage1/stage-1-frame-1249.png) / [8737](../assets/candidates/actors-b/audit21-stage1/stage-1-frame-8737.png)。
+第3关：[21345](../assets/candidates/actors-b/audit21-stage3/stage-3-frame-21345.png) / [23752](../assets/candidates/actors-b/audit21-stage3/stage-3-frame-23752.png) / [25885](../assets/candidates/actors-b/audit21-stage3/stage-3-frame-25885.png) / [32785](../assets/candidates/actors-b/audit21-stage3/stage-3-frame-32785.png)。已按原尺寸看，未判无缝通过。

@@ -738,7 +738,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-0-0.png",
         "rect": {
-          "x": 8,
+          "x": -112,
           "y": -104,
           "w": 409.6,
           "h": 409.6
@@ -747,7 +747,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-2048-0.png",
         "rect": {
-          "x": 417.6,
+          "x": 297.6,
           "y": -104,
           "w": 409.6,
           "h": 409.6
@@ -756,7 +756,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-4096-0.png",
         "rect": {
-          "x": 827.2,
+          "x": 707.2,
           "y": -104,
           "w": 409.6,
           "h": 409.6
@@ -765,7 +765,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-6144-0.png",
         "rect": {
-          "x": 1236.8,
+          "x": 1116.8,
           "y": -104,
           "w": 409.6,
           "h": 409.6
@@ -774,7 +774,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-8192-0.png",
         "rect": {
-          "x": 1646.4,
+          "x": 1526.4,
           "y": -104,
           "w": 409.6,
           "h": 409.6
@@ -783,7 +783,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-10240-0.png",
         "rect": {
-          "x": 2056,
+          "x": 1936,
           "y": -104,
           "w": 409.6,
           "h": 409.6
@@ -792,7 +792,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-12288-0.png",
         "rect": {
-          "x": 2465.6,
+          "x": 2345.6,
           "y": -104,
           "w": 409.6,
           "h": 409.6
@@ -801,7 +801,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-14336-0.png",
         "rect": {
-          "x": 2875.2,
+          "x": 2755.2,
           "y": -104,
           "w": 409.6,
           "h": 409.6
@@ -810,7 +810,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-16384-0.png",
         "rect": {
-          "x": 3284.8,
+          "x": 3164.8,
           "y": -104,
           "w": 409.6,
           "h": 409.6
@@ -819,7 +819,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-18432-0.png",
         "rect": {
-          "x": 3694.4,
+          "x": 3574.4,
           "y": -104,
           "w": 409.6,
           "h": 409.6
@@ -828,7 +828,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-20480-0.png",
         "rect": {
-          "x": 4104,
+          "x": 3984,
           "y": -104,
           "w": 409.6,
           "h": 409.6
@@ -837,7 +837,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-22528-0.png",
         "rect": {
-          "x": 4513.6,
+          "x": 4393.6,
           "y": -104,
           "w": 409.6,
           "h": 409.6
@@ -846,16 +846,25 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-24576-0.png",
         "rect": {
-          "x": 4923.2,
+          "x": 4803.2,
           "y": -104,
-          "w": 308.8,
+          "w": 409.6,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-26624-0.png",
+        "rect": {
+          "x": 5212.8,
+          "y": -104,
+          "w": 19.2,
           "h": 409.6
         }
       },
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-0-2048.png",
         "rect": {
-          "x": 8,
+          "x": -112,
           "y": 305.6,
           "w": 409.6,
           "h": 112.4
@@ -864,7 +873,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-2048-2048.png",
         "rect": {
-          "x": 417.6,
+          "x": 297.6,
           "y": 305.6,
           "w": 409.6,
           "h": 112.4
@@ -873,7 +882,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-4096-2048.png",
         "rect": {
-          "x": 827.2,
+          "x": 707.2,
           "y": 305.6,
           "w": 409.6,
           "h": 112.4
@@ -882,7 +891,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-6144-2048.png",
         "rect": {
-          "x": 1236.8,
+          "x": 1116.8,
           "y": 305.6,
           "w": 409.6,
           "h": 112.4
@@ -891,7 +900,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-8192-2048.png",
         "rect": {
-          "x": 1646.4,
+          "x": 1526.4,
           "y": 305.6,
           "w": 409.6,
           "h": 112.4
@@ -900,7 +909,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-10240-2048.png",
         "rect": {
-          "x": 2056,
+          "x": 1936,
           "y": 305.6,
           "w": 409.6,
           "h": 112.4
@@ -909,7 +918,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-12288-2048.png",
         "rect": {
-          "x": 2465.6,
+          "x": 2345.6,
           "y": 305.6,
           "w": 409.6,
           "h": 112.4
@@ -918,7 +927,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-14336-2048.png",
         "rect": {
-          "x": 2875.2,
+          "x": 2755.2,
           "y": 305.6,
           "w": 409.6,
           "h": 112.4
@@ -927,7 +936,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-16384-2048.png",
         "rect": {
-          "x": 3284.8,
+          "x": 3164.8,
           "y": 305.6,
           "w": 409.6,
           "h": 112.4
@@ -936,7 +945,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-18432-2048.png",
         "rect": {
-          "x": 3694.4,
+          "x": 3574.4,
           "y": 305.6,
           "w": 409.6,
           "h": 112.4
@@ -945,7 +954,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-20480-2048.png",
         "rect": {
-          "x": 4104,
+          "x": 3984,
           "y": 305.6,
           "w": 409.6,
           "h": 112.4
@@ -954,7 +963,7 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-22528-2048.png",
         "rect": {
-          "x": 4513.6,
+          "x": 4393.6,
           "y": 305.6,
           "w": 409.6,
           "h": 112.4
@@ -963,17 +972,26 @@
       {
         "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-24576-2048.png",
         "rect": {
-          "x": 4923.2,
+          "x": 4803.2,
           "y": 305.6,
-          "w": 308.8,
+          "w": 409.6,
+          "h": 112.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-26624-2048.png",
+        "rect": {
+          "x": 5212.8,
+          "y": 305.6,
+          "w": 19.2,
           "h": 112.4
         }
       }
     ],
     "coverage": {
-      "x": 8,
+      "x": -112,
       "y": -104,
-      "w": 5224,
+      "w": 5344,
       "h": 522
     },
     "source": "A最新分层，权重归一化重叠过渡；非平铺/镜像"
