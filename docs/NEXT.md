@@ -1,5 +1,7 @@
 # 窗口A进度
 日期：2026-12-07
+AUDIT23：第1关母图补锐1249墙体与8737坑背墙/右柱，橙黄天空统一压向紫红；已交world-delivery-audit23.json，下一项直接做3水口→4→7→8→5→2→6。
+第23条已明确A负责7/8/6整关修接缝，本轮可写其世界母图/清单；B继续独占渲染/导入/构建和最终复拍，已通知避免重画冲突。
 已处理AUDIT第22条窗口A分工：第1关整关母图→第3关整关母图已连续完成交B；4/7/8整关检查已完成并提交。
 第1关按规格第二、三节及AUDIT22执行：整关audit22-world-final.png，开场竖向audit22-opening-vertical.png，二者同一母图裁取。
 第1关world-delivery-audit22.json：worldRect(-120,120,3559,934)，density5，source及竖向rect齐；integration-manifest.worldMaster已指向新母图。

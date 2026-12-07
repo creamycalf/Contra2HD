@@ -475,8 +475,9 @@
   ],
   "audit": 17,
   "worldMaster": {
-    "contract": "assets\\candidates\\rom-foreground\\stage-1\\world-delivery-audit22.json",
-    "source": "assets\\candidates\\rom-foreground\\stage-1\\audit22-world-final.png",
+    "audit": 23,
+    "contract": "assets\\candidates\\rom-foreground\\stage-1\\world-delivery-audit23.json",
+    "source": "assets\\candidates\\rom-foreground\\stage-1\\audit23-world-final.png",
     "rect": {
       "x": -120,
       "y": 120,
@@ -484,6 +485,6 @@
       "h": 934
     },
     "density": 5,
-    "audit": 22
+    "revision": "audit23-stage1-material-sky-unified"
   }
 }
