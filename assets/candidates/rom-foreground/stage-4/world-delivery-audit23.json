@@ -1,0 +1,452 @@
+{
+  "audit": 23,
+  "stage": 4,
+  "worldRect": {
+    "x": -96,
+    "y": 96,
+    "w": 1274,
+    "h": 3128
+  },
+  "density": 5,
+  "source": "assets\\candidates\\rom-foreground\\stage-4\\audit23-world-final.png",
+  "coverage": "assets\\candidates\\rom-foreground\\stage-4\\audit23-world-coverage.png",
+  "method": "single world canvas; original route held unchanged in position; gray wide margins painted at regional world scale with minimal-error ownership joins; one global luminosity field max12percent; no repeated/mirrored scene",
+  "screens": [
+    {
+      "id": "screen-000",
+      "rect": {
+        "x": 8,
+        "y": 2888,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-001",
+      "rect": {
+        "x": 210,
+        "y": 2888,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-002",
+      "rect": {
+        "x": 418,
+        "y": 2888,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-003",
+      "rect": {
+        "x": 626,
+        "y": 2888,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-004",
+      "rect": {
+        "x": 776,
+        "y": 2874,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-005",
+      "rect": {
+        "x": 776,
+        "y": 2679,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-006",
+      "rect": {
+        "x": 776,
+        "y": 2489,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-007",
+      "rect": {
+        "x": 776,
+        "y": 2299,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-008",
+      "rect": {
+        "x": 776,
+        "y": 2110,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-009",
+      "rect": {
+        "x": 776,
+        "y": 1919,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-010",
+      "rect": {
+        "x": 776,
+        "y": 1727,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-011",
+      "rect": {
+        "x": 776,
+        "y": 1535,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-012",
+      "rect": {
+        "x": 776,
+        "y": 1337,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-013",
+      "rect": {
+        "x": 776,
+        "y": 1151,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-014",
+      "rect": {
+        "x": 776,
+        "y": 959,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-015",
+      "rect": {
+        "x": 776,
+        "y": 767,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-016",
+      "rect": {
+        "x": 776,
+        "y": 575,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-017",
+      "rect": {
+        "x": 776,
+        "y": 383,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-018",
+      "rect": {
+        "x": 776,
+        "y": 208,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-019",
+      "rect": {
+        "x": 834,
+        "y": 208,
+        "w": 240,
+        "h": 224
+      }
+    }
+  ],
+  "status": "A offline candidate; B import/build and final replay pending",
+  "revision": "audit23-stage4-world-material-continuous",
+  "worldFillRegions": [
+    {
+      "id": 0,
+      "rect": {
+        "x": 672,
+        "y": 96,
+        "w": 506,
+        "h": 768
+      },
+      "source": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-00-edit.png",
+      "effectiveDensity": 2.0118577075098814
+    },
+    {
+      "id": 1,
+      "rect": {
+        "x": 672,
+        "y": 800,
+        "w": 506,
+        "h": 768
+      },
+      "source": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-01-edit.png",
+      "effectiveDensity": 2.0118577075098814
+    },
+    {
+      "id": 2,
+      "rect": {
+        "x": 672,
+        "y": 1504,
+        "w": 506,
+        "h": 768
+      },
+      "source": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-02-edit.png",
+      "effectiveDensity": 2.0118577075098814
+    },
+    {
+      "id": 3,
+      "rect": {
+        "x": 672,
+        "y": 2208,
+        "w": 506,
+        "h": 768
+      },
+      "source": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-03-edit.png",
+      "effectiveDensity": 2.0118577075098814
+    },
+    {
+      "id": 4,
+      "rect": {
+        "x": 672,
+        "y": 2912,
+        "w": 506,
+        "h": 312
+      },
+      "source": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-04-edit.png",
+      "effectiveDensity": 3.156126482213439
+    },
+    {
+      "id": 5,
+      "rect": {
+        "x": -96,
+        "y": 2776,
+        "w": 640,
+        "h": 448
+      },
+      "source": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-05-edit.png",
+      "effectiveDensity": 2.3421875
+    },
+    {
+      "id": 6,
+      "rect": {
+        "x": 480,
+        "y": 2776,
+        "w": 640,
+        "h": 448
+      },
+      "source": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-06-edit.png",
+      "effectiveDensity": 2.3421875
+    }
+  ],
+  "missingGenerationRegions": [],
+  "visibleCoverageMissingNativePixels": 0,
+  "trialReady": true,
+  "alphaOutside": "unobserved world outside camera route remains transparent, never draw gray as artwork",
+  "view": "side",
+  "offlineWideViews": [
+    {
+      "id": "screen-000",
+      "camera": {
+        "x": 0,
+        "y": 2880
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-001",
+      "camera": {
+        "x": 202,
+        "y": 2880
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-002",
+      "camera": {
+        "x": 410,
+        "y": 2880
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-003",
+      "camera": {
+        "x": 618,
+        "y": 2880
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-004",
+      "camera": {
+        "x": 768,
+        "y": 2866
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-005",
+      "camera": {
+        "x": 768,
+        "y": 2671
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-006",
+      "camera": {
+        "x": 768,
+        "y": 2481
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-007",
+      "camera": {
+        "x": 768,
+        "y": 2291
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-008",
+      "camera": {
+        "x": 768,
+        "y": 2102
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-009",
+      "camera": {
+        "x": 768,
+        "y": 1911
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-010",
+      "camera": {
+        "x": 768,
+        "y": 1719
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-011",
+      "camera": {
+        "x": 768,
+        "y": 1527
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-012",
+      "camera": {
+        "x": 768,
+        "y": 1329
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-013",
+      "camera": {
+        "x": 768,
+        "y": 1143
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-014",
+      "camera": {
+        "x": 768,
+        "y": 951
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-015",
+      "camera": {
+        "x": 768,
+        "y": 759
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-016",
+      "camera": {
+        "x": 768,
+        "y": 567
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-017",
+      "camera": {
+        "x": 768,
+        "y": 375
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-018",
+      "camera": {
+        "x": 768,
+        "y": 200
+      },
+      "allViewOpaque": true
+    },
+    {
+      "id": "screen-019",
+      "camera": {
+        "x": 826,
+        "y": 200
+      },
+      "allViewOpaque": true
+    }
+  ],
+  "wideViewAlphaPassed": true,
+  "review": {
+    "status": "passed-offline candidate",
+    "focus": "assets\\candidates\\rom-foreground\\stage-4\\audit23-offline-focus-thumb.jpg",
+    "worldFrames": "assets\\candidates\\rom-foreground\\stage-4\\audit23-world-16x9-frames.png",
+    "noGameReplay": true,
+    "notes": "整关世界图/4个代表16:9位置已看；20个原rect视野全不透明，原路线像素位置保持，侧面远景连续；实机最终复拍待B"
+  }
+}

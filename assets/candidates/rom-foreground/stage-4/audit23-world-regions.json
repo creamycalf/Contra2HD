@@ -1,0 +1,96 @@
+{
+  "stage": 4,
+  "audit": 23,
+  "worldRect": {
+    "x": -96,
+    "y": 96,
+    "w": 1274,
+    "h": 3128
+  },
+  "regions": [
+    {
+      "id": 0,
+      "rect": {
+        "x": 672,
+        "y": 96,
+        "w": 506,
+        "h": 768
+      },
+      "input": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-00-input.png",
+      "output": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-00-edit.png",
+      "required": true
+    },
+    {
+      "id": 1,
+      "rect": {
+        "x": 672,
+        "y": 800,
+        "w": 506,
+        "h": 768
+      },
+      "input": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-01-input.png",
+      "output": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-01-edit.png",
+      "required": true
+    },
+    {
+      "id": 2,
+      "rect": {
+        "x": 672,
+        "y": 1504,
+        "w": 506,
+        "h": 768
+      },
+      "input": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-02-input.png",
+      "output": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-02-edit.png",
+      "required": true
+    },
+    {
+      "id": 3,
+      "rect": {
+        "x": 672,
+        "y": 2208,
+        "w": 506,
+        "h": 768
+      },
+      "input": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-03-input.png",
+      "output": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-03-edit.png",
+      "required": true
+    },
+    {
+      "id": 4,
+      "rect": {
+        "x": 672,
+        "y": 2912,
+        "w": 506,
+        "h": 312
+      },
+      "input": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-04-input.png",
+      "output": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-04-edit.png",
+      "required": true
+    },
+    {
+      "id": 5,
+      "rect": {
+        "x": -96,
+        "y": 2776,
+        "w": 640,
+        "h": 448
+      },
+      "input": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-05-input.png",
+      "output": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-05-edit.png",
+      "required": true
+    },
+    {
+      "id": 6,
+      "rect": {
+        "x": 480,
+        "y": 2776,
+        "w": 640,
+        "h": 448
+      },
+      "input": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-06-input.png",
+      "output": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-06-edit.png",
+      "required": true
+    }
+  ]
+}

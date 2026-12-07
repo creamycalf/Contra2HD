@@ -1,0 +1,15 @@
+{
+  "audit": 23,
+  "stage": 4,
+  "region": 2,
+  "worldRect": {
+    "x": 672,
+    "y": 1504,
+    "w": 506,
+    "h": 768
+  },
+  "tool": "built-in image_gen",
+  "prompt": "AUDIT23 stage4 WORLD-CANVAS region 2, rect {\"x\":672,\"y\":1504,\"w\":506,\"h\":768}. This is a portion of ONE whole world map, not an independent screen. Fill only the flat GRAY missing areas and join smoothly to the adjacent existing industrial scene. Keep entire input framing, positions, and ALL existing painted artwork EXACTLY in place: platforms/floors/walls and all foot contact silhouettes must NOT move or change. New gray-area art is distant factory interior in deep cool green/teal shadow: large structural wall volumes, recessed utility surfaces, pipes, grime, subtle warm amber or blue reflections matching this same world. Match immediate existing panel/pipe scale and lighting at boundaries, no vertical/horizontal pasted rectangle edge. No extra walkable floor/platform/ladder/stair, no sky, no water, no repeated/mirrored tiles, no flat black blocks. Only vertical distant walls / deep industrial recesses outside the original route; existing structural top can naturally continue where already touching the border, at exactly the same height. Reinterpret pixel tile ornaments as realistic steel/concrete with thickness, directional light and depth; do not trace ornaments. Same canvas aspect and composition. No actors/text. Original central route will be restored over this: concentrate new detail on gray side/background margins and avoid any re-layout.",
+  "input": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-02-input.png",
+  "output": "assets\\candidates\\rom-foreground\\stage-4\\audit23-region-02-edit.png"
+}

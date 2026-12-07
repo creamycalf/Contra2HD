@@ -394,5 +394,18 @@
   "precisionBlocking": false,
   "releaseGate": "AUDIT17试玩",
   "fallbackPolicy": "单屏限时小修，精确指标不阻断试玩，不因个别屏整关回退；B实机按2原版像素观感确认",
-  "audit": 17
+  "audit": 17,
+  "worldMaster": {
+    "audit": 23,
+    "contract": "assets\\candidates\\rom-foreground\\stage-4\\world-delivery-audit23.json",
+    "source": "assets\\candidates\\rom-foreground\\stage-4\\audit23-world-final.png",
+    "rect": {
+      "x": -96,
+      "y": 96,
+      "w": 1274,
+      "h": 3128
+    },
+    "density": 5,
+    "revision": "audit23-stage4-world-material-continuous"
+  }
 }
