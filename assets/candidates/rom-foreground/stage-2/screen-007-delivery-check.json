@@ -2,18 +2,19 @@
   "stage": 2,
   "id": "screen-007",
   "passed": false,
-  "input": "assets/candidates/rom-foreground/stage-2/screen-007-grade.png",
-  "inputSha256": "04686974559f5a37c833db12893609ef9ae413e25a166d5064611da46bfd79d2",
-  "output": "assets/candidates/rom-foreground/stage-2/screen-007-grade.png",
-  "outputSha256": "04686974559f5a37c833db12893609ef9ae413e25a166d5064611da46bfd79d2",
+  "input": "assets\\candidates\\rom-foreground\\stage-2\\screen-007-material-unified.png",
+  "inputSha256": "25d72d7cf77c8aa2edd38154348791dc6b4387c173a37f381f871ddba69c64e4",
+  "output": "assets\\candidates\\rom-foreground\\stage-2\\screen-007-material-unified.png",
+  "outputSha256": "25d72d7cf77c8aa2edd38154348791dc6b4387c173a37f381f871ddba69c64e4",
   "checks": {
     "holesAndLayers": {
-      "passed": true,
+      "passed": false,
       "transparent": 0,
       "pureBlack": 0,
       "pitSamples": 0,
       "largestBlackNativeComponent": 0,
-      "reason": "Opaque screen; reviewed pit rectangles exclude cast shadows. Reject connected featureless black blocks >=64 native pixels; tiny mechanical seams allowed. Hash-bound recessed-depth visual review also required."
+      "hasBlackBlock8x8": false,
+      "reason": "Opaque screen; reviewed pit rectangles exclude cast shadows. Reject featureless pure-black rectangles >=8x8 native pixels; report connected shadows separately, since pipe crevices can form large thin networks. Recessed-depth visual review also required."
     },
     "geometry": {
       "passed": false,
@@ -57,20 +58,20 @@
     "palette": {
       "passed": false,
       "candidate": {
-        "saturation": 0.9106479389496825,
-        "brightness": 0.2310193955593214,
+        "saturation": 0.7259049948584532,
+        "brightness": 0.21931133043475548,
         "samples": 1573176
       },
       "key": {
-        "saturation": 0.7915720945369016,
-        "brightness": 0.36836649517284487,
+        "saturation": 0.7138007903061809,
+        "brightness": 0.3402105888540342,
         "samples": 1573176
       },
-      "keyPath": "assets/candidates/rom-foreground/stage-2/screen-000-grade.png"
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-colored.png"
     },
     "density": {
-      "passed": true,
-      "effectiveDensity": 5.408333333333333,
+      "passed": false,
+      "effectiveDensity": 0,
       "canvasDensity": 5.408333333333333,
       "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
     },
