@@ -21,3 +21,5 @@
 
 2026-12-05：第1关新增六帧含3组接缝、3组原版跳跃状态为0的人物，以及墙炮state4完好/state8摧毁；人物完整，脚底/光照仍以逐帧视觉为准。原版墙炮3处位置已推导，两处重绘范围保留独立对象范围。背景升清晰后人物亮度偏高，留到角色批量统一协调。alpha边缘插值与矩形所有权裁切接缝两次处理仍未通过，stage-1补绘及旧slope局部图previewEligible=false，PNG离线候选保留。当前正式场景本身也有IRQ分段及旧图模糊问题，不能用新局部纹理将其掩盖。下一项第2关。
 
+
+AUDIT18/19局部编辑：第1关002左缘地砖/墙面，世界落脚864不变；第3关017仅左上非实体远景雾光衔接016，生成图变化的桥未采用。[002边缘](../assets/candidates/rom-foreground/stage-1/screen-002-audit19-edge-thumb.jpg) / [017编辑对照](../assets/candidates/rom-foreground/stage-3/audit19-edge-017-review-thumb.jpg)（对照含未采用的生成桥；最终仅取左上）。最新源在各关integration-manifest；同位置16:9实拍待B写入REVIEW_SUMMARY_B，不能以局部缩略替代。

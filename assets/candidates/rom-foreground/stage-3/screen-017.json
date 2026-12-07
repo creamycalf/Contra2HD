@@ -37,7 +37,7 @@
   "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-3-coverage.png",
   "layoutAgreement": 0.9340959821428572,
-  "deliveryPassed": true,
+  "deliveryPassed": false,
   "generationFailure": {
     "httpStatus": 429,
     "type": "usage_limit_reached",
@@ -54,21 +54,21 @@
   "alignmentReport": "assets/candidates/rom-foreground/stage-3/screen-017-alignment.json",
   "alignedIntermediate": "assets/candidates/rom-foreground/stage-3/screen-017-translated.png",
   "nextCorrection": "Top strip created by uniform translation requires local inpaint, then native contour split and edge review.",
-  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-corrected.png",
+  "selected": "assets/candidates/rom-foreground/stage-3/screen-017-audit19-edge-local.png",
   "pending": [],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-017-delivery-check.json",
   "defaultEnabled": false,
   "layers": {
-    "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-foreground.png",
-    "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-background.png",
-    "fullScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-corrected.png",
-    "fullSceneSha256": "df7696ea6d590d8d6821a715292f0ca6e6c6d48ad7e173a0febcb9c6ce67f7db",
-    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-solid-mask.png",
+    "foreground": "assets/candidates/rom-foreground/stage-3/screen-017-foreground.png",
+    "background": "assets/candidates/rom-foreground/stage-3/screen-017-background.png",
+    "fullScene": "assets/candidates/rom-foreground/stage-3/screen-017-audit19-edge-local.png",
+    "fullSceneSha256": "a877f3e96573d55b65cbfed70526b1567834ff99fa6c1a812c71be2e49891a95",
+    "ownershipMask": "assets/candidates/rom-foreground/stage-3/screen-017-terrain-solid-mask.png",
     "ownershipSha256": "f8cad1f1873012797e70c365eba71ef33436fef045c13f00eed5551946be58c4",
-    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-background-inpaint-mask.png",
+    "inpaintMask": "assets/candidates/rom-foreground/stage-3/screen-017-background-inpaint-mask.png",
     "inpaintNativePixels": 16,
     "exteriorRepairNativePixels": 16,
-    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-background-normalized.png",
+    "inpaintSource": "assets/candidates/rom-foreground/stage-3/screen-017-background.png",
     "featherSourcePixels": 3,
     "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
@@ -116,5 +116,17 @@
     "gate": "AUDIT17:统一画法/无明显黑洞黑边/由B原版输入走关看2像素观感",
     "precisionBlocking": false,
     "parallaxRatio": 0
+  },
+  "audit19": {
+    "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-corrected.png",
+    "edgeEdit": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-audit19-edge-local.png",
+    "regionNative": [
+      0,
+      0,
+      64,
+      145
+    ],
+    "method": "局部模型编辑只采用左上远景；桥/岸外扩保护，y145以下不采用，屏外原像素保持",
+    "runtime": "待B同位置16:9复拍"
   }
 }
