@@ -87,7 +87,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  }
  private drawAtlas(ctx:CanvasRenderingContext2D,left:number,top:number,w:number,h:number){
   if(this.wideUnderlay){const image=this.wideUnderlay,scale=Math.max(w/image.width,h/image.height);ctx.drawImage(image,(w-image.width*scale)/2,(h-image.height*scale)/2,image.width*scale,image.height*scale);}
-  for(const t of this.atlas){const r=t.rect;if(r.x+r.w<=left||r.x>=left+w||r.y+r.h<=top||r.y>=top+h)continue;ctx.drawImage(t.image,r.x-left-.2,r.y-top-.2,r.w+.4,r.h+.4);}
+  for(const t of this.atlas){const r=t.rect;if(r.x+r.w<=left||r.x>=left+w||r.y+r.h<=top||r.y>=top+h)continue;ctx.drawImage(t.image,r.x-left,r.y-top,r.w,r.h);}
  }
  private paint(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number,clip?:Rect):void{
   this.nativeCamera(core);const {x:cx,y:cy}=this.camera;

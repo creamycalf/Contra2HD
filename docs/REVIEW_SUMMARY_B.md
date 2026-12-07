@@ -72,3 +72,8 @@ AUDIT21要求先提交再构建已执行；接下来的复拍统一参数脚本�
 已复制A同屏扩画与1关002/017实体接边、3关017桥侧壁，停止不同砖缝半透明重叠；原尺寸复拍后仍有延伸矩形色差，按AUDIT22转整关长图方法，不继续逐补块复拍。
 第1关：[305](../assets/candidates/actors-b/audit21-stage1/stage-1-frame-305.png) / [600](../assets/candidates/actors-b/audit21-stage1/stage-1-frame-600.png) / [1249](../assets/candidates/actors-b/audit21-stage1/stage-1-frame-1249.png) / [8737](../assets/candidates/actors-b/audit21-stage1/stage-1-frame-8737.png)。
 第3关：[21345](../assets/candidates/actors-b/audit21-stage3/stage-3-frame-21345.png) / [23752](../assets/candidates/actors-b/audit21-stage3/stage-3-frame-23752.png) / [25885](../assets/candidates/actors-b/audit21-stage3/stage-3-frame-25885.png) / [32785](../assets/candidates/actors-b/audit21-stage3/stage-3-frame-32785.png)。已按原尺寸看，未判无缝通过。
+
+
+## AUDIT22整关母图与16:9离线检查
+第3关最终母图已按原rect裁回26屏，并用同源世界分块显示宽屏；1源像素同内容重叠，不再融合不同砖缝。已打开1920×1080离线框21345、25885、32785：开头错贴瀑布硬边消除，桥侧面保留潮湿钢梁材质，远景连续。末端右侧草沿仍有细小明暗接边，列试玩后修，未宣称全无缝。
+第1关1249已用真实相机798,676检查，旧报告preview.camera滞后不能用；8737坑后墙深块仍在，A正在更新母图，等待最终导入后才做该关唯一一次实机复拍。离线框不含角色，不能替代最终游戏截图。
