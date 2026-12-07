@@ -90,9 +90,9 @@
     ],
     "brief": "Full opaque same-light jungle, preserve exact ROM palms/pond/cliff shapes, rich blue water, remove fixed guns, no pixel art."
   },
-  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-audit16-unified.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-terrain-corrected.png",
   "pending": [
-    "统一图已存，待分层/落脚复核"
+    "窄前岸被画为水，局部岸线修图中，已撤回通过"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-3/screen-012-delivery-check.json",
   "defaultEnabled": false,
@@ -118,5 +118,30 @@
   "audit16": {
     "phase": "统一稿已保存",
     "request": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-audit16-request.json"
+  },
+  "layers": {
+    "foreground": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-foreground.png",
+    "background": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-background.png",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-terrain-corrected.png",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-terrain-solid-mask.png",
+    "inpaintMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-background-inpaint-mask.png",
+    "noForeground": true,
+    "inpaintRequired": false,
+    "inpaintNativePixels": 0,
+    "parallaxRatio": 0,
+    "maxParallaxNativePixels": 0,
+    "status": "待空前景和背景审看"
+  },
+  "deliveryEvidence": {
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-terrain-solid-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-3\\screen-012-candidate-solid-mask.png",
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    },
+    "layerReview": {
+      "passed": false,
+      "notes": "窄前岸被画为水，局部岸线修图中，已撤回通过"
+    }
   }
 }
