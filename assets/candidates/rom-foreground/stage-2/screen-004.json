@@ -56,7 +56,7 @@
   ],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-2-observed.png",
-  "status": "候选",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-2/screen-004-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-2/screen-004-base.png",
   "coverage": 1,
@@ -68,7 +68,7 @@
   "checks": [
     "assets\\candidates\\rom-foreground\\stage-2\\screen-004-check-1.json"
   ],
-  "selected": "assets/candidates/rom-foreground/stage-2/screen-004-opaque.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-material-unified.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "stageGrade": {
@@ -84,25 +84,14 @@
     "superseded": "23:10 revision: opaque depth inpaint required"
   },
   "deliveryRevision": "2026-12-05 23:10",
-  "deliveryEvidence": {
-    "depthInpaintWorldRects": [
-      [
-        8,
-        848,
-        240,
-        272
-      ]
-    ],
-    "density": {
-      "sourceWidth": 1298,
-      "sourceHeight": 1212
-    },
-    "depthReview": {
-      "passed": true,
-      "candidateSha256": "76dbde5e52206ac56724a3dcee0664c9c37ae25950c3720bb228503b4f0ea075",
-      "reviewer": "window-A",
-      "notes": "Reviewed ROM world map: open shaft y848..1119; y800..847 is cliff crevice shading, not void. Large shaft voids in 011/012 locally inpainted; other palette-zero regions are floor cast shadows or surface detail, preserved opaque."
-    }
+  "opacityRepair": "Restore opaque alpha on existing generated RGB only; do not import old background",
+  "priorSelected": "assets/candidates/rom-foreground/stage-2/screen-004-opaque.png",
+  "materialEdit": {
+    "candidate": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-material-unified.png",
+    "request": "assets\\candidates\\rom-foreground\\stage-2\\screen-004-material-request.json",
+    "status": "现代钢板材质图已存，待边界/深坑审看"
   },
-  "opacityRepair": "Restore opaque alpha on existing generated RGB only; do not import old background"
+  "pending": [
+    "材质图已存，行走边界与深坑必检待复核"
+  ]
 }
