@@ -98,11 +98,11 @@
         "samples": 1573089
       },
       "key": {
-        "saturation": 0.7138007903061809,
-        "brightness": 0.3402105888540342,
+        "saturation": 0.7145029252486433,
+        "brightness": 0.3432902238364509,
         "samples": 1573176
       },
-      "keyPath": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-rgba.png"
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-edge-corrected.png"
     },
     "density": {
       "passed": true,
