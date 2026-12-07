@@ -15,7 +15,7 @@
   "original": "assets/candidates/rom-foreground/stage-1/screen-012-rom.png",
   "current": "assets/candidates/rom-foreground/stage-1/screen-012-rom.png",
   "coverage": 1,
-  "status": "待修",
+  "status": "候选",
   "previewEligible": false,
   "attempts": 1,
   "scope": "ROM structural outer contours only; generate near and far together, then split. Empty regions are distant only; no gameplay changes.",
@@ -37,14 +37,14 @@
     "foliage": false,
     "notes": "原版为工业屋顶/暮色天空，无水、树冠或草丛，不凭空添加。"
   },
-  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-repair-contour-corrected.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-audit17-pit-complete.png",
   "generation": {
     "tool": "built-in image_gen",
     "source": "C:\\Users\\lxx\\.codex\\generated_images\\01a24997-b15f-7b01-a426-c9d0a565e2c2\\exec-044acefa-1df1-4c3f-8fb6-088bb6f419d1.png",
     "prompt": "stage1-screen-012. One full opaque1298x1212 modern high-end2.5D side-scrolling action-game scene. Image1 EXACT original layout, Image2 approved new stage lighting/material key, Image3 render-quality/material reference. Preserve every genuine ramp slope, walkable top, wall boundary, architectural block, red support frame and railing at the original positions, sizes and outer silhouettes. Original only determines STRUCTURE, not decorative patterns. Reinterpret pixel-art tile patterns as realistic materials with volume and lighting; do not trace the pixel ornaments. Reinforced concrete and worn steel with real thickness, bevels, microcracks, varied stains and joints, warm gold sunset grazing light, cool navy-blue shadow faces, ambient occlusion. Deep plum/navy dusk sky with natural volumetric orange/pink clouds and air perspective, no copied pixel cloud zigzags. Near and far generated together in one coherent light. Original black/empty areas are ONLY soft dark distant sky/very faint far industrial silhouettes, NEVER new near platforms, slopes or ground. Background architectural blocks remain visibly behind the main walking route, no invented climbable roofs. Keep existing red steel only where present; no extra structures. No repeating tile wallpaper or traced window glyphs. No trees, vines, foliage, water, new buildings, people, enemies, guns, Boss, HUD or text. Clearly independent weapon bodies get backing only. Same orthographic side view, no stretch or camera change. "
   },
   "pending": [
-    "坑底平移试验未通过（重复边/源材质不足），候选回到修图拆层前；不反复修，留末轮"
+    "试玩后再修：坑底底侧材料和细接缝"
   ],
   "deliveryCheck": "assets/candidates/rom-foreground/stage-1/screen-012-delivery-check.json",
   "deliveryPassed": false,
@@ -57,19 +57,19 @@
   "layers": {
     "foreground": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-foreground.png",
     "background": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-background.png",
-    "fullScene": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-repair-contour-corrected.png",
-    "fullSceneSha256": "5ce3011f2d6a67c5fe88982c1101435e8e9417abdfe590794b67a77e3573b90d",
-    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-native-solid-mask.png",
-    "ownershipSha256": "1963b732e53a01457747af642577e206f13d1721c89508928e488cb368235cc7",
+    "fullScene": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-audit17-pit-complete.png",
+    "fullSceneSha256": "7d456a32a77c38b1300659ff3a8fa31c905fe23bc6a5d1720b54f69e6f0c8cc5",
+    "ownershipMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-audit17-solid-mask.png",
+    "ownershipSha256": "56caf85c22bf6e5b07c65a8f0b14ac1007b791c9469a8955837dfec31517a252",
     "inpaintMask": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-background-inpaint-mask.png",
     "inpaintNativePixels": 16,
     "exteriorRepairNativePixels": 16,
-    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-repair-background.png",
+    "inpaintSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-audit17-background.png",
     "featherSourcePixels": 3,
     "featherNativePixels": 0.5546995377503852,
     "colorExtension": true,
-    "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 12,
+    "parallaxRatio": 0,
+    "maxParallaxNativePixels": 0,
     "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
@@ -107,5 +107,43 @@
     "translationNativeY": -14,
     "method": "独立坑底材质刚性平移，无缩放/网格变形，其他区域保持",
     "status": "否定，未交接"
+  },
+  "audit17TrialFloorPlacement": {
+    "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-012-support-repair.png",
+    "sourceNativeTop": 194,
+    "targetNativeBox": [
+      153,
+      200,
+      233,
+      224
+    ],
+    "translationNativeY": 6,
+    "bottomExtensionSourcePixels": 0,
+    "bottomExtensionNativePixels": 0,
+    "notes": "完整覆盖目标坑底，禁止留下旧底面形成重复台阶；只平移本屏材料，底侧不足行RGB延展，试玩后再修底侧细节",
+    "oldRoofRemovedNativeBox": [
+      153,
+      194,
+      233,
+      200
+    ],
+    "oldRoofRemovalEvidence": "既有ROM物理参考在此为非实体，仅清理旧材质残面/近景误收，不改碰撞",
+    "backWallRepair": {
+      "sourceNativeRows": [
+        168,
+        192
+      ],
+      "targetNativeRows": [
+        168,
+        200
+      ],
+      "method": "本屏既有凹槽背墙材料；只向下延展末行，不含原下层顶面，去掉残留浮条；非实体背墙放远景",
+      "aftercare": "试玩后再修背墙底侧细节"
+    }
+  },
+  "trialReview": {
+    "status": "ready-for-gameplay",
+    "precision": "未以精确落脚阻止试玩，B按2像素观感走关验证",
+    "aftercare": "试玩后再修：坑底底侧材料延展和细接缝"
   }
 }
