@@ -28,7 +28,7 @@
   "layoutAgreement": 1,
   "layoutHoleFill": "Verified ROM layout, physical row //240 *256 + row%240; >=99% observed-pixel agreement required",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-2-coverage.png",
-  "selected": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-rgba.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-edge-corrected.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "maskCorrection": {
@@ -37,7 +37,8 @@
     "edgeBand": "screen-000-material-edge-band.png",
     "output": "screen-000-material-mask-corrected.png",
     "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
-    "status": "边缘带待重绘"
+    "status": "边缘带已编辑，白带外像素锁定检查通过；墙界待独立复核",
+    "edgeRequest": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-edge-request.json"
   },
   "stageGrade": {
     "saturation": 1.03,
@@ -62,7 +63,7 @@
     "boundaryReview": "原版破边/斜面与独立新图分割有偏差，待校准；不以相同alpha冒充通过"
   },
   "pending": [
-    "材质图已存，行走边界与深坑必检待复核"
+    "000边缘稿已存，独立复核仍max8/p955，未通过"
   ],
   "deliveryEvidence": {
     "density": {
@@ -73,7 +74,11 @@
       "passed": false,
       "notes": "整屏不透明，但原版深坑范围/墙界尚待精确对照，暂不通过"
     },
-    "referenceMask": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-reference-wall-mask.png",
-    "candidateMask": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-candidate-wall-mask.png"
+    "referenceMask": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-body-reference-mask.png",
+    "candidateMask": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-body-candidate-mask.png"
+  },
+  "geometryMeasurement": {
+    "method": "实际图独立分割；仅闭合1原生像素细缝/填封闭内孔，不把装饰线当外轮廓；待逐屏审看",
+    "ambiguousReference": false
   }
 }
