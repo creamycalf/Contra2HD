@@ -15,6 +15,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  public allowUnreviewedForAudit=false;
  public error='';
  public animationEnabled=false;
+ public actorsOnly=false;
  public camera={x:0,y:0};
  public drawnPieces:string[]=[];
  public occlusionEnabled=true;
@@ -29,6 +30,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private flowCanvas=document.createElement('canvas');
  private clipKey='';
  private pieceClips=new Map<Piece,Path2D>();
+ private atlas:{rect:Rect;image:HTMLImageElement}[]=[];
+ private wideUnderlay:HTMLImageElement|null=null;
  constructor(public readonly stage=3){super();this.spriteCanvas.width=256;this.spriteCanvas.height=240;this.spritePixels=this.spriteCanvas.getContext('2d')!.createImageData(256,240);}
  async ensureReady():Promise<void>{
   if(this.loading)return this.loading;
@@ -36,6 +39,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    const response=await fetch(`/hdpack/scenes/stage-${this.stage}-preview-b/manifest.json`);
    if(!response.ok)throw Error('第3关预览清单加载失败');
    const manifest=await response.json();
+   if(manifest.wideUnderlay){const image=new Image();image.src=manifest.wideUnderlay;await image.decode();this.wideUnderlay=image;}
+   this.atlas=await Promise.all((manifest.seamAtlas?.tiles||[]).map(async(t:{rect:Rect;image:string})=>{const image=new Image();image.src=t.image;await image.decode();return{rect:t.rect,image};}));
    if(!this.allowUnreviewedForAudit&&manifest.audit!==17&&manifest.styleReview?.status!=='passed')throw Error('本关画稿尚未通过整关风格检查，继续使用旧图');
    if(manifest.audit===17&&manifest.trialReview?.status==='rejected')throw Error('本关试玩审看未通过，继续使用旧图');
    if(manifest.parallaxRatio!==0||manifest.maxParallaxNativePixels!==0)throw Error('隐藏区域尚未补画，当前预览必须使用零视差');
@@ -75,9 +80,14 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  renderWideBackdrop(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number):void{
   this.nativeCamera(core);const scale=h/224,viewWidth=w/scale,left=this.camera.x+128-viewWidth/2,top=this.camera.y+8;
   ctx.save();const gradient=ctx.createLinearGradient(0,0,0,h);gradient.addColorStop(0,'#101a2d');gradient.addColorStop(1,'#071b1d');ctx.fillStyle=gradient;ctx.fillRect(0,0,w,h);ctx.scale(scale,scale);
+  if(this.atlas.length){this.drawAtlas(ctx,left,top,viewWidth,224);ctx.restore();return;}
   for(const p of this.pieces){const r=p.rect;if(r.x+r.w<left||r.x>left+viewWidth||r.y+r.h<top||r.y>top+224||p.fallbackReason)continue;
    ctx.drawImage(p.farImage,r.x-left,r.y-top,r.w,r.h);ctx.drawImage(p.nearImage,r.x-left,r.y-top,r.w,r.h);
   }ctx.restore();
+ }
+ private drawAtlas(ctx:CanvasRenderingContext2D,left:number,top:number,w:number,h:number){
+  if(this.wideUnderlay){const image=this.wideUnderlay,scale=Math.max(w/image.width,h/image.height);ctx.drawImage(image,(w-image.width*scale)/2,(h-image.height*scale)/2,image.width*scale,image.height*scale);}
+  for(const t of this.atlas){const r=t.rect;if(r.x+r.w<=left||r.x>=left+w||r.y+r.h<=top||r.y>=top+h)continue;ctx.drawImage(t.image,r.x-left-.2,r.y-top-.2,r.w+.4,r.h+.4);}
  }
  private paint(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number,clip?:Rect):void{
   this.nativeCamera(core);const {x:cx,y:cy}=this.camera;
@@ -85,6 +95,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   ctx.beginPath();ctx.rect(8,8,240,224);ctx.clip();
   if(clip){ctx.beginPath();ctx.rect(clip.x,clip.y,clip.w,clip.h);ctx.clip();}
   ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
+  if(this.atlas.length){this.drawAtlas(ctx,cx,cy,256,240);ctx.restore();return;}
   // The legacy presentation beneath remains only where an individual screen
   // was explicitly returned to old art. Do not reject the whole level.
   const clipKey=`${cx}:${cy}`;
@@ -142,7 +153,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  }
  override render(ctx:CanvasRenderingContext2D,core:NesCore,_depth:NativeDepthRenderer,w:number,h:number):void{
   if(!this.enabled||!this.ready||core.nativeScene.scene?.stage!==this.stage-1)return;
-  this.paint(ctx,core,w,h);
+  if(!this.actorsOnly)this.paint(ctx,core,w,h);
   this.occlusionDiagnostics=[];
   // Preserve only OAM pixels for actors whose HD replacement is not available.
   const data=this.spritePixels.data;new Uint32Array(data.buffer).set(core.presentation.pixels);

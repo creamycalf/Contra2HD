@@ -126,15 +126,15 @@ export class NativeHdRenderer {
   }catch(error){this.status=`人物素材未加载：${String(error)}`;console.error(error);}
  }
  private base(frame:Uint32Array):void{new Uint32Array(this.pixels.data.buffer).set(frame);this.rawCtx.putImageData(this.pixels,0,0);this.ctx.imageSmoothingEnabled=false;this.ctx.drawImage(this.raw,0,0,this.canvas.width,this.canvas.height);}
- public render():void{
+ public render(overlayOnly=false):void{
   const c=this.ctx,w=this.canvas.width,h=this.canvas.height,s=this.core.nativeScene.scene;
-  this.replacedCount=0;this.base(this.core.frameBuffer);
+  this.replacedCount=0;if(overlayOnly)c.clearRect(0,0,w,h);else this.base(this.core.frameBuffer);
   if(this.mode!=='classic'){c.save();if(this.mode==='split'){c.beginPath();c.rect(w/2,0,w/2,h);c.clip();}const menu=this.ending.render(c,this.core,w,h)||this.menu.render(c,this.core,w,h);c.restore();if(menu)return;}
   if(this.mode==='classic'||!s?.supported||s.gameRoutine!==4||![3,4].includes(s.levelRoutine))return;
   c.save();if(this.mode==='split'){c.beginPath();c.rect(w/2,0,w/2,h);c.clip();}
-  const fading=this.mode==='hd'&&this.fade.render(c,this.core,w,h);
+  const fading=!overlayOnly&&this.mode==='hd'&&this.fade.render(c,this.core,w,h);
   if(!fading){
-   this.base(this.core.presentation.pixels);
+   if(!overlayOnly)this.base(this.core.presentation.pixels);
    const candidate=this.previewForStage(s.stage+1);
    if(this.artPreviewEnabled&&candidate&&!candidate.ready&&!this.previewLoading.has(s.stage)){
     this.previewLoading.add(s.stage);void candidate.ensureReady().catch(error=>{this.status=String(error);}).finally(()=>this.previewLoading.delete(s.stage));
@@ -143,13 +143,13 @@ export class NativeHdRenderer {
    // is authored, only this arena uses legacy art; normal stage 5 stays new.
    const oldCliffArena=s.stage===4&&(this.core.nativeScene.ram[0x27]===11||s.levelRoutine===4);
    const preview=candidate?.enabled&&candidate.ready&&!oldCliffArena?candidate:undefined;
-   {
+   if(!overlayOnly){
     this.depth.render(c,this.core,w,h);
     this.scenes.render(c,this.core,this.depth,w,h);
     this.worldScenes.render(c,this.core,this.depth,w,h);
     this.terrain.render(c,this.core,w,h);
    }
-   if(preview)preview.render(c,this.core,this.depth,w,h);
+   if(preview){preview.actorsOnly=overlayOnly;preview.render(c,this.core,this.depth,w,h);preview.actorsOnly=false;}
    const activeWorld=preview||this.worldScenes;
    (preview&&this.trialBossesReady?this.trialBosses:this.bosses).render(c,this.core,this.depth,w,h,activeWorld);
    if(!preview)this.arenaBands.render(c,this.core,this.depth,w,h);

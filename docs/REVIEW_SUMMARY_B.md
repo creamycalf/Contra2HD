@@ -60,3 +60,10 @@
 ## 用户反馈：画面比例与未见新图
 原因是上一版美术预览默认关闭，现改启动等待新图加载并默认开启；顶部明确显示新图状态，去掉容易混淆的旧场景按钮。增加16:9（默认）/16:10切换，中央人物和原玩法等比，不横向拉伸，两侧按世界坐标扩展静态场景，未知画稿边界为暗色远景；未把两侧当作新增玩法区域，也未提前激活敌人。
 源码与实际dist构建浏览器各验证：16:9像素比1.7772、16:10像素比1.6003，新图true，切回旧图再开启通过，0页面错误。截图：actors-b/aspect-preview-built/16-9.png及16-10.png（仅本地）。构建完成，测试服务器已关闭。
+
+## AUDIT18/19限时修复及21即时交付
+第1关先修并按1920×1080原尺寸同帧复拍：晚霞替换旧白天、宽屏覆盖和32原生像素羽化已实现；仍有600墙体/8737地面重影，已交A以左屏为底接边，不判全通过。
+- [305开场](../assets/candidates/actors-b/audit19-stage1/stage-1-frame-305.png) / [600下落](../assets/candidates/actors-b/audit19-stage1/stage-1-frame-600.png) / [1249](../assets/candidates/actors-b/audit19-stage1/stage-1-frame-1249.png) / [8737](../assets/candidates/actors-b/audit19-stage1/stage-1-frame-8737.png)。均已打开原尺寸审看，不用缩略图代替；残留硬边/双影保留问题。
+第3关已复制A最新017局部图，默认显示亮度100%；远景不平铺、中央与宽屏共享图集，演员单独覆盖，不再两次画场景。
+- [21345](../assets/candidates/actors-b/audit19-stage3/stage-3-frame-21345.png) / [23752](../assets/candidates/actors-b/audit19-stage3/stage-3-frame-23752.png) / [25573](../assets/candidates/actors-b/audit19-stage3/stage-3-frame-25573.png) / [25885](../assets/candidates/actors-b/audit19-stage3/stage-3-frame-25885.png) / [32785](../assets/candidates/actors-b/audit19-stage3/stage-3-frame-32785.png)。21345源图配色与32785重复问题已改善；开头宽屏错图接边、017平铁板仍待A，未声称18/19整条完成。
+AUDIT21要求先提交再构建已执行；接下来的复拍统一参数脚本，不再新建每条脚本。

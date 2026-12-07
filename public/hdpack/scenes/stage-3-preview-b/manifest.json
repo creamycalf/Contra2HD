@@ -726,5 +726,258 @@
       "fixedSceneSource": null,
       "foliageMask": "/hdpack/scenes/stage-3-preview-b/screen-025-foliage.png"
     }
-  ]
+  ],
+  "seamAtlas": {
+    "audit": [
+      18,
+      19
+    ],
+    "featherNativePixels": 32,
+    "density": 5,
+    "tiles": [
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-0-0.png",
+        "rect": {
+          "x": 8,
+          "y": -104,
+          "w": 409.6,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-2048-0.png",
+        "rect": {
+          "x": 417.6,
+          "y": -104,
+          "w": 409.6,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-4096-0.png",
+        "rect": {
+          "x": 827.2,
+          "y": -104,
+          "w": 409.6,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-6144-0.png",
+        "rect": {
+          "x": 1236.8,
+          "y": -104,
+          "w": 409.6,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-8192-0.png",
+        "rect": {
+          "x": 1646.4,
+          "y": -104,
+          "w": 409.6,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-10240-0.png",
+        "rect": {
+          "x": 2056,
+          "y": -104,
+          "w": 409.6,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-12288-0.png",
+        "rect": {
+          "x": 2465.6,
+          "y": -104,
+          "w": 409.6,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-14336-0.png",
+        "rect": {
+          "x": 2875.2,
+          "y": -104,
+          "w": 409.6,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-16384-0.png",
+        "rect": {
+          "x": 3284.8,
+          "y": -104,
+          "w": 409.6,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-18432-0.png",
+        "rect": {
+          "x": 3694.4,
+          "y": -104,
+          "w": 409.6,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-20480-0.png",
+        "rect": {
+          "x": 4104,
+          "y": -104,
+          "w": 409.6,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-22528-0.png",
+        "rect": {
+          "x": 4513.6,
+          "y": -104,
+          "w": 409.6,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-24576-0.png",
+        "rect": {
+          "x": 4923.2,
+          "y": -104,
+          "w": 308.8,
+          "h": 409.6
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-0-2048.png",
+        "rect": {
+          "x": 8,
+          "y": 305.6,
+          "w": 409.6,
+          "h": 112.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-2048-2048.png",
+        "rect": {
+          "x": 417.6,
+          "y": 305.6,
+          "w": 409.6,
+          "h": 112.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-4096-2048.png",
+        "rect": {
+          "x": 827.2,
+          "y": 305.6,
+          "w": 409.6,
+          "h": 112.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-6144-2048.png",
+        "rect": {
+          "x": 1236.8,
+          "y": 305.6,
+          "w": 409.6,
+          "h": 112.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-8192-2048.png",
+        "rect": {
+          "x": 1646.4,
+          "y": 305.6,
+          "w": 409.6,
+          "h": 112.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-10240-2048.png",
+        "rect": {
+          "x": 2056,
+          "y": 305.6,
+          "w": 409.6,
+          "h": 112.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-12288-2048.png",
+        "rect": {
+          "x": 2465.6,
+          "y": 305.6,
+          "w": 409.6,
+          "h": 112.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-14336-2048.png",
+        "rect": {
+          "x": 2875.2,
+          "y": 305.6,
+          "w": 409.6,
+          "h": 112.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-16384-2048.png",
+        "rect": {
+          "x": 3284.8,
+          "y": 305.6,
+          "w": 409.6,
+          "h": 112.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-18432-2048.png",
+        "rect": {
+          "x": 3694.4,
+          "y": 305.6,
+          "w": 409.6,
+          "h": 112.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-20480-2048.png",
+        "rect": {
+          "x": 4104,
+          "y": 305.6,
+          "w": 409.6,
+          "h": 112.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-22528-2048.png",
+        "rect": {
+          "x": 4513.6,
+          "y": 305.6,
+          "w": 409.6,
+          "h": 112.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-preview-b/seam-repair/atlas-24576-2048.png",
+        "rect": {
+          "x": 4923.2,
+          "y": 305.6,
+          "w": 308.8,
+          "h": 112.4
+        }
+      }
+    ],
+    "coverage": {
+      "x": 8,
+      "y": -104,
+      "w": 5224,
+      "h": 522
+    },
+    "source": "A最新分层，权重归一化重叠过渡；非平铺/镜像"
+  },
+  "wideUnderlay": "/hdpack/scenes/stage-3-preview-b/seam-repair/ending-outpaint.png",
+  "wideUnderlayPolicy": "仅缺画的区域后方铺一张不平铺/不镜像的远景，等比cover裁切；实际世界图集保持世界坐标，不拉伸人物/地形"
 }

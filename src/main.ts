@@ -22,7 +22,8 @@ function present(){
  const bounds=canvas.getBoundingClientRect(),density=Math.min(2,window.devicePixelRatio||1),height=Math.max(480,Math.round(bounds.height*density)),width=Math.round(height*displayAspect);
  if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;}
  const size=nativeRenderResolution(height*256/240,height,1);if(nativeCanvas.width!==size.width||nativeCanvas.height!==size.height){nativeCanvas.width=size.width;nativeCanvas.height=size.height;}
- renderer.render();const c=canvas.getContext('2d')!;c.fillStyle='#07141c';c.fillRect(0,0,width,height);
+ const active=nes.nativeScene.scene;const overlay=renderer.artPreviewEnabled&&renderer.mode==='hd'&&!!active&&active.gameRoutine===4&&[3,4].includes(active.levelRoutine)&&active.stage!==4;
+ renderer.render(overlay);const c=canvas.getContext('2d')!;c.fillStyle='#07141c';c.fillRect(0,0,width,height);
  const p=renderer.previewForStage((nes.nativeScene.scene?.stage??0)+1);
  if(renderer.mode!=='classic'&&p?.enabled&&p.ready&&nes.nativeScene.scene?.gameRoutine===4)p.renderWideBackdrop(c,nes,width,height);
  const centralWidth=height*240/224;c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
@@ -48,6 +49,7 @@ ambientPreviewButton.id='btn-art-ambient';ambientPreviewButton.textContent='环�
 ambientPreviewButton.onclick=()=>{renderer.stage3Preview.animationEnabled=!renderer.stage3Preview.animationEnabled;ambientPreviewButton.textContent=renderer.stage3Preview.animationEnabled?'环境动态样片：开':'环境动态样片：关';present();};
 const stageSelect=$<HTMLSelectElement>('trial-stage'),stageEnter=$<HTMLButtonElement>('btn-stage-enter');
 const brightness=$<HTMLInputElement>('scene-brightness');
+brightness.value='100';$('scene-brightness-value').textContent='100%';
 function applyBrightness(){canvas.style.filter=renderer.mode==='hd'?`brightness(${Number(brightness.value)/100})`:'none';$('scene-brightness-value').textContent=brightness.value+'%';}
 brightness.oninput=applyBrightness;
 stageEnter.onclick=()=>{if(ready&&!booting)void boot(players);};
