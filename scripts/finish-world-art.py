@@ -18,7 +18,17 @@ if stage==1:
   if len(rows):ground[x]=rows[0]
  good=np.flatnonzero(np.isfinite(ground));ground=np.interp(np.arange(W),good,ground[good]);wx=np.arange(W)+r['x'];wy=np.arange(H)+r['y'];arch[:,wx>=3031]=False;arch[(wy[:,None]>=400)&(wy[:,None]<432)&(wx[None,:]>=3136)&(wx[None,:]<3216)]=True;sky=(~arch)&~protected&((~unknown)|(np.arange(H)[:,None]<ground[None,:]));sm=Image.fromarray(sky.astype('uint8')*255).resize(size,Image.Resampling.NEAREST);skyfile=d/'audit22-sky-continuous.png';skyim=Image.open(skyfile).convert('RGB').resize(size,Image.Resampling.LANCZOS);final.paste(skyim,(0,0),sm);sm.save(d/'audit22-sky-world-mask.png');c['skyLayer']=dict(source=str(skyfile),worldRect=r,mask=str(d/'audit22-sky-world-mask.png'),method='one continuous panorama across original sky AND missing sky; architecture alpha protected; no per-screen sky rectangles',effectiveDensity=Image.open(skyfile).width/W)
 # Preserve exact source RGB for all originally-owned collision material.
-final.paste(raw,(0,0),geo.resize(size,Image.Resampling.NEAREST));f=d/'audit22-world-final.png';final.save(f);c['source']=str(f);c['status']='candidate world master; B offline16:9 review then one game replay';c['noGeometryChanges']=True;c['grayVoidFillDensity']=Image.open(d/'audit22-world-edit.png').width/W;c['precisionBlocking']=False
+final.paste(raw,(0,0),geo.resize(size,Image.Resampling.NEAREST))
+if stage==1 and (d/'audit22-facade-continuous.png').exists():
+ from PIL import ImageEnhance
+ facade=Image.open(d/'audit22-facade-continuous.png').convert('RGB').resize(size,Image.Resampling.LANCZOS);below=unknown&(np.arange(H)[:,None]>=ground[None,:]);final.paste(facade,(0,0),Image.fromarray(below.astype('uint8')*255).resize(size,Image.Resampling.NEAREST));walls=[]
+ for n,a,b,floor in [(3,122,202,194),(12,153,233,200),(16,145,225,200),(17,65,145,200)]:
+  m=json.loads((d/f'screen-{n:03}.json').read_text(encoding='utf-8-sig'));q=m['rect'];mk=np.array(Image.open(m['layers']['ownershipMask']).convert('L').resize((240,224),Image.Resampling.NEAREST));rows=[]
+  for x in [a-4,min(239,b+4)]:
+   rr=np.flatnonzero(mk[120:,x]>128);rows.append(int(rr[0]+120) if len(rr) else floor-32)
+  top=min(rows);x0=q['x']+a-r['x'];x1=q['x']+b-r['x'];y0=q['y']+top-r['y'];y1=q['y']+floor-r['y'];box=(x0*scale,y0*scale,x1*scale,y1*scale);patch=ImageEnhance.Brightness(facade.crop(box)).enhance(.6);mask=ImageChops.invert(geo.crop((x0,y0,x1,y1))).resize(patch.size,Image.Resampling.NEAREST);part=final.crop(box);part.paste(patch,(0,0),mask);final.paste(part,(box[0],box[1]));walls.append(dict(screen=n,worldRect=dict(x=q['x']+a,y=q['y']+top,w=b-a,h=floor-top)))
+ final.paste(raw,(0,0),geo.resize(size,Image.Resampling.NEAREST));c['revision']='audit22-continuous-sky-facade-final';c['pitBackwalls']=walls;c['facadeLayer']=dict(source=str(d/'audit22-facade-continuous.png'),worldRect=r,method='continuous factory sidewall only, no added floors/stairs/water',effectiveDensity=Image.open(d/'audit22-facade-continuous.png').width/W)
+f=d/'audit22-world-final.png';final.save(f);c['source']=str(f);c['status']='candidate world master; B offline16:9 review then one game replay';c['noGeometryChanges']=True;c['grayVoidFillDensity']=Image.open(d/'audit22-world-edit.png').width/W;c['precisionBlocking']=False
 if stage==1:
  vr=dict(x=-120,y=360,w=566,h=694);box=tuple(round(v*scale) for v in (vr['x']-r['x'],vr['y']-r['y'],vr['x']+vr['w']-r['x'],vr['y']+vr['h']-r['y']));vf=d/'audit22-opening-vertical.png';final.crop(box).save(vf);c['verticalSegment']=dict(source=str(vf),worldRect=vr,density=scale)
 preview=final.copy();preview.thumbnail((768,1200));preview.save(d/'audit22-world-final-thumb.jpg',quality=93);low=final.resize((W,H),Image.Resampling.LANCZOS);draw=ImageDraw.Draw(low)

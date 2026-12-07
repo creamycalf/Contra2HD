@@ -251,5 +251,56 @@
       "viewHeight": 240
     }
   ],
-  "offlineViewNote": "位置来自既有ROM捕获坐标，不把旧报告preview.camera滞后值当作本帧相机"
+  "offlineViewNote": "位置来自既有ROM捕获坐标，不把旧报告preview.camera滞后值当作本帧相机",
+  "revision": "audit22-continuous-sky-facade-final",
+  "facadeLayer": {
+    "source": "assets\\candidates\\rom-foreground\\stage-1\\audit22-facade-continuous.png",
+    "worldRect": {
+      "x": -120,
+      "y": 120,
+      "w": 3559,
+      "h": 934
+    },
+    "method": "one vertical factory-sidewall layer; no new floors/stairs/water; below-floor unknown regions only",
+    "effectiveDensity": 0.6139364990165777
+  },
+  "pitBackwalls": [
+    {
+      "screen": 3,
+      "worldRect": {
+        "x": 544,
+        "y": 864,
+        "w": 80,
+        "h": 48
+      }
+    },
+    {
+      "screen": 12,
+      "worldRect": {
+        "x": 2336,
+        "y": 496,
+        "w": 80,
+        "h": 48
+      }
+    },
+    {
+      "screen": 16,
+      "worldRect": {
+        "x": 3136,
+        "y": 393,
+        "w": 80,
+        "h": 39
+      }
+    },
+    {
+      "screen": 17,
+      "worldRect": {
+        "x": 3136,
+        "y": 393,
+        "w": 80,
+        "h": 39
+      }
+    }
+  ],
+  "readiness": "A candidate complete; B import/crop and final game review pending"
 }

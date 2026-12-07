@@ -29,3 +29,5 @@ AUDIT21 A交付：1关000/001/017、3关000/025同图两侧各40像素扩画，�
 AUDIT22后续离线检查：第4关金属基调相近，竖向亮度分段和底部转向覆盖边界待统一；第7关蓝组织/红黄骨轨至深青段明暗突变、重复纹样明显；第8关坡道/竖向段紫色亮度分段，路线外灰区未做实机通过结论。[4长图](../assets/candidates/rom-foreground/stage-4/audit22-world-thumb.jpg) / [7只读长图](../assets/candidates/rom-foreground/stage-4/audit22-stage7-world-check-thumb.jpg) / [8只读长图](../assets/candidates/rom-foreground/stage-4/audit22-stage8-world-check-thumb.jpg)。具体记录audit22-followup-review.json，7/8由B修改，A未写B素材。
 
 AUDIT22第4关后续：已在同一世界图上对竖向接缝的32原生像素邻域统一色温/明暗（单通道≤6%），位置/轮廓不动，[色调候选](../assets/candidates/rom-foreground/stage-4/audit22-world-tone-thumb.jpg)。world-delivery-audit22.json限定只裁已有屏rect，外部灰色未画区不作为交付场景，也不影响现有已接新图；非全世界覆盖验收。
+
+AUDIT22第1关最终更新：revision=audit22-continuous-sky-facade-final；原未知楼体下方统一为连续立面，未采用自动填画产生的水面/额外台阶；4个坑背墙用同一立面补成凹槽，平台顶沿及坑底原像素恢复。[最终四位置离线16:9](../assets/candidates/rom-foreground/stage-1/audit22-offline-focus-thumb.jpg)。第3关母图已交，4已覆盖路线色调候选、7/8只读检查均已交；B安装/构建与最终游戏复拍尚未替代为A结论。
