@@ -97,8 +97,8 @@
     "inpaintSource": "assets\\candidates\\rom-foreground\\stage-3\\audit16-rock-base-background-inpaint.png",
     "featherNativePixels": 4,
     "colorExtension": true,
-    "parallaxRatio": 0.25,
-    "maxParallaxNativePixels": 12,
+    "parallaxRatio": 0,
+    "maxParallaxNativePixels": 0,
     "status": "待接缝和补画审看"
   },
   "deliveryEvidence": {
@@ -122,5 +122,11 @@
     "passed": true,
     "source": "output/masks/stage-3/mask.json",
     "notes": "原ROM地面碰撞首行为本屏y152；可见草缘校准到152；024天花板依原版轮廓，无拉伸。"
+  },
+  "trialReview": {
+    "status": "ready-for-gameplay",
+    "gate": "AUDIT17:统一画法/无明显黑洞黑边/由B原版输入走关看2像素观感",
+    "precisionBlocking": false,
+    "parallaxRatio": 0
   }
 }
