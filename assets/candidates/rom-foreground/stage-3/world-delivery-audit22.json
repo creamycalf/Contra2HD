@@ -1,0 +1,328 @@
+{
+  "audit": 22,
+  "stage": 3,
+  "worldRect": {
+    "x": -120,
+    "y": -104,
+    "w": 5360,
+    "h": 634
+  },
+  "density": 5,
+  "source": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final.png",
+  "coverage": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-coverage.png",
+  "method": "one world canvas, single-owner minimum-error seam, no crossfade of different structures; exact screen rects unchanged",
+  "screens": [
+    {
+      "id": "screen-000",
+      "rect": {
+        "x": 8,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-001",
+      "rect": {
+        "x": 210,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-002",
+      "rect": {
+        "x": 418,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-003",
+      "rect": {
+        "x": 626,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-004",
+      "rect": {
+        "x": 834,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-005",
+      "rect": {
+        "x": 1042,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-006",
+      "rect": {
+        "x": 1250,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-007",
+      "rect": {
+        "x": 1458,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-008",
+      "rect": {
+        "x": 1666,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-009",
+      "rect": {
+        "x": 1874,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-010",
+      "rect": {
+        "x": 2082,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-011",
+      "rect": {
+        "x": 2290,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-012",
+      "rect": {
+        "x": 2498,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-013",
+      "rect": {
+        "x": 2706,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-014",
+      "rect": {
+        "x": 2914,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-015",
+      "rect": {
+        "x": 3122,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-016",
+      "rect": {
+        "x": 3330,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-017",
+      "rect": {
+        "x": 3538,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-018",
+      "rect": {
+        "x": 3746,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-019",
+      "rect": {
+        "x": 3954,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-020",
+      "rect": {
+        "x": 4162,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-021",
+      "rect": {
+        "x": 4370,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-022",
+      "rect": {
+        "x": 4578,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-023",
+      "rect": {
+        "x": 4786,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-024",
+      "rect": {
+        "x": 4872,
+        "y": 194,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-025",
+      "rect": {
+        "x": 4872,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      }
+    }
+  ],
+  "status": "candidate world master; B offline16:9 review then one game replay",
+  "noGeometryChanges": true,
+  "grayVoidFillDensity": 0.40503731343283583,
+  "precisionBlocking": false,
+  "worldRefinements": [
+    {
+      "region": "left boundary missing areas",
+      "source": "audit22-left-world-edit.png",
+      "worldRect": {
+        "x": -120,
+        "y": -104,
+        "w": 680,
+        "h": 448
+      }
+    },
+    {
+      "region": "ending continuous distant forest; original ground/ceiling geometry pixels preserved",
+      "source": "audit22-right-world-edit.png",
+      "worldRect": {
+        "x": 4560,
+        "y": -104,
+        "w": 680,
+        "h": 634
+      }
+    }
+  ],
+  "offlineViews": [
+    {
+      "frame": 21345,
+      "camera": {
+        "x": 0,
+        "y": 0
+      },
+      "viewWidth": 426.667,
+      "viewHeight": 240
+    },
+    {
+      "frame": 23752,
+      "camera": {
+        "x": 1657,
+        "y": 0
+      },
+      "viewWidth": 426.667,
+      "viewHeight": 240
+    },
+    {
+      "frame": 25885,
+      "camera": {
+        "x": 3530,
+        "y": 0
+      },
+      "viewWidth": 426.667,
+      "viewHeight": 240
+    },
+    {
+      "frame": 32785,
+      "camera": {
+        "x": 4864,
+        "y": 0
+      },
+      "viewWidth": 426.667,
+      "viewHeight": 240
+    }
+  ],
+  "offlineViewNote": "位置来自既有ROM捕获坐标，不把旧报告preview.camera滞后值当作本帧相机",
+  "review": {
+    "status": "offline candidate reviewed",
+    "wholeMap": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-final-thumb.jpg",
+    "focus": "assets\\candidates\\rom-foreground\\stage-3\\audit22-offline-focus-thumb.jpg",
+    "frameOverlay": "assets\\candidates\\rom-foreground\\stage-3\\audit22-world-16x9-frames.png",
+    "notes": "21345开头左边同棕榈接续，32785右端连续远景消除同树多次贴；25885桥侧壁保留，近景/天花板原像素保护；B最终游戏复拍待做"
+  },
+  "generation": {
+    "tool": "built-in image_gen",
+    "brief": "整世界灰色缺画区补景；左端以原棕榈世界接续，右端整片连续雾林而非重复各屏；原近景轮廓不动",
+    "worldRefinementsReapply": "最终source已包含两端世界区域编辑；不要重新运行finish-world-art.py覆盖最终编辑",
+    "knownLimit": "新远景/灰区填充密度如实记录，非最终清晰度验收"
+  }
+}
