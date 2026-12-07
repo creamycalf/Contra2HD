@@ -23,7 +23,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-terrain-corrected.png",
-      "sourceFrame": 21345
+      "sourceFrame": 21345,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-000-fixed-scene.png",
+      "featherSourcePixels": 3,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-001",
@@ -38,7 +43,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-terrain-corrected.png",
-      "sourceFrame": 21658
+      "sourceFrame": 21658,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-001-fixed-scene.png",
+      "featherSourcePixels": 3,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-002",
@@ -53,7 +63,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-terrain-corrected.png",
-      "sourceFrame": 21866
+      "sourceFrame": 21866,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-002-fixed-scene.png",
+      "featherSourcePixels": 3,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-003",
@@ -68,7 +83,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-terrain-corrected.png",
-      "sourceFrame": 22154
+      "sourceFrame": 22154,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-003-fixed-scene.png",
+      "featherSourcePixels": 3,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-004",
@@ -83,7 +103,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-terrain-corrected.png",
-      "sourceFrame": 22474
+      "sourceFrame": 22474,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-004-fixed-scene.png",
+      "featherSourcePixels": 3,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-005",
@@ -98,7 +123,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-terrain-corrected.png",
-      "sourceFrame": 22682
+      "sourceFrame": 22682,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-005-fixed-scene.png",
+      "featherSourcePixels": 3,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-006",
@@ -113,7 +143,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-terrain-corrected.png",
-      "sourceFrame": 22890
+      "sourceFrame": 22890,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-fixed-scene.png",
+      "featherSourcePixels": 3,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-007",
@@ -128,7 +163,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-terrain-corrected.png",
-      "sourceFrame": 23319
+      "sourceFrame": 23319,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-fixed-scene.png",
+      "featherSourcePixels": 3,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-008",
@@ -143,7 +183,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-terrain-corrected.png",
-      "sourceFrame": 23752
+      "sourceFrame": 23752,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-008-fixed-scene.png",
+      "featherSourcePixels": 3,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-014",
@@ -158,7 +203,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-014-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-014-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-014-terrain-corrected.png",
-      "sourceFrame": 25153
+      "sourceFrame": 25153,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-006-fixed-scene.png",
+      "featherSourcePixels": 3,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-015",
@@ -173,7 +223,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-015-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-015-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-015-terrain-corrected.png",
-      "sourceFrame": 25365
+      "sourceFrame": 25365,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-007-fixed-scene.png",
+      "featherSourcePixels": 3,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-017",
@@ -188,7 +243,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-terrain-corrected.png",
-      "sourceFrame": 25885
+      "sourceFrame": 25885,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-foliage.png",
+      "waterMaskSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-water-mask.png",
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-fixed-scene.png",
+      "featherSourcePixels": 3,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-019",
@@ -203,7 +263,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-019-audit16-contour-corrected.png",
-      "sourceFrame": 27986
+      "sourceFrame": 27986,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-fixed-scene.png",
+      "featherSourcePixels": null,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-020",
@@ -218,7 +283,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-audit16-contour-corrected.png",
-      "sourceFrame": 28194
+      "sourceFrame": 28194,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-fixed-scene.png",
+      "featherSourcePixels": null,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-021",
@@ -233,7 +303,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-021-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-021-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-021-audit16-contour-corrected.png",
-      "sourceFrame": 28402
+      "sourceFrame": 28402,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-fixed-scene.png",
+      "featherSourcePixels": null,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-022",
@@ -248,7 +323,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-022-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-022-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-022-audit16-contour-corrected.png",
-      "sourceFrame": 28610
+      "sourceFrame": 28610,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-fixed-scene.png",
+      "featherSourcePixels": null,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-023",
@@ -263,7 +343,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-023-audit16-contour-corrected.png",
-      "sourceFrame": 28818
+      "sourceFrame": 28818,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-020-fixed-scene.png",
+      "featherSourcePixels": null,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-024",
@@ -278,7 +363,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-audit16-contour-corrected.png",
-      "sourceFrame": 29205
+      "sourceFrame": 29205,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-024-fixed-scene.png",
+      "featherSourcePixels": null,
+      "foliageInpaintNativePixels": 16
     },
     {
       "id": "screen-025",
@@ -293,7 +383,12 @@
       "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-foreground.png",
       "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-audit16-contour-corrected.png",
-      "sourceFrame": 32785
+      "sourceFrame": 32785,
+      "foliageSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-foliage.png",
+      "waterMaskSource": null,
+      "fixedSceneSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-025-fixed-scene.png",
+      "featherSourcePixels": null,
+      "foliageInpaintNativePixels": 16
     }
   ],
   "excludedScreens": [
