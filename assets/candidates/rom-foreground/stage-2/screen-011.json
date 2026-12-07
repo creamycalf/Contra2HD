@@ -69,7 +69,7 @@
   "coverage": 1,
   "previewEligible": false,
   "attempts": 1,
-  "scope": "ROM background crop, no OAM or HUD; background guns/destructibles must be removed by painting their backing only. First pass foreground only; preserve current distant layers. No gameplay changes.",
+  "scope": "原版布局/行走边界，俯视整屏不分层；材质光影编辑，Boss本体另做",
   "layoutAgreement": 0.4718936011904762,
   "coverageSource": "output/whole-level-maps/physical-solo/stage-2-coverage.png",
   "checks": [
@@ -83,7 +83,7 @@
     "method": "Original ROM silhouette, 1px morphological closing; same generated image nearest wall/floor material extension, no old gray artwork. Band +/-12 native pixels. Edge-only image editing next.",
     "status": "边缘带已重绘并复核"
   },
-  "selected": "assets\\candidates\\rom-foreground\\stage-2\\screen-011-material-unified.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-2\\screen-011-material-rgba.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "stageGrade": {
@@ -111,9 +111,21 @@
   "materialEdit": {
     "candidate": "assets\\candidates\\rom-foreground\\stage-2\\screen-011-material-unified.png",
     "request": "assets\\candidates\\rom-foreground\\stage-2\\screen-011-material-request.json",
-    "status": "现代钢板材质图已存，待边界/深坑审看"
+    "status": "现代钢板材质图已存，待边界/深坑审看",
+    "rgbaSource": "assets\\candidates\\rom-foreground\\stage-2\\screen-011-material-rgba.png",
+    "visualReview": "17屏缩略已审：蓝/绿钢板画法统一，局部深坑已画成机械深处；实际边界仍待复核"
   },
   "pending": [
     "材质图已存，行走边界与深坑必检待复核"
-  ]
+  ],
+  "deliveryEvidence": {
+    "density": {
+      "sourceWidth": 1298,
+      "sourceHeight": 1212
+    },
+    "depthReview": {
+      "passed": false,
+      "notes": "整屏不透明，但原版深坑范围/墙界尚待精确对照，暂不通过"
+    }
+  }
 }
