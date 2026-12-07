@@ -2,19 +2,19 @@
   "stage": 2,
   "id": "screen-016",
   "passed": false,
-  "input": "assets/candidates/rom-foreground/stage-2/screen-016-depth-final.png",
-  "inputSha256": "2e6266f0973b69c17288628c1bdfbdab2c003652ab023b7f6e225f391d8f8e30",
-  "output": "assets/candidates/rom-foreground/stage-2/screen-016-depth-final.png",
-  "outputSha256": "2e6266f0973b69c17288628c1bdfbdab2c003652ab023b7f6e225f391d8f8e30",
+  "input": "assets\\candidates\\rom-foreground\\stage-2\\screen-016-material-unified.png",
+  "inputSha256": "ae9feef56a132b5398c7d778255164cad0bcfff7bdf1f42f925a898cd6dce01c",
+  "output": "assets\\candidates\\rom-foreground\\stage-2\\screen-016-material-unified.png",
+  "outputSha256": "ae9feef56a132b5398c7d778255164cad0bcfff7bdf1f42f925a898cd6dce01c",
   "checks": {
     "holesAndLayers": {
-      "passed": true,
+      "passed": false,
       "transparent": 0,
-      "pureBlack": 86222,
-      "pitSamples": 485827,
-      "largestBlackNativeComponent": 581,
+      "pureBlack": 0,
+      "pitSamples": 0,
+      "largestBlackNativeComponent": 0,
       "hasBlackBlock8x8": false,
-      "reason": "Opaque screen; reviewed pit rectangles exclude cast shadows. Reject featureless pure-black rectangles >=8x8 native pixels; report connected shadows separately, since pipe crevices can form large thin networks. Hash-bound recessed-depth visual review also required."
+      "reason": "Opaque screen; reviewed pit rectangles exclude cast shadows. Reject featureless pure-black rectangles >=8x8 native pixels; report connected shadows separately, since pipe crevices can form large thin networks. Recessed-depth visual review also required."
     },
     "geometry": {
       "passed": false,
@@ -36,20 +36,20 @@
     "palette": {
       "passed": false,
       "candidate": {
-        "saturation": 0.9418327429135769,
-        "brightness": 0.14681277948194932,
+        "saturation": 0.8131002768568873,
+        "brightness": 0.17288951477318112,
         "samples": 1573176
       },
       "key": {
-        "saturation": 0.7915720945369016,
-        "brightness": 0.36836649517284487,
+        "saturation": 0.7138007903061809,
+        "brightness": 0.3402105888540342,
         "samples": 1573176
       },
-      "keyPath": "assets/candidates/rom-foreground/stage-2/screen-000-grade.png"
+      "keyPath": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-colored.png"
     },
     "density": {
-      "passed": true,
-      "effectiveDensity": 5.408333333333333,
+      "passed": false,
+      "effectiveDensity": 0,
       "canvasDensity": 5.408333333333333,
       "reason": "Requires unscaled generation source dimensions; enlargement alone is insufficient"
     },
