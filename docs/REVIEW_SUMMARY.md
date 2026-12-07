@@ -25,3 +25,5 @@
 AUDIT18/19 A局部编辑交付：第1关002左缘地砖/墙面，世界落脚864不变；第3关017仅左上非实体远景雾光衔接016，桥/岸保持原图。[002实际采用前后](../assets/candidates/rom-foreground/stage-1/screen-002-audit19-final-review-thumb.jpg) / [017实际采用前后](../assets/candidates/rom-foreground/stage-3/screen-017-audit19-final-review-thumb.jpg)。最新源在各关integration-manifest；同位置16:9原尺寸实拍待B写入REVIEW_SUMMARY_B，未把局部缩略当作实机通过。
 
 AUDIT21 A交付：1关000/001/017、3关000/025同图两侧各40像素扩画，中心原像素保留；1关002/017采用世界对齐左屏材质局部接缝修补；3关017原版为桥侧壁，已换湿润钢梁/凹面板，顶沿与落脚线保留。[实际采用8项](../assets/candidates/rom-foreground/stage-1/audit21-delivery-thumb.jpg)。源图及世界rect见两关wide-extensions-audit21.json，实体源见integration-manifest；本地审看无新增纯黑洞，16:9复拍/运行结论待B，非最终验收。
+
+AUDIT22后续离线检查：第4关金属基调相近，竖向亮度分段和底部转向覆盖边界待统一；第7关蓝组织/红黄骨轨至深青段明暗突变、重复纹样明显；第8关坡道/竖向段紫色亮度分段，路线外灰区未做实机通过结论。[4长图](../assets/candidates/rom-foreground/stage-4/audit22-world-thumb.jpg) / [7只读长图](../assets/candidates/rom-foreground/stage-4/audit22-stage7-world-check-thumb.jpg) / [8只读长图](../assets/candidates/rom-foreground/stage-4/audit22-stage8-world-check-thumb.jpg)。具体记录audit22-followup-review.json，7/8由B修改，A未写B素材。

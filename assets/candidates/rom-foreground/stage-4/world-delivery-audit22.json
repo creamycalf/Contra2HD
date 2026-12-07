@@ -1,0 +1,197 @@
+{
+  "audit": 22,
+  "stage": 4,
+  "worldRect": {
+    "x": -80,
+    "y": 96,
+    "w": 1242,
+    "h": 3128
+  },
+  "density": 5,
+  "source": "assets\\candidates\\rom-foreground\\stage-4\\audit22-world-raw.png",
+  "coverage": "assets\\candidates\\rom-foreground\\stage-4\\audit22-world-coverage.png",
+  "method": "one world canvas, single-owner minimum-error seam, no crossfade of different structures; exact screen rects unchanged",
+  "screens": [
+    {
+      "id": "screen-000",
+      "rect": {
+        "x": 8,
+        "y": 2888,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-001",
+      "rect": {
+        "x": 210,
+        "y": 2888,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-002",
+      "rect": {
+        "x": 418,
+        "y": 2888,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-003",
+      "rect": {
+        "x": 626,
+        "y": 2888,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-004",
+      "rect": {
+        "x": 776,
+        "y": 2874,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-005",
+      "rect": {
+        "x": 776,
+        "y": 2679,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-006",
+      "rect": {
+        "x": 776,
+        "y": 2489,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-007",
+      "rect": {
+        "x": 776,
+        "y": 2299,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-008",
+      "rect": {
+        "x": 776,
+        "y": 2110,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-009",
+      "rect": {
+        "x": 776,
+        "y": 1919,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-010",
+      "rect": {
+        "x": 776,
+        "y": 1727,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-011",
+      "rect": {
+        "x": 776,
+        "y": 1535,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-012",
+      "rect": {
+        "x": 776,
+        "y": 1337,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-013",
+      "rect": {
+        "x": 776,
+        "y": 1151,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-014",
+      "rect": {
+        "x": 776,
+        "y": 959,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-015",
+      "rect": {
+        "x": 776,
+        "y": 767,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-016",
+      "rect": {
+        "x": 776,
+        "y": 575,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-017",
+      "rect": {
+        "x": 776,
+        "y": 383,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-018",
+      "rect": {
+        "x": 776,
+        "y": 208,
+        "w": 240,
+        "h": 224
+      }
+    },
+    {
+      "id": "screen-019",
+      "rect": {
+        "x": 834,
+        "y": 208,
+        "w": 240,
+        "h": 224
+      }
+    }
+  ],
+  "status": "raw assembled; unified sky/fill pending"
+}

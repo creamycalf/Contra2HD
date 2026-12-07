@@ -1,0 +1,24 @@
+{
+  "audit": 22,
+  "scope": "offline world layout review only; no game/server or B asset writes",
+  "stages": [
+    {
+      "stage": 4,
+      "source": "audit22-world-raw.png",
+      "finding": "竖向金属主路线风格相近；纵向屏界有亮度分段，底部转横向存在矩形覆盖边界。灰色为尚未画的世界矩形外范围，不当作实机空洞已消除。",
+      "next": "B离线16:9框确认可见范围；按同一世界图统一接缝色调，不叠两份台面"
+    },
+    {
+      "stage": 7,
+      "source": "audit22-stage7-world-check.png",
+      "finding": "上段蓝色组织、红黄骨轨到下段深青组织亮度有突变；卷须/轨道重复纹样仍明显。当前只记录，不以细几何阻断试玩。",
+      "next": "B以原世界坐标整图局部统一段界，不再分屏打补丁"
+    },
+    {
+      "stage": 8,
+      "source": "audit22-stage8-world-check.png",
+      "finding": "横向转竖向、上坡各屏的紫色组织亮度分段；路线外灰色覆盖缺口需用16:9框判断是否可见，未判通过。",
+      "next": "B同方法整图处理可见缺画区和接缝，不能整幅独立矩形贴补"
+    }
+  ]
+}
