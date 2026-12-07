@@ -74,10 +74,10 @@
       },
       "far": "/hdpack/scenes/stage-1-preview-b/screen-002-far.png",
       "near": "/hdpack/scenes/stage-1-preview-b/screen-002-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-1/screen-002-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-1/screen-002-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-1/screen-002-audit19-edge-local.png",
-      "fullSource": "assets/candidates/rom-foreground/stage-1/screen-002-audit19-edge-local.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-audit21-seam-local.png",
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-audit21-seam-local.png",
       "sourceFrame": 673,
       "mandatoryChecksPassed": true,
       "precisionBlocking": false,
@@ -99,6 +99,13 @@
         "floorNativeY": 146,
         "worldFootY": 864,
         "runtime": "待B16:9同位置复拍"
+      },
+      "audit21": {
+        "previousSource": "assets/candidates/rom-foreground/stage-1/screen-002-audit19-edge-local.png",
+        "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-002-audit21-seam-local.png",
+        "kind": "seam",
+        "notes": "左屏世界对齐作底，局部只采用有效实体内材质，保护原接触线；生成002缺失下段黑块未采用",
+        "runtime": "pending B"
       }
     },
     {
@@ -441,8 +448,8 @@
       "near": "/hdpack/scenes/stage-1-preview-b/screen-017-near.png",
       "farSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-017-background.png",
       "nearSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-017-foreground.png",
-      "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-017-audit17-pit-complete.png",
-      "fullSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-017-audit17-pit-complete.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-017-audit21-seam-local.png",
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-017-audit21-seam-local.png",
       "sourceFrame": 8737,
       "mandatoryChecksPassed": false,
       "precisionBlocking": false,
@@ -452,7 +459,14 @@
         "试玩后再修：坑底底侧材料和细接缝"
       ],
       "foliageMode": "occlusion-only",
-      "fixedSceneSource": null
+      "fixedSceneSource": null,
+      "audit21": {
+        "previousSource": "assets\\candidates\\rom-foreground\\stage-1\\screen-017-audit17-pit-complete.png",
+        "selected": "assets\\candidates\\rom-foreground\\stage-1\\screen-017-audit21-seam-local.png",
+        "kind": "seam",
+        "notes": "左屏世界对齐作底，局部只采用有效实体内材质，保护原接触线；生成002缺失下段黑块未采用",
+        "runtime": "pending B"
+      }
     }
   ],
   "trialAftercare": [

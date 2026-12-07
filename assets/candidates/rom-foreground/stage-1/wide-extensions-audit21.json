@@ -1,0 +1,92 @@
+{
+  "audit": 21,
+  "stage": 1,
+  "coordinateSpace": "native-camera",
+  "extensions": [
+    {
+      "id": "screen-000",
+      "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-000-audit21-wide.png",
+      "rect": {
+        "x": -32,
+        "y": 488,
+        "w": 320,
+        "h": 224
+      },
+      "originalRect": {
+        "x": 8,
+        "y": 488,
+        "w": 240,
+        "h": 224
+      },
+      "sourceNativeRect": {
+        "x": 40,
+        "y": 0,
+        "w": 240,
+        "h": 224
+      },
+      "extensionNativePixels": 40,
+      "extensionEffectiveDensity": 4.68125,
+      "originalPixelsUnchanged": true,
+      "usage": "Only use outside originalRect, keep center original and native collision unchanged; no mirror/tile"
+    },
+    {
+      "id": "screen-001",
+      "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-001-audit21-wide.png",
+      "rect": {
+        "x": -2,
+        "y": 688,
+        "w": 320,
+        "h": 224
+      },
+      "originalRect": {
+        "x": 38,
+        "y": 688,
+        "w": 240,
+        "h": 224
+      },
+      "sourceNativeRect": {
+        "x": 40,
+        "y": 0,
+        "w": 240,
+        "h": 224
+      },
+      "extensionNativePixels": 40,
+      "extensionEffectiveDensity": 4.68125,
+      "originalPixelsUnchanged": true,
+      "usage": "Only use outside originalRect, keep center original and native collision unchanged; no mirror/tile"
+    },
+    {
+      "id": "screen-017",
+      "source": "assets\\candidates\\rom-foreground\\stage-1\\screen-017-audit21-wide.png",
+      "rect": {
+        "x": 3031,
+        "y": 232,
+        "w": 320,
+        "h": 224
+      },
+      "originalRect": {
+        "x": 3071,
+        "y": 232,
+        "w": 240,
+        "h": 224
+      },
+      "sourceNativeRect": {
+        "x": 40,
+        "y": 0,
+        "w": 240,
+        "h": 224
+      },
+      "extensionNativePixels": 40,
+      "extensionEffectiveDensity": 4.68125,
+      "originalPixelsUnchanged": true,
+      "usage": "Only use outside originalRect, keep center original and native collision unchanged; no mirror/tile"
+    }
+  ],
+  "method": "built-in image_gen outpaint using same scene; original center restored byte for byte",
+  "runtimeReview": "pending B16:9 same frame",
+  "generation": {
+    "tool": "built-in image_gen",
+    "brief": "在原屏左右各扩40原版像素，只画同一画面接续，禁止镜像/平铺/另屏替换；中心240x224恢复原像素",
+    "scope": "新画内容仅originalRect外，按rect世界坐标使用；不改变碰撞或敌人边界"
+  }
+}

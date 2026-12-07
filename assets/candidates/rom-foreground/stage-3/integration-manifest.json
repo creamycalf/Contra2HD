@@ -477,10 +477,10 @@
       },
       "far": "/hdpack/scenes/stage-3-preview-b/screen-017-far.png",
       "near": "/hdpack/scenes/stage-3-preview-b/screen-017-near.png",
-      "farSource": "assets/candidates/rom-foreground/stage-3/screen-017-background.png",
-      "nearSource": "assets/candidates/rom-foreground/stage-3/screen-017-foreground.png",
-      "source": "assets/candidates/rom-foreground/stage-3/screen-017-audit19-edge-local.png",
-      "fullSource": "assets/candidates/rom-foreground/stage-3/screen-017-audit19-edge-local.png",
+      "farSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-background.png",
+      "nearSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-foreground.png",
+      "source": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-audit21-bridge-local.png",
+      "fullSource": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-audit21-bridge-local.png",
       "sourceFrame": 25885,
       "mandatoryChecksPassed": true,
       "precisionBlocking": false,
@@ -504,6 +504,13 @@
         ],
         "method": "局部模型编辑只采用左上远景；桥/岸外扩保护，y145以下不采用，屏外原像素保持",
         "runtime": "待B同位置16:9复拍"
+      },
+      "audit21": {
+        "previousSource": "assets/candidates/rom-foreground/stage-3/screen-017-audit19-edge-local.png",
+        "selected": "assets\\candidates\\rom-foreground\\stage-3\\screen-017-audit21-bridge-local.png",
+        "kind": "bridge",
+        "notes": "ROM确认为桥侧壁；仅y180以下采用面板材质，保留顶沿和落脚轮廓，不改判定",
+        "runtime": "pending B"
       }
     },
     {
