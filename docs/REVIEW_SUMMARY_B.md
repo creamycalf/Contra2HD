@@ -77,3 +77,10 @@ AUDIT21要求先提交再构建已执行；接下来的复拍统一参数脚本�
 ## AUDIT22整关母图与16:9离线检查
 第3关最终母图已按原rect裁回26屏，并用同源世界分块显示宽屏；1源像素同内容重叠，不再融合不同砖缝。已打开1920×1080离线框21345、25885、32785：开头错贴瀑布硬边消除，桥侧面保留潮湿钢梁材质，远景连续。末端右侧草沿仍有细小明暗接边，列试玩后修，未宣称全无缝。
 第1关1249已用真实相机798,676检查，旧报告preview.camera滞后不能用；8737坑后墙深块仍在，A正在更新母图，等待最终导入后才做该关唯一一次实机复拍。离线框不含角色，不能替代最终游戏截图。
+
+
+## AUDIT22最终接入与实机复拍
+已处理第22条窗口B的整关导入、离线审看、每关一次最终复拍及dist重建。1关18屏、3关26屏按原rect裁回；宽屏同源分块直接按世界坐标显示，不混合独立矩形。母图hash匹配，dist/public清单和全部55块纹理逐文件一致；npm run build通过。
+第1关1920×1080：[305](../assets/candidates/actors-b/audit22-stage1-final/stage-1-frame-305.png)、[600](../assets/candidates/actors-b/audit22-stage1-final/stage-1-frame-600.png)、[1249](../assets/candidates/actors-b/audit22-stage1-final/stage-1-frame-1249.png)、[8737](../assets/candidates/actors-b/audit22-stage1-final/stage-1-frame-8737.png)。开场为整片新晚霞；地面不再双重羽化。8737坑内虽已换成建筑背墙，仍有明显矩形硬边；1249右下及600底部补画低密度发糊，实体外沿局部黑紫锯齿。已安装供试玩，视觉不判全通过。
+第3关1920×1080：[21345](../assets/candidates/actors-b/audit22-stage3-final/stage-3-frame-21345.png)、[23752](../assets/candidates/actors-b/audit22-stage3-final/stage-3-frame-23752.png)、[25573](../assets/candidates/actors-b/audit22-stage3-final/stage-3-frame-25573.png)、[25885](../assets/candidates/actors-b/audit22-stage3-final/stage-3-frame-25885.png)、[32785](../assets/candidates/actors-b/audit22-stage3-final/stage-3-frame-32785.png)。开头同棕榈接续，桥侧钢梁材质已实际显示；末端草沿仍有细接缝。
+两关共9位置0页面错误，渲染前后模拟器状态全部相同；仅原版开机输入，不写RAM/存档。所有临时服务器已关闭。离线图含16:9视野框，使用真实相机坐标，旧preview.camera滞后值不再用于定位。

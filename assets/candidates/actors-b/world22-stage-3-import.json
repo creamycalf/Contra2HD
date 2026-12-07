@@ -12,5 +12,7 @@
   "screens": 26,
   "sourceSha256": "f18b012c9d2a6781d12ee22495039a697c90d5cdb20542592cfe348099fb8e65",
   "imported": true,
-  "reviewPassed": false
+  "reviewPassed": false,
+  "runtimeReviewed": true,
+  "reviewNote": "接入与只读回放通过；已知视觉硬边/低密度保留，未判最终美术全通过"
 }
