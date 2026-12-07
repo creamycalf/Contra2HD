@@ -13,7 +13,7 @@
   "fixedCandidates": [],
   "note": "Actual current HD viewport crop; OAM actors and HUD suppressed by tool-only presentation hooks. Native background enemies or old baked objects may remain: remove them in redraw, retain independent object ranges. No additional mesh transform applied to captured screen.",
   "source": "output/whole-level-maps/physical-solo/stage-2-observed.png",
-  "status": "候选",
+  "status": "待修",
   "original": "assets/candidates/rom-foreground/stage-2/screen-000-rom.png",
   "current": "output/fullscreen-art-bases-clean/stage-2/screen-000-base.png",
   "coverage": 1,
@@ -28,7 +28,7 @@
   "layoutAgreement": 1,
   "layoutHoleFill": "Verified ROM layout, physical row //240 *256 + row%240; >=99% observed-pixel agreement required",
   "coverageSource": "output/whole-level-maps/physical-solo/stage-2-coverage.png",
-  "selected": "assets/candidates/rom-foreground/stage-2/screen-000-grade.png",
+  "selected": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-unified.png",
   "defaultEnabled": false,
   "visualReview": "Fixed enemies removed from generated candidate; original geometry unchanged when falling back. No game-flow check run.",
   "maskCorrection": {
@@ -70,5 +70,13 @@
       "reviewer": "window-A",
       "notes": "Reviewed ROM world map: open shaft y848..1119; y800..847 is cliff crevice shading, not void. Large shaft voids in 011/012 locally inpainted; other palette-zero regions are floor cast shadows or surface detail, preserved opaque."
     }
-  }
+  },
+  "priorSelected": "assets/candidates/rom-foreground/stage-2/screen-000-grade.png",
+  "materialEdit": {
+    "request": "assets\\candidates\\rom-foreground\\stage-2\\screen-000-material-request.json",
+    "status": "真实钢板体积/磨损已审；蓝色涂装校色中，未宣称通过"
+  },
+  "pending": [
+    "关键屏材质稿已存，蓝色方向细调中；几何/深坑必检待复核"
+  ]
 }
