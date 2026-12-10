@@ -1,0 +1,38 @@
+{
+  "nativeRect": {
+    "x": 3538,
+    "y": 8,
+    "w": 240,
+    "h": 224
+  },
+  "outputSize": [
+    1200,
+    1120
+  ],
+  "inputOverlapNativePixels": 64,
+  "exportScale": 5,
+  "resolutionStatus": "Near regenerated individually above4.5x; background source4.36x above2x; export5x.",
+  "foliagePivotsNative": [],
+  "layers": [
+    "017-background-v2.png",
+    "017-near-v3.png",
+    "017-foliage.png"
+  ],
+  "waterMask": "017-water-mask.png",
+  "full": "017-full-v3.png",
+  "scope": "sample only, not installed; no widescreen extensions",
+  "tool": "built-in imagegen",
+  "nearSourceResolution": [
+    1298,
+    1212
+  ],
+  "intrinsicNearScaleMin": 5.408333333333333,
+  "foliageSourceResolution": null,
+  "foliagePivotSpace": "native screen coordinates; static preview, motion not enabled",
+  "intrinsicBackgroundScaleMin": 4.364130434782608,
+  "reviewRegistrationOffsetNative": {
+    "x": -1,
+    "y": 0
+  },
+  "registrationNote": "one-pixel source rectangle correction for camera+8 visible crop; geometry and ROM unchanged"
+}
