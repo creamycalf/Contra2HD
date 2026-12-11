@@ -27,6 +27,8 @@ export class NativeHdRenderer {
  public assetsReady:Promise<void>;
  public status='人物素材加载中';
  public replacedCount=0;
+ /** Presentation comparison only; compensate actor width when stage3 fills the viewport. */
+ public stage3ActorWidthScale=1;
  public combatReadability=true;
  public plasmaEnabled=new URLSearchParams(location.search).get('plasma')==='v2';
  public readonly menu=new NativeMenuRenderer();
@@ -168,7 +170,7 @@ export class NativeHdRenderer {
      // Align a background-priority body with its actual native tile footprint;
      // the old approximate art bounds can otherwise lower its head into leaves.
      if(actor.kind==='enemy'&&tiles.some(t=>t.attr&0x20)&&![55,56,57].includes(actor.code))b=sprite.bounds;
-     if(actor.kind==='player'&&actor.surface===2&&this.core.nativeScene.ram[0xae+actor.slot]===0)b={...b,y:16-b.height};
+     if(actor.kind==='player'&&actor.surface===2&&this.core.nativeScene.ram[0xae+actor.slot]===0)b={...b,y:20-b.height};
      this.stage3Preview.clipBehindBackground(c,this.core,actor,tiles);
      // Water poses include native ripple tiles below the body origin.
      // Do not stretch a painted torso down into that ripple footprint.
@@ -179,7 +181,7 @@ export class NativeHdRenderer {
    if(surviving){c.beginPath();for(const tile of surviving)c.rect(tile.x,tile.y+1,8,16);c.clip();}
    const native=actor.kind!=='player'&&!compact?this.nativeSprites.get(actor.code):undefined;
    if(native){const tiles=actorTiles(actor,native);if(tiles.length<native.tiles.length){c.beginPath();for(const tile of tiles)c.rect(tile.x,tile.y+1,8,16);c.clip();}}
-   c.translate(actor.x-(compact&&actor.y<8?1:0),actor.y);if(actor.attr&64&&!compact)c.scale(-1,1);
+   c.translate(actor.x-(compact&&actor.y<8?1:0),actor.y);if(s.stage===2)c.scale(this.stage3ActorWidthScale,1);if(actor.attr&64&&!compact)c.scale(-1,1);
    // Native player vertical flips are encoded in the metasprite frame itself.
    let image=this.plasmaEnabled&&art.electricImage?art.electricImage:this.combatReadability?((actor.kind==='projectile'?art.laserImage:undefined)||art.readableImage||art.image):art.image;
    const specialEffect=image===art.laserImage||image===art.electricImage;

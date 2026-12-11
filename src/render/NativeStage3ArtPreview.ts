@@ -27,6 +27,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private waterMasks=new Map<string,Uint8ClampedArray>();
  private nightLighting=false;
  private quakePieces:QuakePiece[]=[];
+ private fractureEdge?:HTMLImageElement;private soil?:HTMLImageElement;
  private pieces:Piece[]=[];
  private loading:Promise<void>|null=null;
  private spriteCanvas=document.createElement('canvas');
@@ -76,7 +77,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     if(this.nightLighting&&manifest.maskEncoding==='luminance')for(let i=0;i<pixels.length;i+=4)pixels[i+3]=pixels[i];
     this.waterMasks.set(p.id,pixels);URL.revokeObjectURL(image.src);
    }
-   if(this.nightLighting)this.quakePieces=(await(await fetch('/hdpack/scenes/world/jungle-quake.json')).json()).pieces;
+   if(this.nightLighting){this.quakePieces=(await(await fetch('/hdpack/scenes/world/jungle-quake.json')).json()).pieces;const load=async(name:string)=>{const im=new Image();im.src='/hdpack/scenes/stage-3-night-reference/'+name+'.png';await im.decode();return im;};[this.fractureEdge,this.soil]=await Promise.all([load('fractured-rock-edge'),load('soil-cross-section')]);}
    this.ready=true;
   })().catch(error=>{this.error=String(error);this.loading=null;throw error;});return this.loading;
  }
@@ -104,7 +105,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   ctx.beginPath();ctx.rect(8,8,240,224);ctx.clip();
   if(clip){ctx.beginPath();ctx.rect(clip.x,clip.y,clip.w,clip.h);ctx.clip();}
   ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
-  if(this.atlas.length){if(!this.drawFortressGround(ctx,core)){this.drawAtlas(ctx,cx,cy,256,240);this.drawNativeCollapse(ctx,core);}ctx.restore();return;}
+  if(this.atlas.length){if(!this.drawFortressGround(ctx,core)){this.drawAtlas(ctx,cx,cy,256,240);this.drawForestFoundation(ctx);this.drawNativeCollapse(ctx,core);}ctx.restore();return;}
   // The legacy presentation beneath remains only where an individual screen
   // was explicitly returned to old art. Do not reject the whole level.
   const clipKey=`${cx}:${cy}`;
@@ -143,12 +144,21 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   }
   ctx.restore();
  }
+ private drawForestFoundation(ctx:CanvasRenderingContext2D):void{
+  if(!this.nightLighting)return;const {x:cx,y:cy}=this.camera;
+  for(const p of this.pieces){const n=Number(p.id.slice(-3));if(!(n<=8||n===14||n===15)||p.rect.x+240<cx+8||p.rect.x>cx+248)continue;
+   ctx.save();ctx.beginPath();ctx.rect(p.rect.x-cx,152-cy,240,80);ctx.clip();ctx.drawImage(p.farImage,p.rect.x-cx,8-cy,240,224);ctx.drawImage(p.nearImage,p.rect.x-cx,-cy,240,224);
+   if(this.soil){for(let y=208;y<232;y++){ctx.globalAlpha=Math.min(1,(y-208)/10);for(let tx=Math.floor(p.rect.x/240)*240;tx<p.rect.x+240;tx+=240)ctx.drawImage(this.soil,0,(y-208)/24*this.soil.height,this.soil.width,this.soil.height/24,tx-cx,y-cy,240,1);}}
+   ctx.restore();
+  }
+ }
  /** Decode the ROM's named collapse pieces, never infer a surface by colour
   * or by the first collidable tile in a column. Grass CHR is non-solid. */
  private drawNativeCollapse(ctx:CanvasRenderingContext2D,core:NesCore):void{
   if(!this.nightLighting)return;
   const cx=this.camera.x,cy=this.camera.y;
-  for(const {piece,top,hidden} of resolveJungleQuake(this.quakePieces,core.nativeScene.ram,core.nativeBackground.rows)){
+  const states=resolveJungleQuake(this.quakePieces,core.nativeScene.ram,core.nativeBackground.rows);
+  for(const {piece,top,hidden} of states){
    if(top===160)continue;
    // A native 64px piece can straddle two registered screen crops.
    // Draw contiguous source spans rather than dropping that whole piece.
@@ -160,6 +170,11 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     ctx.restore();left=right;
    }
   }
+  if(this.fractureEdge){const seen=new Set<number>(),topAt=(x:number)=>states.find(s=>x>=s.piece.x&&x<s.piece.x+s.piece.width)?.top??160;
+   for(const {piece} of states)for(const x of [piece.x,piece.x+piece.width]){if(seen.has(x)||x<cx+8||x>cx+248)continue;seen.add(x);const a=topAt(x-1),b=topAt(x),y=Math.min(a,b),height=Math.min(232+cy,Math.max(a,b))-y;if(height<4)continue;
+    const im=this.fractureEdge;ctx.drawImage(im,0,0,im.width,im.height*height/80,x-cx-3,y-cy,6,height);
+   }
+  }
  }
  private drawFortressGround(ctx:CanvasRenderingContext2D,core:NesCore):boolean{
   if(!this.nightLighting||core.nativeScene.ram[0x61]!==2||![7,8].includes(core.nativeScene.ram[0x27]))return false;
@@ -168,7 +183,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const cx=core.nativeScene.ram[0x63]*256+core.nativeScene.ram[0xfa];
   ctx.drawImage(p.farImage,p.rect.x-cx,8,240,224);
   if(start<232){ctx.save();ctx.beginPath();ctx.rect(8,start,240,232-start);ctx.clip();const first=core.nativeBackground.rows[start]!,scale=p.nearImage.width/240,sy=152+first.fineY;
-   ctx.drawImage(p.nearImage,0,sy*scale,1200,(224-sy)*scale,p.rect.x-cx,start,240,224-sy);ctx.restore();}
+   ctx.drawImage(p.nearImage,0,sy*scale,1200,(224-sy)*scale,p.rect.x-cx,start,240,224-sy);ctx.drawImage(p.nearImage,1100,sy*scale,70,(224-sy)*scale,240,start,8,224-sy);ctx.restore();}
   return true;
  }
  private drawDemo(ctx:CanvasRenderingContext2D,p:Piece,frame:number,cx:number,cy:number):void{

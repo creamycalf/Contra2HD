@@ -28,7 +28,8 @@ class NativeBossBodyRenderer {
  async load(core:NesCore,trial=false):Promise<void>{
   if(trial&&this.directory==='stage-1-intro-storm')return;
   const override=trial&&[3,6].includes(this.stage)&&this.directory===`stage-${this.stage}`;
-  const response=await fetch(override?`/hdpack/scenes/stage-${this.stage}-preview-b/boss-${this.directory}.json`:`/hdpack/bosses/${this.directory}/manifest.json`);if(!response.ok||!response.headers.get('content-type')?.includes('json'))return;this.pack=await response.json();
+  const spiderOverride=trial&&this.stage===3&&this.directory==='stage-3-spider';
+  const response=await fetch(spiderOverride?'/hdpack/scenes/stage-3-night-reference/spider-feet/manifest.json':override?`/hdpack/scenes/stage-${this.stage}-preview-b/boss-${this.directory}.json`:`/hdpack/bosses/${this.directory}/manifest.json`);if(!response.ok||!response.headers.get('content-type')?.includes('json'))return;this.pack=await response.json();
   await Promise.all(this.pack!.frames.filter(f=>f.image).map(async f=>{const image=new Image();image.src=f.image!;await image.decode();
    if(f.cell!==undefined&&f.atlasColumns&&f.atlasRows){const crop=document.createElement('canvas'),cw=image.width/f.atlasColumns,ch=image.height/f.atlasRows;crop.width=Math.round(cw);crop.height=Math.round(ch);crop.getContext('2d')!.drawImage(image,f.cell%f.atlasColumns*cw,Math.floor(f.cell/f.atlasColumns)*ch,cw,ch,0,0,crop.width,crop.height);this.images.set(f.frame,crop);}else this.images.set(f.frame,image);
   }));
@@ -125,6 +126,11 @@ class NativeBossBodyRenderer {
     for(let px=Math.max(8,xx);px<Math.min(248,xx+8);px++){const index=row.y*256+px;if(!core.presentation.spriteVisible[index])mask[index*4+3]=255;}
     visible=true;
    }if(visible)this.matchedTiles++;
+  }
+  // The walking spider is an authored whole pose. Partial nametable uploads
+  // must not cut its limbs into independently disappearing rectangles.
+  if(pack.stage===3&&pack.enemyType===0x4e&&primary&&scored[0].matches>=frame.signatures.length*.7){
+   for(let y=Math.max(8,origin.y);y<Math.min(232,origin.y+frame.rows*8);y++)for(let x=Math.max(8,origin.x);x<Math.min(248,origin.x+frame.columns*8);x++){const i=y*256+x;if(!core.presentation.spriteVisible[i])mask[i*4+3]=255;}
   }
   const partBottom=pack.stage===3&&pack.enemyType===0x4b?nativeFortressPartBottom(observer,core.nativeScene.ram):232;
   for(const region of pack.dynamicRegions){

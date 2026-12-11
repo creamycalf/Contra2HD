@@ -15,6 +15,9 @@ const aspectLabel=document.createElement('label');aspectLabel.className='icon-bt
 const aspectSelect=document.createElement('select');aspectSelect.id='display-aspect';aspectSelect.setAttribute('aria-label','画面比例');
 aspectSelect.innerHTML='<option value="16:9">16:9</option><option value="16:10">16:10</option>';aspectLabel.append(aspectSelect);
 document.querySelector('.actions')!.prepend(aspectLabel);
+let stage3WideFill=false;
+const wideEffect=document.createElement('button');wideEffect.id='btn-stage3-wide';wideEffect.className='icon-btn';wideEffect.textContent='第3关宽屏：关';wideEffect.setAttribute('aria-pressed','false');wideEffect.title='第3关场景铺满画面、人物保持等比；不增加可玩范围';aspectLabel.after(wideEffect);
+wideEffect.onclick=()=>{stage3WideFill=!stage3WideFill;wideEffect.textContent=stage3WideFill?'第3关宽屏：开':'第3关宽屏：关';wideEffect.setAttribute('aria-pressed',String(stage3WideFill));present();};
 const viewport=document.querySelector<HTMLElement>('.viewport-frame')!;
 function fitViewport(){const parent=viewport.parentElement!,bounds=parent.getBoundingClientRect();const availableW=Math.max(1,bounds.width-32),availableH=Math.max(1,bounds.height-24);const width=Math.min(availableW,availableH*displayAspect);viewport.style.width=width+'px';viewport.style.height=width/displayAspect+'px';viewport.style.aspectRatio=String(displayAspect);}
 aspectSelect.onchange=()=>{displayAspect=aspectSelect.value==='16:10'?16/10:16/9;fitViewport();render();};
@@ -23,13 +26,15 @@ function present(){
  if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;}
  const size=nativeRenderResolution(height*256/240,height,1);if(nativeCanvas.width!==size.width||nativeCanvas.height!==size.height){nativeCanvas.width=size.width;nativeCanvas.height=size.height;}
  const active=nes.nativeScene.scene;const overlay=active?.stage!==2&&renderer.artPreviewEnabled&&renderer.mode==='hd'&&!!active&&active.gameRoutine===4&&[3,4].includes(active.levelRoutine)&&active.stage!==4;
+ const wideFill=stage3WideFill&&active?.stage===2&&renderer.mode==='hd'&&active.gameRoutine===4&&[3,4].includes(active.levelRoutine);
+ renderer.stage3ActorWidthScale=wideFill?(height*240/224)/width:1;
  renderer.render(overlay);const c=canvas.getContext('2d')!;c.fillStyle='#07141c';c.fillRect(0,0,width,height);
  const p=renderer.previewForStage((nes.nativeScene.scene?.stage??0)+1);
  if(nes.nativeScene.scene?.stage!==2&&renderer.mode!=='classic'&&p?.enabled&&p.ready&&nes.nativeScene.scene?.gameRoutine===4)p.renderWideBackdrop(c,nes,width,height);
- const centralWidth=height*240/224;c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
+ const centralWidth=wideFill?width:height*240/224;c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
  if(nes.nativeScene.scene?.gameRoutine===4&&[3,4].includes(nes.nativeScene.scene.levelRoutine))c.drawImage(nativeCanvas,nativeCanvas.width*8/256,nativeCanvas.height*8/240,nativeCanvas.width*240/256,nativeCanvas.height*224/240,(width-centralWidth)/2,0,centralWidth,height);
  else c.drawImage(nativeCanvas,(width-height*256/240)/2,0,height*256/240,height);
- canvas.dataset.aspect=aspectSelect.value;canvas.dataset.newArt=String(!!(renderer.artPreviewEnabled&&p?.ready));
+ canvas.dataset.wideEffect=wideFill?'fill':'native';canvas.dataset.aspect=aspectSelect.value;canvas.dataset.newArt=String(!!(renderer.artPreviewEnabled&&p?.ready));
 }
 const sceneButton=$<HTMLButtonElement>('btn-scenes');
 const artPreviewButton=document.createElement('button');

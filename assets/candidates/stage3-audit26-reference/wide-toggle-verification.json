@@ -1,0 +1,26 @@
+{
+  "modes": [
+    {
+      "aspect": "16:9",
+      "enabled": false,
+      "effect": "native"
+    },
+    {
+      "aspect": "16:9",
+      "enabled": true,
+      "effect": "fill"
+    },
+    {
+      "aspect": "16:10",
+      "enabled": false,
+      "effect": "native"
+    },
+    {
+      "aspect": "16:10",
+      "enabled": true,
+      "effect": "fill"
+    }
+  ],
+  "errors": [],
+  "serverClosed": true
+}

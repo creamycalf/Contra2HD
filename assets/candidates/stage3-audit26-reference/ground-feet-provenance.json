@@ -1,0 +1,11 @@
+{
+  "scope": "Stage3 only, independent generated rocky fracture edge and soil foundation; nine spider poses edited from original assets to consistent small soles. Original images retained.",
+  "sources": {
+    "fracture": "exec-5b9d2621-f0f6-40d1-8ed3-c3749dfcb62d.png",
+    "soil": "exec-6ef679ed-162d-4fe9-a52c-e5015ed3a840.png",
+    "spiderAtlas": "exec-6c07d437-fc31-4938-8bf2-129d5929bbb3.png"
+  },
+  "tool": "built-in imagegen",
+  "registration": "Alpha crop of each pose registered to original body image bounds; original native CHR selects pose. Terrain collision not altered.",
+  "limits": "Fracture detail improves hard cut edges but is a visual trial, not photorealistic destruction."
+}
