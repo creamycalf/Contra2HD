@@ -1,0 +1,101 @@
+{
+  "id": "screen-014",
+  "nativeRect": {
+    "x": 2913,
+    "y": 8,
+    "w": 240,
+    "h": 224
+  },
+  "scale": 5,
+  "foliagePivotsNative": [
+    {
+      "x": 4,
+      "y": 53
+    },
+    {
+      "x": 14,
+      "y": 58
+    },
+    {
+      "x": 29,
+      "y": 56
+    },
+    {
+      "x": 37,
+      "y": 49
+    },
+    {
+      "x": 48,
+      "y": 63
+    },
+    {
+      "x": 59,
+      "y": 60
+    },
+    {
+      "x": 72,
+      "y": 48
+    },
+    {
+      "x": 86,
+      "y": 56
+    },
+    {
+      "x": 96,
+      "y": 59
+    },
+    {
+      "x": 109,
+      "y": 57
+    },
+    {
+      "x": 116,
+      "y": 48
+    },
+    {
+      "x": 131,
+      "y": 63
+    },
+    {
+      "x": 142,
+      "y": 67
+    },
+    {
+      "x": 155,
+      "y": 61
+    },
+    {
+      "x": 168,
+      "y": 63
+    },
+    {
+      "x": 180,
+      "y": 72
+    },
+    {
+      "x": 196,
+      "y": 43
+    },
+    {
+      "x": 204,
+      "y": 64
+    },
+    {
+      "x": 219,
+      "y": 64
+    },
+    {
+      "x": 227,
+      "y": 57
+    }
+  ],
+  "layers": {
+    "background": "screen-014-far.png",
+    "nearGround": "screen-014-near-ground.png",
+    "foliage": "screen-014-foliage.png",
+    "waterMask": "screen-014-water-mask.png"
+  },
+  "inputContextNativePixels": 64,
+  "animationEnabled": false,
+  "nativeGameplayChanged": false
+}

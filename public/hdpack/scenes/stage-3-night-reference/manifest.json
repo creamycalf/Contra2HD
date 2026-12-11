@@ -1,0 +1,838 @@
+{
+  "stage": 3,
+  "audit": 26,
+  "enabled": false,
+  "artDirection": "stage3-night-reference",
+  "maskEncoding": "luminance",
+  "coordinateSpace": "native-camera",
+  "parallaxRatio": 0,
+  "maxParallaxNativePixels": 0,
+  "styleReview": {
+    "status": "passed",
+    "scope": "Offline layered whole-map contact visually reviewed; runtime review recorded separately."
+  },
+  "trialReview": {
+    "status": "playable-trial",
+    "exactGeometryAcceptance": false
+  },
+  "screens": [
+    {
+      "id": "screen-000",
+      "rect": {
+        "x": 7,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-000-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-000-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-000-water-mask.png",
+      "sourceFrame": 21345,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-000-far.png",
+        "nearGround": "screen-000-near-ground.png",
+        "foliage": "screen-000-foliage.png",
+        "waterMask": "screen-000-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-001",
+      "rect": {
+        "x": 209,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-001-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-001-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-001-water-mask.png",
+      "sourceFrame": 21658,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-001-far.png",
+        "nearGround": "screen-001-near-ground.png",
+        "foliage": "screen-001-foliage.png",
+        "waterMask": "screen-001-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-002",
+      "rect": {
+        "x": 417,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-002-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-002-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-002-water-mask.png",
+      "sourceFrame": 21866,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-002-far.png",
+        "nearGround": "screen-002-near-ground.png",
+        "foliage": "screen-002-foliage.png",
+        "waterMask": "screen-002-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-003",
+      "rect": {
+        "x": 625,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-003-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-003-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-003-water-mask.png",
+      "sourceFrame": 22154,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-003-far.png",
+        "nearGround": "screen-003-near-ground.png",
+        "foliage": "screen-003-foliage.png",
+        "waterMask": "screen-003-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-004",
+      "rect": {
+        "x": 833,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-004-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-004-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-004-water-mask.png",
+      "sourceFrame": 22474,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-004-far.png",
+        "nearGround": "screen-004-near-ground.png",
+        "foliage": "screen-004-foliage.png",
+        "waterMask": "screen-004-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-005",
+      "rect": {
+        "x": 1041,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-005-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-005-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-005-water-mask.png",
+      "sourceFrame": 22682,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-005-far.png",
+        "nearGround": "screen-005-near-ground.png",
+        "foliage": "screen-005-foliage.png",
+        "waterMask": "screen-005-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-006",
+      "rect": {
+        "x": 1249,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-006-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-006-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-006-water-mask.png",
+      "sourceFrame": 22890,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-006-far.png",
+        "nearGround": "screen-006-near-ground.png",
+        "foliage": "screen-006-foliage.png",
+        "waterMask": "screen-006-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-007",
+      "rect": {
+        "x": 1457,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-007-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-007-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-007-water-mask.png",
+      "sourceFrame": 23319,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-007-far.png",
+        "nearGround": "screen-007-near-ground.png",
+        "foliage": "screen-007-foliage.png",
+        "waterMask": "screen-007-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-008",
+      "rect": {
+        "x": 1665,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-008-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-008-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-008-water-mask.png",
+      "sourceFrame": 23752,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-008-far.png",
+        "nearGround": "screen-008-near-ground.png",
+        "foliage": "screen-008-foliage.png",
+        "waterMask": "screen-008-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-009",
+      "rect": {
+        "x": 1873,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-009-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-009-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-009-water-mask.png",
+      "sourceFrame": 23960,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-009-far.png",
+        "nearGround": "screen-009-near-ground.png",
+        "foliage": "screen-009-foliage.png",
+        "waterMask": "screen-009-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-010",
+      "rect": {
+        "x": 2081,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-010-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-010-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-010-water-mask.png",
+      "sourceFrame": 24168,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-010-far.png",
+        "nearGround": "screen-010-near-ground.png",
+        "foliage": "screen-010-foliage.png",
+        "waterMask": "screen-010-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-011",
+      "rect": {
+        "x": 2289,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-011-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-011-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-011-water-mask.png",
+      "sourceFrame": 24432,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-011-far.png",
+        "nearGround": "screen-011-near-ground.png",
+        "foliage": "screen-011-foliage.png",
+        "waterMask": "screen-011-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-012",
+      "rect": {
+        "x": 2497,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-012-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-012-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-012-water-mask.png",
+      "sourceFrame": 24640,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-012-far.png",
+        "nearGround": "screen-012-near-ground.png",
+        "foliage": "screen-012-foliage.png",
+        "waterMask": "screen-012-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-013",
+      "rect": {
+        "x": 2705,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-013-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-013-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-013-water-mask.png",
+      "sourceFrame": 24848,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-013-far.png",
+        "nearGround": "screen-013-near-ground.png",
+        "foliage": "screen-013-foliage.png",
+        "waterMask": "screen-013-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-014",
+      "rect": {
+        "x": 2913,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-014-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-014-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-014-water-mask.png",
+      "sourceFrame": 25153,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-014-far.png",
+        "nearGround": "screen-014-near-ground.png",
+        "foliage": "screen-014-foliage.png",
+        "waterMask": "screen-014-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-015",
+      "rect": {
+        "x": 3121,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-015-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-015-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-015-water-mask.png",
+      "sourceFrame": 25365,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-015-far.png",
+        "nearGround": "screen-015-near-ground.png",
+        "foliage": "screen-015-foliage.png",
+        "waterMask": "screen-015-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-016",
+      "rect": {
+        "x": 3329,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-016-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-016-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-016-water-mask.png",
+      "sourceFrame": 25573,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-016-far.png",
+        "nearGround": "screen-016-near-ground.png",
+        "foliage": "screen-016-foliage.png",
+        "waterMask": "screen-016-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-017",
+      "rect": {
+        "x": 3537,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-017-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-017-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-017-water-mask.png",
+      "sourceFrame": 25885,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-017-far.png",
+        "nearGround": "screen-017-near-ground.png",
+        "foliage": "screen-017-foliage.png",
+        "waterMask": "screen-017-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-018",
+      "rect": {
+        "x": 3745,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-018-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-018-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-018-water-mask.png",
+      "sourceFrame": 27778,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-018-far.png",
+        "nearGround": "screen-018-near-ground.png",
+        "foliage": "screen-018-foliage.png",
+        "waterMask": "screen-018-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-019",
+      "rect": {
+        "x": 3953,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-019-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-019-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-019-water-mask.png",
+      "sourceFrame": 27986,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-019-far.png",
+        "nearGround": "screen-019-near-ground.png",
+        "foliage": "screen-019-foliage.png",
+        "waterMask": "screen-019-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-020",
+      "rect": {
+        "x": 4161,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-020-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-020-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-020-water-mask.png",
+      "sourceFrame": 28194,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-020-far.png",
+        "nearGround": "screen-020-near-ground.png",
+        "foliage": "screen-020-foliage.png",
+        "waterMask": "screen-020-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-021",
+      "rect": {
+        "x": 4369,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-021-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-021-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-021-water-mask.png",
+      "sourceFrame": 28402,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-021-far.png",
+        "nearGround": "screen-021-near-ground.png",
+        "foliage": "screen-021-foliage.png",
+        "waterMask": "screen-021-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-022",
+      "rect": {
+        "x": 4577,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-022-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-022-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-022-water-mask.png",
+      "sourceFrame": 28610,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-022-far.png",
+        "nearGround": "screen-022-near-ground.png",
+        "foliage": "screen-022-foliage.png",
+        "waterMask": "screen-022-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-023",
+      "rect": {
+        "x": 4785,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-023-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-023-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-023-water-mask.png",
+      "sourceFrame": 28818,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-023-far.png",
+        "nearGround": "screen-023-near-ground.png",
+        "foliage": "screen-023-foliage.png",
+        "waterMask": "screen-023-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-024",
+      "rect": {
+        "x": 4871,
+        "y": 194,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-024-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-024-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-024-water-mask.png",
+      "sourceFrame": 29205,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-024-far.png",
+        "nearGround": "screen-024-near-ground.png",
+        "foliage": "screen-024-foliage.png",
+        "waterMask": "screen-024-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    },
+    {
+      "id": "screen-025",
+      "rect": {
+        "x": 4871,
+        "y": 8,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-3-night-reference/screen-025-far.png",
+      "near": "/hdpack/scenes/stage-3-night-reference/screen-025-near.png",
+      "waterMask": "/hdpack/scenes/stage-3-night-reference/screen-025-water-mask.png",
+      "sourceFrame": 32785,
+      "mandatoryChecksPassed": false,
+      "animationReady": false,
+      "layers": {
+        "background": "screen-025-far.png",
+        "nearGround": "screen-025-near-ground.png",
+        "foliage": "screen-025-foliage.png",
+        "waterMask": "screen-025-water-mask.png"
+      },
+      "layerReconstructionPassed": true
+    }
+  ],
+  "seamAtlas": {
+    "density": 5,
+    "tiles": [
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-0-0.png",
+        "rect": {
+          "x": 0.0,
+          "y": 0.0,
+          "w": 410.0,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-2048-0.png",
+        "rect": {
+          "x": 409.2,
+          "y": 0.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-4096-0.png",
+        "rect": {
+          "x": 818.8,
+          "y": 0.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-6144-0.png",
+        "rect": {
+          "x": 1228.4,
+          "y": 0.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-8192-0.png",
+        "rect": {
+          "x": 1638.0,
+          "y": 0.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-10240-0.png",
+        "rect": {
+          "x": 2047.6,
+          "y": 0.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-12288-0.png",
+        "rect": {
+          "x": 2457.2,
+          "y": 0.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-14336-0.png",
+        "rect": {
+          "x": 2866.8,
+          "y": 0.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-16384-0.png",
+        "rect": {
+          "x": 3276.4,
+          "y": 0.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-18432-0.png",
+        "rect": {
+          "x": 3686.0,
+          "y": 0.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-20480-0.png",
+        "rect": {
+          "x": 4095.6,
+          "y": 0.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-22528-0.png",
+        "rect": {
+          "x": 4505.2,
+          "y": 0.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-24576-0.png",
+        "rect": {
+          "x": 4914.8,
+          "y": 0.0,
+          "w": 205.2,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-0-2048.png",
+        "rect": {
+          "x": 0.0,
+          "y": 409.2,
+          "w": 410.0,
+          "h": 22.8
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-2048-2048.png",
+        "rect": {
+          "x": 409.2,
+          "y": 409.2,
+          "w": 410.4,
+          "h": 22.8
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-4096-2048.png",
+        "rect": {
+          "x": 818.8,
+          "y": 409.2,
+          "w": 410.4,
+          "h": 22.8
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-6144-2048.png",
+        "rect": {
+          "x": 1228.4,
+          "y": 409.2,
+          "w": 410.4,
+          "h": 22.8
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-8192-2048.png",
+        "rect": {
+          "x": 1638.0,
+          "y": 409.2,
+          "w": 410.4,
+          "h": 22.8
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-10240-2048.png",
+        "rect": {
+          "x": 2047.6,
+          "y": 409.2,
+          "w": 410.4,
+          "h": 22.8
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-12288-2048.png",
+        "rect": {
+          "x": 2457.2,
+          "y": 409.2,
+          "w": 410.4,
+          "h": 22.8
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-14336-2048.png",
+        "rect": {
+          "x": 2866.8,
+          "y": 409.2,
+          "w": 410.4,
+          "h": 22.8
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-16384-2048.png",
+        "rect": {
+          "x": 3276.4,
+          "y": 409.2,
+          "w": 410.4,
+          "h": 22.8
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-18432-2048.png",
+        "rect": {
+          "x": 3686.0,
+          "y": 409.2,
+          "w": 410.4,
+          "h": 22.8
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-20480-2048.png",
+        "rect": {
+          "x": 4095.6,
+          "y": 409.2,
+          "w": 410.4,
+          "h": 22.8
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-22528-2048.png",
+        "rect": {
+          "x": 4505.2,
+          "y": 409.2,
+          "w": 410.4,
+          "h": 22.8
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-3-night-reference/world/tile-24576-2048.png",
+        "rect": {
+          "x": 4914.8,
+          "y": 409.2,
+          "w": 205.2,
+          "h": 22.8
+        }
+      }
+    ],
+    "coverage": {
+      "x": 0,
+      "y": 0,
+      "w": 5120,
+      "h": 432
+    },
+    "source": "Independent generated layers, ROM silhouette registration, hard foreground seams, feathered distant landscape overlaps; no mesh warp."
+  }
+}

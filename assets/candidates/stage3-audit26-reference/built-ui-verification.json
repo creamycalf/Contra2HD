@@ -1,0 +1,13 @@
+{
+  "state": {
+    "stage": "3",
+    "frame": "312",
+    "buttons": [
+      "新图：已开启（八关）"
+    ]
+  },
+  "artDirection": "stage3-night-reference",
+  "screens": 26,
+  "errors": [],
+  "serverClosed": true
+}

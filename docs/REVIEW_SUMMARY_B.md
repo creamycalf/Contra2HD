@@ -1,3 +1,58 @@
+# 第3关材质重绘：26屏已接入本地游戏
+
+按用户提供的材质参考完成000～025。保留原版棕榈林、水池、桥和岩台布局，以细草叶、纤维树皮、苔藓和粗糙岩面表现体积；夜空、远林和山谷保持深色。参考图中的雪山、海岸和强光束没有搬进关卡。
+
+下面是本次实际安装稿；此段取代下方历史记录中的“两屏待确认”和“进行中”。
+
+## 010水池：原版 / 11-28段图 / 新图
+
+![010三图对照](../assets/candidates/stage3-audit26-reference/010-comparison.png)
+
+![010实际游戏截图，含水中敌人](../assets/candidates/stage3-audit26-reference/game-24168-occlusion.png)
+
+## 017桥：原版 / 11-28段图 / 新图
+
+![017三图对照](../assets/candidates/stage3-audit26-reference/017-comparison.png)
+
+![017实际游戏截图，含敌人和子弹](../assets/candidates/stage3-audit26-reference/game-25885-occlusion.png)
+
+## 全关与分层
+
+![全关连续地图缩览](../assets/candidates/stage3-audit26-reference/world-review.jpg)
+
+![树林、水池、桥、岩台及Boss实际游戏截图](../assets/candidates/stage3-audit26-reference/game-review.jpg)
+
+26屏均保存背景底板、透明近景地面平台、透明树冠及支点、白色水面遮罩；原版没有对应元素的屏保留空层。全部从同一世界分层图裁回，逐像素重叠合成与整图一致。示例：[010分层清单](../assets/candidates/stage3-audit26-reference/010-layers.json)、[017分层清单](../assets/candidates/stage3-audit26-reference/017-layers.json)。树冠和水面动画本次未启用。
+
+逐屏生成时使用前屏64原生像素及原版相邻上下文；原版重复屏复用对应画稿。平台保持原版轮廓，远景重叠区作柔和衔接，近景采用硬接缝避免双重轮廓。导出密度5倍，运行时图集最大边2052像素。没有绘制宽屏侧边扩展。
+
+## 接入与验证
+
+已更新第3关预览清单及本地dist，原启动方式不变：工程目录运行 `npm start`，选择第3关。旧网页需要刷新。“新图”开关可切回原版。
+
+- TypeScript检查、Vite本地网页构建通过；构建到新目录后复制更新，旧文件保留。
+- 从开机原版输入回放一次，覆盖树林、水池、桥、岩台、Boss及退场，共15处实机截图；0页面错误，全部渲染前后模拟器状态一致。实际加载26屏、26图集块、5张水面遮罩。
+- 水中敌人按原版状态遮挡下半身；敌人夜景提亮仅作用于此版第3关。AI、碰撞、伤害和计时不变。
+- 美术门禁审计：26屏尺寸密度检查通过、0失败；色调认可和独立精确落脚证据仍为待验，不能把试玩接入当成最终几何验收。[回放记录](../assets/candidates/stage3-audit26-reference/verification-occlusion.json)、[门禁摘要](../assets/candidates/stage3-audit26-reference/art-gate-summary.json)。
+
+踩坑清单：已核对。动态效果和精确几何终验保留为后续项。其他关及 `public/hdpack/gemini-stage1-audit23` 原样保留；未推送、未打正式包、未删除或移动文件。
+
+---
+
+# 第3关：按用户参考图重绘全关（进行中）
+
+用户已授权全关生成并接入。原版决定布局与夜景，用户提供的图片决定手绘2.5D材质；旧塑料感样片不再作为风格基准。
+
+当前000~007独立层候选已生成，010为新风格整图参考；尚未全关完成、尚未安装。以下是候选，接缝与游戏内效果将在全关素材齐后检查。
+
+![010新风格参考](../assets/candidates/stage3-audit26-reference/010-style-master-thumb.png)
+
+![000~007分层候选](../assets/candidates/stage3-audit26-reference/opening-eight-candidates.jpg)
+
+原始参考：[用户材质图片](../assets/candidates/stage3-audit26-reference/user-material-reference.png)。素材与生成约束保存在同目录，其他关及第1关分块未动。
+
+---
+
 # 第3关夜间两屏样片 — 2026-12-10
 
 继续复核：水下敌人遮挡已修正，截图已更新；全关铺开范围仍待用户确认。

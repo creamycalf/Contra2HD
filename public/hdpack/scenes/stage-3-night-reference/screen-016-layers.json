@@ -1,0 +1,57 @@
+{
+  "id": "screen-016",
+  "nativeRect": {
+    "x": 3329,
+    "y": 8,
+    "w": 240,
+    "h": 224
+  },
+  "scale": 5,
+  "foliagePivotsNative": [
+    {
+      "x": 6,
+      "y": 75
+    },
+    {
+      "x": 15,
+      "y": 55
+    },
+    {
+      "x": 30,
+      "y": 53
+    },
+    {
+      "x": 36,
+      "y": 86
+    },
+    {
+      "x": 44,
+      "y": 71
+    },
+    {
+      "x": 51,
+      "y": 95
+    },
+    {
+      "x": 62,
+      "y": 81
+    },
+    {
+      "x": 70,
+      "y": 72
+    },
+    {
+      "x": 85,
+      "y": 54
+    }
+  ],
+  "layers": {
+    "background": "screen-016-far.png",
+    "nearGround": "screen-016-near-ground.png",
+    "foliage": "screen-016-foliage.png",
+    "waterMask": "screen-016-water-mask.png"
+  },
+  "inputContextNativePixels": 64,
+  "animationEnabled": false,
+  "nativeGameplayChanged": false
+}

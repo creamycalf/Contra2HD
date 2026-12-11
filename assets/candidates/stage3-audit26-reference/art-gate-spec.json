@@ -1,0 +1,290 @@
+{
+  "assets": [
+    {
+      "id": "stage3-000-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\000-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-001-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\001-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-002-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\002-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-003-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\003-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-004-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\004-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-005-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\005-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-006-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\006-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-007-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\007-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-008-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\008-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-009-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\009-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-010-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\010-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-011-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\011-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-012-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\012-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-013-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\013-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-014-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\014-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-015-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\015-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-016-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\016-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-017-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\017-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-018-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\018-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-019-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\019-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-020-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\020-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-021-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\021-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-022-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\022-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-023-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\023-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-024-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\024-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage3-025-composite",
+      "image": "assets\\candidates\\stage3-audit26-reference\\025-full-registered.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "localDensity": 5,
+      "sceneLayer": "near",
+      "requiresFoot": true
+    }
+  ]
+}

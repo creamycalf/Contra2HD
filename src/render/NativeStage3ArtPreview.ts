@@ -6,7 +6,7 @@ import type {OamTile} from './NativeMetasprites';
 
 interface Rect{x:number;y:number;w:number;h:number}
 interface Demo{fixedFar:string;fixedNear:string;foliage:string;water:string;canopyHeight:number;groups:number;farImage:HTMLImageElement;nearImage:HTMLImageElement;foliageImage:HTMLImageElement;waterImage:HTMLImageElement}
-interface Piece{id:string;rect:Rect;far:string;near:string;fallbackReason?:string;farImage:HTMLImageElement;nearImage:HTMLImageElement;ambient:{rgb:number[];lightX:number;luma:number};demo?:Demo}
+interface Piece{id:string;rect:Rect;far:string;near:string;waterMask?:string;fallbackReason?:string;farImage:HTMLImageElement;nearImage:HTMLImageElement;ambient:{rgb:number[];lightX:number;luma:number};demo?:Demo}
 
 /** Opt-in, direct world-coordinate artwork. No mesh or sampled-image deformation. */
 export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
@@ -23,6 +23,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  public occlusionDiagnostics:{slot:number;type:number;code:number;hiddenPixels:number;waterPixels:number}[]=[];
  private gradeCache=new WeakMap<HTMLCanvasElement,Map<string,HTMLCanvasElement>>();
  private waterMasks=new Map<string,Uint8ClampedArray>();
+ private nightLighting=false;
  private pieces:Piece[]=[];
  private loading:Promise<void>|null=null;
  private spriteCanvas=document.createElement('canvas');
@@ -39,6 +40,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    const response=await fetch(`/hdpack/scenes/stage-${this.stage}-preview-b/manifest.json`);
    if(!response.ok)throw Error('第3关预览清单加载失败');
    const manifest=await response.json();
+   this.nightLighting=this.stage===3&&manifest.artDirection==='stage3-night-reference';
    if(manifest.wideUnderlay){const image=new Image();image.src=manifest.wideUnderlay;await image.decode();this.wideUnderlay=image;}
    this.atlas=await Promise.all((manifest.seamAtlas?.tiles||[]).map(async(t:{rect:Rect;image:string})=>{const image=new Image();image.src=t.image;await image.decode();return{rect:t.rect,image};}));
    if(!this.allowUnreviewedForAudit&&manifest.audit!==17&&manifest.styleReview?.status!=='passed')throw Error('本关画稿尚未通过整关风格检查，继续使用旧图');
@@ -62,11 +64,13 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    // Authored once from ROM water tiles, not classified by colour each frame.
    for(const p of this.pieces){if(!/^screen-0(09|1[0-3])$/.test(p.id))continue;
     if(this.stage!==3)continue;
-    const response=await fetch(`/hdpack/scenes/stage-${this.stage}-preview-b/${p.id}-water-mask.png`);
+    const response=await fetch(this.nightLighting&&p.waterMask?p.waterMask:`/hdpack/scenes/stage-${this.stage}-preview-b/${p.id}-water-mask.png`);
     if(!response.ok||!response.headers.get('content-type')?.includes('image'))continue;
     const image=new Image();image.src=URL.createObjectURL(await response.blob());await image.decode();
     const c=document.createElement('canvas');c.width=p.rect.w;c.height=p.rect.h;const cc=c.getContext('2d',{willReadFrequently:true})!;cc.drawImage(image,0,0,c.width,c.height);
-    this.waterMasks.set(p.id,cc.getImageData(0,0,c.width,c.height).data);URL.revokeObjectURL(image.src);
+    const pixels=cc.getImageData(0,0,c.width,c.height).data;
+    if(this.nightLighting&&manifest.maskEncoding==='luminance')for(let i=0;i<pixels.length;i+=4)pixels[i+3]=pixels[i];
+    this.waterMasks.set(p.id,pixels);URL.revokeObjectURL(image.src);
    }
    this.ready=true;
   })().catch(error=>{this.error=String(error);this.loading=null;throw error;});return this.loading;
@@ -199,11 +203,11 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   let cache=this.gradeCache.get(image);if(!cache){cache=new Map();this.gradeCache.set(image,cache);}const old=cache.get(piece.id);if(old)return old;
   const canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const c=canvas.getContext('2d',{willReadFrequently:true})!;c.drawImage(image,0,0);
   const pixels=c.getImageData(0,0,canvas.width,canvas.height),d=pixels.data,original=new Uint8ClampedArray(d),ambient=piece.ambient;
-  const mean=ambient.rgb.reduce((a,b)=>a+b,0)/3||1,tint=ambient.rgb.map(v=>Math.max(.84,Math.min(1.13,v/mean))),gain=.82+Math.min(.29,ambient.luma/255*.7),radius=Math.max(1,Math.round(canvas.height/Math.max(1,nativeHeight)*.65));
+  const mean=ambient.rgb.reduce((a,b)=>a+b,0)/3||1,tint=ambient.rgb.map(v=>Math.max(.84,Math.min(1.13,v/mean))),gain=(this.nightLighting?1.12:.82)+Math.min(.29,ambient.luma/255*.7),radius=Math.max(1,Math.round(canvas.height/Math.max(1,nativeHeight)*.65));
   const alpha=(x:number,y:number)=>x<0||y<0||x>=canvas.width||y>=canvas.height?0:original[(y*canvas.width+x)*4+3]/255;
   for(let y=0;y<canvas.height;y++)for(let x=0;x<canvas.width;x++){const k=(y*canvas.width+x)*4;if(!d[k+3])continue;
    const nx=alpha(x-radius,y)-alpha(x+radius,y),ny=alpha(x,y-radius)-alpha(x,y+radius),rim=Math.max(0,nx*ambient.lightX*.6-ny*.8);
-   for(let ch=0;ch<3;ch++)d[k+ch]=Math.max(0,Math.min(255,((Math.pow(original[k+ch]/255,.91)*255-96)*1.08+96)*tint[ch]*gain+rim*[32,37,25][ch]));
+   for(let ch=0;ch<3;ch++)d[k+ch]=Math.max(0,Math.min(255,((Math.pow(original[k+ch]/255,this.nightLighting ? .86 : .91)*255-96)*1.08+96)*tint[ch]*gain+rim*[32,37,25][ch]));
   }
   c.putImageData(pixels,0,0);cache.set(piece.id,canvas);return canvas;
  }

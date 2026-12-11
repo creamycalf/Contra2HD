@@ -1,0 +1,20 @@
+{
+  "id": "screen-019",
+  "nativeRect": {
+    "x": 3953,
+    "y": 8,
+    "w": 240,
+    "h": 224
+  },
+  "scale": 5,
+  "foliagePivotsNative": [],
+  "layers": {
+    "background": "screen-019-far.png",
+    "nearGround": "screen-019-near-ground.png",
+    "foliage": "screen-019-foliage.png",
+    "waterMask": "screen-019-water-mask.png"
+  },
+  "inputContextNativePixels": 64,
+  "animationEnabled": false,
+  "nativeGameplayChanged": false
+}
