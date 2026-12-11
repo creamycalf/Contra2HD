@@ -1,0 +1,48 @@
+{
+  "scope": "Five 8-second segments of real renderer and original controller replay; no RAM/state writes, no generated motion, silent capture.",
+  "width": 960,
+  "height": 896,
+  "fps": 30,
+  "results": [
+    {
+      "start": 21345,
+      "end": 21825,
+      "stage": 3,
+      "night": true,
+      "elapsed": 9035.59999999404
+    },
+    {
+      "start": 23960,
+      "end": 24440,
+      "stage": 3,
+      "night": true,
+      "elapsed": 9239.700000017881
+    },
+    {
+      "start": 25573,
+      "end": 26053,
+      "stage": 3,
+      "night": true,
+      "elapsed": 8736.699999988079
+    },
+    {
+      "start": 27778,
+      "end": 28258,
+      "stage": 3,
+      "night": true,
+      "elapsed": 9008
+    },
+    {
+      "start": 29205,
+      "end": 29685,
+      "stage": 3,
+      "night": true,
+      "elapsed": 8007.899999976158
+    }
+  ],
+  "errors": [],
+  "serverClosed": true,
+  "captureFpsTarget": 30,
+  "output": "stage3-playable-review.mp4",
+  "encoding": "H264 yuv420p CFR30; silent; 5 real gameplay segments; full decode checked"
+}
