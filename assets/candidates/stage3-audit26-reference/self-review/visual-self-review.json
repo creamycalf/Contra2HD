@@ -1,0 +1,27 @@
+{
+  "verdict": "not-passed",
+  "basis": "Manual visual inspection of sampled frames from actual33.9-second recorded video, not build status.",
+  "issues": [
+    {
+      "item": "Ground seam",
+      "result": "Separate brown soil strip reduced, but transition still visibly changes grass/root style; not accepted."
+    },
+    {
+      "item": "Quake realism",
+      "result": "Blocks still appear as rectangular cutouts. Existing thin fracture overlay and debris are not visually convincing in video; not accepted."
+    },
+    {
+      "item": "Fortress right edge",
+      "result": "Ground retained during rise; right-side seam remains visible; not accepted."
+    },
+    {
+      "item": "Spider fragments",
+      "result": "Sampled poses are coherent; does not prove green/purple overlap absent across all frames. Needs focused full-state review."
+    },
+    {
+      "item": "Grounded feet and swimming",
+      "result": "Current video omits the reported bridge walking and true swimming checks. Not verified by this video."
+    }
+  ],
+  "stage1Direction": "Retain original pale structures, red framework, silver pipes and black/purple sky; enhance material and volume, not a generic dark realistic factory."
+}

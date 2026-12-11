@@ -6,7 +6,13 @@
     2
   ],
   "source": "001-night-material-source.png",
-  "scope": "Original layout, deep original black sky, tactile concrete and rust-red steel. Not installed; stage1 current manifest and gemini-stage1-audit23 untouched.",
-  "next": "Calibrate001/002 original outer silhouettes and split layers; opening000 requires original IRQ sky check; then003 with64 native context.",
-  "secondSource": "002-night-material-source.png"
+  "scope": "Original layout and color identity must be retained; previous dark realistic factory direction is not accepted. New001 style correction pending.",
+  "next": "Calibrate new001 original contours and split independent layers; replace002 direction using corrected style, then000/003. Not installed.",
+  "secondSource": "002-night-material-source.png",
+  "notStyleApprovedScreens": [
+    1,
+    2
+  ],
+  "styleKey": "001-original-style-source.png",
+  "stylePrinciple": "Preserve original pale architecture, red structural steel, silver pipes and dark purple-black sky; improve volume, texture and lighting. Prior001/002 dark realistic candidates are not style-approved."
 }
