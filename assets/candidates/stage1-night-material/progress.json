@@ -7,12 +7,28 @@
   ],
   "source": "001-night-material-source.png",
   "scope": "Original layout and color identity must be retained; previous dark realistic factory direction is not accepted. New001 style correction pending.",
-  "next": "Calibrate new001 original contours and split independent layers; replace002 direction using corrected style, then000/003. Not installed.",
-  "secondSource": "002-night-material-source.png",
+  "next": "Check 001/002 shared world overlap (48 x 194 native pixels), calibrate foreground against native silhouettes, split 002 and continue opening 000 and screen 003.",
+  "secondSource": "002-factory-depth-source.png",
   "notStyleApprovedScreens": [
     1,
     2
   ],
-  "styleKey": "001-original-style-source.png",
-  "stylePrinciple": "Preserve original pale architecture, red structural steel, silver pipes and dark purple-black sky; improve volume, texture and lighting. Prior001/002 dark realistic candidates are not style-approved."
+  "styleKey": "001-layered-factory-preview.png",
+  "stylePrinciple": "Preserve original pale architecture, red structural steel, silver pipes and dark purple-black sky; improve volume, texture and lighting. Prior001/002 dark realistic candidates are not style-approved.",
+  "far": "001-far-factory-source.png",
+  "near": "001-factory-near-source.png",
+  "worldOverlap": {
+    "rect": {
+      "x": 230,
+      "y": 718,
+      "w": 48,
+      "h": 194
+    },
+    "previousInputNativeWidth": 64
+  },
+  "sources": {
+    "far": "exec-ef4d879f-28a4-4cb9-8c66-288df1f48c54.png",
+    "near": "exec-9f5c6d76-d7d6-41fb-aa92-c74e5adefb8e.png",
+    "screen002": "exec-ad63fd47-d4ed-469e-b3b0-e742fdd735c9.png"
+  }
 }
