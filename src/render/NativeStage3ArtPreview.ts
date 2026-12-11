@@ -1,3 +1,4 @@
+import {NativeQuakeDebris} from './NativeQuakeDebris';
 import {resolveJungleQuake,type QuakePiece} from '../emu/NativeJungleQuakeResolver';
 import {nativeFortressGroundStart} from '../emu/NativeFortressScanlines';
 import type {NesCore} from '../emu/NesCore';
@@ -27,6 +28,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private waterMasks=new Map<string,Uint8ClampedArray>();
  private nightLighting=false;
  private quakePieces:QuakePiece[]=[];
+ private ruptureDebris=new NativeQuakeDebris();
  private fractureEdge?:HTMLImageElement;private soil?:HTMLImageElement;
  private pieces:Piece[]=[];
  private loading:Promise<void>|null=null;
@@ -77,7 +79,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     if(this.nightLighting&&manifest.maskEncoding==='luminance')for(let i=0;i<pixels.length;i+=4)pixels[i+3]=pixels[i];
     this.waterMasks.set(p.id,pixels);URL.revokeObjectURL(image.src);
    }
-   if(this.nightLighting){this.quakePieces=(await(await fetch('/hdpack/scenes/world/jungle-quake.json')).json()).pieces;const load=async(name:string)=>{const im=new Image();im.src='/hdpack/scenes/stage-3-night-reference/'+name+'.png';await im.decode();return im;};[this.fractureEdge,this.soil]=await Promise.all([load('fractured-rock-edge'),load('soil-cross-section')]);}
+   if(this.nightLighting){await this.ruptureDebris.load();this.quakePieces=(await(await fetch('/hdpack/scenes/world/jungle-quake.json')).json()).pieces;const load=async(name:string)=>{const im=new Image();im.src='/hdpack/scenes/stage-3-night-reference/'+name+'.png';await im.decode();return im;};[this.fractureEdge,this.soil]=await Promise.all([load('fractured-rock-edge'),load('coherent-grass-earth')]);}
    this.ready=true;
   })().catch(error=>{this.error=String(error);this.loading=null;throw error;});return this.loading;
  }
@@ -145,10 +147,15 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   ctx.restore();
  }
  private drawForestFoundation(ctx:CanvasRenderingContext2D):void{
-  if(!this.nightLighting)return;const {x:cx,y:cy}=this.camera;
-  for(const p of this.pieces){const n=Number(p.id.slice(-3));if(!(n<=8||n===14||n===15)||p.rect.x+240<cx+8||p.rect.x>cx+248)continue;
-   ctx.save();ctx.beginPath();ctx.rect(p.rect.x-cx,152-cy,240,80);ctx.clip();ctx.drawImage(p.farImage,p.rect.x-cx,8-cy,240,224);ctx.drawImage(p.nearImage,p.rect.x-cx,-cy,240,224);
-   if(this.soil){for(let y=208;y<232;y++){ctx.globalAlpha=Math.min(1,(y-208)/10);for(let tx=Math.floor(p.rect.x/240)*240;tx<p.rect.x+240;tx+=240)ctx.drawImage(this.soil,0,(y-208)/24*this.soil.height,this.soil.width,this.soil.height/24,tx-cx,y-cy,240,1);}}
+  if(!this.nightLighting||!this.soil)return;const {x:cx,y:cy}=this.camera;
+  const fields=this.pieces.filter(p=>{const n=Number(p.id.slice(-3));return n<=8||n===14||n===15;});
+  for(const p of fields){if(p.rect.x+240<cx+8||p.rect.x>cx+248)continue;
+   const left=fields.some(q=>q.rect.x===p.rect.x-208)?p.rect.x+16:p.rect.x,right=fields.some(q=>q.rect.x===p.rect.x+208)?p.rect.x+224:p.rect.x+240;
+   ctx.save();ctx.beginPath();ctx.rect(left-cx,152-cy,right-left,80);ctx.clip();
+   // Start from the same registered artwork; one coherent grass+earth asset
+   // replaces the separate soil strip. Material fades before the shore.
+   const end=Number(p.id.slice(-3))<=8?1905:3361;
+   for(let wx=Math.floor(left/4)*4;wx<right;wx+=4){ctx.globalAlpha=Math.max(0,Math.min(1,(end-wx)/96));ctx.drawImage(this.soil,((wx%240+240)%240)/240*this.soil.width,0,this.soil.width/60,this.soil.height,wx-cx,160-cy,4,72);}
    ctx.restore();
   }
  }
@@ -158,6 +165,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   if(!this.nightLighting)return;
   const cx=this.camera.x,cy=this.camera.y;
   const states=resolveJungleQuake(this.quakePieces,core.nativeScene.ram,core.nativeBackground.rows);
+  this.ruptureDebris.observe(states,core.nativeScene.atmosphereFrame);
   for(const {piece,top,hidden} of states){
    if(top===160)continue;
    // A native 64px piece can straddle two registered screen crops.
@@ -175,6 +183,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     const im=this.fractureEdge;ctx.drawImage(im,0,0,im.width,im.height*height/80,x-cx-3,y-cy,6,height);
    }
   }
+  for(const state of states)this.ruptureDebris.draw(ctx,state,core.nativeScene.atmosphereFrame,cx,cy,256,240);
  }
  private drawFortressGround(ctx:CanvasRenderingContext2D,core:NesCore):boolean{
   if(!this.nightLighting||core.nativeScene.ram[0x61]!==2||![7,8].includes(core.nativeScene.ram[0x27]))return false;
@@ -183,7 +192,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const cx=core.nativeScene.ram[0x63]*256+core.nativeScene.ram[0xfa];
   ctx.drawImage(p.farImage,p.rect.x-cx,8,240,224);
   if(start<232){ctx.save();ctx.beginPath();ctx.rect(8,start,240,232-start);ctx.clip();const first=core.nativeBackground.rows[start]!,scale=p.nearImage.width/240,sy=152+first.fineY;
-   ctx.drawImage(p.nearImage,0,sy*scale,1200,(224-sy)*scale,p.rect.x-cx,start,240,224-sy);ctx.drawImage(p.nearImage,1100,sy*scale,70,(224-sy)*scale,240,start,8,224-sy);ctx.restore();}
+   ctx.drawImage(p.nearImage,0,sy*scale,1200,(224-sy)*scale,p.rect.x-cx,start,240,224-sy);ctx.drawImage(p.nearImage,1100,sy*scale,70,(224-sy)*scale,239,start,9,224-sy);ctx.restore();}
   return true;
  }
  private drawDemo(ctx:CanvasRenderingContext2D,p:Piece,frame:number,cx:number,cy:number):void{

@@ -1,0 +1,38 @@
+{
+  "scope": "Five 8-second segments of real renderer and original controller replay; no RAM/state writes, no generated motion, silent capture.",
+  "width": 960,
+  "height": 896,
+  "fps": 30,
+  "results": [
+    {
+      "start": 23500,
+      "end": 23980,
+      "stage": 3,
+      "night": true,
+      "elapsed": 9340.800000011921
+    },
+    {
+      "start": 26450,
+      "end": 26930,
+      "stage": 3,
+      "night": true,
+      "elapsed": 8005.300000011921
+    },
+    {
+      "start": 27900,
+      "end": 28380,
+      "stage": 3,
+      "night": true,
+      "elapsed": 8664.699999988079
+    },
+    {
+      "start": 28900,
+      "end": 29380,
+      "stage": 3,
+      "night": true,
+      "elapsed": 8001
+    }
+  ],
+  "errors": [],
+  "serverClosed": true
+}

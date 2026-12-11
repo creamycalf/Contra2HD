@@ -1,0 +1,12 @@
+{
+  "stage": 1,
+  "status": "candidate",
+  "completedCandidateScreens": [
+    1,
+    2
+  ],
+  "source": "001-night-material-source.png",
+  "scope": "Original layout, deep original black sky, tactile concrete and rust-red steel. Not installed; stage1 current manifest and gemini-stage1-audit23 untouched.",
+  "next": "Calibrate001/002 original outer silhouettes and split layers; opening000 requires original IRQ sky check; then003 with64 native context.",
+  "secondSource": "002-night-material-source.png"
+}

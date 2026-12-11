@@ -130,7 +130,7 @@ class NativeBossBodyRenderer {
   // The walking spider is an authored whole pose. Partial nametable uploads
   // must not cut its limbs into independently disappearing rectangles.
   if(pack.stage===3&&pack.enemyType===0x4e&&primary&&scored[0].matches>=frame.signatures.length*.7){
-   for(let y=Math.max(8,origin.y);y<Math.min(232,origin.y+frame.rows*8);y++)for(let x=Math.max(8,origin.x);x<Math.min(248,origin.x+frame.columns*8);x++){const i=y*256+x;if(!core.presentation.spriteVisible[i])mask[i*4+3]=255;}
+   for(let y=Math.max(8,origin.y);y<Math.min(232,origin.y+frame.rows*8);y++)for(let x=Math.max(8,origin.x);x<Math.min(248,origin.x+frame.columns*8);x++){const i=y*256+x;if(!core.presentation.spriteVisible[i]||(core.presentation.nativeSpriteSamples[i]&32))mask[i*4+3]=255;}
   }
   const partBottom=pack.stage===3&&pack.enemyType===0x4b?nativeFortressPartBottom(observer,core.nativeScene.ram):232;
   for(const region of pack.dynamicRegions){
