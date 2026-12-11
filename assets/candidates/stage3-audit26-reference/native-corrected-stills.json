@@ -1,0 +1,230 @@
+{
+  "audit": 26,
+  "initial": {
+    "defaultOff": true,
+    "nightLighting": true,
+    "atlasTiles": 26,
+    "screens": 26,
+    "waterMasks": 5
+  },
+  "recordingFrames": 91844,
+  "scope": "Original power-on controller replay only, no RAM/state writes. Screenshots are trial art review, not exact geometry acceptance.",
+  "results": [
+    {
+      "frame": 28000,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 3959,
+        "y": 2
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 212,
+          "y": 148,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "enemies": [
+        {
+          "type": 1,
+          "state": 2,
+          "x": 152,
+          "y": 97
+        }
+      ],
+      "irq": 0
+    },
+    {
+      "frame": 28194,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4153,
+        "y": 0
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 212,
+          "y": 146,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "enemies": [],
+      "irq": 0
+    },
+    {
+      "frame": 28950,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4864,
+        "y": 0
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 236,
+          "y": 148,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "enemies": [
+        {
+          "type": 3,
+          "state": 2,
+          "x": 69,
+          "y": 151
+        }
+      ],
+      "irq": 8
+    },
+    {
+      "frame": 29100,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4865,
+        "y": 80
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 236,
+          "y": 186,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 300,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "enemies": [
+        {
+          "type": 75,
+          "state": 7,
+          "x": 128,
+          "y": 184
+        }
+      ],
+      "irq": 8
+    },
+    {
+      "frame": 29205,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4865,
+        "y": 185
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 236,
+          "y": 186,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 690,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "enemies": [
+        {
+          "type": 75,
+          "state": 7,
+          "x": 128,
+          "y": 79
+        }
+      ],
+      "irq": 8
+    },
+    {
+      "frame": 32785,
+      "stage": 3,
+      "routine": 4,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4864,
+        "y": 0
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 236,
+          "y": 149,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "enemies": [],
+      "irq": 8
+    }
+  ],
+  "errors": [],
+  "serverClosed": true
+}
