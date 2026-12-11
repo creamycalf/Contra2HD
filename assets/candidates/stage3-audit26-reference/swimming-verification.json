@@ -1,0 +1,13 @@
+{
+  "results": [
+    {
+      "frame": 24022,
+      "surface": 4,
+      "code": 37,
+      "x": 128,
+      "y": 181
+    }
+  ],
+  "errors": [],
+  "input": "Original replay to pool then right+fire, jump released; no RAM/state writes."
+}

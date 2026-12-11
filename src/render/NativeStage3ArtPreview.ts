@@ -24,6 +24,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private gradeCache=new WeakMap<HTMLCanvasElement,Map<string,HTMLCanvasElement>>();
  private waterMasks=new Map<string,Uint8ClampedArray>();
  private nightLighting=false;
+ private groundProfiles=new Map<Piece,Int16Array>();
  private pieces:Piece[]=[];
  private loading:Promise<void>|null=null;
  private spriteCanvas=document.createElement('canvas');
@@ -60,6 +61,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
      if(p.demo){const d=p.demo;d.farImage=new Image();d.nearImage=new Image();d.foliageImage=new Image();d.waterImage=new Image();d.farImage.src=d.fixedFar;d.nearImage.src=d.fixedNear;d.foliageImage.src=d.foliage;d.waterImage.src=d.water;await Promise.all([d.farImage.decode(),d.nearImage.decode(),d.foliageImage.decode(),d.waterImage.decode()]);}
      return {...p,farImage,nearImage,ambient:{rgb,lightX:left>=right?-1:1,luma:rgb.reduce((a,b)=>a+b,0)/3}};
     }));this.pieces.push(...batch);
+    if(this.nightLighting)for(const piece of batch){const sample=document.createElement('canvas');sample.width=240;sample.height=224;const c=sample.getContext('2d',{willReadFrequently:true})!;c.drawImage(piece.nearImage,0,0,240,224);const a=c.getImageData(0,0,240,224).data,profile=new Int16Array(240).fill(224);for(let x=0;x<240;x++)for(let y=100;y<224;y++)if(a[(y*240+x)*4+3]>128){profile[x]=y;break;}this.groundProfiles.set(piece,profile);}
    }
    // Authored once from ROM water tiles, not classified by colour each frame.
    for(const p of this.pieces){if(!/^screen-0(09|1[0-3])$/.test(p.id))continue;
@@ -99,7 +101,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   ctx.beginPath();ctx.rect(8,8,240,224);ctx.clip();
   if(clip){ctx.beginPath();ctx.rect(clip.x,clip.y,clip.w,clip.h);ctx.clip();}
   ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
-  if(this.atlas.length){this.drawAtlas(ctx,cx,cy,256,240);ctx.restore();return;}
+  if(this.atlas.length){this.drawAtlas(ctx,cx,cy,256,240);this.drawNativeCollapse(ctx,core);ctx.restore();return;}
   // The legacy presentation beneath remains only where an individual screen
   // was explicitly returned to old art. Do not reject the whole level.
   const clipKey=`${cx}:${cy}`;
@@ -137,6 +139,24 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    ctx.restore();this.drawnPieces.push(p.id);
   }
   ctx.restore();
+ }
+ /** Actual displayed solid CHR rows own the quake floor, including its holes.
+  * The ROM still owns all timing, collision and the two-pixel camera shake. */
+ private drawNativeCollapse(ctx:CanvasRenderingContext2D,core:NesCore):void{
+  const scene=core.nativeScene.scene!,ram=core.nativeScene.ram;
+  if(!this.nightLighting||scene.camera.screenX<15||scene.camera.screenX>18||scene.camera.vertical)return;
+  const cx=this.camera.x,cy=this.camera.y,threshold=ram[0x3d0];
+  for(let x=8;x<248;x+=8){
+   const wx=x+cx,p=this.pieces.find(p=>wx>=p.rect.x&&wx<p.rect.x+240&&p.rect.y===8);if(!p)continue;
+   const local=Math.floor(wx-p.rect.x),original=this.groundProfiles.get(p)?.[local];if(original===undefined||original===224)continue;
+   let top=232;
+   for(let y=136;y<232;y++){const row=core.nativeBackground.rows[y];if(!row)continue;const index=row.indices[Math.floor((x+row.fineX)/8)];if(index>=threshold&&index!==255){top=y;break;}}
+   const fixed=p.rect.y+original-cy;if(Math.abs(top-fixed)<1)continue;
+   ctx.save();ctx.beginPath();ctx.rect(x,Math.min(fixed,top),8,232-Math.min(fixed,top));ctx.clip();
+   ctx.drawImage(p.farImage,p.rect.x-cx,p.rect.y-cy,240,224);
+   if(top<232)ctx.drawImage(p.nearImage,p.rect.x-cx,p.rect.y-cy+top-fixed,240,224);
+   ctx.restore();
+  }
  }
  private drawDemo(ctx:CanvasRenderingContext2D,p:Piece,frame:number,cx:number,cy:number):void{
   const d=p.demo!,r=p.rect,seconds=frame/60,cell=r.w/d.groups;

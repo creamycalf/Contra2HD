@@ -167,8 +167,11 @@ export class NativeHdRenderer {
     if(sprite){const tiles=this.core.presentation.partialTiles.get(actor)||actorTiles(actor,sprite);
      // Align a background-priority body with its actual native tile footprint;
      // the old approximate art bounds can otherwise lower its head into leaves.
-     if(actor.kind==='enemy'&&tiles.some(t=>t.attr&0x20))b=sprite.bounds;
+     if((actor.kind==='enemy'&&tiles.some(t=>t.attr&0x20))||(actor.kind==='player'&&actor.surface===4)||(actor.kind==='enemy'&&actor.type===3&&[55,56,57].includes(actor.code)))b=sprite.bounds;
      this.stage3Preview.clipBehindBackground(c,this.core,actor,tiles);
+     // Water poses include native ripple tiles below the body origin.
+     // Do not stretch a painted torso down into that ripple footprint.
+     if(actor.kind==='player'&&actor.surface===4&&actor.code!==29){c.beginPath();c.rect(8,8,240,Math.max(0,actor.y+1-8));c.clip();}
     }
    }
    const surviving=this.core.presentation.partialTiles.get(actor);
