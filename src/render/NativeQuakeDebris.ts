@@ -4,6 +4,7 @@ import {loadNativeEffectAtlas} from './NativeEffectAtlas';
  * This never computes terrain motion, gravity, collision or damage. */
 export class NativeQuakeDebris{
  public enabled=true;
+ constructor(private lifetime=24,private widthScale=1){}
  private frames:HTMLCanvasElement[]=[];
  private heights=new Map<number,number>();
  private events=new Map<number,{clock:number;y:number}>();
@@ -15,8 +16,8 @@ export class NativeQuakeDebris{
  }
  draw(ctx:CanvasRenderingContext2D,state:QuakeState,clock:number,cameraX:number,cameraY:number,w:number,h:number):boolean{
   const event=this.events.get(state.piece.id);if(!this.enabled||!event||this.frames.length!==8)return false;
-  const age=clock-event.clock;if(age<0||age>=24)return false;const size=Math.min(32,state.piece.width),x=state.piece.x+(state.piece.width-size)/2;
+  const age=clock-event.clock;if(age<0||age>=this.lifetime)return false;const size=Math.min(32,state.piece.width)*this.widthScale,x=state.piece.x+(state.piece.width-size)/2;
   ctx.save();ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.globalAlpha=.8;
-  ctx.drawImage(this.frames[Math.floor(age/3)],(x-cameraX)*w/256,(event.y-cameraY)*h/240,size*w/256,36*h/240);ctx.restore();return true;
+  ctx.drawImage(this.frames[Math.min(7,Math.floor(age/this.lifetime*8))],(x-cameraX)*w/256,(event.y-cameraY)*h/240,size*w/256,36*h/240);ctx.restore();return true;
  }
 }

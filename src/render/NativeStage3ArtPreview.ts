@@ -1,5 +1,5 @@
 import {NativeQuakeDebris} from './NativeQuakeDebris';
-import {resolveJungleQuake,type QuakePiece} from '../emu/NativeJungleQuakeResolver';
+import {resolveJungleQuake,type QuakePiece,type QuakeState} from '../emu/NativeJungleQuakeResolver';
 import {nativeFortressGroundStart} from '../emu/NativeFortressScanlines';
 import type {NesCore} from '../emu/NesCore';
 import type {NativeDepthRenderer} from './NativeDepthRenderer';
@@ -14,6 +14,7 @@ interface Piece{id:string;rect:Rect;far:string;near:string;waterMask?:string;fal
 /** Opt-in, direct world-coordinate artwork. No mesh or sampled-image deformation. */
 export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  public ready=false;
+ public quakeDiagnostics={states:0,debris:0};
  /** Audit harness only. The playable preview must pass the whole-level style gate. */
  public allowUnreviewedForAudit=false;
  public error='';
@@ -28,7 +29,9 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private waterMasks=new Map<string,Uint8ClampedArray>();
  private nightLighting=false;
  private quakePieces:QuakePiece[]=[];
- private ruptureDebris=new NativeQuakeDebris();
+ private confirmedQuake=new Map<number,QuakeState>();private quakeFrame=-1;
+ private ruptureDebris=new NativeQuakeDebris(48,1.5);
+ private chunkNarrow?:HTMLImageElement;private chunkWide?:HTMLImageElement;
  private fractureEdge?:HTMLImageElement;private soil?:HTMLImageElement;
  private pieces:Piece[]=[];
  private loading:Promise<void>|null=null;
@@ -79,7 +82,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     if(this.nightLighting&&manifest.maskEncoding==='luminance')for(let i=0;i<pixels.length;i+=4)pixels[i+3]=pixels[i];
     this.waterMasks.set(p.id,pixels);URL.revokeObjectURL(image.src);
    }
-   if(this.nightLighting){await this.ruptureDebris.load();this.quakePieces=(await(await fetch('/hdpack/scenes/world/jungle-quake.json')).json()).pieces;const load=async(name:string)=>{const im=new Image();im.src='/hdpack/scenes/stage-3-night-reference/'+name+'.png';await im.decode();return im;};[this.fractureEdge,this.soil]=await Promise.all([load('fractured-rock-edge'),load('coherent-grass-earth')]);}
+   if(this.nightLighting){await this.ruptureDebris.load();this.quakePieces=(await(await fetch('/hdpack/scenes/world/jungle-quake.json')).json()).pieces;const load=async(name:string)=>{const im=new Image();im.src='/hdpack/scenes/stage-3-night-reference/'+name+'.png';await im.decode();return im;};[this.fractureEdge,this.soil,this.chunkNarrow,this.chunkWide]=await Promise.all([load('fractured-rock-edge'),load('coherent-grass-earth'),load('quake-chunk-32'),load('quake-chunk-64')]);}
    this.ready=true;
   })().catch(error=>{this.error=String(error);this.loading=null;throw error;});return this.loading;
  }
@@ -164,8 +167,11 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private drawNativeCollapse(ctx:CanvasRenderingContext2D,core:NesCore):void{
   if(!this.nightLighting)return;
   const cx=this.camera.x,cy=this.camera.y;
-  const states=resolveJungleQuake(this.quakePieces,core.nativeScene.ram,core.nativeBackground.rows);
-  this.ruptureDebris.observe(states,core.nativeScene.atmosphereFrame);
+  const frame=core.nativeBackground.frame;if(frame<this.quakeFrame)this.confirmedQuake.clear();this.quakeFrame=frame;
+  if(core.nativeScene.ram[0x61]!==0||core.nativeScene.ram[0x38]!==3)return;
+  for(const state of resolveJungleQuake(this.quakePieces,core.nativeScene.ram,core.nativeBackground.rows))this.confirmedQuake.set(state.piece.id,state);
+  const states=[...this.confirmedQuake.values()].filter(s=>s.piece.x+s.piece.width>cx+8&&s.piece.x<cx+248);
+  this.quakeDiagnostics={states:states.length,debris:0};this.ruptureDebris.observe(states,core.nativeScene.atmosphereFrame);
   for(const {piece,top,hidden} of states){
    if(top===160)continue;
    // A native 64px piece can straddle two registered screen crops.
@@ -174,16 +180,19 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     const p=this.pieces.filter(p=>p.rect.y===8&&left>=p.rect.x&&left<p.rect.x+240).sort((a,b)=>b.rect.x-a.rect.x)[0];if(!p)break;
     const right=Math.min(piece.x+piece.width,p.rect.x+240),width=right-left;
     ctx.save();ctx.beginPath();ctx.rect(left-cx,156-cy,width,84);ctx.clip();ctx.drawImage(p.farImage,p.rect.x-cx,8-cy,240,224);
-    if(!hidden&&top<232+cy){const scale=p.nearImage.width/240;ctx.drawImage(p.nearImage,(left-p.rect.x)*scale,148*scale,width*scale,76*scale,left-cx,top-4-cy,width,76);}
+    if(!hidden&&top<232+cy&&!this.chunkNarrow){const scale=p.nearImage.width/240;ctx.drawImage(p.nearImage,(left-p.rect.x)*scale,148*scale,width*scale,76*scale,left-cx,top-4-cy,width,76);}
     ctx.restore();left=right;
    }
+  }
+  for(const {piece,top,hidden} of states){if(top===160||hidden||top>=232+cy)continue;const im=piece.width>32?this.chunkWide:this.chunkNarrow;if(!im)continue;
+   ctx.drawImage(im,piece.x-cx-1,top-2-cy,piece.width+2,84);
   }
   if(this.fractureEdge){const seen=new Set<number>(),topAt=(x:number)=>states.find(s=>x>=s.piece.x&&x<s.piece.x+s.piece.width)?.top??160;
    for(const {piece} of states)for(const x of [piece.x,piece.x+piece.width]){if(seen.has(x)||x<cx+8||x>cx+248)continue;seen.add(x);const a=topAt(x-1),b=topAt(x),y=Math.min(a,b),height=Math.min(232+cy,Math.max(a,b))-y;if(height<4)continue;
     const im=this.fractureEdge;ctx.drawImage(im,0,0,im.width,im.height*height/80,x-cx-3,y-cy,6,height);
    }
   }
-  for(const state of states)this.ruptureDebris.draw(ctx,state,core.nativeScene.atmosphereFrame,cx,cy,256,240);
+  for(const state of states)if(this.ruptureDebris.draw(ctx,state,core.nativeScene.atmosphereFrame,cx,cy,256,240))this.quakeDiagnostics.debris++;
  }
  private drawFortressGround(ctx:CanvasRenderingContext2D,core:NesCore):boolean{
   if(!this.nightLighting||core.nativeScene.ram[0x61]!==2||![7,8].includes(core.nativeScene.ram[0x27]))return false;
@@ -192,7 +201,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const cx=core.nativeScene.ram[0x63]*256+core.nativeScene.ram[0xfa];
   ctx.drawImage(p.farImage,p.rect.x-cx,8,240,224);
   if(start<232){ctx.save();ctx.beginPath();ctx.rect(8,start,240,232-start);ctx.clip();const first=core.nativeBackground.rows[start]!,scale=p.nearImage.width/240,sy=152+first.fineY;
-   ctx.drawImage(p.nearImage,0,sy*scale,1200,(224-sy)*scale,p.rect.x-cx,start,240,224-sy);ctx.drawImage(p.nearImage,1100,sy*scale,70,(224-sy)*scale,239,start,9,224-sy);ctx.restore();}
+   ctx.drawImage(p.nearImage,0,sy*scale,1136,(224-sy)*scale,p.rect.x-cx,start,248-(p.rect.x-cx),224-sy);ctx.restore();}
   return true;
  }
  private drawDemo(ctx:CanvasRenderingContext2D,p:Piece,frame:number,cx:number,cy:number):void{

@@ -1,3 +1,15 @@
+# 第3关整体修复复拍
+
+当前试玩版已更新。地震的32/64原生像素岩块换成独立透明画稿，带破裂侧壁、岩缝、根系和掉落碎石。图块分次写入时保留上一次确认的塌陷状态。堡垒地面用避开透明右缘的一次连续绘制补齐。录像抽查中，脚下地面保留到出土后，原来的右侧地面竖线已不见。
+
+[本轮实机录像（53秒，无声）](../assets/candidates/stage3-audit26-reference/stage3-repaired-current.mp4)涵盖树林、桥面、机械蜘蛛、地震、堡垒上升和爆炸、真实游泳。回放记录含322个碎石绘制帧和306个游泳模拟帧，页面错误为0。两种宽屏比例的开关通过本地构建页面检查。机械蜘蛛所有遮挡组合仍没有逐帧验收。
+
+![地震断裂侧壁](../assets/candidates/stage3-audit26-reference/repaired-fracture.jpg)
+
+![堡垒与连续地面](../assets/candidates/stage3-audit26-reference/repaired-fortress-edge.jpg)
+
+---
+
 # 第1关原版风格转2.5D：新代表屏候选
 
 ![原版与新风格对照](../assets/candidates/stage1-night-material/001-original-style-comparison.jpg)

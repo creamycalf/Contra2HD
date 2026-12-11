@@ -1,0 +1,62 @@
+{
+  "scope": "Six replay segments and actual swimming input of real renderer and original controller replay; no RAM/state writes, no generated motion, silent capture.",
+  "width": 960,
+  "height": 896,
+  "fps": 30,
+  "results": [
+    {
+      "start": 21900,
+      "end": 22140,
+      "stage": 3,
+      "night": true,
+      "elapsed": 5125.5,
+      "debrisFrames": 0
+    },
+    {
+      "start": 25500,
+      "end": 25740,
+      "stage": 3,
+      "night": true,
+      "elapsed": 4444.300000011921,
+      "debrisFrames": 0
+    },
+    {
+      "start": 26400,
+      "end": 26940,
+      "stage": 3,
+      "night": true,
+      "elapsed": 9018.40000000596,
+      "debrisFrames": 0
+    },
+    {
+      "start": 27800,
+      "end": 28520,
+      "stage": 3,
+      "night": true,
+      "elapsed": 13052.699999988079,
+      "debrisFrames": 322
+    },
+    {
+      "start": 28900,
+      "end": 29500,
+      "stage": 3,
+      "night": true,
+      "elapsed": 10031.09999999404,
+      "debrisFrames": 0
+    },
+    {
+      "start": 32400,
+      "end": 32640,
+      "stage": 3,
+      "night": true,
+      "elapsed": 4066.5,
+      "debrisFrames": 0
+    },
+    {
+      "segment": "real swimming",
+      "swimFrames": 306
+    }
+  ],
+  "errors": [],
+  "serverClosed": true
+}
