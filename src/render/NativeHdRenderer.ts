@@ -77,6 +77,9 @@ export class NativeHdRenderer {
  }
  private key(actor:NativeActor):string{return actor.kind==='enemy'?`enemy:${actor.attr&3}:${actor.code}`:`${actor.kind}:${actor.slot}:${actor.code}`;}
  private findArt(actor:NativeActor):LoadedArt|undefined {
+  // ROM reuses the passing sprite for both legs; the HD sheet has a distinct
+  // horizontal passing pose, selected by the original six-phase animation.
+  if([0,2].includes(this.core.nativeScene.scene?.stage??-1)&&actor.kind==='player'&&actor.code===7&&actor.animation===4){const opposite=this.art.get(`player:${actor.slot}:11`);if(opposite)return opposite;}
   const direct=this.art.get(this.key(actor));if(direct&&(!direct.pattern||this.core.presentation.matchesChrPattern(direct.pattern)))return direct;
   if(actor.kind==='player'||(actor.attr&128&&!this.compactCodes.has(actor.code)))return undefined;
   // A palette-specific graphic may reuse a code from another CHR bank.

@@ -1,0 +1,10 @@
+{
+  "stage": 1,
+  "object": "wall-cannon",
+  "source": "exec-94f4cfc9-c9e8-45ad-8ae1-624bc686c3a4.png",
+  "tool": "built-in imagegen",
+  "reference": "assets\\candidates\\stage13-runtime-repair\\wall-cannon-guide.png",
+  "runtime": "Exact sixteen-tile native modules f2/f3 locate rising/raised housing. Duplicate module evidence draws one body. f0/f1 remain native if HD full pose cannot be established.",
+  "image": "raised.png",
+  "alpha": "Original generated RGBA preserved; alpha>=96 bbox extraction only; no RGB recoloring or inferred gameplay collision."
+}

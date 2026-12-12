@@ -29,6 +29,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private waterMasks=new Map<string,Uint8ClampedArray>();
  private nightLighting=false;
  private stage1Material=false;
+ private wallCannon:HTMLImageElement|null=null;
+ private nativeObjectModules:{id:number;chrTiles:number[]}[]=[];
  private stage1BossFar:HTMLImageElement|null=null;
  private quakePieces:QuakePiece[]=[];
  private confirmedQuake=new Map<number,QuakeState>();private quakeFrame=-1;
@@ -53,12 +55,14 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    const manifest=await response.json();
    this.nightLighting=this.stage===3&&manifest.artDirection==='stage3-night-reference';
    this.stage1Material=this.stage===1&&manifest.artDirection==='stage1-original-material';
+   if(this.stage1Material){const im=new Image();im.src='/hdpack/props/stage1-wall-cannon/raised.png';await im.decode();this.wallCannon=im;}
    if(this.stage1Material&&manifest.bossArena?.far){const im=new Image();im.src=manifest.bossArena.far;await im.decode();this.stage1BossFar=im;}
    if(manifest.wideUnderlay){const image=new Image();image.src=manifest.wideUnderlay;await image.decode();this.wideUnderlay=image;}
    this.atlas=await Promise.all((manifest.seamAtlas?.tiles||[]).map(async(t:{rect:Rect;image:string})=>{const image=new Image();image.src=t.image;await image.decode();return{rect:t.rect,image};}));
    if(!this.allowUnreviewedForAudit&&manifest.audit!==17&&manifest.styleReview?.status!=='passed')throw Error('本关画稿尚未通过整关风格检查，继续使用旧图');
    if(manifest.audit===17&&manifest.trialReview?.status==='rejected')throw Error('本关试玩审看未通过，继续使用旧图');
    if(manifest.parallaxRatio!==0||manifest.maxParallaxNativePixels!==0)throw Error('隐藏区域尚未补画，当前预览必须使用零视差');
+   if([1,3].includes(this.stage)){const levels=await(await fetch('/hdpack/native/levels.json')).json();const ids=this.stage===1?[240,241,242,243]:[62,64,70,71,72,73,74,75,76,77,78];this.nativeObjectModules=ids.map(id=>levels.levels[this.stage-1].modules[id]);}
    this.pieces=[];
    // Limit image decoding concurrency and keep every source below 4096 pixels.
    for(let i=0;i<manifest.screens.length;i+=3){
@@ -183,7 +187,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    for(let left=piece.x;left<piece.x+piece.width;){
     const p=this.pieces.filter(p=>p.rect.y===8&&left>=p.rect.x&&left<p.rect.x+240).sort((a,b)=>b.rect.x-a.rect.x)[0];if(!p)break;
     const right=Math.min(piece.x+piece.width,p.rect.x+240),width=right-left;
-    ctx.save();ctx.beginPath();ctx.rect(left-cx,156-cy,width,84);ctx.clip();ctx.drawImage(p.farImage,p.rect.x-cx,8-cy,240,224);
+    ctx.save();ctx.beginPath();ctx.rect(left-cx,148-cy,width,92);ctx.clip();ctx.drawImage(p.farImage,p.rect.x-cx,8-cy,240,224);
     if(!hidden&&top<232+cy&&!this.chunkNarrow){const scale=p.nearImage.width/240;ctx.drawImage(p.nearImage,(left-p.rect.x)*scale,148*scale,width*scale,76*scale,left-cx,top-4-cy,width,76);}
     ctx.restore();left=right;
    }
@@ -245,6 +249,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  override render(ctx:CanvasRenderingContext2D,core:NesCore,_depth:NativeDepthRenderer,w:number,h:number):void{
   if(!this.enabled||!this.ready||core.nativeScene.scene?.stage!==this.stage-1)return;
   if(!this.actorsOnly)this.paint(ctx,core,w,h);
+  this.restoreNativeObjects(ctx,core,w,h);
   this.occlusionDiagnostics=[];
   // Preserve only OAM pixels for actors whose HD replacement is not available.
   const data=this.spritePixels.data;new Uint32Array(data.buffer).set(core.presentation.pixels);
@@ -253,6 +258,24 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   ctx.save();ctx.beginPath();ctx.rect(8*w/256,8*h/240,240*w/256,224*h/240);ctx.clip();
   ctx.imageSmoothingEnabled=false;ctx.drawImage(this.spriteCanvas,0,0,w,h);ctx.restore();
   this.replacedPixels=240*224;
+ }
+ /** Preserve known dynamic background modules until a complete HD pose matches.
+  * Identity comes from all sixteen displayed native tile indices, never RGB. */
+ private restoreNativeObjects(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number):void{
+  if(!this.nativeObjectModules.length)return;
+  const bg=core.nativeBackground,d=this.spritePixels.data;d.fill(0);const raised:{x:number;y:number}[]=[];
+  for(let y=8;y<232;y++){const row=bg.rows[y];if(!row||row.fineY!==0)continue;
+   for(let col=0;col<29;col++){
+    if((row.coarseX+col)%4)continue;
+    const module=this.nativeObjectModules.find(m=>m.chrTiles.every((tile,i)=>{const r=bg.rows[y+Math.floor(i/4)*8];return r&&r.fineY===0&&r.indices[col+i%4]===tile;}));if(!module)continue;
+    if(this.stage===1&&this.wallCannon&&(module.id===242||module.id===243)){if(!raised.some(p=>Math.abs(p.x-(col*8-row.fineX))<1&&Math.abs(p.y-y)<64))raised.push({x:col*8-row.fineX,y});continue;}
+    if(this.stage===1&&[240,241].includes(module.id)&&raised.some(p=>Math.abs(p.x-(col*8-row.fineX))<1&&y>=p.y&&y<p.y+64))continue;
+    for(let dy=0;dy<32&&y+dy<232;dy++){const r=bg.rows[y+dy];if(!r)continue;
+     for(let dx=0;dx<32;dx++){const c=col+Math.floor(dx/8),x=col*8-row.fineX+dx;if(x<8||x>=248)continue;const tile=bg.tiles[r.tiles[c]],sample=tile?.pixels[r.fineY*8+dx%8];if(!sample)continue;const value=r.palettes[c][sample],k=((y+dy)*256+x)*4;d[k]=value&255;d[k+1]=value>>8&255;d[k+2]=value>>16&255;d[k+3]=255;}
+    }
+   }
+  }
+  this.spriteCanvas.getContext('2d')!.putImageData(this.spritePixels,0,0);ctx.save();ctx.imageSmoothingEnabled=false;ctx.drawImage(this.spriteCanvas,0,0,w,h);ctx.imageSmoothingEnabled=true;for(const p of raised)ctx.drawImage(this.wallCannon!,p.x*w/256,p.y*h/240,32*w/256,64*h/240);ctx.restore();
  }
  /** Clip only this HD sprite; repainting scenery afterwards would wrongly cover
   * a foreground player that was already drawn behind the same enemy. */

@@ -47,10 +47,12 @@ export class NativeWorldPropRenderer {
    // Tiny movable ceiling cells are recognizable only at their original ROM
    // placements; keep the ordinary eight-anchor threshold for other objects.
    if(f.worldOrigins&&!f.worldOrigins.some(p=>p.x===x+ram[0x63]*256+ram[0xfd]&&p.y===y+ram[0x82]*240+ram[0xfc]))continue;
-   if(count<(f.worldOrigins?f.minAnchorVotes||8:8)||this.drawn.some(v=>v.x===x&&v.y===y)||!matchNativeBossRegion(bg,f,x,y,232,clipTop)||!matchNativeBossPalette(bg,f,f.palettes,x,y,232,clipTop))continue;
+   if(count<(f.worldOrigins?f.minAnchorVotes||([0,2].includes(scene.stage)?4:8):([0,2].includes(scene.stage)?4:8))||this.drawn.some(v=>v.x===x&&v.y===y)||!matchNativeBossRegion(bg,f,x,y,232,clipTop)||!matchNativeBossPalette(bg,f,f.palettes,x,y,232,clipTop))continue;
    // A clipped common pedestal cannot identify its offscreen gun pose. Keep
    // ambiguous originals until the visible native pattern selects one state.
-   if(this.frames.some(other=>other!==f&&other.id!==f.id&&other.kind===f.kind&&other.columns===f.columns&&other.rows===f.rows&&matchNativeBossRegion(bg,other,x,y,232,clipTop)&&matchNativeBossPalette(bg,other,other.palettes,x,y,232,clipTop)))continue;
+   // Complete CHR and palette already establish the pose; equivalent records
+   // are alternate evidence, rather than grounds to hide the same object.
+   if(![0,2].includes(scene.stage)&&this.frames.some(other=>other!==f&&other.id!==f.id&&other.kind===f.kind&&other.columns===f.columns&&other.rows===f.rows&&matchNativeBossRegion(bg,other,x,y,232,clipTop)&&matchNativeBossPalette(bg,other,other.palettes,x,y,232,clipTop)))continue;
    c.clearRect(0,0,w,h);c.globalCompositeOperation='source-over';if(!world.renderKnownObjectBackdrop(c,core,w,h,{x,y,w:f.columns*8,h:f.rows*8},depth))continue;
    c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';const b=f.bounds;c.save();c.beginPath();c.rect(0,clipTop*h/240,w,(232-clipTop)*h/240);c.clip();if(!f.clearOnly){const image=this.imageTransform?.(f.bitmap,x+b.x+b.w/2,y+b.y+b.h/2,b.h)||f.bitmap;c.drawImage(image,(x+b.x)*w/256,(y+b.y)*h/240,b.w*w/256,b.h*h/240);}c.restore();
    const mask=this.pixels.data;mask.fill(0);const clip=f.kind==='mouth-pit'&&f.clearOnly?{x:x+b.x,y:y+b.y,w:b.w,h:b.h}:{x,y,w:f.columns*8,h:f.rows*8};for(let yy=Math.max(8,clip.y);yy<Math.min(232,clip.y+clip.h);yy++)for(let xx=Math.max(8,clip.x);xx<Math.min(248,clip.x+clip.w);xx++){const i=yy*256+xx;if(!core.presentation.spriteVisible[i])mask[i*4+3]=255;}

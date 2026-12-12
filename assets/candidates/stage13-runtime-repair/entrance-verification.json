@@ -1,0 +1,16 @@
+[
+  {
+    "showEntrance": false,
+    "frame": 438,
+    "routine": 3,
+    "playerState": 2,
+    "code": 5
+  },
+  {
+    "showEntrance": true,
+    "frame": 290,
+    "routine": 3,
+    "playerState": 6,
+    "code": 0
+  }
+]

@@ -20,13 +20,14 @@ export class NativeBossRenderer {
  * Source signatures are checked on the displayed frame, never predicted from AI. */
 class NativeBossBodyRenderer {
  public ready=false;public matchedTiles=0;public partsDrawn=0;
+ private introRopeOnly=false;
  private pack?:Pack;private images=new Map<number,HTMLImageElement|HTMLCanvasElement>();private parts=new Map<Part,ImageCrop>();
  private overlays=new Map<Overlay,HTMLImageElement>();
  private floorImage?:HTMLImageElement;
  private layer=document.createElement('canvas');private mask=document.createElement('canvas');private maskCtx:CanvasRenderingContext2D;private pixels:ImageData;
  constructor(private stage:number,private directory=`stage-${stage}`){this.mask.width=256;this.mask.height=240;this.maskCtx=this.mask.getContext('2d')!;this.pixels=this.maskCtx.createImageData(256,240);}
  async load(core:NesCore,trial=false):Promise<void>{
-  if(trial&&this.directory==='stage-1-intro-storm')return;
+  this.introRopeOnly=trial&&this.directory==='stage-1-intro-storm';
   const override=trial&&[3,6].includes(this.stage)&&this.directory===`stage-${this.stage}`;
   const spiderOverride=trial&&this.stage===3&&this.directory==='stage-3-spider';
   const response=await fetch(spiderOverride?'/hdpack/scenes/stage-3-night-reference/spider-feet/manifest.json':override?`/hdpack/scenes/stage-${this.stage}-preview-b/boss-${this.directory}.json`:`/hdpack/bosses/${this.directory}/manifest.json`);if(!response.ok||!response.headers.get('content-type')?.includes('json'))return;this.pack=await response.json();
@@ -90,7 +91,7 @@ class NativeBossBodyRenderer {
    if(pack.floor){for(const row of observer.rows){if(!row)continue;const i=row.tiles.findIndex(id=>observer.tiles[id]?.signature===pack.floor!.signature);if(i<0)continue;const value=row.palettes[i][pack.floor.colorIndex];c.fillStyle=`rgb(${value&255},${value>>8&255},${value>>16&255})`;c.fillRect(0,0,width,height);return;}}
    c.fillStyle='#080c14';c.fillRect(0,0,width,height);depth.renderBackdrop(c,core,width,height);
   };backdrop();
-  c.save();c.scale(width/256,height/240);c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';c.drawImage(this.images.get(pack.wholeFrames?frame.frame:0)!,origin.x,origin.y,frame.columns*8,frame.rows*8);
+  c.save();c.scale(width/256,height/240);c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';if(!this.introRopeOnly)c.drawImage(this.images.get(pack.wholeFrames?frame.frame:0)!,origin.x,origin.y,frame.columns*8,frame.rows*8);
   for(const overlay of frame.overlays||[]){const image=this.overlays.get(overlay);if(image)c.drawImage(image,overlay.sx*image.width,overlay.sy*image.height,overlay.sw*image.width,overlay.sh*image.height,origin.x+overlay.x,origin.y+overlay.y,overlay.width,overlay.height);}
   // The stage-three fortress repeats its final native row up to the IRQ
   // boundary. Extend only that authored edge; actual scanline CHR below

@@ -1,0 +1,3158 @@
+{
+  "audit": 26,
+  "initial": {
+    "defaultOff": true,
+    "nightLighting": false,
+    "atlasTiles": 30,
+    "screens": 20,
+    "waterMasks": 0
+  },
+  "recordingFrames": 91844,
+  "scope": "Original power-on controller replay only, no RAM/state writes. Screenshots are trial art review, not exact geometry acceptance.",
+  "results": [
+    {
+      "frame": 290,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 480
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 119,
+          "y": 96,
+          "state": 6
+        },
+        {
+          "x": 119,
+          "y": 96,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "enemies": [
+        {
+          "type": 98,
+          "state": 1,
+          "x": 96,
+          "y": 28
+        }
+      ],
+      "rows": [],
+      "irq": 0
+    },
+    {
+      "frame": 305,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 480
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 119,
+          "y": 96,
+          "state": 6
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 489,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "enemies": [
+        {
+          "type": 98,
+          "state": 2,
+          "x": 96,
+          "y": 28
+        }
+      ],
+      "rows": [
+        {
+          "y": 0,
+          "coarseY": 0,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 8,
+          "coarseY": 1,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 16,
+          "coarseY": 2,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 24,
+          "coarseY": 3,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 32,
+          "coarseY": 4,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 40,
+          "coarseY": 5,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 48,
+          "coarseY": 6,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 56,
+          "coarseY": 7,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 64,
+          "coarseY": 8,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 72,
+          "coarseY": 9,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 80,
+          "coarseY": 10,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 88,
+          "coarseY": 11,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 96,
+          "coarseY": 12,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 104,
+          "coarseY": 13,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 112,
+          "coarseY": 14,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 120,
+          "coarseY": 15,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 128,
+          "coarseY": 16,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 136,
+          "coarseY": 17,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 144,
+          "coarseY": 18,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 152,
+          "coarseY": 19,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 160,
+          "coarseY": 20,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 168,
+          "coarseY": 21,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 176,
+          "coarseY": 22,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 184,
+          "coarseY": 23,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 192,
+          "coarseY": 24,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 200,
+          "coarseY": 25,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 208,
+          "coarseY": 26,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 216,
+          "coarseY": 27,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 224,
+          "coarseY": 28,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 232,
+          "coarseY": 29,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        }
+      ],
+      "irq": 0
+    },
+    {
+      "frame": 320,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 480
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 119,
+          "y": 96,
+          "state": 6
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 489,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "enemies": [
+        {
+          "type": 98,
+          "state": 2,
+          "x": 96,
+          "y": 28
+        }
+      ],
+      "rows": [
+        {
+          "y": 0,
+          "coarseY": 0,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 8,
+          "coarseY": 1,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 16,
+          "coarseY": 2,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 24,
+          "coarseY": 3,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 32,
+          "coarseY": 4,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 40,
+          "coarseY": 5,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 48,
+          "coarseY": 6,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 56,
+          "coarseY": 7,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 64,
+          "coarseY": 8,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 72,
+          "coarseY": 9,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 80,
+          "coarseY": 10,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 88,
+          "coarseY": 11,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 96,
+          "coarseY": 12,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 104,
+          "coarseY": 13,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 112,
+          "coarseY": 14,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 120,
+          "coarseY": 15,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 128,
+          "coarseY": 16,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 136,
+          "coarseY": 17,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 144,
+          "coarseY": 18,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 152,
+          "coarseY": 19,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 160,
+          "coarseY": 20,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 168,
+          "coarseY": 21,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 176,
+          "coarseY": 22,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 184,
+          "coarseY": 23,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 192,
+          "coarseY": 24,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 200,
+          "coarseY": 25,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 208,
+          "coarseY": 26,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 216,
+          "coarseY": 27,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 224,
+          "coarseY": 28,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 232,
+          "coarseY": 29,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        }
+      ],
+      "irq": 0
+    },
+    {
+      "frame": 350,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 480
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 119,
+          "y": 96,
+          "state": 6
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 489,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "enemies": [
+        {
+          "type": 98,
+          "state": 2,
+          "x": 96,
+          "y": 28
+        }
+      ],
+      "rows": [
+        {
+          "y": 0,
+          "coarseY": 0,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 8,
+          "coarseY": 1,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 16,
+          "coarseY": 2,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 24,
+          "coarseY": 3,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 32,
+          "coarseY": 4,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 40,
+          "coarseY": 5,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 48,
+          "coarseY": 6,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 56,
+          "coarseY": 7,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 64,
+          "coarseY": 8,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 72,
+          "coarseY": 9,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 80,
+          "coarseY": 10,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 88,
+          "coarseY": 11,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 96,
+          "coarseY": 12,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 104,
+          "coarseY": 13,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 112,
+          "coarseY": 14,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 120,
+          "coarseY": 15,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 128,
+          "coarseY": 16,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 136,
+          "coarseY": 17,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 144,
+          "coarseY": 18,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 152,
+          "coarseY": 19,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 160,
+          "coarseY": 20,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 168,
+          "coarseY": 21,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 176,
+          "coarseY": 22,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 184,
+          "coarseY": 23,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 192,
+          "coarseY": 24,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 200,
+          "coarseY": 25,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 208,
+          "coarseY": 26,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 216,
+          "coarseY": 27,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 224,
+          "coarseY": 28,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 232,
+          "coarseY": 29,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        }
+      ],
+      "irq": 0
+    },
+    {
+      "frame": 380,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 480
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 119,
+          "y": 96,
+          "state": 6
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 489,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 0,
+      "enemies": [
+        {
+          "type": 98,
+          "state": 2,
+          "x": 96,
+          "y": 28
+        }
+      ],
+      "rows": [
+        {
+          "y": 0,
+          "coarseY": 0,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 8,
+          "coarseY": 1,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 16,
+          "coarseY": 2,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 24,
+          "coarseY": 3,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 32,
+          "coarseY": 4,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 40,
+          "coarseY": 5,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 48,
+          "coarseY": 6,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 56,
+          "coarseY": 7,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 64,
+          "coarseY": 8,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 72,
+          "coarseY": 9,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 80,
+          "coarseY": 10,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 88,
+          "coarseY": 11,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 96,
+          "coarseY": 12,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 104,
+          "coarseY": 13,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 112,
+          "coarseY": 14,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 120,
+          "coarseY": 15,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 128,
+          "coarseY": 16,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 136,
+          "coarseY": 17,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 144,
+          "coarseY": 18,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 152,
+          "coarseY": 19,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 160,
+          "coarseY": 20,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 168,
+          "coarseY": 21,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 176,
+          "coarseY": 22,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 184,
+          "coarseY": 23,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 192,
+          "coarseY": 24,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 200,
+          "coarseY": 25,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 208,
+          "coarseY": 26,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 216,
+          "coarseY": 27,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 224,
+          "coarseY": 28,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 232,
+          "coarseY": 29,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        }
+      ],
+      "irq": 0
+    },
+    {
+      "frame": 400,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 480
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 119,
+          "y": 110,
+          "state": 7
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 489,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "enemies": [
+        {
+          "type": 98,
+          "state": 2,
+          "x": 96,
+          "y": 28
+        }
+      ],
+      "rows": [
+        {
+          "y": 0,
+          "coarseY": 0,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 8,
+          "coarseY": 1,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 16,
+          "coarseY": 2,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 24,
+          "coarseY": 3,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 32,
+          "coarseY": 4,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 40,
+          "coarseY": 5,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 48,
+          "coarseY": 6,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 56,
+          "coarseY": 7,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 64,
+          "coarseY": 8,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 72,
+          "coarseY": 9,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 80,
+          "coarseY": 10,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 88,
+          "coarseY": 11,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 96,
+          "coarseY": 12,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 104,
+          "coarseY": 13,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 112,
+          "coarseY": 14,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 120,
+          "coarseY": 15,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 128,
+          "coarseY": 16,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 136,
+          "coarseY": 17,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 144,
+          "coarseY": 18,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 152,
+          "coarseY": 19,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 160,
+          "coarseY": 20,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 168,
+          "coarseY": 21,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 176,
+          "coarseY": 22,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 184,
+          "coarseY": 23,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 192,
+          "coarseY": 24,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 200,
+          "coarseY": 25,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 208,
+          "coarseY": 26,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 216,
+          "coarseY": 27,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 224,
+          "coarseY": 28,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 232,
+          "coarseY": 29,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        }
+      ],
+      "irq": 0
+    },
+    {
+      "frame": 430,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 0,
+        "y": 557
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 115,
+          "y": 130,
+          "state": 7
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 389,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 64,
+      "p1Surface": 0,
+      "enemies": [],
+      "rows": [
+        {
+          "y": 8,
+          "coarseY": 10,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 16,
+          "coarseY": 11,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 24,
+          "coarseY": 12,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 32,
+          "coarseY": 13,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 40,
+          "coarseY": 14,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 48,
+          "coarseY": 15,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 56,
+          "coarseY": 16,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 64,
+          "coarseY": 17,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 72,
+          "coarseY": 18,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 80,
+          "coarseY": 19,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 88,
+          "coarseY": 20,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 96,
+          "coarseY": 21,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 104,
+          "coarseY": 22,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 112,
+          "coarseY": 23,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 120,
+          "coarseY": 24,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 128,
+          "coarseY": 25,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 136,
+          "coarseY": 26,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 144,
+          "coarseY": 27,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 152,
+          "coarseY": 28,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 160,
+          "coarseY": 29,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 168,
+          "coarseY": 0,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 176,
+          "coarseY": 1,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 184,
+          "coarseY": 2,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 192,
+          "coarseY": 3,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 200,
+          "coarseY": 4,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 208,
+          "coarseY": 5,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 216,
+          "coarseY": 6,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 224,
+          "coarseY": 7,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 232,
+          "coarseY": 8,
+          "fineY": 5,
+          "coarseX": 0,
+          "fineX": 0
+        }
+      ],
+      "irq": 0
+    },
+    {
+      "frame": 3434,
+      "stage": 1,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 2295,
+        "y": 336
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 118,
+          "y": 196,
+          "state": 2
+        },
+        {
+          "x": 119,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "enemies": [
+        {
+          "type": 3,
+          "state": 2,
+          "x": 154,
+          "y": 167
+        },
+        {
+          "type": 3,
+          "state": 2,
+          "x": 33,
+          "y": 151
+        },
+        {
+          "type": 2,
+          "state": 3,
+          "x": 177,
+          "y": 113
+        },
+        {
+          "type": 2,
+          "state": 3,
+          "x": 166,
+          "y": 124
+        },
+        {
+          "type": 2,
+          "state": 3,
+          "x": 139,
+          "y": 155
+        },
+        {
+          "type": 32,
+          "state": 4,
+          "x": 152,
+          "y": 160
+        },
+        {
+          "type": 2,
+          "state": 4,
+          "x": 139,
+          "y": 185
+        },
+        {
+          "type": 2,
+          "state": 3,
+          "x": 82,
+          "y": 208
+        },
+        {
+          "type": 9,
+          "state": 2,
+          "x": 144,
+          "y": 72
+        },
+        {
+          "type": 9,
+          "state": 2,
+          "x": 224,
+          "y": 72
+        },
+        {
+          "type": 2,
+          "state": 3,
+          "x": 139,
+          "y": 168
+        }
+      ],
+      "rows": [
+        {
+          "y": 0,
+          "coarseY": 12,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 8,
+          "coarseY": 13,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 16,
+          "coarseY": 14,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 24,
+          "coarseY": 15,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 32,
+          "coarseY": 16,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 40,
+          "coarseY": 17,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 48,
+          "coarseY": 18,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 56,
+          "coarseY": 19,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 64,
+          "coarseY": 20,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 72,
+          "coarseY": 21,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 80,
+          "coarseY": 22,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 88,
+          "coarseY": 23,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 96,
+          "coarseY": 24,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 104,
+          "coarseY": 25,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 112,
+          "coarseY": 26,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 120,
+          "coarseY": 27,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 128,
+          "coarseY": 28,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 136,
+          "coarseY": 29,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 144,
+          "coarseY": 0,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 152,
+          "coarseY": 1,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 160,
+          "coarseY": 2,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 168,
+          "coarseY": 3,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 176,
+          "coarseY": 4,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 184,
+          "coarseY": 5,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 192,
+          "coarseY": 6,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 200,
+          "coarseY": 7,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 208,
+          "coarseY": 8,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 216,
+          "coarseY": 9,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 224,
+          "coarseY": 10,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        },
+        {
+          "y": 232,
+          "coarseY": 11,
+          "fineY": 0,
+          "coarseX": 30,
+          "fineX": 7
+        }
+      ],
+      "irq": 0
+    },
+    {
+      "frame": 21600,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 143,
+        "y": 0
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 128,
+          "y": 106,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 128,
+      "p1Surface": 0,
+      "enemies": [
+        {
+          "type": 3,
+          "state": 2,
+          "x": 26,
+          "y": 167
+        },
+        {
+          "type": 3,
+          "state": 2,
+          "x": 48,
+          "y": 167
+        },
+        {
+          "type": 39,
+          "state": 2,
+          "x": 228,
+          "y": 176
+        }
+      ],
+      "rows": [
+        {
+          "y": 0,
+          "coarseY": 0,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 8,
+          "coarseY": 1,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 16,
+          "coarseY": 2,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 24,
+          "coarseY": 3,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 32,
+          "coarseY": 4,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 40,
+          "coarseY": 5,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 48,
+          "coarseY": 6,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 56,
+          "coarseY": 7,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 64,
+          "coarseY": 8,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 72,
+          "coarseY": 9,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 80,
+          "coarseY": 10,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 88,
+          "coarseY": 11,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 96,
+          "coarseY": 12,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 104,
+          "coarseY": 13,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 112,
+          "coarseY": 14,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 120,
+          "coarseY": 15,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 128,
+          "coarseY": 16,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 136,
+          "coarseY": 17,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 144,
+          "coarseY": 18,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 152,
+          "coarseY": 19,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 160,
+          "coarseY": 20,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 168,
+          "coarseY": 21,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 176,
+          "coarseY": 22,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 184,
+          "coarseY": 23,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 192,
+          "coarseY": 24,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 200,
+          "coarseY": 25,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 208,
+          "coarseY": 26,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 216,
+          "coarseY": 27,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 224,
+          "coarseY": 28,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        },
+        {
+          "y": 232,
+          "coarseY": 29,
+          "fineY": 0,
+          "coarseX": 17,
+          "fineX": 7
+        }
+      ],
+      "irq": 0
+    },
+    {
+      "frame": 22500,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 851,
+        "y": 0
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 128,
+          "y": 164,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [
+        {
+          "id": 2,
+          "kind": "grass-turret",
+          "x": 77,
+          "y": 160
+        }
+      ],
+      "occlusion": [
+        {
+          "slot": 13,
+          "type": 9,
+          "code": 37,
+          "hiddenPixels": 260,
+          "waterPixels": 0
+        }
+      ],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "enemies": [
+        {
+          "type": 3,
+          "state": 2,
+          "x": 65,
+          "y": 167
+        },
+        {
+          "type": 39,
+          "state": 4,
+          "x": 96,
+          "y": 176
+        },
+        {
+          "type": 2,
+          "state": 3,
+          "x": 41,
+          "y": 176
+        },
+        {
+          "type": 2,
+          "state": 3,
+          "x": 95,
+          "y": 178
+        },
+        {
+          "type": 2,
+          "state": 3,
+          "x": 41,
+          "y": 57
+        },
+        {
+          "type": 9,
+          "state": 2,
+          "x": 36,
+          "y": 56
+        }
+      ],
+      "rows": [
+        {
+          "y": 0,
+          "coarseY": 0,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 8,
+          "coarseY": 1,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 16,
+          "coarseY": 2,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 24,
+          "coarseY": 3,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 32,
+          "coarseY": 4,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 40,
+          "coarseY": 5,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 48,
+          "coarseY": 6,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 56,
+          "coarseY": 7,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 64,
+          "coarseY": 8,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 72,
+          "coarseY": 9,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 80,
+          "coarseY": 10,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 88,
+          "coarseY": 11,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 96,
+          "coarseY": 12,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 104,
+          "coarseY": 13,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 112,
+          "coarseY": 14,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 120,
+          "coarseY": 15,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 128,
+          "coarseY": 16,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 136,
+          "coarseY": 17,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 144,
+          "coarseY": 18,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 152,
+          "coarseY": 19,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 160,
+          "coarseY": 20,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 168,
+          "coarseY": 21,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 176,
+          "coarseY": 22,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 184,
+          "coarseY": 23,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 192,
+          "coarseY": 24,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 200,
+          "coarseY": 25,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 208,
+          "coarseY": 26,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 216,
+          "coarseY": 27,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 224,
+          "coarseY": 28,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        },
+        {
+          "y": 232,
+          "coarseY": 29,
+          "fineY": 0,
+          "coarseX": 10,
+          "fineX": 3
+        }
+      ],
+      "irq": 0
+    },
+    {
+      "frame": 28194,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4153,
+        "y": 0
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 212,
+          "y": 146,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "enemies": [
+        {
+          "type": 63,
+          "state": 2,
+          "x": 0,
+          "y": 72
+        }
+      ],
+      "rows": [
+        {
+          "y": 0,
+          "coarseY": 0,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 8,
+          "coarseY": 1,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 16,
+          "coarseY": 2,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 24,
+          "coarseY": 3,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 32,
+          "coarseY": 4,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 40,
+          "coarseY": 5,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 48,
+          "coarseY": 6,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 56,
+          "coarseY": 7,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 64,
+          "coarseY": 8,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 72,
+          "coarseY": 9,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 80,
+          "coarseY": 10,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 88,
+          "coarseY": 11,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 96,
+          "coarseY": 12,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 104,
+          "coarseY": 13,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 112,
+          "coarseY": 14,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 120,
+          "coarseY": 15,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 128,
+          "coarseY": 16,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 136,
+          "coarseY": 17,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 144,
+          "coarseY": 18,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 152,
+          "coarseY": 19,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 160,
+          "coarseY": 20,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 168,
+          "coarseY": 21,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 176,
+          "coarseY": 22,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 184,
+          "coarseY": 23,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 192,
+          "coarseY": 24,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 200,
+          "coarseY": 25,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 208,
+          "coarseY": 26,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 216,
+          "coarseY": 27,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 224,
+          "coarseY": 28,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        },
+        {
+          "y": 232,
+          "coarseY": 29,
+          "fineY": 0,
+          "coarseX": 7,
+          "fineX": 1
+        }
+      ],
+      "irq": 0
+    },
+    {
+      "frame": 29205,
+      "stage": 3,
+      "routine": 3,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4865,
+        "y": 185
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 236,
+          "y": 186,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 690,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "enemies": [
+        {
+          "type": 75,
+          "state": 7,
+          "x": 128,
+          "y": 79
+        }
+      ],
+      "rows": [
+        {
+          "y": 8,
+          "coarseY": 24,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 16,
+          "coarseY": 25,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 24,
+          "coarseY": 26,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 32,
+          "coarseY": 27,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 40,
+          "coarseY": 28,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 48,
+          "coarseY": 29,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 56,
+          "coarseY": 0,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 64,
+          "coarseY": 1,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 72,
+          "coarseY": 2,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 80,
+          "coarseY": 3,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 88,
+          "coarseY": 4,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 96,
+          "coarseY": 5,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 104,
+          "coarseY": 6,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 112,
+          "coarseY": 7,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 120,
+          "coarseY": 8,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 128,
+          "coarseY": 9,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 136,
+          "coarseY": 10,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 144,
+          "coarseY": 11,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 152,
+          "coarseY": 12,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 160,
+          "coarseY": 13,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 168,
+          "coarseY": 14,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 176,
+          "coarseY": 15,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 184,
+          "coarseY": 16,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 192,
+          "coarseY": 17,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 200,
+          "coarseY": 18,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 201,
+          "coarseY": 20,
+          "fineY": 2,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 208,
+          "coarseY": 21,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 216,
+          "coarseY": 22,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 224,
+          "coarseY": 23,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        },
+        {
+          "y": 232,
+          "coarseY": 24,
+          "fineY": 1,
+          "coarseX": 0,
+          "fineX": 1
+        }
+      ],
+      "irq": 8
+    },
+    {
+      "frame": 32785,
+      "stage": 3,
+      "routine": 4,
+      "gameRoutine": 4,
+      "readOnly": true,
+      "camera": {
+        "x": 4864,
+        "y": 0
+      },
+      "pieces": [],
+      "players": [
+        {
+          "x": 236,
+          "y": 149,
+          "state": 2
+        },
+        {
+          "x": 0,
+          "y": 240,
+          "state": 0
+        }
+      ],
+      "bossTiles": 0,
+      "props": [],
+      "occlusion": [],
+      "p1Jump": 0,
+      "p1Surface": 2,
+      "enemies": [],
+      "rows": [
+        {
+          "y": 0,
+          "coarseY": 0,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 8,
+          "coarseY": 1,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 16,
+          "coarseY": 2,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 24,
+          "coarseY": 3,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 32,
+          "coarseY": 4,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 40,
+          "coarseY": 5,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 48,
+          "coarseY": 6,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 56,
+          "coarseY": 7,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 64,
+          "coarseY": 8,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 72,
+          "coarseY": 9,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 80,
+          "coarseY": 10,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 88,
+          "coarseY": 11,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 96,
+          "coarseY": 12,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 104,
+          "coarseY": 13,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 112,
+          "coarseY": 14,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 120,
+          "coarseY": 15,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 128,
+          "coarseY": 16,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 136,
+          "coarseY": 17,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 144,
+          "coarseY": 18,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 152,
+          "coarseY": 19,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 160,
+          "coarseY": 20,
+          "fineY": 0,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 164,
+          "coarseY": 20,
+          "fineY": 2,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 168,
+          "coarseY": 20,
+          "fineY": 6,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 176,
+          "coarseY": 21,
+          "fineY": 6,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 184,
+          "coarseY": 22,
+          "fineY": 6,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 192,
+          "coarseY": 23,
+          "fineY": 6,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 200,
+          "coarseY": 24,
+          "fineY": 6,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 208,
+          "coarseY": 25,
+          "fineY": 6,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 216,
+          "coarseY": 26,
+          "fineY": 6,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 224,
+          "coarseY": 27,
+          "fineY": 6,
+          "coarseX": 0,
+          "fineX": 0
+        },
+        {
+          "y": 232,
+          "coarseY": 28,
+          "fineY": 6,
+          "coarseX": 0,
+          "fineX": 0
+        }
+      ],
+      "irq": 8
+    }
+  ],
+  "errors": [],
+  "serverClosed": true
+}

@@ -1,0 +1,55 @@
+{
+  "scope": "Real renderer replay segments; no RAM/state writes. Stage3 also includes actual right/fire input without jump, proving swimming.",
+  "width": 960,
+  "height": 896,
+  "fps": 60,
+  "results": [
+    {
+      "start": 150,
+      "end": 650,
+      "stage": 1,
+      "artDirection": "stage1-original-material",
+      "elapsed": 13176.20000000298
+    },
+    {
+      "start": 700,
+      "end": 1100,
+      "stage": 1,
+      "artDirection": "stage1-original-material",
+      "elapsed": 10955.79999999702
+    },
+    {
+      "start": 1350,
+      "end": 1700,
+      "stage": 1,
+      "artDirection": "stage1-original-material",
+      "elapsed": 9279.70000000298
+    },
+    {
+      "start": 3000,
+      "end": 3500,
+      "stage": 1,
+      "artDirection": "stage1-original-material",
+      "elapsed": 12071.09999999404
+    },
+    {
+      "start": 9200,
+      "end": 9750,
+      "stage": 1,
+      "artDirection": "stage1-original-material",
+      "elapsed": 12670.699999988079
+    },
+    {
+      "start": 11300,
+      "end": 12120,
+      "stage": 1,
+      "artDirection": "stage1-original-material",
+      "elapsed": 14558.79999999702
+    }
+  ],
+  "errors": [],
+  "serverClosed": true,
+  "output": "stage1-review.mp4",
+  "presentation": "60fps container; headless capture wallclock corrected to actual simulation duration, no invented animation frames.",
+  "durationSeconds": 52
+}

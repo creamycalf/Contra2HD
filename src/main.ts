@@ -100,9 +100,9 @@ async function boot(count:1|2){
  if(!ready||booting)return;booting=true;players=count;running=false;paused=false;release();start.disabled=start2.disabled=true;
  const muted=nes.muted;nes.muted=true;nes.loadRomBuffer(rom);nes.nativeScene.verified=verified;stageEnter.disabled=true;
  try{
-  const menu=new NativeMenuDriver(count),assist=new TrialAssist(Number(stageSelect.value));let frames=0;
+  const menu=new NativeMenuDriver(count,Number(stageSelect.value)===1),assist=new TrialAssist(Number(stageSelect.value));let frames=0;
   for(let i=0;i<(verified?2000:45);i++){
-   if(verified){assist.beforeFrame(nes.getRam());const next=menu.next(nes.getRam());nes.buttonUp(1,'START');nes.buttonUp(1,'SELECT');if(next.done){assist.finish(nes.getRam(),count);break;}if(next.button)nes.buttonDown(1,next.button);}
+   if(verified){assist.beforeFrame(nes.getRam());const next=menu.next(nes.getRam());nes.buttonUp(1,'START');nes.buttonUp(1,'SELECT');if(next.done){assist.finish(nes.getRam(),count);if(Number(stageSelect.value)===1){nes.stepFrame();frames++;}break;}if(next.button)nes.buttonDown(1,next.button);}
    nes.stepFrame();
    frames++;
    if(i%130===0){status.textContent='正在进入'+(count===2?'双人':'单人')+'游戏…';await new Promise<void>(r=>requestAnimationFrame(()=>r()));}

@@ -1,0 +1,28 @@
+{
+  "1": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "r_frame_rate": "60/1"
+      }
+    ],
+    "format": {
+      "duration": "72.633333",
+      "size": "13311806"
+    }
+  },
+  "3": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "r_frame_rate": "60/1"
+      }
+    ],
+    "format": {
+      "duration": "87.900000",
+      "size": "21756854"
+    }
+  }
+}
