@@ -98,7 +98,7 @@ class NativeBossBodyRenderer {
   const repeatRows=pack.repeatBottomRows||0,bodyImage=this.images.get(pack.wholeFrames?frame.frame:0)!;
   for(let row=0;row<repeatRows;row++)c.drawImage(bodyImage,0,bodyImage.height*(frame.rows-1)/frame.rows,bodyImage.width,bodyImage.height/frame.rows,origin.x,origin.y+(frame.rows+row)*8,frame.columns*8,8);
   // The hull is constant; only the authored rotor regions switch frames.
-  if(pack.rotorRegions?.length){c.save();c.beginPath();for(const r of pack.rotorRegions)c.rect(origin.x+r.x,origin.y+r.y,r.width,r.height);c.clip();c.setTransform(1,0,0,1,0,0);if(pack.stage===6)backdrop();else{c.fillStyle='#080c14';c.fillRect(0,0,width,height);depth.renderBackdrop(c,core,width,height);}c.scale(width/256,height/240);c.drawImage(this.images.get(frame.frame)!,origin.x,origin.y,frame.columns*8,frame.rows*8);c.restore();}
+  if(pack.rotorRegions?.length){c.save();c.beginPath();for(const r of pack.rotorRegions)c.rect(origin.x+r.x,origin.y+r.y,r.width,r.height);c.clip();c.setTransform(1,0,0,1,0,0);if(pack.stage===1||pack.stage===6)backdrop();else{c.fillStyle='#080c14';c.fillRect(0,0,width,height);depth.renderBackdrop(c,core,width,height);}c.scale(width/256,height/240);c.drawImage(this.images.get(frame.frame)!,origin.x,origin.y,frame.columns*8,frame.rows*8);c.restore();}
   const mark=(x:number,y:number)=>{for(let yy=Math.max(8,y);yy<Math.min(232,y+8);yy++)for(let xx=Math.max(8,x);xx<Math.min(248,x+8);xx++){const i=yy*256+xx;if(!core.presentation.spriteVisible[i])mask[i*4+3]=255;}this.matchedTiles++;};
   // Floor permission comes from each displayed scanline's CHR and palette.
   // The finite arena plane never masks players, projectiles or unknown terrain.

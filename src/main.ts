@@ -25,12 +25,12 @@ function present(){
  const bounds=canvas.getBoundingClientRect(),density=Math.min(2,window.devicePixelRatio||1),height=Math.max(480,Math.round(bounds.height*density)),width=Math.round(height*displayAspect);
  if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;}
  const size=nativeRenderResolution(height*256/240,height,1);if(nativeCanvas.width!==size.width||nativeCanvas.height!==size.height){nativeCanvas.width=size.width;nativeCanvas.height=size.height;}
- const active=nes.nativeScene.scene;const overlay=active?.stage!==2&&renderer.artPreviewEnabled&&renderer.mode==='hd'&&!!active&&active.gameRoutine===4&&[3,4].includes(active.levelRoutine)&&active.stage!==4;
+ const active=nes.nativeScene.scene;const overlay=![0,2].includes(active?.stage??-1)&&renderer.artPreviewEnabled&&renderer.mode==='hd'&&!!active&&active.gameRoutine===4&&[3,4].includes(active.levelRoutine)&&active.stage!==4;
  const wideFill=stage3WideFill&&active?.stage===2&&renderer.mode==='hd'&&active.gameRoutine===4&&[3,4].includes(active.levelRoutine);
  renderer.stage3ActorWidthScale=wideFill?(height*240/224)/width:1;
  renderer.render(overlay);const c=canvas.getContext('2d')!;c.fillStyle='#07141c';c.fillRect(0,0,width,height);
  const p=renderer.previewForStage((nes.nativeScene.scene?.stage??0)+1);
- if(nes.nativeScene.scene?.stage!==2&&renderer.mode!=='classic'&&p?.enabled&&p.ready&&nes.nativeScene.scene?.gameRoutine===4)p.renderWideBackdrop(c,nes,width,height);
+ if(![0,2].includes(nes.nativeScene.scene?.stage??-1)&&renderer.mode!=='classic'&&p?.enabled&&p.ready&&nes.nativeScene.scene?.gameRoutine===4)p.renderWideBackdrop(c,nes,width,height);
  const centralWidth=wideFill?width:height*240/224;c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
  if(nes.nativeScene.scene?.gameRoutine===4&&[3,4].includes(nes.nativeScene.scene.levelRoutine))c.drawImage(nativeCanvas,nativeCanvas.width*8/256,nativeCanvas.height*8/240,nativeCanvas.width*240/256,nativeCanvas.height*224/240,(width-centralWidth)/2,0,centralWidth,height);
  else c.drawImage(nativeCanvas,(width-height*256/240)/2,0,height*256/240,height);

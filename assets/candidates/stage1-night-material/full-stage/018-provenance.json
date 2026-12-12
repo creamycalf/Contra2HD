@@ -1,0 +1,13 @@
+{
+  "screen": 18,
+  "source": "assets/candidates/stage1-night-material/exit-source.png",
+  "tool": "built-in imagegen",
+  "density": 5.4,
+  "rect": {
+    "x": 3290,
+    "y": 232,
+    "w": 240,
+    "h": 224
+  },
+  "reference": "exit-original-guide.png (original replay, frame12000); all actors removed"
+}

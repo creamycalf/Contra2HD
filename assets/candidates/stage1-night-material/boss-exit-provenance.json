@@ -1,0 +1,18 @@
+{
+  "bossSource": "boss-arena-source.png",
+  "exitSource": "exit-source.png",
+  "tool": "built-in imagegen",
+  "sourceDensity": 5.4,
+  "bossFloorCamera": {
+    "x": 3072,
+    "y": 224
+  },
+  "irq": "bank-f irq_handler_01_00 PPUADDR $2240, X scroll 0; observed first ground row y163/coarseY18/fineY2",
+  "registration": "Global vertical scale .928 and translation 23.6 native pixels; no mesh. Foreground ownership retained from ROM.",
+  "exitRect": {
+    "x": 3290,
+    "y": 232,
+    "w": 240,
+    "h": 224
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "scope": "Full stage1 power-on input replay: intro, all terrain, helicopter boss, explosion, exit. Real renderer, no RAM/state writes, silent capture.",
+  "width": 960,
+  "height": 896,
+  "fps": 30,
+  "results": [
+    {
+      "start": 300,
+      "end": 12120,
+      "stage": 1,
+      "artDirection": "stage1-original-material",
+      "elapsed": 197000.1000000015
+    }
+  ],
+  "errors": [],
+  "serverClosed": true,
+  "output": "stage1-remaster-complete.mp4",
+  "shortOutput": "stage1-remaster-complete-review.mp4",
+  "reviewFrames": [
+    8,
+    18,
+    34,
+    51,
+    150,
+    180,
+    188,
+    196
+  ]
+}

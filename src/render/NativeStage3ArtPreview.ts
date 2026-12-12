@@ -28,6 +28,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private gradeCache=new WeakMap<HTMLCanvasElement,Map<string,HTMLCanvasElement>>();
  private waterMasks=new Map<string,Uint8ClampedArray>();
  private nightLighting=false;
+ private stage1Material=false;
+ private stage1BossFar:HTMLImageElement|null=null;
  private quakePieces:QuakePiece[]=[];
  private confirmedQuake=new Map<number,QuakeState>();private quakeFrame=-1;
  private ruptureDebris=new NativeQuakeDebris(48,1.5);
@@ -50,6 +52,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    if(!response.ok)throw Error('第3关预览清单加载失败');
    const manifest=await response.json();
    this.nightLighting=this.stage===3&&manifest.artDirection==='stage3-night-reference';
+   this.stage1Material=this.stage===1&&manifest.artDirection==='stage1-original-material';
+   if(this.stage1Material&&manifest.bossArena?.far){const im=new Image();im.src=manifest.bossArena.far;await im.decode();this.stage1BossFar=im;}
    if(manifest.wideUnderlay){const image=new Image();image.src=manifest.wideUnderlay;await image.decode();this.wideUnderlay=image;}
    this.atlas=await Promise.all((manifest.seamAtlas?.tiles||[]).map(async(t:{rect:Rect;image:string})=>{const image=new Image();image.src=t.image;await image.decode();return{rect:t.rect,image};}));
    if(!this.allowUnreviewedForAudit&&manifest.audit!==17&&manifest.styleReview?.status!=='passed')throw Error('本关画稿尚未通过整关风格检查，继续使用旧图');
@@ -110,7 +114,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   ctx.beginPath();ctx.rect(8,8,240,224);ctx.clip();
   if(clip){ctx.beginPath();ctx.rect(clip.x,clip.y,clip.w,clip.h);ctx.clip();}
   ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
-  if(this.atlas.length){if(!this.drawFortressGround(ctx,core)){this.drawAtlas(ctx,cx,cy,256,240);this.drawForestFoundation(ctx);this.drawNativeCollapse(ctx,core);}ctx.restore();return;}
+  if(this.atlas.length){if(!this.drawHelicopterGround(ctx,core)&&!this.drawFortressGround(ctx,core)){this.drawAtlas(ctx,cx,cy,256,240);this.drawForestFoundation(ctx);this.drawNativeCollapse(ctx,core);}ctx.restore();return;}
   // The legacy presentation beneath remains only where an individual screen
   // was explicitly returned to old art. Do not reject the whole level.
   const clipKey=`${cx}:${cy}`;
@@ -194,6 +198,23 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   }
   for(const state of states)if(this.ruptureDebris.draw(ctx,state,core.nativeScene.atmosphereFrame,cx,cy,256,240))this.quakeDiagnostics.debris++;
  }
+ /** The helicopter scrolls independently above the IRQ split. bank-f writes
+  * PPUADDR $2240 and horizontal scroll zero for the fixed rooftop below it.
+  * Sample that actual displayed row; never move the arena with the aircraft. */
+ private drawHelicopterGround(ctx:CanvasRenderingContext2D,core:NesCore):boolean{
+  if(!this.stage1Material||!this.stage1BossFar||core.nativeScene.ram[0x50]!==0||core.nativeScene.ram[0x27]!==1)return false;
+  ctx.drawImage(this.stage1BossFar,8,8,240,224);
+  const rows=core.nativeBackground.rows;
+  for(let y=9;y<232;y++){
+   const row=rows[y],previous=rows[y-1];
+   if(!row||!previous||row.coarseY!==18||row.coarseY*8+row.fineY===(previous.coarseY*8+previous.fineY+1)%240)continue;
+   ctx.save();ctx.beginPath();ctx.rect(8,y+8,240,224-y);ctx.clip();
+   // Native IRQ starts at tile row18 (world Y384), with the PPU fine-Y
+   // latency observed on this frame. The observer records the pre-fetch fine-Y phase.
+   this.drawAtlas(ctx,3072,384+row.fineY-y,256,240);ctx.restore();break;
+  }
+  return true;
+ }
  private drawFortressGround(ctx:CanvasRenderingContext2D,core:NesCore):boolean{
   if(!this.nightLighting||core.nativeScene.ram[0x61]!==2||![7,8].includes(core.nativeScene.ram[0x27]))return false;
   const p=this.pieces.find(p=>p.id==='screen-025');if(!p)return false;
@@ -266,11 +287,11 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   let cache=this.gradeCache.get(image);if(!cache){cache=new Map();this.gradeCache.set(image,cache);}const old=cache.get(piece.id);if(old)return old;
   const canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const c=canvas.getContext('2d',{willReadFrequently:true})!;c.drawImage(image,0,0);
   const pixels=c.getImageData(0,0,canvas.width,canvas.height),d=pixels.data,original=new Uint8ClampedArray(d),ambient=piece.ambient;
-  const mean=ambient.rgb.reduce((a,b)=>a+b,0)/3||1,tint=ambient.rgb.map(v=>Math.max(.84,Math.min(1.13,v/mean))),gain=(this.nightLighting?1.12:.82)+Math.min(.29,ambient.luma/255*.7),radius=Math.max(1,Math.round(canvas.height/Math.max(1,nativeHeight)*.65));
+  const mean=ambient.rgb.reduce((a,b)=>a+b,0)/3||1,tint=ambient.rgb.map(v=>Math.max(.84,Math.min(1.13,v/mean))),gain=((this.nightLighting||this.stage1Material)?1.12:.82)+Math.min(.29,ambient.luma/255*.7),radius=Math.max(1,Math.round(canvas.height/Math.max(1,nativeHeight)*.65));
   const alpha=(x:number,y:number)=>x<0||y<0||x>=canvas.width||y>=canvas.height?0:original[(y*canvas.width+x)*4+3]/255;
   for(let y=0;y<canvas.height;y++)for(let x=0;x<canvas.width;x++){const k=(y*canvas.width+x)*4;if(!d[k+3])continue;
    const nx=alpha(x-radius,y)-alpha(x+radius,y),ny=alpha(x,y-radius)-alpha(x,y+radius),rim=Math.max(0,nx*ambient.lightX*.6-ny*.8);
-   for(let ch=0;ch<3;ch++)d[k+ch]=Math.max(0,Math.min(255,((Math.pow(original[k+ch]/255,this.nightLighting ? .86 : .91)*255-96)*1.08+96)*tint[ch]*gain+rim*[32,37,25][ch]));
+   for(let ch=0;ch<3;ch++)d[k+ch]=Math.max(0,Math.min(255,((Math.pow(original[k+ch]/255,(this.nightLighting||this.stage1Material) ? .86 : .91)*255-96)*1.08+96)*tint[ch]*gain+rim*[32,37,25][ch]));
   }
   c.putImageData(pixels,0,0);cache.set(piece.id,canvas);return canvas;
  }

@@ -1,0 +1,13 @@
+{
+  "state": {
+    "stage": "1",
+    "frame": "467",
+    "buttons": [
+      "新图：已开启（八关）"
+    ]
+  },
+  "artDirection": "stage1-original-material",
+  "screens": 20,
+  "errors": [],
+  "serverClosed": true
+}

@@ -1,0 +1,592 @@
+{
+  "stage": 1,
+  "audit": 26,
+  "enabled": true,
+  "coordinateSpace": "native-camera",
+  "parallaxRatio": 0,
+  "maxParallaxNativePixels": 0,
+  "styleReview": {
+    "status": "passed",
+    "scope": "Original palette and material direction; precise per-pose foot geometry remains a review item."
+  },
+  "baseSource": "assets\\candidates\\rom-foreground\\stage-1\\audit23-world-final.png",
+  "trialReview": {
+    "status": "playable-trial",
+    "exactGeometryAcceptance": false
+  },
+  "screens": [
+    {
+      "id": "screen-000",
+      "rect": {
+        "x": 8,
+        "y": 488,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-000-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-000-near.png",
+      "sourceFrame": 305,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-001",
+      "rect": {
+        "x": 38,
+        "y": 688,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-001-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-001-near.png",
+      "sourceFrame": 481,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-002",
+      "rect": {
+        "x": 230,
+        "y": 718,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-002-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-002-near.png",
+      "sourceFrame": 673,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-003",
+      "rect": {
+        "x": 422,
+        "y": 718,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-003-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-003-near.png",
+      "sourceFrame": 865,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-004",
+      "rect": {
+        "x": 614,
+        "y": 718,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-004-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-004-near.png",
+      "sourceFrame": 1057,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-005",
+      "rect": {
+        "x": 806,
+        "y": 684,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-005-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-005-near.png",
+      "sourceFrame": 1249,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-006",
+      "rect": {
+        "x": 1008,
+        "y": 584,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-006-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-006-near.png",
+      "sourceFrame": 1505,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-007",
+      "rect": {
+        "x": 1200,
+        "y": 584,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-007-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-007-near.png",
+      "sourceFrame": 1697,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-008",
+      "rect": {
+        "x": 1402,
+        "y": 521,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-008-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-008-near.png",
+      "sourceFrame": 1905,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-009",
+      "rect": {
+        "x": 1606,
+        "y": 472,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-009-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-009-near.png",
+      "sourceFrame": 2161,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-010",
+      "rect": {
+        "x": 1798,
+        "y": 458,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-010-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-010-near.png",
+      "sourceFrame": 2433,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-011",
+      "rect": {
+        "x": 1991,
+        "y": 392,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-011-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-011-near.png",
+      "sourceFrame": 2657,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-012",
+      "rect": {
+        "x": 2183,
+        "y": 344,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-012-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-012-near.png",
+      "sourceFrame": 2849,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-013",
+      "rect": {
+        "x": 2386,
+        "y": 344,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-013-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-013-near.png",
+      "sourceFrame": 7537,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-014",
+      "rect": {
+        "x": 2590,
+        "y": 318,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-014-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-014-near.png",
+      "sourceFrame": 7761,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-015",
+      "rect": {
+        "x": 2791,
+        "y": 233,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-015-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-015-near.png",
+      "sourceFrame": 7969,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-016",
+      "rect": {
+        "x": 2991,
+        "y": 232,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-016-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-016-near.png",
+      "sourceFrame": 8337,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-017",
+      "rect": {
+        "x": 3071,
+        "y": 232,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-017-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-017-near.png",
+      "sourceFrame": 8737,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-018",
+      "rect": {
+        "x": 3290,
+        "y": 232,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-018-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-018-near.png",
+      "sourceFrame": 12000,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    },
+    {
+      "id": "screen-019",
+      "rect": {
+        "x": 3334,
+        "y": 232,
+        "w": 240,
+        "h": 224
+      },
+      "far": "/hdpack/scenes/stage-1-material-remaster/screen-019-far.png",
+      "near": "/hdpack/scenes/stage-1-material-remaster/screen-019-near.png",
+      "sourceFrame": 12120,
+      "mandatoryChecksPassed": false,
+      "animationReady": false
+    }
+  ],
+  "seamAtlas": {
+    "density": 5,
+    "tiles": [
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-0-0.png",
+        "rect": {
+          "x": -120.0,
+          "y": 120.0,
+          "w": 410.0,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-2048-0.png",
+        "rect": {
+          "x": 289.2,
+          "y": 120.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-4096-0.png",
+        "rect": {
+          "x": 698.8,
+          "y": 120.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-6144-0.png",
+        "rect": {
+          "x": 1108.4,
+          "y": 120.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-8192-0.png",
+        "rect": {
+          "x": 1518.0,
+          "y": 120.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-10240-0.png",
+        "rect": {
+          "x": 1927.6,
+          "y": 120.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-12288-0.png",
+        "rect": {
+          "x": 2337.2,
+          "y": 120.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-14336-0.png",
+        "rect": {
+          "x": 2746.8,
+          "y": 120.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-16384-0.png",
+        "rect": {
+          "x": 3156.4,
+          "y": 120.0,
+          "w": 410.4,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-18432-0.png",
+        "rect": {
+          "x": 3566.0,
+          "y": 120.0,
+          "w": 8.0,
+          "h": 410.0
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-0-2048.png",
+        "rect": {
+          "x": -120.0,
+          "y": 529.2,
+          "w": 410.0,
+          "h": 410.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-2048-2048.png",
+        "rect": {
+          "x": 289.2,
+          "y": 529.2,
+          "w": 410.4,
+          "h": 410.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-4096-2048.png",
+        "rect": {
+          "x": 698.8,
+          "y": 529.2,
+          "w": 410.4,
+          "h": 410.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-6144-2048.png",
+        "rect": {
+          "x": 1108.4,
+          "y": 529.2,
+          "w": 410.4,
+          "h": 410.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-8192-2048.png",
+        "rect": {
+          "x": 1518.0,
+          "y": 529.2,
+          "w": 410.4,
+          "h": 410.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-10240-2048.png",
+        "rect": {
+          "x": 1927.6,
+          "y": 529.2,
+          "w": 410.4,
+          "h": 410.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-12288-2048.png",
+        "rect": {
+          "x": 2337.2,
+          "y": 529.2,
+          "w": 410.4,
+          "h": 410.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-14336-2048.png",
+        "rect": {
+          "x": 2746.8,
+          "y": 529.2,
+          "w": 410.4,
+          "h": 410.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-16384-2048.png",
+        "rect": {
+          "x": 3156.4,
+          "y": 529.2,
+          "w": 410.4,
+          "h": 410.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-18432-2048.png",
+        "rect": {
+          "x": 3566.0,
+          "y": 529.2,
+          "w": 8.0,
+          "h": 410.4
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-0-4096.png",
+        "rect": {
+          "x": -120.0,
+          "y": 938.8,
+          "w": 410.0,
+          "h": 115.2
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-2048-4096.png",
+        "rect": {
+          "x": 289.2,
+          "y": 938.8,
+          "w": 410.4,
+          "h": 115.2
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-4096-4096.png",
+        "rect": {
+          "x": 698.8,
+          "y": 938.8,
+          "w": 410.4,
+          "h": 115.2
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-6144-4096.png",
+        "rect": {
+          "x": 1108.4,
+          "y": 938.8,
+          "w": 410.4,
+          "h": 115.2
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-8192-4096.png",
+        "rect": {
+          "x": 1518.0,
+          "y": 938.8,
+          "w": 410.4,
+          "h": 115.2
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-10240-4096.png",
+        "rect": {
+          "x": 1927.6,
+          "y": 938.8,
+          "w": 410.4,
+          "h": 115.2
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-12288-4096.png",
+        "rect": {
+          "x": 2337.2,
+          "y": 938.8,
+          "w": 410.4,
+          "h": 115.2
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-14336-4096.png",
+        "rect": {
+          "x": 2746.8,
+          "y": 938.8,
+          "w": 410.4,
+          "h": 115.2
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-16384-4096.png",
+        "rect": {
+          "x": 3156.4,
+          "y": 938.8,
+          "w": 410.4,
+          "h": 115.2
+        }
+      },
+      {
+        "image": "/hdpack/scenes/stage-1-material-remaster/world/tile-18432-4096.png",
+        "rect": {
+          "x": 3566.0,
+          "y": 938.8,
+          "w": 8.0,
+          "h": 115.2
+        }
+      }
+    ],
+    "coverage": {
+      "x": -120,
+      "y": 120,
+      "w": 3694,
+      "h": 934
+    }
+  },
+  "bossArena": {
+    "far": "/hdpack/scenes/stage-1-material-remaster/boss-far.png",
+    "camera": {
+      "x": 3072,
+      "y": 224
+    }
+  },
+  "artDirection": "stage1-original-material",
+  "visualVerification": {
+    "status": "installed-playable-review"
+  },
+  "baseSourceRole": "Existing HD undersides only in unsampled tails below actual native foreground. Old sky and annotation trails are excluded."
+}

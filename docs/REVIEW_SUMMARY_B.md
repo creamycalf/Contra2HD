@@ -1,3 +1,23 @@
+# 第1关整关高清重制：已安装，可玩审看（2026-12-12）
+
+本节为当前交付，下方保留历史记录。正常关卡000～017及击败Boss后的018/019出口视口，共20屏已接入本地试玩。按原版浅色混凝土、红钢架、银管和黑紫夜空重绘，增加粗糙石材、磨损金属和远处厂房、烟囱、起重机。透明近景与独立远景采用同一世界坐标，20屏叠合与登记整图一致。
+
+[打开本地试玩](http://127.0.0.1:5178)，选第1关后开始；新图默认开启，可用“FC 原版／高清画面”比较。[快速实机录像（约54秒，无声）](../assets/candidates/stage1-night-material/stage1-remaster-complete-review.mp4) · [完整实机录像（约3分17秒，无声）](../assets/candidates/stage1-night-material/stage1-remaster-complete.mp4)。录像来自原版开机输入回放，覆盖开场、厂区、斜坡、坑道、直升机Boss及爆炸、进入出口。
+
+![原版／此前接入版本／本次高清重制](../assets/candidates/stage1-night-material/installed-original-old-new.jpg)
+
+![第一关带敌人实际游戏画面](../assets/candidates/stage1-night-material/game-673-occlusion.png)
+
+![Boss战与独立固定地面](../assets/candidates/stage1-night-material/game-9500-occlusion.png)
+
+本轮修正：第1关使用完整场景合成；角色与场景共用原版坐标，站立脚底重新对齐；直升机Boss的独立卷轴和固定坑底按真实IRQ扫描行分别绘制，旋翼透明区不再露出旧日景；补齐两屏出口及地面下沿；清掉画进场景的白线、紫色残影和空中横条。
+
+核查：类型检查、本地网页构建、30处原版输入回放和启动页面均通过，页面错误0，截图渲染前后模拟器状态一致。近景发布密度5／原生像素；20屏分层叠合逐像素一致。完整美术终验尚未通过：20项门禁为needs-evidence，缺独立可见落脚分割及用户配色认可，不宣称所有动作落脚误差均≤1像素。未采样的地面下沿保留原有高清材质，侧边未扩画，视差未启用。
+
+[全关缩览](../assets/candidates/stage1-night-material/full-stage-contact.jpg) · [最终录像抽帧](../assets/candidates/stage1-night-material/complete-video-review-contact.jpg) · [核查记录](../assets/candidates/stage1-night-material/delivery-evidence.json)。第3关沿用本轮之前的修复成果，其他关素材未改；gemini-stage1-audit23旧批次原样保留、未接入。未推送、未打正式包，未删除或移动文件，图片与录像仅留本地。
+
+---
+
 # 第1关厂区远景与分层候选
 
 001保留浅色墙、红钢架与银管，钢架后分出黑紫天空、远城轮廓、烟囱、起重机和仓库。透明近景叠独立远景后的效果见下图。

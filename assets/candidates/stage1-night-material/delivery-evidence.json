@@ -1,0 +1,195 @@
+{
+  "stage": 1,
+  "status": "installed-playable-review",
+  "screens": 20,
+  "normalScreens": 18,
+  "exitScreens": 2,
+  "atlasTiles": 30,
+  "layerChecks": [
+    {
+      "screen": 0,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 1,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 2,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 3,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 4,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 5,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 6,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 7,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 8,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 9,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 10,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 11,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 12,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 13,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 14,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 15,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 16,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 17,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 18,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    },
+    {
+      "screen": 19,
+      "dimensions": [
+        1200,
+        1120
+      ],
+      "layerCompositeExact": true
+    }
+  ],
+  "runtimeCaptures": 30,
+  "pageErrors": [],
+  "allRenderCallsReadOnly": true,
+  "bossIrq": "Displayed coarseY18 discontinuity controls fixed camera ground; helicopters keep independent scroll",
+  "sourceGate": "output/art-gate-stage1-material-complete/report.json:20 needs-evidence,0 hard failures; independent per-pose landing segmentation and user palette approval remain pending",
+  "fallback": "Existing HD ground undersides remain only in unsampled tails below native foreground; original old sky and annotations excluded",
+  "protectedBatch": "public/hdpack/gemini-stage1-audit23 unchanged and not referenced by active stage1 manifest",
+  "noPush": true,
+  "noOfficialPackage": true,
+  "mediaLocalOnly": true,
+  "video": "stage1-remaster-complete.mp4",
+  "shortVideo": "stage1-remaster-complete-review.mp4",
+  "builtUi": {
+    "state": {
+      "stage": "1",
+      "frame": "467",
+      "buttons": [
+        "\u65b0\u56fe\uff1a\u5df2\u5f00\u542f\uff08\u516b\u5173\uff09"
+      ]
+    },
+    "artDirection": "stage1-original-material",
+    "screens": 20,
+    "errors": [],
+    "serverClosed": true
+  }
+}

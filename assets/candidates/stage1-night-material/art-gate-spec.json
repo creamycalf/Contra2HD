@@ -1,0 +1,204 @@
+{
+  "assets": [
+    {
+      "id": "stage1-000",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\000-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": false
+    },
+    {
+      "id": "stage1-001",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\001-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-002",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\002-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-003",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\003-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-004",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\004-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-005",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\005-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-006",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\006-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-007",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\007-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-008",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\008-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-009",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\009-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-010",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\010-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-011",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\011-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-012",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\012-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-013",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\013-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-014",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\014-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-015",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\015-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-016",
+      "image": "assets\\candidates\\stage1-night-material\\full-stage\\016-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-017",
+      "image": "assets\\candidates\\stage1-night-material\\boss-arena-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-018",
+      "image": "assets\\candidates\\stage1-night-material\\exit-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    },
+    {
+      "id": "stage1-019",
+      "image": "assets\\candidates\\stage1-night-material\\exit-last-source.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": true
+    }
+  ]
+}

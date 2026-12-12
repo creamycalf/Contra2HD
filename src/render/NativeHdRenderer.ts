@@ -161,17 +161,19 @@ export class NativeHdRenderer {
    if(this.mode==='hd')this.fade.capture(this.canvas,this.core);
   }
   c.scale(w/256,h/240);c.beginPath();c.rect(8,8,240,224);c.clip();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
+  const actorPreview=this.previewForStage(s.stage+1);
   for(const actor of this.core.presentation.replaced){const art=this.selected.get(actor);if(!art)continue;let b=art.bounds;
+   if(s.stage===0&&this.artPreviewEnabled&&this.previewForStage(1)?.ready&&actor.kind==='player'&&actor.surface!==0&&actor.surface!==4&&this.core.nativeScene.ram[0xae+actor.slot]===0)b={...b,y:20-b.height};
    const compact=actor.kind!=='player'&&this.compactCodes.has(actor.code);
    c.save();
-   if(this.stage3Preview.enabled&&this.stage3Preview.ready&&s.stage===2){
+   if([0,2].includes(s.stage)&&actorPreview?.enabled&&actorPreview.ready){
     const sprite=(actor.kind==='player'?this.core.presentation.catalog?.players:this.core.presentation.catalog?.sprites)?.find(v=>v.code===actor.code);
     if(sprite){const tiles=this.core.presentation.partialTiles.get(actor)||actorTiles(actor,sprite);
      // Align a background-priority body with its actual native tile footprint;
      // the old approximate art bounds can otherwise lower its head into leaves.
      if(actor.kind==='enemy'&&tiles.some(t=>t.attr&0x20)&&![55,56,57].includes(actor.code))b=sprite.bounds;
      if(actor.kind==='player'&&actor.surface===2&&this.core.nativeScene.ram[0xae+actor.slot]===0)b={...b,y:20-b.height};
-     this.stage3Preview.clipBehindBackground(c,this.core,actor,tiles);
+     actorPreview.clipBehindBackground(c,this.core,actor,tiles);
      // Water poses include native ripple tiles below the body origin.
      // Do not stretch a painted torso down into that ripple footprint.
      if(actor.kind==='player'&&actor.surface===4&&actor.code!==29){c.beginPath();c.rect(8,8,240,Math.max(0,actor.y+1-8));c.clip();}
@@ -185,7 +187,7 @@ export class NativeHdRenderer {
    // Native player vertical flips are encoded in the metasprite frame itself.
    let image=this.plasmaEnabled&&art.electricImage?art.electricImage:this.combatReadability?((actor.kind==='projectile'?art.laserImage:undefined)||art.readableImage||art.image):art.image;
    const specialEffect=image===art.laserImage||image===art.electricImage;
-   if(actor.kind==='enemy'&&this.stage3Preview.enabled&&this.stage3Preview.ready&&s.stage===2)image=this.stage3Preview.enemyImage(specialEffect?image:art.image,actor,b.height);
+   if(actor.kind==='enemy'&&[0,2].includes(s.stage)&&actorPreview?.enabled&&actorPreview.ready)image=actorPreview.enemyImage(specialEffect?image:art.image,actor,b.height);
    const recoil=art.recoil||(specialEffect&&native?.tiles.some(t=>t.recoil));
    c.drawImage(image,0,0,image.width,image.height,b.x,b.y+(recoil&&actor.attr&4?1:0),b.width,b.height);c.restore();this.replacedCount++;
   }

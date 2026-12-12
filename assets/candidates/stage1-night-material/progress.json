@@ -1,34 +1,37 @@
 {
   "stage": 1,
-  "status": "candidate",
-  "completedCandidateScreens": [
+  "status": "installed",
+  "scope": "18 original normal views and two post-boss exit views; original pale concrete/red steel/silver pipe/dark plum sky, independent industrial distance and foreground",
+  "activeManifest": "public/hdpack/scenes/stage-1-preview-b/manifest.json",
+  "assetsManifest": "public\\hdpack\\scenes\\stage-1-material-remaster\\manifest.json",
+  "screens": [
+    0,
     1,
-    2
-  ],
-  "source": "001-night-material-source.png",
-  "scope": "Original layout and color identity must be retained; previous dark realistic factory direction is not accepted. New001 style correction pending.",
-  "next": "Check 001/002 shared world overlap (48 x 194 native pixels), calibrate foreground against native silhouettes, split 002 and continue opening 000 and screen 003.",
-  "secondSource": "002-factory-depth-source.png",
-  "notStyleApprovedScreens": [
-    1,
-    2
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
   ],
   "styleKey": "001-layered-factory-preview.png",
-  "stylePrinciple": "Preserve original pale architecture, red structural steel, silver pipes and dark purple-black sky; improve volume, texture and lighting. Prior001/002 dark realistic candidates are not style-approved.",
-  "far": "001-far-factory-source.png",
-  "near": "001-factory-near-source.png",
-  "worldOverlap": {
-    "rect": {
-      "x": 230,
-      "y": 718,
-      "w": 48,
-      "h": 194
-    },
-    "previousInputNativeWidth": 64
-  },
-  "sources": {
-    "far": "exec-ef4d879f-28a4-4cb9-8c66-288df1f48c54.png",
-    "near": "exec-9f5c6d76-d7d6-41fb-aa92-c74e5adefb8e.png",
-    "screen002": "exec-ad63fd47-d4ed-469e-b3b0-e742fdd735c9.png"
-  }
+  "layers": "far opaque, near RGBA, shared world atlas; composite matches20 registered images exactly",
+  "density": "Source minimum5.4/native; published5/native. Local correction patches at least4.5/native.",
+  "verification": "delivery-evidence.json; runtime-verification.json; built-ui-verification.json",
+  "video": "stage1-remaster-complete.mp4",
+  "shortVideo": "stage1-remaster-complete-review.mp4",
+  "qualityLimit": "Playable review, not final acceptance of every pose/foot contour. Some hidden ground tails reuse existing HD material; no parallax or newly drawn wide sides.",
+  "protectedBatch": "gemini-stage1-audit23 unchanged"
 }
