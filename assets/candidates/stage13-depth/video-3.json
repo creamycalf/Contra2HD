@@ -1,0 +1,50 @@
+{
+  "file": "assets/candidates/stage13-depth/stage3-depth.mp4",
+  "results": [
+    {
+      "stage": 3,
+      "start": 21400,
+      "end": 21760,
+      "swim": false,
+      "swimming": 0
+    },
+    {
+      "stage": 3,
+      "start": 23960,
+      "end": 24260,
+      "swim": true,
+      "swimming": 246
+    },
+    {
+      "stage": 3,
+      "start": 25880,
+      "end": 26540,
+      "swim": false,
+      "swimming": 0
+    },
+    {
+      "stage": 3,
+      "start": 27800,
+      "end": 28340,
+      "swim": false,
+      "swimming": 0
+    },
+    {
+      "stage": 3,
+      "start": 28900,
+      "end": 29260,
+      "swim": false,
+      "swimming": 0
+    },
+    {
+      "stage": 3,
+      "start": 32400,
+      "end": 32760,
+      "swim": false,
+      "swimming": 0
+    }
+  ],
+  "errors": [],
+  "fps": 60,
+  "scope": "Selected controller replay excerpts, one frame per simulation step. Alternate swimming input flagged."
+}

@@ -1,0 +1,13 @@
+{
+  "stage": 3,
+  "image": "valley.png",
+  "source": "imagegen exec-c4fe905f-612c-4c0f-b063-cbbfb22ce534.png",
+  "purpose": "Original low-key tropical night valley with distant waterfall, unmodified full-bleed background",
+  "size": [2172, 724],
+  "nativeDisplay": [720, 240],
+  "waterfallSource": [896, 314, 903, 558],
+  "parallax": 0.27,
+  "cameraRange": [3321, 4850],
+  "fallback": "existing static world atlas",
+  "localMediaOnly": true
+}

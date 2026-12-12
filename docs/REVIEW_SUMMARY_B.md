@@ -1,3 +1,20 @@
+# 第 1、3 关动态试玩
+
+[本地试玩](http://127.0.0.1:5178/) · [第 1 关 30 秒](../assets/candidates/stage13-depth/stage1-depth.mp4) · [第 3 关 43 秒](../assets/candidates/stage13-depth/stage3-depth.mp4) · [八关画质与动态方案](../docs/HD2D_PLAN_B.md)
+
+两段均为单人实机片段，960 × 896、60 帧、无声。每个模拟帧采一张画面。第 3 关含单独游泳路线。开启新图后用「1、3 关环境动态」对比，系统减少动画时默认关闭。
+
+第 1 关保留下绳，修正落地命数与炮台边缘识别，恢复原版跑步跨步节奏，工业夜景新增云烟。第 3 关调整游泳水线和树冠遮挡，修正机械 Boss 腹部绿块、地震裂缝和要塞右缘。新山谷底图在林外慢速滚动，瀑布、云雾、水面和树冠分别运动。
+
+![第 1 关工业区](../assets/candidates/stage13-depth/game-865-occlusion.png)
+![第 3 关游泳与树上敌人](../assets/candidates/stage13-depth/swim-24180-occlusion.png)
+![第 3 关机械 Boss](../assets/candidates/stage13-depth/game-26400-occlusion.png)
+![第 3 关瀑布与塌陷](../assets/candidates/stage13-depth/game-28194-occlusion.png)
+
+实际页面 16:9 单人、16:10 双人均通过选关、1P 右移、环境开关和初始命数检查。原版手柄输入连续跑到第 4 关。第 1、3 关共抽检 252 帧，未检出整条黑边，单帧近白像素比例最高约 0.133%。另有 36 个场景和 11 个入水路线检查点。局部接缝、双人全流程和所有过渡姿势仍需核验。部分物件保留原版像素。
+
+---
+
 # 第1／3关问题复核与新录像（2026-12-13）
 
 [第1关实机审看片（约52秒，60帧，无声）](../assets/candidates/stage13-runtime-repair/stage1-review.mp4) · [第3关实机审看片（约69秒，60帧，无声）](../assets/candidates/stage13-runtime-repair/stage3-review.mp4)。两段均为本轮实际渲染与原版输入回放，第3关另含释放跳跃后的真实游泳（306个游泳模拟帧）。录制负载造成的墙钟延时已按模拟帧数校正，未生成插帧。

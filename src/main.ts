@@ -50,8 +50,14 @@ artPreviewButton.onclick=async()=>{
  finally{artPreviewButton.disabled=false;}
 };
 const ambientPreviewButton=document.createElement('button');
-ambientPreviewButton.id='btn-art-ambient';ambientPreviewButton.textContent='环境动态样片：关';artPreviewButton.after(ambientPreviewButton);
-ambientPreviewButton.onclick=()=>{renderer.stage3Preview.animationEnabled=!renderer.stage3Preview.animationEnabled;ambientPreviewButton.textContent=renderer.stage3Preview.animationEnabled?'环境动态样片：开':'环境动态样片：关';present();};
+ambientPreviewButton.id='btn-art-ambient';artPreviewButton.after(ambientPreviewButton);
+function setAtmosphere(enabled:boolean){
+ for(const stage of [1,3])renderer.previewForStage(stage)!.animationEnabled=enabled;
+ ambientPreviewButton.setAttribute('aria-pressed',String(enabled));
+ ambientPreviewButton.textContent='1、3 关环境动态：'+(enabled?'开':'关');
+}
+setAtmosphere(!matchMedia('(prefers-reduced-motion: reduce)').matches);
+ambientPreviewButton.onclick=()=>{setAtmosphere(!renderer.stage3Preview.animationEnabled);present();};
 const stageSelect=$<HTMLSelectElement>('trial-stage'),stageEnter=$<HTMLButtonElement>('btn-stage-enter');
 const brightness=$<HTMLInputElement>('scene-brightness');
 brightness.value='100';$('scene-brightness-value').textContent='100%';
@@ -119,10 +125,10 @@ function render(){
  present();const s=nes.nativeScene.scene;
  status.textContent=verified?(renderer.artPreviewEnabled?'八关新图试玩 · '+aspectSelect.value+' · 新图已开启':renderer.status):'当前 ROM 使用原版显示';
  canvas.dataset.p1Jump=String(nes.getRam()[0xae]);canvas.dataset.p1State=String(s?.players[0].state??0);
- const ram=nes.getRam(),life=(p:number)=>ram[0xca+p]?0:ram[0x53+p]+1;
+ const ram=nes.getRam(),life=(p:number)=>ram[0xca+p]?0:ram[0x53+p]+(s?.stage===0&&ram[0xa0+p]===6&&ram[0x53+p]===99?0:1);
  canvas.dataset.p1Lives=String(life(0));canvas.dataset.p2Lives=String(life(1));
  $('trial-lives').textContent=running?`1P ${life(0)} 命${players===2?' · 2P '+life(1)+' 命':''}`:'99命 · 八关全开';
- canvas.dataset.frame=String(frame);canvas.dataset.replaced=String(renderer.replacedCount);canvas.dataset.stage=String((s?.stage??0)+1);
+ canvas.dataset.cameraX=String(s?s.camera.screenX*256+s.camera.x:0);canvas.dataset.frame=String(frame);canvas.dataset.replaced=String(renderer.replacedCount);canvas.dataset.stage=String((s?.stage??0)+1);
  canvas.dataset.players=String(s?.playerCount??0);canvas.dataset.p1Code=String(s?.players[0].code??0);canvas.dataset.p1X=String(s?.players[0].x??0);canvas.dataset.p1Y=String(s?.players[0].y??0);
  if(!debug.classList.contains('hidden'))debugOutput.textContent=JSON.stringify({frame,mode:renderer.mode,romVerified:verified,stage:s?s.stage+1:null,view:s?.overhead?'overhead':'side',nativeRoutine:s?.levelRoutine,replaced:renderer.replacedCount,players:s?.players,enemies:s?.enemies.filter(e=>e.visible)},null,2);
 }

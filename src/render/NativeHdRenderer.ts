@@ -77,9 +77,6 @@ export class NativeHdRenderer {
  }
  private key(actor:NativeActor):string{return actor.kind==='enemy'?`enemy:${actor.attr&3}:${actor.code}`:`${actor.kind}:${actor.slot}:${actor.code}`;}
  private findArt(actor:NativeActor):LoadedArt|undefined {
-  // ROM reuses the passing sprite for both legs; the HD sheet has a distinct
-  // horizontal passing pose, selected by the original six-phase animation.
-  if([0,2].includes(this.core.nativeScene.scene?.stage??-1)&&actor.kind==='player'&&actor.code===7&&actor.animation===4){const opposite=this.art.get(`player:${actor.slot}:11`);if(opposite)return opposite;}
   const direct=this.art.get(this.key(actor));if(direct&&(!direct.pattern||this.core.presentation.matchesChrPattern(direct.pattern)))return direct;
   if(actor.kind==='player'||(actor.attr&128&&!this.compactCodes.has(actor.code)))return undefined;
   // A palette-specific graphic may reuse a code from another CHR bank.
@@ -167,6 +164,9 @@ export class NativeHdRenderer {
   const actorPreview=this.previewForStage(s.stage+1);
   for(const actor of this.core.presentation.replaced){const art=this.selected.get(actor);if(!art)continue;let b=art.bounds;
    if(s.stage===0&&this.artPreviewEnabled&&this.previewForStage(1)?.ready&&actor.kind==='player'&&actor.surface!==0&&actor.surface!==4&&this.core.nativeScene.ram[0xae+actor.slot]===0)b={...b,y:20-b.height};
+   // Only the matched whole spider already contains this priority marker.
+   if(s.stage===2&&actorPreview?.enabled&&actorPreview.ready&&this.trialBosses.matchedTiles>0&&
+      actor.kind==='enemy'&&actor.type===0x4e&&actor.code===6&&(actor.attr&32))continue;
    const compact=actor.kind!=='player'&&this.compactCodes.has(actor.code);
    c.save();
    if([0,2].includes(s.stage)&&actorPreview?.enabled&&actorPreview.ready){
@@ -176,10 +176,12 @@ export class NativeHdRenderer {
      // the old approximate art bounds can otherwise lower its head into leaves.
      if(actor.kind==='enemy'&&tiles.some(t=>t.attr&0x20)&&![55,56,57].includes(actor.code))b=sprite.bounds;
      if(actor.kind==='player'&&actor.surface===2&&this.core.nativeScene.ram[0xae+actor.slot]===0)b={...b,y:20-b.height};
-     actorPreview.clipBehindBackground(c,this.core,actor,tiles);
+     // Hide tree shooters behind actual painted leaves, avoiding holes from unrelated CHR silhouettes.
+     if(s.stage===2&&actor.kind==='enemy'&&actor.type===9&&tiles.some(t=>t.attr&32))b={...b,y:b.y-4};
+     else actorPreview.clipBehindBackground(c,this.core,actor,tiles);
      // Water poses include native ripple tiles below the body origin.
      // Do not stretch a painted torso down into that ripple footprint.
-     if(actor.kind==='player'&&actor.surface===4&&actor.code!==29){c.beginPath();c.rect(8,8,240,Math.max(0,actor.y+1-8));c.clip();}
+     if(actor.kind==='player'&&actor.surface===4&&actor.code>=37&&actor.code<=43){c.beginPath();c.rect(8,8,240,Math.max(0,actor.y+3-8));c.clip();}
     }
    }
    const surviving=this.core.presentation.partialTiles.get(actor);
@@ -193,6 +195,8 @@ export class NativeHdRenderer {
    if(actor.kind==='enemy'&&[0,2].includes(s.stage)&&actorPreview?.enabled&&actorPreview.ready)image=actorPreview.enemyImage(specialEffect?image:art.image,actor,b.height);
    const recoil=art.recoil||(specialEffect&&native?.tiles.some(t=>t.recoil));
    c.drawImage(image,0,0,image.width,image.height,b.x,b.y+(recoil&&actor.attr&4?1:0),b.width,b.height);c.restore();this.replacedCount++;
+   if(s.stage===2&&actorPreview?.enabled&&actorPreview.ready&&actor.kind==='enemy'&&actor.type===9&&(actor.attr&32))
+    actorPreview.coverTreeShooter(c,this.core,actor);
   }
   this.hud.render(c);c.restore();if(fading)this.fade.finish(c,w,h);
  }

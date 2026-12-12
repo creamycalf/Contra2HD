@@ -10,6 +10,7 @@ export class TrialAssist {
  finish(r:number[],players:1|2):void{
   if(!this.selected||r[0x50]!==this.stage-1)throw Error('试玩选关初始化失败');
   // Native counter stores spare lives; zero still includes the active life.
-  for(let p=0;p<players;p++)r[0x53+p]=98;
+  // On the rope the first deployment has not yet consumed its reserve.
+  for(let p=0;p<players;p++)r[0x53+p]=this.stage===1&&r[0xa0+p]===6?99:98;
  }
 }

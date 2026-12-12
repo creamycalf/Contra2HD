@@ -1,0 +1,113 @@
+{
+  "results": [
+    {
+      "stage": 1,
+      "entrance": {
+        "wideEffect": "native",
+        "aspect": "16:9",
+        "newArt": "true",
+        "p1Jump": "0",
+        "p1State": "6",
+        "p1Lives": "99",
+        "p2Lives": "0",
+        "cameraX": "0",
+        "frame": "293",
+        "replaced": "0",
+        "stage": "1",
+        "players": "1",
+        "p1Code": "0",
+        "p1X": "119",
+        "p1Y": "96"
+      },
+      "before": {
+        "wideEffect": "native",
+        "aspect": "16:9",
+        "newArt": "true",
+        "p1Jump": "0",
+        "p1State": "2",
+        "p1Lives": "99",
+        "p2Lives": "0",
+        "cameraX": "41",
+        "frame": "501",
+        "replaced": "1",
+        "stage": "1",
+        "players": "1",
+        "p1Code": "8",
+        "p1X": "128",
+        "p1Y": "158"
+      },
+      "after": {
+        "wideEffect": "native",
+        "aspect": "16:9",
+        "newArt": "true",
+        "p1Jump": "0",
+        "p1State": "2",
+        "p1Lives": "99",
+        "p2Lives": "0",
+        "cameraX": "53",
+        "frame": "525",
+        "replaced": "1",
+        "stage": "1",
+        "players": "1",
+        "p1Code": "8",
+        "p1X": "128",
+        "p1Y": "158"
+      }
+    },
+    {
+      "stage": 3,
+      "entrance": {
+        "wideEffect": "native",
+        "aspect": "16:9",
+        "newArt": "true",
+        "p1Jump": "64",
+        "p1State": "2",
+        "p1Lives": "99",
+        "p2Lives": "0",
+        "cameraX": "0",
+        "frame": "306",
+        "replaced": "1",
+        "stage": "3",
+        "players": "1",
+        "p1Code": "1",
+        "p1X": "72",
+        "p1Y": "110"
+      },
+      "before": {
+        "wideEffect": "native",
+        "aspect": "16:9",
+        "newArt": "true",
+        "p1Jump": "0",
+        "p1State": "2",
+        "p1Lives": "99",
+        "p2Lives": "0",
+        "cameraX": "0",
+        "frame": "359",
+        "replaced": "1",
+        "stage": "3",
+        "players": "1",
+        "p1Code": "8",
+        "p1X": "72",
+        "p1Y": "164"
+      },
+      "after": {
+        "wideEffect": "native",
+        "aspect": "16:9",
+        "newArt": "true",
+        "p1Jump": "0",
+        "p1State": "2",
+        "p1Lives": "99",
+        "p2Lives": "0",
+        "cameraX": "0",
+        "frame": "381",
+        "replaced": "1",
+        "stage": "3",
+        "players": "1",
+        "p1Code": "8",
+        "p1X": "84",
+        "p1Y": "164"
+      }
+    }
+  ],
+  "errors": []
+}

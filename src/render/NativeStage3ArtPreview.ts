@@ -1,3 +1,4 @@
+import {StageAtmosphere} from './StageAtmosphere';
 import {NativeQuakeDebris} from './NativeQuakeDebris';
 import {resolveJungleQuake,type QuakePiece,type QuakeState} from '../emu/NativeJungleQuakeResolver';
 import {nativeFortressGroundStart} from '../emu/NativeFortressScanlines';
@@ -19,6 +20,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  public allowUnreviewedForAudit=false;
  public error='';
  public animationEnabled=false;
+ private atmosphere=new StageAtmosphere();
  public actorsOnly=false;
  public camera={x:0,y:0};
  public drawnPieces:string[]=[];
@@ -88,9 +90,9 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     const c=document.createElement('canvas');c.width=p.rect.w;c.height=p.rect.h;const cc=c.getContext('2d',{willReadFrequently:true})!;cc.drawImage(image,0,0,c.width,c.height);
     const pixels=cc.getImageData(0,0,c.width,c.height).data;
     if(this.nightLighting&&manifest.maskEncoding==='luminance')for(let i=0;i<pixels.length;i+=4)pixels[i+3]=pixels[i];
-    this.waterMasks.set(p.id,pixels);URL.revokeObjectURL(image.src);
+    this.waterMasks.set(p.id,pixels);this.atmosphere.addWater(p,pixels);URL.revokeObjectURL(image.src);
    }
-   if(this.nightLighting){await this.ruptureDebris.load();this.quakePieces=(await(await fetch('/hdpack/scenes/world/jungle-quake.json')).json()).pieces;const load=async(name:string)=>{const im=new Image();im.src='/hdpack/scenes/stage-3-night-reference/'+name+'.png';await im.decode();return im;};[this.fractureEdge,this.soil,this.chunkNarrow,this.chunkWide]=await Promise.all([load('fractured-rock-edge'),load('coherent-grass-earth'),load('quake-chunk-32'),load('quake-chunk-64')]);}
+   if(this.nightLighting){await Promise.all([this.atmosphere.loadValley(),this.ruptureDebris.load()]);this.quakePieces=(await(await fetch('/hdpack/scenes/world/jungle-quake.json')).json()).pieces;const load=async(name:string)=>{const im=new Image();im.src='/hdpack/scenes/stage-3-night-reference/'+name+'.png';await im.decode();return im;};[this.fractureEdge,this.soil,this.chunkNarrow,this.chunkWide]=await Promise.all([load('fractured-rock-edge'),load('coherent-grass-earth'),load('quake-chunk-32'),load('quake-chunk-64')]);}
    this.ready=true;
   })().catch(error=>{this.error=String(error);this.loading=null;throw error;});return this.loading;
  }
@@ -118,7 +120,21 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   ctx.beginPath();ctx.rect(8,8,240,224);ctx.clip();
   if(clip){ctx.beginPath();ctx.rect(clip.x,clip.y,clip.w,clip.h);ctx.clip();}
   ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
-  if(this.atlas.length){if(!this.drawHelicopterGround(ctx,core)&&!this.drawFortressGround(ctx,core)){this.drawAtlas(ctx,cx,cy,256,240);this.drawForestFoundation(ctx);this.drawNativeCollapse(ctx,core);}ctx.restore();return;}
+  if(this.atlas.length){
+   if(!this.drawHelicopterGround(ctx,core)&&!this.drawFortressGround(ctx,core)){
+    this.drawAtlas(ctx,cx,cy,256,240);
+    const t=core.nativeScene.atmosphereFrame/60;
+    if(this.animationEnabled&&this.stage1Material)this.atmosphere.factory(ctx,t,cx,cy);
+    if(this.animationEnabled&&this.nightLighting)this.atmosphere.jungle(ctx,t,cx,cy,this.pieces);
+    this.drawForestFoundation(ctx);this.drawNativeCollapse(ctx,core);
+   }
+   // Reserve the highest contrast for sprites and HUD, including backdrop repairs.
+   if(this.animationEnabled&&(this.stage1Material||this.nightLighting)){
+    ctx.fillStyle=this.stage1Material?'rgba(13,8,26,.16)':'rgba(1,12,24,.10)';
+    ctx.fillRect(8,8,240,224);
+   }
+   ctx.restore();return;
+  }
   // The legacy presentation beneath remains only where an individual screen
   // was explicitly returned to old art. Do not reject the whole level.
   const clipKey=`${cx}:${cy}`;
@@ -188,6 +204,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     const p=this.pieces.filter(p=>p.rect.y===8&&left>=p.rect.x&&left<p.rect.x+240).sort((a,b)=>b.rect.x-a.rect.x)[0];if(!p)break;
     const right=Math.min(piece.x+piece.width,p.rect.x+240),width=right-left;
     ctx.save();ctx.beginPath();ctx.rect(left-cx,148-cy,width,92);ctx.clip();ctx.drawImage(p.farImage,p.rect.x-cx,8-cy,240,224);
+    const mix=this.animationEnabled?this.atmosphere.valleyWeight(cx):0;
+    if(mix){ctx.globalAlpha=mix;this.atmosphere.mountain(ctx,core.nativeScene.atmosphereFrame/60,cx,cy);ctx.globalAlpha=1;}
     if(!hidden&&top<232+cy&&!this.chunkNarrow){const scale=p.nearImage.width/240;ctx.drawImage(p.nearImage,(left-p.rect.x)*scale,148*scale,width*scale,76*scale,left-cx,top-4-cy,width,76);}
     ctx.restore();left=right;
    }
@@ -197,7 +215,10 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   }
   if(this.fractureEdge){const seen=new Set<number>(),topAt=(x:number)=>states.find(s=>x>=s.piece.x&&x<s.piece.x+s.piece.width)?.top??160;
    for(const {piece} of states)for(const x of [piece.x,piece.x+piece.width]){if(seen.has(x)||x<cx+8||x>cx+248)continue;seen.add(x);const a=topAt(x-1),b=topAt(x),y=Math.min(a,b),height=Math.min(232+cy,Math.max(a,b))-y;if(height<4)continue;
-    const im=this.fractureEdge;ctx.drawImage(im,0,0,im.width,im.height*height/80,x-cx-3,y-cy,6,height);
+    const im=this.fractureEdge;
+    // The authored edge occupies the middle fifth of its transparent sheet.
+    ctx.save();ctx.translate(x-cx,y-cy);if(a<b)ctx.scale(-1,1);
+    ctx.drawImage(im,im.width*.30,0,im.width*.25,im.height*Math.min(1,height/80),-4,0,10,height);ctx.restore();
    }
   }
   for(const state of states)if(this.ruptureDebris.draw(ctx,state,core.nativeScene.atmosphereFrame,cx,cy,256,240))this.quakeDiagnostics.debris++;
@@ -208,6 +229,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private drawHelicopterGround(ctx:CanvasRenderingContext2D,core:NesCore):boolean{
   if(!this.stage1Material||!this.stage1BossFar||core.nativeScene.ram[0x50]!==0||core.nativeScene.ram[0x27]!==1)return false;
   ctx.drawImage(this.stage1BossFar,8,8,240,224);
+  if(this.animationEnabled)this.atmosphere.factory(ctx,core.nativeScene.atmosphereFrame/60,3072,224);
   const rows=core.nativeBackground.rows;
   for(let y=9;y<232;y++){
    const row=rows[y],previous=rows[y-1];
@@ -224,7 +246,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const p=this.pieces.find(p=>p.id==='screen-025');if(!p)return false;
   const start=nativeFortressGroundStart(core.nativeBackground.rows,core.nativeScene.ram);
   const cx=core.nativeScene.ram[0x63]*256+core.nativeScene.ram[0xfa];
-  ctx.drawImage(p.farImage,p.rect.x-cx,8,240,224);
+  ctx.drawImage(p.farImage,p.rect.x-cx,8,248-(p.rect.x-cx),224);
   if(start<232){ctx.save();ctx.beginPath();ctx.rect(8,start,240,232-start);ctx.clip();const first=core.nativeBackground.rows[start]!,scale=p.nearImage.width/240,sy=152+first.fineY;
    ctx.drawImage(p.nearImage,0,sy*scale,1136,(224-sy)*scale,p.rect.x-cx,start,248-(p.rect.x-cx),224-sy);ctx.restore();}
   return true;
@@ -265,9 +287,9 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   if(!this.nativeObjectModules.length)return;
   const bg=core.nativeBackground,d=this.spritePixels.data;d.fill(0);const raised:{x:number;y:number}[]=[];
   for(let y=8;y<232;y++){const row=bg.rows[y];if(!row||row.fineY!==0)continue;
-   for(let col=0;col<29;col++){
-    if((row.coarseX+col)%4)continue;
-    const module=this.nativeObjectModules.find(m=>m.chrTiles.every((tile,i)=>{const r=bg.rows[y+Math.floor(i/4)*8];return r&&r.fineY===0&&r.indices[col+i%4]===tile;}));if(!module)continue;
+   for(let col=-(row.coarseX%4);col<32;col+=4){
+
+    const module=this.nativeObjectModules.find(m=>m.chrTiles.every((tile,i)=>{const r=bg.rows[y+Math.floor(i/4)*8];const k=col+i%4;return r&&r.fineY===0&&(r.indices[k]??r.edges?.find(e=>e.col===k)?.index)===tile;}));if(!module)continue;
     if(this.stage===1&&this.wallCannon&&(module.id===242||module.id===243)){if(!raised.some(p=>Math.abs(p.x-(col*8-row.fineX))<1&&Math.abs(p.y-y)<64))raised.push({x:col*8-row.fineX,y});continue;}
     if(this.stage===1&&[240,241].includes(module.id)&&raised.some(p=>Math.abs(p.x-(col*8-row.fineX))<1&&y>=p.y&&y<p.y+64))continue;
     for(let dy=0;dy<32&&y+dy<232;dy++){const r=bg.rows[y+dy];if(!r)continue;
@@ -275,7 +297,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     }
    }
   }
-  this.spriteCanvas.getContext('2d')!.putImageData(this.spritePixels,0,0);ctx.save();ctx.imageSmoothingEnabled=false;ctx.drawImage(this.spriteCanvas,0,0,w,h);ctx.imageSmoothingEnabled=true;for(const p of raised)ctx.drawImage(this.wallCannon!,p.x*w/256,p.y*h/240,32*w/256,64*h/240);ctx.restore();
+  this.spriteCanvas.getContext('2d')!.putImageData(this.spritePixels,0,0);ctx.save();ctx.imageSmoothingEnabled=false;ctx.drawImage(this.spriteCanvas,0,0,w,h);ctx.imageSmoothingEnabled=true;ctx.beginPath();ctx.rect(w*8/256,h*8/240,w*240/256,h*224/240);ctx.clip();for(const p of raised)ctx.drawImage(this.wallCannon!,p.x*w/256,p.y*h/240,32*w/256,64*h/240);ctx.restore();
  }
  /** Clip only this HD sprite; repainting scenery afterwards would wrongly cover
   * a foreground player that was already drawn behind the same enemy. */
@@ -301,6 +323,13 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   if(!hiddenPixels)return;
   const path=new Path2D();for(let y=8;y<232;y++){let start=8;for(let x=8;x<=248;x++)if(x===248||blocked[y*256+x]){if(x>start)path.rect(start,y,x-start,1);start=x+1;}}
   ctx.clip(path);this.occlusionDiagnostics.push({slot:actor.slot,type:actor.type,code:actor.code,hiddenPixels,waterPixels});
+ }
+ coverTreeShooter(ctx:CanvasRenderingContext2D,core:NesCore,actor:NativeActor){
+  const {x,y}=actor,{x:cx,y:cy}=this.camera;
+  ctx.save();ctx.beginPath();ctx.rect(x-13,y+1,26,16);ctx.clip();
+  if(this.animationEnabled)this.atmosphere.canopy(ctx,core.nativeScene.atmosphereFrame/60,cx,cy,this.pieces);
+  else for(const p of this.pieces)if(p.rect.x<=x+cx&&p.rect.x+240>x+cx){ctx.drawImage(p.nearImage,p.rect.x-cx,8-cy,240,224);break;}
+  ctx.restore();
  }
  enemyImage(image:HTMLCanvasElement,actor:Pick<NativeActor,'x'|'y'>,nativeHeight:number):HTMLCanvasElement{
   if(!this.enemyLightingEnabled)return image;

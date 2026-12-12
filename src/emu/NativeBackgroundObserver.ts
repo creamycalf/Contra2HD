@@ -3,7 +3,7 @@
  * IDs are session-local; exported signatures are the stable asset identity. */
 export interface NativeBackgroundTile { id:number; signature:string; pixels:number[] }
 export interface NativeBackgroundRow {
- edges?:{col:number;signature:string;palette:number[]}[];
+ edges?:{col:number;index?:number;signature:string;palette:number[]}[];
  y:number; fineX:number; fineY:number; coarseX:number; coarseY:number; tiles:number[]; palettes:number[][];indices:number[];paletteSlots?:number[];
 }
 /** Same nametable addressing used by jsnes before fetching a background row. */
@@ -33,11 +33,11 @@ export class NativeBackgroundObserver {
    if(valid&&self.enabled&&!this.validTileData)self.indices=readNativeBackgroundIndices(this);
    // Read only the adjacent tiles in the same hardware supertile. They
    // disambiguate a cropped screen edge without integrating a world camera.
-   const edges:{col:number;signature:string;palette:number[]}[]=[];
+   const edges:{col:number;index:number;signature:string;palette:number[]}[]=[];
    if(valid&&self.enabled&&coarseX%4){for(let col=-coarseX%4;col<36;col++){
     if(col>=0&&col<32)continue;if(col>=32&&col>=32+4-coarseX%4)continue;
     const coarse=coarseX+col,table=this.nameTable[this.ntable1[this.cntV*2+((this.regH+(coarse>>5))&1)]],tile=this.ptTile[(this.regS?256:0)+table.getTileIndex(coarse&31,coarseY)],attribute=table.getAttrib(coarse&31,coarseY);
-    if(tile)edges.push({col,signature:tile.pix.join(''),palette:Array.from({length:4},(_,i)=>this.imgPalette[attribute+i])});
+    if(tile)edges.push({col,index:table.getTileIndex(coarse&31,coarseY),signature:tile.pix.join(''),palette:Array.from({length:4},(_,i)=>this.imgPalette[attribute+i])});
    }}
    const result=scan.call(this,buffer,y);
    if(valid&&self.enabled) {
