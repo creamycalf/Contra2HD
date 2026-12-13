@@ -22,11 +22,19 @@ export async function restoreFactoryJoins(tiles:Tile[]){
    c.drawImage(masters.get(id)!,sx*5,sy*5,w*5,h*5,x,y,w,h);
    c.globalAlpha=1;
   }
-  // Join the flat at the toe of the ramp, away from the angled outline.
-  paint(7,73,105,1251,701,102,107);
-  // Feather the join before the next expansion joint, on plain concrete.
-  for(let i=0;i<17;i++)paint(7,175+i,105,1353+i,701,1,107,1-i/17);
-  paint(7,175,169,1353,765,33,43);
+  // The original flat extends under the entire sandbag pose. Keep the
+  // rigid diagonal and blend back on the plain span above the next brace.
+  // Preserve the concrete elevation at the last red column, then join the
+  // inclined master at its first expansion joint.
+  // Carry the paving across the colour change without covering the pillar.
+  for(let i=0;i<23;i++)paint(7,28+i,160,1228+i,756,1,26,(i+1)/23);
+  for(let i=0;i<119;i++){
+   const u=Math.min(1,Math.max(0,(i-61)/50));
+   paint(7,51+i,109-6*(1-u),1251+i,699,1,109);
+
+  }
+  for(let i=0;i<24;i++)paint(7,170+i,109,1370+i,699,1,109,1-i/24);
+  paint(7,46,184,1246,780,9,28);
   // The drop below the registered strip needs a complete service wall.
   paint(9,0,182,1439,745,160,42);
   paint(9,0,182,1439,787,160,20);
@@ -50,10 +58,26 @@ export async function restoreFactoryJoins(tiles:Tile[]){
    paint(8,126+i,105+6*u,1528+i,626,1,17);
    paint(8,126+i,101+6*u,1528+i,622,1,4);
   }
+  // Set the landing on the ROM foot line (world y=552). Extend the wall
+  // above it; moving the actor independently would detach the throw.
+  if(c&&r.x<=1560&&r.x+r.w>=1737&&r.y<=532&&r.y+r.h>565){
+   const sx=(1560-r.x)*5,sy=(532-r.y)*5;
+   c.drawImage(c.canvas,sx,sy,177*5,23*5,1560,532,177,30);
+  }
   // Suppress static vent illustrations. Live modules remain in the object pass.
   paint(13,110,142,2449,486,16,34);
   paint(13,97,132.6,2569,476,21,43);
   paint(13,104,164,2568,514,6,6);
+  // Remove the static grille from the last retractable module. Take a plain
+  // strip from the centre of the concrete panel, between its expansion joints.
+  paint(13,100,139,3057,377,16,35);
+  paint(13,101,176,3057,412,16,4);
+  // Preserve the vertical supports below the last guard post.
+  paint(13,95,193,2829,457,125,30);
+  paint(13,95,193,2954,457,125,30);
+  if(c&&r.y<508&&r.y+r.h>487&&r.x<3079&&r.x+r.w>2829){
+   for(const x of [2829,2954])c.drawImage(masters.get(13)!,475,1030,625,90,x,470,125,38);
+  }
   // Adjust the ramp toe only. Keep the rooftop and the lower wall level.
   if(r.x<2691&&r.x+r.w>2590&&r.y<542&&r.y+r.h>432){
    paint(14,0,114,2590,432,101,110);

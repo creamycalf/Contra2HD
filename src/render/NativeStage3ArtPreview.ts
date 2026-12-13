@@ -35,6 +35,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private wallCannon:HTMLImageElement|null=null;
  private nativeObjectModules:{id:number;chrTiles:number[]}[]=[];
  private stage1BossFar:HTMLImageElement|null=null;
+ private supportTops=new Map<number,number>();
  private quakePieces:QuakePiece[]=[];
  private confirmedQuake=new Map<number,QuakeState>();private quakeFrame=-1;
  private breaks=new Map<number,{start:number;y:number}>();
@@ -132,9 +133,9 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     this.drawAtlas(ctx,cx,cy,256,240);
     // The ascending camera sees below the registered crop for a few frames.
     // Continue the service wall with the existing recessed fascia at native scale.
-    if(this.stage1Material&&cx<230&&cy+232>911){
-     ctx.save();ctx.beginPath();ctx.rect(38-cx,911-cy,192,31);ctx.clip();
-     this.drawAtlas(ctx,cx+210,cy-10,256,240);ctx.restore();
+    if(this.stage1Material&&cx<254&&cy+232>900){
+     ctx.save();ctx.beginPath();ctx.rect(38-cx,900-cy,216,42);ctx.clip();
+     this.drawAtlas(ctx,cx+192,cy-1,256,240);ctx.restore();
     }
     if(this.stage1Material&&cx+248>854&&cx<1046&&cy+232>907){
      ctx.save();ctx.beginPath();ctx.rect(854-cx,907-cy,192,36);ctx.clip();
@@ -210,6 +211,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  /** Decode the ROM's named collapse pieces, never infer a surface by colour
   * or by the first collidable tile in a column. Grass CHR is non-solid. */
  private observeCollapse(core:NesCore):QuakeState[]{
+  this.supportTops.clear();
   if(!this.nightLighting)return [];
   const cx=this.camera.x,frame=core.nativeBackground.frame,clock=core.nativeScene.atmosphereFrame;
   if(frame<this.quakeFrame||clock<this.lastBreakFrame||cx<3700){
@@ -225,7 +227,21 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    else if(!this.breaks.has(state.piece.id))this.breaks.set(state.piece.id,{start:clock,y:160});
   }
   this.atmosphere.shock(clock,this.breaks.values());
-  return [...this.confirmedQuake.values()].filter(s=>s.piece.x+s.piece.width>cx+8&&s.piece.x<cx+248);
+  // During repeat-mode the PPU may already clear the next row while
+  // the ROM still reports grounded feet. Reconcile only the painted cap.
+  const visible=[...this.confirmedQuake.values()].filter(s=>s.piece.x+s.piece.width>cx+8&&s.piece.x<cx+248);
+  for(const player of core.nativeScene.scene?.players??[]){
+   if(player.state!==2||player.surface!==2||core.nativeScene.ram[0xae+player.slot]!==0)continue;
+   const wx=cx+player.x;
+   const state=visible.find(s=>wx>=s.piece.x&&wx<s.piece.x+s.piece.width);
+   if(!state||state.top===160)continue;
+   const top=Math.round((player.y+this.camera.y+20)/8)*8-8;
+   if(top>=160&&top<state.top&&state.top-top<=16)this.supportTops.set(state.piece.id,top);
+  }
+  return visible.map(s=>{
+   const top=this.supportTops.get(s.piece.id);
+   return top===undefined?s:{...s,top,hidden:false};
+  });
  }
  // The OAM player pose can lag one shake phase (0/2 px) behind the
  // background. Only reconcile that small discrepancy on a supported pose.
@@ -234,8 +250,9 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   if(!this.nightLighting||wx<3968||wx>=4840||this.camera.x<3700||this.camera.x>4840)return 20;
   const piece=this.quakePieces.find(p=>p.x<=wx&&wx<p.x+p.width);
   const state=piece&&this.confirmedQuake.get(piece.id);
-  if(piece&&(!state||state.hidden||state.top>=224))return 20;
-  const line=(state?.top??160)+8-this.camera.y-actor.y;
+  const support=piece&&this.supportTops.get(piece.id);
+  if(piece&&support===undefined&&(!state||state.hidden||state.top>=224))return 20;
+  const line=(support??state?.top??160)+8-this.camera.y-actor.y;
   return Math.abs(line-20)<=2?line:20;
  }
  private drawNativeCollapse(ctx:CanvasRenderingContext2D,core:NesCore,states:QuakeState[]):void{
