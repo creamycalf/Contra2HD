@@ -1,3 +1,13 @@
+# 2026-12-14 第五关连续洞景与巢穴战斗光照
+
+[第 52349 帧修正前](../assets/candidates/side-i/pre-f52349.jpg) · [修正后](../assets/candidates/side-i/finish-f52349.jpg) · [坡顶](../assets/candidates/side-i/finish-f51899.jpg) · [最后一级落差](../assets/candidates/side-i/finish-f52979.jpg) · [四关固定镜头](../assets/candidates/side-i/check.json) · [回放](../assets/candidates/side-i/final.json)
+
+旧版第 5 关滚动时曾露出粉色山景。固定画面和纯黑边检测都没有发现这个问题。CliffPass 复用 17 号洞景、9 号厂房和现有平台画稿，分别控制远洞、厂房与游戏地面。根据原版同帧画面核对阶梯，补齐横坐标 1152 至 1250 的平台，统一浅色面板。锁屏战保留独立旧画面，尚未完成洞景与锁屏战的衔接。
+
+第 4 关按 7 张原图的局部坐标配置 12 处旋转叶片，保留轮毂和外框。第 7、8 关扩大骨边遮挡，分别根据敌人类型 81、109 的活动状态调整两侧光色，并在战斗中减少中央粒子。沿用侧视环境动态开关。
+
+固定镜头 84 处均有帧差。单人连续输入经过八关，第 4、5、7、8 关分别抽查 87、84、104、64 帧，无空白边报警。第 5、7、8 关共 50 组 Boss 抽样的关卡、帧序号和状态值与修改前相同。第五关锁屏时预览相机停止更新，因此不拿旧预览坐标与模拟器坐标作比较。最后补齐墙脚和坡底后另跑第五关，抽查 78 帧。未逐帧验证全部平台和双人路线。
+
 # 2026-12-13 六个侧视关卡的环境动态
 
 [第五关修正前](../assets/candidates/side-h/final-5-20.jpg) · [修正后](../assets/candidates/side-h/sky-5-20.jpg) · [逐屏与落脚记录](../assets/candidates/side-h/summary.json) · [连续回放抽查](../assets/candidates/side-h/recheck.json)

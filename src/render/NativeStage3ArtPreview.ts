@@ -1,3 +1,4 @@
+import { CliffPass } from './CliffPass';
 import { SideAtmosphere } from './SideAtmosphere';
 import {restoreFactoryJoins} from './FactoryJoins';
 import {StageAtmosphere} from './StageAtmosphere';
@@ -32,6 +33,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private gradeCache=new WeakMap<HTMLCanvasElement,Map<string,HTMLCanvasElement>>();
  private waterMasks=new Map<string,Uint8ClampedArray>();
  private nightLighting=false;
+ private pass?:CliffPass;
  private side?:SideAtmosphere;
  private stage1Material=false;
  private wallCannon:HTMLCanvasElement|null=null;
@@ -116,6 +118,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     try{await restoreFactoryJoins(this.atlas);}catch{console.warn('厂区接缝画稿不可用，保留原图集');}
     await this.atmosphere.loadFactory(this.atlas,this.pieces);
    }
+   if(this.stage===5&&this.pieces[19]?.id==='screen-019')this.pass=new CliffPass(this.pieces);
    if([4,5,7,8].includes(this.stage))this.side=new SideAtmosphere(this.stage);
    this.ready=true;
   })().catch(error=>{this.error=String(error);this.loading=null;throw error;});return this.loading;
@@ -191,7 +194,9 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    }this.clipKey=clipKey;
   }
   const side=this.animationEnabled?this.side:undefined;
-  side?.frame(core.nativeScene.atmosphereFrame/60,cx,cy,this.pieces);
+  const bossType=this.stage===7?81:this.stage===8?109:0;
+  const phase=bossType?core.nativeScene.scene?.enemies?.find(e=>e.type===bossType&&e.state>=3)?.state:0;
+  side?.frame(core.nativeScene.atmosphereFrame/60,cx,cy,this.pieces,phase);
   this.drawnPieces=[];
   for(const p of this.pieces){const r=p.rect;if(r.x+r.w<cx+8||r.x>cx+248||r.y+r.h<cy+8||r.y>cy+232)continue;
    if(p.fallbackReason)continue;
@@ -203,38 +208,19 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     if(s.x===r.x&&s.y>r.y&&s.y<r.y+r.h)bottom=Math.min(bottom,(r.y+r.h+s.y)/2);
    }
    const ownerClip=this.pieceClips.get(p);if(!ownerClip)continue;
+   if(this.pass&&Number(p.id.slice(-3))>=8){this.drawnPieces.push(p.id);continue;}
    ctx.save();ctx.clip(ownerClip);
    // Both layers use the same native coordinates; nonzero parallax is withheld.
    const demo=this.animationEnabled?p.demo:undefined;
    ctx.drawImage(demo?demo.farImage:p.farImage,r.x-cx,r.y-cy,r.w,r.h);
-   this.cliffSky(ctx,p,cx,cy);
+
+   if(this.stage===4)side?.turbines(ctx,p.id,r.x-cx,r.y-cy,core.nativeScene.atmosphereFrame/60);
    side?.composite(ctx,p.farImage,r.x-cx,r.y-cy,r.w,r.h);
    ctx.drawImage(demo?demo.nearImage:p.nearImage,r.x-cx,r.y-cy,r.w,r.h);
    if(demo)this.drawDemo(ctx,p,core.nativeScene.atmosphereFrame,cx,cy);
    ctx.restore();this.drawnPieces.push(p.id);
   }
-  ctx.restore();
- }
- // The cliff approach has five overlapping paintings with unrelated skies.
- // Keep one continuous cave behind the deck. The last two chunks of deck
- // are embedded in far images, so restore them at their native coordinates.
- private cliffSky(ctx:CanvasRenderingContext2D,p:Piece,cx:number,cy:number){
-  if(this.stage!==5)return;
-  const id=Number(p.id.slice(-3));
-  if(id===11){
-   const base=this.pieces[10];
-   if(base?.id==='screen-010')ctx.drawImage(base.farImage,base.rect.x-cx,base.rect.y-cy,240,224);
-   return;
-  }
-  if(id<15||id>20||this.pieces[17]?.id!=='screen-017')return;
-  const dx=this.animationEnabled?Math.min(530,Math.max(0,cx-1150))*.18:0;
-  const dy=this.animationEnabled?Math.min(480,Math.max(0,cy-230))*.18:0;
-  ctx.drawImage(this.pieces[17].farImage,-10-dx,-12-dy,368,348);
-  ctx.save();ctx.beginPath();ctx.rect(1250-cx,625-cy,278,90);ctx.clip();
-  for(const k of [15,19]){
-   const q=this.pieces[k],r=q.rect;
-   ctx.drawImage(q.farImage,r.x-cx,r.y-cy,r.w,r.h);
-  }
+  this.pass?.draw(ctx,cx,cy,this.animationEnabled,side?.clouds);
   ctx.restore();
  }
  private drawForestFoundation(ctx:CanvasRenderingContext2D):void{

@@ -1,3 +1,7 @@
+# 2026-12-14 第五关连续洞景与巢穴战斗光照
+
+CliffPass.ts 已取代旧 cliffSky，负责坡顶至锁屏前的洞景和阶梯。SideAtmosphere.ts 负责风机、骨边遮罩与战斗光。后续检查必须包含实际滚动中的彩色缺口。详见 REVIEW_SUMMARY_B。
+
 # 2026-12-13 六个侧视关卡的环境动态
 
 SideAtmosphere 以原版环境时钟生成特效，按远图颜色生成遮罩并在近图前合成。第五关末段由 NativeStage3ArtPreview.cliffSky 统一底图。复核数据见 REVIEW_SUMMARY_B。未打包，未另开试玩。

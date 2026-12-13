@@ -2,7 +2,19 @@
 // the far paintings. Near surfaces, sprites and HUD keep their original order.
 const wrap=(x:number,n:number)=>x-n*Math.floor(x/n);
 const tau=Math.PI*2;
+// Local hub centres, hub radius, inner rim radius and angular speed.
+// The metal casing and cross braces stay fixed in the original painting.
+const fans:Record<string,number[][]>={
+ 'screen-000':[[24,104,7,14,1.9]],
+ 'screen-002':[[126,110,7,14,-1.65]],
+ 'screen-003':[[127,102,2,5,2.7],[191,102,2,5,-2.4],[191,70,2,5,2.2]],
+ 'screen-005':[[40,41,4,12,1.15],[168,41,4,12,-1.32]],
+ 'screen-007':[[71,142,4,11,1.3],[135,112,4,11,-1.1]],
+ 'screen-008':[[135,124,4,11,1.26]],
+ 'screen-010':[[71,32,4,12,-1.42],[172,32,4,12,1.27]]
+};
 export class SideAtmosphere {
+ get clouds(){return this.stage===5?this.sheet:undefined;}
  private lastFrame="";
  private sheet=document.createElement('canvas');
  private masks=new WeakMap<HTMLImageElement,HTMLCanvasElement>();
@@ -21,10 +33,19 @@ export class SideAtmosphere {
     (this.stage===7?Math.min(86-g,75-r):112-Math.max(r,g,b))/56;
    d[i+3]*=Math.max(0,Math.min(1,weight));
   }
+  // Expand the protected bone ridges by one native pixel. Read from a
+  // snapshot so the erosion never propagates across an entire row.
+  if(this.stage===7||this.stage===8){
+   const src=d.slice();
+   for(let y=1;y<223;y++)for(let x=1;x<239;x++){
+    const i=4*(240*y+x)+3;
+    d[i]=Math.min(src[i],src[i-4],src[i+4],src[i-960],src[i+960]);
+   }
+  }
   c.putImageData(pixels,0,0);this.masks.set(im,m);return m;
  }
- frame(t:number,x:number,y:number,pieces:{farImage:HTMLImageElement,rect:{x:number,y:number,w:number,h:number}}[]){
-  const key=t+":"+x+":"+y;
+ frame(t:number,x:number,y:number,pieces:{farImage:HTMLImageElement,rect:{x:number,y:number,w:number,h:number}}[],bossState=0){
+  const key=t+":"+x+":"+y+":"+bossState;
   if(key===this.lastFrame)return;
   this.lastFrame=key;
   const c=this.sheet.getContext('2d')!,s=this.stage;
@@ -36,14 +57,7 @@ export class SideAtmosphere {
    c.fillStyle=g;c.fillRect(-1,-1,2,2);c.restore();
   }
   if(s===4){
-   // Turbine inside the circular recess of the entrance painting.
-   c.save();c.translate(32-x,2992-y);c.rotate(t*1.9);
-   c.fillStyle='rgba(133,203,246,.48)';
-   for(let j=0;j<12;j++){
-    c.rotate(tau/12);c.beginPath();c.moveTo(6,0);c.quadraticCurveTo(10,-2,14,0);
-    c.lineTo(13,2);c.lineTo(6,1);c.fill();
-   }
-   c.restore();
+
    for(let i=0;i<22;i++){
     const u=wrap(t*.41+i*.381,1),px=wrap(i*71-x*.48,280)-12;
     const py=wrap(i*103+u*u*120-y*.48,270)-15;
@@ -64,12 +78,20 @@ export class SideAtmosphere {
    }
   }else{
    const nest=s===7;
+   // Keep the centre of the arena clear. Illuminate the side walls through
+   // the same bone mask, using the observed phase, never an independent timer.
+   if(bossState>=3){
+    const energy=.12+.06*Math.sin(t*2.1+bossState);
+    const tint=nest?(bossState>=8?'#bb784c':'#80bc84'):(bossState>=7?'#bc5678':'#7585de');
+    haze(31,113,68,116,tint,energy);
+    haze(225,113,68,116,tint,energy);
+   }
    for(let i=0;i<18;i++){
     const z=nest ? .25 : .2,u=.5+.5*Math.sin(t*(nest?1.55:.92)+i*1.8);
     const px=wrap(i*107-x*z,368)-56,py=wrap(i*73-y*z,316)-38;
-    haze(px,py,28+u*18,14+8*u,nest?'#51c699':'#af639d',.035+.23*u*u);
+    haze(px,py,28+u*18,14+8*u,nest?'#51c699':'#af639d',(.035+.23*u*u)*(bossState>=3 ? .37 : 1));
    }
-   for(let i=0;i<46;i++){
+   for(let i=0;i<(bossState>=3?14:46);i++){
     const u=wrap(i*.618+t*(nest ? .28 : .094),1),z=i%2 ? .46 : .2;
     const px=wrap(i*89-x*z+Math.sin(t+i)*(nest?1:6),276)-10;
     const py=wrap(i*47-y*z+(nest?u*u*112:-u*80),260)-10;
@@ -88,6 +110,34 @@ export class SideAtmosphere {
   c.globalCompositeOperation='copy';c.drawImage(this.sheet,0,0);
   c.globalCompositeOperation='destination-in';c.drawImage(m,2*x,2*y,2*w,2*h);
   ctx.drawImage(this.buffer,0,0,256,240);
+ }
+ turbines(ctx:CanvasRenderingContext2D,id:string,x:number,y:number,t:number){
+  for(const [cx,cy,hub,rim,speed] of fans[id]??[]){
+   const u=x+cx,v=y+cy;
+   if(u+rim<8||v+rim<8||u-rim>248||v-rim>232)continue;
+   ctx.save();ctx.translate(u,v);
+   // Leave the four spokes in front of the blades on the green housings.
+   if(hub===4){
+    ctx.beginPath();
+    for(const dx of [-1,1])for(const dy of [-1,1])ctx.rect(dx*1.6,dy*1.6,dx*rim,dy*rim);
+    ctx.clip();
+   }
+   ctx.beginPath();ctx.arc(0,0,rim,0,tau);ctx.moveTo(hub,0);ctx.arc(0,0,hub,0,tau);
+   ctx.clip('evenodd');
+   ctx.fillStyle='rgba(1,9,17,.52)';ctx.fillRect(-rim,-rim,2*rim,2*rim);
+   ctx.rotate(t*speed+cx);ctx.scale(rim,rim);
+   const count=hub===7?12:7;
+   const blade=ctx.createLinearGradient(0,-.18,0,.16);
+   blade.addColorStop(0,'#0a1923');blade.addColorStop(.72,hub===4?'#518454':'#426e9f');
+   blade.addColorStop(1,hub===4?'#bfce75':'#96c3ef');
+   ctx.fillStyle=blade;ctx.globalAlpha=.79;
+   for(let j=0;j<count;j++){
+    ctx.rotate(tau/count);ctx.beginPath();ctx.moveTo(.28,-.04);
+    ctx.quadraticCurveTo(.7,-.27,1,-.1);ctx.lineTo(1,.16);
+    ctx.quadraticCurveTo(.78,0,.28,.08);ctx.fill();
+   }
+   ctx.restore();
+  }
  }
  private buffer=Object.assign(document.createElement('canvas'),{width:512,height:480});
 }
