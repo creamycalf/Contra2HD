@@ -1,3 +1,27 @@
+# 2026-12-13 工业远景与丛林支点试玩
+
+[本轮开发版](http://127.0.0.1:5203/) · [第 1 关 37.5 秒](../assets/candidates/horizon-b/final/stage1-depth.mp4) · [第 3 关 45.5 秒](../assets/candidates/horizon-b/final/stage3-depth.mp4)
+
+选择第 1 或第 3 关，开启新图和「1、3 关环境动态」。旧 5178 与 dist 沿用上一版。两段均为 960 × 896、60 帧、无声的手柄输入选段，开头各有 2.5 秒松开手柄的环境展示。每个模拟帧采一张，切换路线重新从开机回放。
+
+| 关卡 | 录像定位 | 逐屏检查 |
+| --- | --- | --- |
+| 1 | 2.5 秒下绳，12.5 秒斜坡，16.5 秒墙炮，23.5 秒直升机，28.5 秒起退场和出口 | [20 屏](../assets/candidates/horizon-b/final/verify/stage1.jpg) · [斜坡下沿复拍](../assets/candidates/horizon-b/final/fixed.jpg) |
+| 3 | 8.5 秒入水，13.5 秒桥及机械 Boss，24.5 秒塌陷，33.5 秒要塞升起，39.5 秒爆炸 | [26 屏](../assets/candidates/horizon-b/final/verify/stage3.jpg) · [游泳和树上敌人](../assets/candidates/horizon-b/final/verify/swim-24180-occlusion.png) |
+
+![厂区](../assets/candidates/horizon-b/final/verify/game-865-occlusion.png)
+![丛林游泳](../assets/candidates/horizon-b/final/verify/swim-24180-occlusion.png)
+![机械 Boss](../assets/candidates/horizon-b/final/verify/game-26400-occlusion.png)
+![地震断口](../assets/candidates/horizon-b/final/verify/game-28194-occlusion.png)
+
+第 1 关新增工业全景、烟柱、塔灯、扫光、风机和浮尘。第一段斜坡下沿曾露出旧墙面，已用同图集中等比例的检修墙补齐并复拍。第 3 关接入透明树冠及支点，增加草叶、藤蔓、落叶、林雾、泳姿涟漪和塌陷碎屑。沿用原山谷、瀑布、桥、地震块及 Boss 画稿。
+
+[65 处截图记录](../assets/candidates/horizon-b/final/verify/runtime-verification.json)和[11 处水域检查](../assets/candidates/horizon-b/final/verify/swim.json)未发现页面错误或渲染修改模拟器状态。[连续回放](../assets/candidates/horizon-b/final/verify/sweep.json)进入第 4 关，抽检 252 帧未检出整条黑边。[单人](../assets/candidates/horizon-b/final/verify/playable.json)与[双人](../assets/candidates/horizon-b/final/verify/duo.json)仅验证开局、移动、开关和命数。录像以抽帧及重点画面复核。
+
+**画质终验仍待完成。** 新远景密度 2.2625，色调待确认。工业天空与城市共用一张新底板，固定建筑通过旧图集遮罩保留。局部旧云和细小轮廓仍需精修。两关未逐屏重新生成完整六层。林内树干和远林尚未完全分离，塌陷仍可见原版直立块形。跑步、桥面、斜坡脚底误差和全部 Boss 遮挡组合未逐帧量测。双人全流程未验。[第 1 关灰度](../assets/candidates/horizon-b/final/verify/gray1.jpg)与[第 3 关灰度](../assets/candidates/horizon-b/final/verify/gray3.jpg)缩览中，部分敌兵与草地或混凝土的亮度接近，需继续改善轮廓对比。
+
+---
+
 # 第 1、3 关动态试玩
 
 [本地试玩](http://127.0.0.1:5178/) · [第 1 关 30 秒](../assets/candidates/stage13-depth/stage1-depth.mp4) · [第 3 关 43 秒](../assets/candidates/stage13-depth/stage3-depth.mp4) · [八关画质与动态方案](../docs/HD2D_PLAN_B.md)

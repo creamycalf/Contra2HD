@@ -92,7 +92,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     if(this.nightLighting&&manifest.maskEncoding==='luminance')for(let i=0;i<pixels.length;i+=4)pixels[i+3]=pixels[i];
     this.waterMasks.set(p.id,pixels);this.atmosphere.addWater(p,pixels);URL.revokeObjectURL(image.src);
    }
-   if(this.nightLighting){await Promise.all([this.atmosphere.loadValley(),this.ruptureDebris.load()]);this.quakePieces=(await(await fetch('/hdpack/scenes/world/jungle-quake.json')).json()).pieces;const load=async(name:string)=>{const im=new Image();im.src='/hdpack/scenes/stage-3-night-reference/'+name+'.png';await im.decode();return im;};[this.fractureEdge,this.soil,this.chunkNarrow,this.chunkWide]=await Promise.all([load('fractured-rock-edge'),load('coherent-grass-earth'),load('quake-chunk-32'),load('quake-chunk-64')]);}
+   if(this.nightLighting){await Promise.all([this.atmosphere.loadValley(),this.atmosphere.loadCrowns(this.pieces),this.ruptureDebris.load()]);this.quakePieces=(await(await fetch('/hdpack/scenes/world/jungle-quake.json')).json()).pieces;const load=async(name:string)=>{const im=new Image();im.src='/hdpack/scenes/stage-3-night-reference/'+name+'.png';await im.decode();return im;};[this.fractureEdge,this.soil,this.chunkNarrow,this.chunkWide]=await Promise.all([load('fractured-rock-edge'),load('coherent-grass-earth'),load('quake-chunk-32'),load('quake-chunk-64')]);}
+   if(this.stage1Material)await this.atmosphere.loadFactory(this.atlas,this.pieces);
    this.ready=true;
   })().catch(error=>{this.error=String(error);this.loading=null;throw error;});return this.loading;
  }
@@ -123,9 +124,17 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   if(this.atlas.length){
    if(!this.drawHelicopterGround(ctx,core)&&!this.drawFortressGround(ctx,core)){
     this.drawAtlas(ctx,cx,cy,256,240);
+    // The ascending camera sees below the registered crop for a few frames.
+    // Continue the service wall with the existing recessed fascia at native scale.
+    if(this.stage1Material&&cx+248>854&&cx<1046&&cy+232>907){
+     ctx.save();ctx.beginPath();ctx.rect(854-cx,907-cy,192,36);ctx.clip();
+     this.drawAtlas(ctx,cx-606,cy-6,256,240);ctx.restore();
+    }
     const t=core.nativeScene.atmosphereFrame/60;
     if(this.animationEnabled&&this.stage1Material)this.atmosphere.factory(ctx,t,cx,cy);
     if(this.animationEnabled&&this.nightLighting)this.atmosphere.jungle(ctx,t,cx,cy,this.pieces);
+    if(this.animationEnabled&&this.nightLighting)for(const player of core.nativeScene.scene?.players??[])
+     if(player.surface===4&&player.state>0)this.atmosphere.wake(ctx,t,cx,cy,player.x,player.y);
     this.drawForestFoundation(ctx);this.drawNativeCollapse(ctx,core);
    }
    // Reserve the highest contrast for sprites and HUD, including backdrop repairs.
@@ -218,7 +227,9 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     const im=this.fractureEdge;
     // The authored edge occupies the middle fifth of its transparent sheet.
     ctx.save();ctx.translate(x-cx,y-cy);if(a<b)ctx.scale(-1,1);
-    ctx.drawImage(im,im.width*.30,0,im.width*.25,im.height*Math.min(1,height/80),-4,0,10,height);ctx.restore();
+    ctx.drawImage(im,im.width*.30,0,im.width*.25,im.height*Math.min(1,height/80),-4,0,10,height);
+    if(this.animationEnabled&&height<70)this.atmosphere.dust(ctx,core.nativeScene.atmosphereFrame/60,0,0,height);
+    ctx.restore();
    }
   }
   for(const state of states)if(this.ruptureDebris.draw(ctx,state,core.nativeScene.atmosphereFrame,cx,cy,256,240))this.quakeDiagnostics.debris++;
@@ -229,7 +240,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private drawHelicopterGround(ctx:CanvasRenderingContext2D,core:NesCore):boolean{
   if(!this.stage1Material||!this.stage1BossFar||core.nativeScene.ram[0x50]!==0||core.nativeScene.ram[0x27]!==1)return false;
   ctx.drawImage(this.stage1BossFar,8,8,240,224);
-  if(this.animationEnabled)this.atmosphere.factory(ctx,core.nativeScene.atmosphereFrame/60,3072,224);
+  if(this.animationEnabled)this.atmosphere.factory(ctx,core.nativeScene.atmosphereFrame/60,3072,224,true);
   const rows=core.nativeBackground.rows;
   for(let y=9;y<232;y++){
    const row=rows[y],previous=rows[y-1];

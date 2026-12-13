@@ -1,3 +1,15 @@
+# 最新交接 · 2026-12-13 工业远景与树冠支点
+
+先看 [本轮录像与逐屏检查](REVIEW_SUMMARY_B.md)。试玩使用 [5203](http://127.0.0.1:5203/)，重启命令为 `node assets/candidates/horizon-b/final/verify/serve.mjs`。该服务关闭文件监视，修改源码后需重启。未刷新旧 dist。
+
+- 第 1 关使用新增 `public/hdpack/scenes/stage13-depth/refinery.png`，2172 × 724，运行尺寸 960 × 320。横向视差 0.187，纵向 0.085，云层单独移动。原图集缓存遮挡，地形透明度优先，独立 Boss 地面继续服从 IRQ。新底板仅本地保存。下一步把固定厂房和旧天光做成独立美术层，检查斜坡下沿和出口的动态接边。
+- 第 3 关读取现有各屏 layers.json 的树冠支点与透明 foliage。重叠区支点去重，树上敌人共享叶片变换。游泳水花受原水域遮罩限制，裂口尘石读取原塌陷高度。下一步补树后纵深和独立树干，精修直立岩块侧壁及桥头。未改原版逻辑。
+- 新证据在 `assets/candidates/horizon-b/final`。录制脚本 record.mjs，检查脚本在 verify。再次录制和检查请指定新目录，保留现有证据。新图门禁在上一级 gate/report.json，色调待确认。双人只验开局，局部接边、全部姿势和落脚精度仍需核查。其余六关及旧 Gemini 批次保持原样。
+
+以下为上一轮交接。
+
+---
+
 # 魂 2 高清重制交接｜第 1、3 关与八关动态规划
 
 交接日期 2026-12-13。代码基线 `f824954`。工作目录为 `F:\aiworkspace\codexworkspace\rea\FCHD\Contra\superc-hd`。父级 Contra 也有 docs，实际 Git 仓库在 superc-hd。

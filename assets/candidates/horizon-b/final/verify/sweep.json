@@ -1,0 +1,25 @@
+{
+  "audit": {
+    "stages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "samples": [
+      0,
+      125,
+      0,
+      127
+    ],
+    "maxX": [
+      0,
+      3320,
+      0,
+      4865
+    ],
+    "emptyEdges": [],
+    "peakNearWhiteFraction": 0.0013273809523809523
+  },
+  "errors": []
+}

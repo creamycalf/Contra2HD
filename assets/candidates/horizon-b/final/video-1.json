@@ -1,0 +1,56 @@
+{
+  "file": "assets/candidates/horizon-b/final/stage1-depth.mp4",
+  "results": [
+    {
+      "stage": 1,
+      "start": 440,
+      "end": 590,
+      "swim": 0,
+      "idle": true,
+      "swimming": 0
+    },
+    {
+      "stage": 1,
+      "start": 290,
+      "end": 890,
+      "swim": false,
+      "idle": false,
+      "swimming": 0
+    },
+    {
+      "stage": 1,
+      "start": 1200,
+      "end": 1440,
+      "swim": false,
+      "idle": false,
+      "swimming": 0
+    },
+    {
+      "stage": 1,
+      "start": 3050,
+      "end": 3470,
+      "swim": false,
+      "idle": false,
+      "swimming": 0
+    },
+    {
+      "stage": 1,
+      "start": 9200,
+      "end": 9500,
+      "swim": false,
+      "idle": false,
+      "swimming": 0
+    },
+    {
+      "stage": 1,
+      "start": 11600,
+      "end": 12140,
+      "swim": false,
+      "idle": false,
+      "swimming": 0
+    }
+  ],
+  "errors": [],
+  "fps": 60,
+  "scope": "Selected controller replay excerpts, one frame per simulation step. Alternate swimming input flagged."
+}
