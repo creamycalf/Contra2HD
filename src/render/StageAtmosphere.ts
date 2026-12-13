@@ -348,11 +348,62 @@ export class StageAtmosphere {
    c.putImageData(im,0,0);this.woodland.set(p.id,a);
   }
  }
+ // The outlet is at (662,99.5) in the 780 x 260 karst painting.
+ // Advect highlights and troughs along separate falling streams. Keep the
+ // cliff fixed and composite before the trunk masks, in the same parallax space.
+ private karstFalls(c:Brush,t:number,cx:number,cy:number){
+  const x=662-cx*.15,y=99.5-8-cy;
+  if(x>268||x< -12||!c.globalAlpha)return;
+  c.save();c.translate(x,y);
+  const alpha=c.globalAlpha;
+  const flow=(u:number)=>u*(.12+.88*u);
+  // Uneven lip, then a slight leftward arc as the sheet fans out.
+  const stream=(u:number,k:number)=>-4*u+(2.25+2.5*u)*k+.22*Math.sin(11*k+3*u+t*2.1);
+  c.save();
+  c.beginPath();c.moveTo(-2.5,0);c.lineTo(2.9,-.55);
+  c.bezierCurveTo(1.1,3,1.7,20,1,46);c.lineTo(-9,46);
+  c.bezierCurveTo(-7,28,-4.8,4,-2.5,0);c.clip();
+  const body=c.createLinearGradient(0,0,0,46);
+  body.addColorStop(0,'#78badd');body.addColorStop(.12,'#29618b');
+  body.addColorStop(.62,'#24587c');body.addColorStop(1,'rgba(42,103,133,0)');
+  c.fillStyle=body;c.globalAlpha=alpha*.83;c.fillRect(-10,-1,14,48);
+  c.lineCap='round';
+  for(let i=0;i<16;i++){
+   const k=(i-7.5)/8,rate=.84+.14*Math.sin(i*17),phase=t*rate+i*.618;
+   for(let j=0;j<7;j++){
+    const u=wrap(phase+j/7,1);
+    const head=flow(u),tail=Math.max(0,u-.14-.041*Math.sin(j*17+i*3));
+    const intensity=.5+.5*Math.cos(8*k+6*(u-t*.86)+1.5*Math.sin(i*17));
+    const sx=stream(tail,k),sy=46*flow(tail),ex=stream(u,k),ey=46*head;
+    if(ey-sy<.02)continue;
+    const streak=c.createLinearGradient(sx,sy,ex,ey);
+    const tint=i%4===1?'#153958':i%3?'#94d7f4':'#e4faff';
+    streak.addColorStop(0,tint+'00');streak.addColorStop(.58,tint);streak.addColorStop(1,tint+'00');
+    c.globalAlpha=alpha*(.32+.59*intensity)*clamp((1-head)*2.6);
+    c.strokeStyle=streak;c.lineWidth=.34+.32*intensity+.41*u;
+    c.beginPath();c.moveTo(sx,sy);c.lineTo(ex,ey);c.stroke();
+   }
+  }
+  c.restore();
+  c.fillStyle='#d2f6ff';
+  for(let i=0;i<26;i++){
+   const u=wrap(i*.38197+t*(.9+.17*Math.cos(i)),1);
+   c.globalAlpha=alpha*.78*Math.sin(Math.PI*u);
+   c.fillRect(stream(u,Math.sin(7*i)*1.26),46*flow(u),.24,.3+u*1.3);
+  }
+  for(let i=0;i<5;i++){
+   const u=wrap(t*.57+i*.2,1);
+   c.globalAlpha=alpha*.38*Math.sin(Math.PI*u);
+   c.drawImage(this.vapor(),-11-10*u+Math.sin(i*24)*4,39-11*u,15+22*u,6+9*u);
+  }
+  c.restore();
+ }
  private forest(c:Brush,t:number,cx:number,cy:number,visible:SceneCrop[]){
   if(!this.gorge)return;
   c.save();c.beginPath();c.rect(8,8,240,140);c.clip();
   c.globalAlpha=clamp((3321-cx)/130)*.76;
   c.drawImage(this.gorge,-cx*.15,-8-cy,780,260);
+  this.karstFalls(c,t,cx,cy);
   this.clouds(c,t*2,cx,.26);this.valleyAir(c,t,cx);
   for(let i=0;i<5;i++){
    const x=wrap(i*110-t*11-cx*.34,550)-160;

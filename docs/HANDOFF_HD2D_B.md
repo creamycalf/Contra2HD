@@ -1,3 +1,11 @@
+# 2026-12-13 出林前的树后瀑布
+
+[试玩 5309](http://127.0.0.1:5309/) · [左旧右新，局部放大](../assets/candidates/falls-f/compare.mp4) · [第三关 60 帧实机](../assets/candidates/falls-f/stage3-cascade.mp4)
+
+StageAtmosphere.karstFalls 绑定林区远景 karst.png 的水口，按 780 × 260 绘制空间定位在 (662, 99.5)。采用与山体一致的横向视差，在树干遮罩前画加速水纹、飞沫和雾，沿用环境动态开关。此处与地震山谷瀑布分开绘制。
+
+原版输入回放至 25244 帧后松开按键。前后两版的 180 帧镜头记录一致。固定镜头时，在 960 × 896 录像中取 (810,342) 起的 14 × 58 水帘区域，去除时间均值后比较相隔两帧的灰度相关性。旧版峰值在零位移，新版峰值在向下 4 个录像像素。全景录像前 8 秒为两次停留，随后跨屏。底部水雾会被近处植被遮住。
+
 # 2026-12-13 坡脚、投弹平台与下沉时的落脚
 
 [试玩 5289](http://127.0.0.1:5289/) · [第一关 35 秒](../assets/candidates/contact-e/stage1-review.mp4) · [第三关深坑 12 秒](../assets/candidates/contact-e/stage3-support.mp4) · [地震六倍慢放，左旧右新](../assets/candidates/contact-e/slow.mp4)
