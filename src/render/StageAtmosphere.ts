@@ -52,18 +52,21 @@ export class StageAtmosphere {
    const s=1-Math.pow(1-clamp(age/48),2),gap=s*width;
    c.save();c.translate(x+bx,y+by);
    c.transform(1,0,Math.cos(index*3+1)*.36*s,1-s*(.19+.14*Math.cos(index)),0,0);
-   const edge=(i:number)=>Math.sin(index*37+i*5.4)*3+Math.cos(i*2.6+index)*1.7+i*(.45*Math.sin(index*19.4)-.28);
+   // Stable strata at three scales; the two faces share the same fault trace.
+   const edge=(i:number)=>Math.sin(index*37+i*.91)*3.4+Math.cos(i*2.6+index)*1.55
+    +.68*Math.sin(i*13.61+index*7)+.32*Math.cos(i*27+index)+i*(.45*Math.sin(index*19.4)-.28);
+   const opening=(i:number)=>gap*(1-i/18)*(.83+.13*Math.sin(i*1.47+index)+.04*Math.cos(i*8));
    // A wedge of the original wooded ridge subsides into the ravine.
    const wedge=new Path2D();
-   for(let i=0;i<=18;i++)wedge.lineTo(edge(i),i*4);
+   for(let i=0;i<=18;i+=.25)wedge.lineTo(edge(i),i*4);
    wedge.lineTo(33,37);wedge.lineTo(27,32);wedge.lineTo(36,16);wedge.lineTo(26,4);wedge.lineTo(19,7);wedge.lineTo(13,3);wedge.lineTo(8,5);wedge.closePath();
    c.save();c.clip(wedge);
    c.drawImage(this.valley,-bx-44*s,-by+21*s,720,240);
    c.save();c.translate(gap*.46,gap*.91);c.rotate(.09*s);
    c.clip(wedge);c.drawImage(this.valley,-bx,-by,720,240);c.restore();
    const cleft=new Path2D();
-   for(let i=0;i<=18;i++)cleft.lineTo(edge(i),i*4);
-   for(let i=18;i>=0;i--)cleft.lineTo(edge(i)+gap*(1-i/18),i*4);
+   for(let i=0;i<=18;i+=.25)cleft.lineTo(edge(i),i*4);
+   for(let i=18;i>=0;i-=.25)cleft.lineTo(edge(i)+opening(i),i*4);
    c.clip(cleft);c.globalAlpha*=clamp(s*4);
    // Sample the shadowed waterfall wall for stratified rock inside the break.
    c.drawImage(this.valley,-bx,-by+18*s,720,240);
@@ -86,10 +89,14 @@ export class StageAtmosphere {
    // Leave a cool broken face exposed along one side of the chasm.
    c.globalAlpha*=s;
    const lip=new Path2D();
-   for(let j=3;j<=17;j++)lip.lineTo(edge(j)+gap*(1-j/18),4*j);
-   for(let j=17;j>=3;j--)lip.lineTo(edge(j)+gap*(1-j/18)*(.68+.15*Math.sin(j*17+index)),4*j+3);
+   for(let j=3;j<=17;j+=.25)lip.lineTo(edge(j)+opening(j),4*j);
+   for(let j=17;j>=3;j-=.25)lip.lineTo(edge(j)+opening(j)*(.73+.16*Math.sin(j*7+index)),4*j+1);
    c.clip(lip);c.drawImage(this.valley,-250,-96,720,240);
-   c.fillStyle='rgba(106,152,189,.17)';c.fillRect(-14,0,50,72);
+   const rim=c.createLinearGradient(0,10,0,67);
+   rim.addColorStop(0,'rgba(106,152,189,.06)');
+   rim.addColorStop(.27,'rgba(112,165,199,.24)');
+   rim.addColorStop(1,'rgba(57,99,137,.02)');
+   c.fillStyle=rim;c.fillRect(-14,0,50,72);
    c.restore();
    if(age<120){
     for(let i=0;i<25;i++){

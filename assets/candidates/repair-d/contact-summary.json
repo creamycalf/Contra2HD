@@ -1,0 +1,30 @@
+{
+  "coop": [
+    {
+      "slot": 0,
+      "samples": 872,
+      "onLoweredNarrow": 0,
+      "maxDrawError": 0
+    },
+    {
+      "slot": 1,
+      "samples": 872,
+      "onLoweredNarrow": 0,
+      "maxDrawError": 0
+    }
+  ],
+  "slab": [
+    {
+      "slot": 0,
+      "samples": 248,
+      "onLoweredNarrow": 167,
+      "maxDrawError": 0
+    },
+    {
+      "slot": 1,
+      "samples": 248,
+      "onLoweredNarrow": 167,
+      "maxDrawError": 0
+    }
+  ]
+}
