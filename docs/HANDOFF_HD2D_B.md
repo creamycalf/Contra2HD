@@ -1,3 +1,9 @@
+# 2026-12-13 第 3 关落脚复现
+
+最新试玩 http://127.0.0.1:5241/ ，录像见 REVIEW_SUMMARY_B 顶部。原连续跑动路线一直走在塌方前面。复现使用 solo-eight-stages-fullcredits.fm2 到第 27980 帧，按左 88 帧，松开至 28200。世界 x 4064，岩块顶行 176，脚底参考线 184。原草皮绘制在顶行减 2，现改为顶行加 6，岩壁与边缘同步调整。未移动玩家或改碰撞。对照记录在 assets/candidates/foliage-c 下的 baseline.json 和 landing.json。
+
+StageAtmosphere 复用透明树冠原图分离上层叶簇，按支点旋转，保持树干固定。地表绘制后补林地、河岸及岩块草叶，沿用环境开关。瀑布右侧断口跟随首次塌方，随后左侧和远峰继续开裂。后续验证窄块、双人、草皮边缘及远峰裂面。
+
 # 2026-12-13 厂区与断崖复查
 
 本轮试玩 http://127.0.0.1:5231/ ，录像和测试见 REVIEW_SUMMARY_B 顶部。只改第 1、3 关显示。沿用环境开关。FactoryJoins 在生成天空遮罩前使用世界坐标修补第 1 关图集，未覆盖原始贴图。join-006、007、008、009、013、014 来自 assets/candidates/stage1-night-material/full-stage 同编号原画。wall-steel 根据 wall-fc 保留原版造型重绘金属表面。七张本地 PNG 放在 public/hdpack/scenes/stage13-depth/，清单见 assets/candidates/fault-b/gate.json。

@@ -1,3 +1,13 @@
+# 2026-12-13 第 3 关回踩塌方平台、树冠与山裂
+
+[试玩 5241](http://127.0.0.1:5241/) · [落脚同帧对比，左旧右新](../assets/candidates/foliage-c/compare.mp4) · [林地、跑动与游泳](../assets/candidates/foliage-c/stage3-grove.mp4) · [地震全段](../assets/candidates/foliage-c/stage3-valley.mp4)
+
+![回踩平台，同帧左旧右新](../assets/candidates/foliage-c/compare.jpg)
+
+对比片第 7 秒看靴底，以及瀑布两侧的裂面。林地片头停止输入，敌人仍会攻击，随后是跑动和游泳。地震片从约 2.6 秒开始看瀑布右侧，再看左侧和远峰。三段均为无声 60 帧实机节选，分别 500、780、1140 帧。
+
+已核对回踩路线的 500 帧人物、相机和岩块状态，改前改后相同。地震正常跑动路线记录 15 次断裂。单人和双人入口测试无页面错误，连续回放至第 4 关入口，第 3 关抽查 127 帧未发现空白边。尚未逐块验证全部人物姿势和双人落脚，山体裂面部分棱角仍明显。树冠和草地采用分区动画，底图中的每一片叶子、远处树影没有单独拆分。
+
 # 2026-12-13 厂区接缝、硝烟与山体断裂
 
 [试玩 5231](http://127.0.0.1:5231/) · [第 1 关 32 秒](../assets/candidates/fault-b/storm.mp4) · [第 3 关 19 秒](../assets/candidates/fault-b/stage3-crest.mp4) · [同帧对比，左旧右新](../assets/candidates/fault-b/compare.mp4)

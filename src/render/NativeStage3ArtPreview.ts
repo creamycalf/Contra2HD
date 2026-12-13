@@ -147,6 +147,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     if(this.animationEnabled&&this.nightLighting)for(const player of core.nativeScene.scene?.players??[])
      if(player.surface===4&&player.state>0)this.atmosphere.wake(ctx,t,cx,cy,player.x,player.y);
     this.drawForestFoundation(ctx);this.drawNativeCollapse(ctx,core,collapse);
+    if(this.animationEnabled&&this.nightLighting)this.atmosphere.grass(ctx,t,cx,cy,collapse);
    }
    // Reserve the highest contrast for sprites and HUD, including backdrop repairs.
    if(this.animationEnabled&&(this.stage1Material||this.nightLighting)){
@@ -240,18 +241,18 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     ctx.save();ctx.beginPath();ctx.rect(left-cx,148-cy,width,92);ctx.clip();ctx.drawImage(p.farImage,p.rect.x-cx,8-cy,240,224);
     const mix=this.animationEnabled?this.atmosphere.valleyWeight(cx):0;
     if(mix){ctx.globalAlpha=mix;this.atmosphere.mountain(ctx,core.nativeScene.atmosphereFrame/60,cx,cy);ctx.globalAlpha=1;}
-    if(!hidden&&top<232+cy&&!this.chunkNarrow){const scale=p.nearImage.width/240;ctx.drawImage(p.nearImage,(left-p.rect.x)*scale,148*scale,width*scale,76*scale,left-cx,top-4-cy,width,76);}
+    if(!hidden&&top<232+cy&&!this.chunkNarrow){const scale=p.nearImage.width/240;ctx.drawImage(p.nearImage,(left-p.rect.x)*scale,148*scale,width*scale,76*scale,left-cx,top+4-cy,width,76);}
     ctx.restore();left=right;
    }
   }
   for(const {piece,top,hidden} of states){if(top===160||hidden||top>=232+cy)continue;const im=piece.width>32?this.chunkWide:this.chunkNarrow;if(!im)continue;
    ctx.save();
-   if(this.animationEnabled)this.atmosphere.shakeFace(ctx,top-cy);
-   ctx.drawImage(im,piece.x-cx-1,top-2-cy,piece.width+2,84);
+   if(this.animationEnabled)this.atmosphere.shakeFace(ctx,top+8-cy);
+   ctx.drawImage(im,piece.x-cx-1,top+6-cy,piece.width+2,84);
    ctx.restore();
   }
   if(this.fractureEdge){const seen=new Set<number>(),topAt=(x:number)=>states.find(s=>x>=s.piece.x&&x<s.piece.x+s.piece.width)?.top??160;
-   for(const {piece} of states)for(const x of [piece.x,piece.x+piece.width]){if(seen.has(x)||x<cx+8||x>cx+248)continue;seen.add(x);const a=topAt(x-1),b=topAt(x),y=Math.min(a,b),height=Math.min(232+cy,Math.max(a,b))-y;if(height<4)continue;
+   for(const {piece} of states)for(const x of [piece.x,piece.x+piece.width]){if(seen.has(x)||x<cx+8||x>cx+248)continue;seen.add(x);const a=topAt(x-1),b=topAt(x),y=Math.min(a,b)+6,height=Math.min(232+cy,Math.max(a,b)+6)-y;if(height<4)continue;
     const im=this.fractureEdge;
     // The authored edge occupies the middle fifth of its transparent sheet.
     ctx.save();if(this.animationEnabled)this.atmosphere.shakeFace(ctx,y-cy);ctx.translate(x-cx,y-cy);if(a<b)ctx.scale(-1,1);
