@@ -1,3 +1,7 @@
+# 2026-12-13 六个侧视关卡的环境动态
+
+SideAtmosphere 以原版环境时钟生成特效，按远图颜色生成遮罩并在近图前合成。第五关末段由 NativeStage3ArtPreview.cliffSky 统一底图。复核数据见 REVIEW_SUMMARY_B。未打包，未另开试玩。
+
 # 2026-12-13 试玩 5319
 
 FactoryJoins 在世界横坐标 2356 至 2542 内延长上层走道，未移动敌人。NativeStage3ArtPreview 沿断层裁边并按着地状态绘制接触阴影，StageAtmosphere 衔接草沿。验收录像与三组双人边界测试见 [复核记录](REVIEW_SUMMARY_B.md)。保持原版模拟逻辑和正式素材。

@@ -79,8 +79,10 @@ export async function restoreFactoryJoins(tiles:Tile[]){
   paint(13,100,139,3057,377,16,35);
   paint(13,101,176,3057,412,16,4);
   // Preserve the vertical supports below the last guard post.
-  paint(13,95,193,2829,457,125,30);
-  paint(13,95,193,2954,457,125,30);
+  for(const x of [2829,2954]){
+   for(let j=0;j<10;j++)paint(13,95,193+j,x,457+j,125,1,(j+1)/10);
+   paint(13,95,203,x,467,125,20);
+  }
   if(c&&r.y<508&&r.y+r.h>487&&r.x<3079&&r.x+r.w>2829){
    for(const x of [2829,2954])c.drawImage(masters.get(13)!,475,1030,625,90,x,470,125,38);
   }

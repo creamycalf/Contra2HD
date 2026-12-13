@@ -53,9 +53,9 @@ artPreviewButton.onclick=async()=>{
 const ambientPreviewButton=document.createElement('button');
 ambientPreviewButton.id='btn-art-ambient';artPreviewButton.after(ambientPreviewButton);
 function setAtmosphere(enabled:boolean){
- for(const stage of [1,3])renderer.previewForStage(stage)!.animationEnabled=enabled;
+ for(const stage of [1,3,4,5,7,8])renderer.previewForStage(stage)!.animationEnabled=enabled;
  ambientPreviewButton.setAttribute('aria-pressed',String(enabled));
- ambientPreviewButton.textContent='1、3 关环境动态：'+(enabled?'开':'关');
+ ambientPreviewButton.textContent='侧视关卡环境动态：'+(enabled?'开':'关');
 }
 setAtmosphere(!matchMedia('(prefers-reduced-motion: reduce)').matches);
 ambientPreviewButton.onclick=()=>{setAtmosphere(!renderer.stage3Preview.animationEnabled);present();};

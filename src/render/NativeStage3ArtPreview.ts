@@ -1,3 +1,4 @@
+import { SideAtmosphere } from './SideAtmosphere';
 import {restoreFactoryJoins} from './FactoryJoins';
 import {StageAtmosphere} from './StageAtmosphere';
 import {NativeQuakeDebris} from './NativeQuakeDebris';
@@ -31,8 +32,9 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private gradeCache=new WeakMap<HTMLCanvasElement,Map<string,HTMLCanvasElement>>();
  private waterMasks=new Map<string,Uint8ClampedArray>();
  private nightLighting=false;
+ private side?:SideAtmosphere;
  private stage1Material=false;
- private wallCannon:HTMLImageElement|null=null;
+ private wallCannon:HTMLCanvasElement|null=null;
  private nativeObjectModules:{id:number;chrTiles:number[]}[]=[];
  private stage1BossFar:HTMLImageElement|null=null;
  private supportTops=new Map<number,number>();
@@ -53,6 +55,19 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private atlas:{rect:Rect;image:HTMLImageElement|HTMLCanvasElement}[]=[];
  private wideUnderlay:HTMLImageElement|null=null;
  constructor(public readonly stage=3){super();this.spriteCanvas.width=256;this.spriteCanvas.height=240;this.spritePixels=this.spriteCanvas.getContext('2d')!.createImageData(256,240);}
+ // Warm the midtones under the factory lights, preserving recesses and highlights.
+ private enamel(image:HTMLImageElement){
+  const sheet=document.createElement('canvas');
+  sheet.width=image.naturalWidth;sheet.height=image.naturalHeight;
+  const c=sheet.getContext('2d')!;c.drawImage(image,0,0);
+  const pixels=c.getImageData(0,0,sheet.width,sheet.height),d=pixels.data;
+  for(let i=0;i<d.length;i+=4){
+   if(!d[i+3])continue;
+   const v=(d[i]+2*d[i+1]+d[i+2])/1020,k=4*v*(1-v);
+   d[i]+=24*k;d[i+1]+=10*k;d[i+2]+=9*k;
+  }
+  c.putImageData(pixels,0,0);return sheet;
+ }
  async ensureReady():Promise<void>{
   if(this.loading)return this.loading;
   this.loading=(async()=>{
@@ -61,7 +76,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    const manifest=await response.json();
    this.nightLighting=this.stage===3&&manifest.artDirection==='stage3-night-reference';
    this.stage1Material=this.stage===1&&manifest.artDirection==='stage1-original-material';
-   if(this.stage1Material){const im=new Image();im.src='/hdpack/scenes/stage13-depth/wall-steel.png';try{await im.decode();}catch{im.src='/hdpack/props/stage1-wall-cannon/raised.png';await im.decode();}this.wallCannon=im;}
+   if(this.stage1Material){const im=new Image();im.src='/hdpack/scenes/stage13-depth/wall-steel.png';try{await im.decode();}catch{im.src='/hdpack/props/stage1-wall-cannon/raised.png';await im.decode();}this.wallCannon=this.enamel(im);}
    if(this.stage1Material&&manifest.bossArena?.far){const im=new Image();im.src=manifest.bossArena.far;await im.decode();this.stage1BossFar=im;}
    if(manifest.wideUnderlay){const image=new Image();image.src=manifest.wideUnderlay;await image.decode();this.wideUnderlay=image;}
    this.atlas=await Promise.all((manifest.seamAtlas?.tiles||[]).map(async(t:{rect:Rect;image:string})=>{const image=new Image();image.src=t.image;await image.decode();return{rect:t.rect,image};}));
@@ -101,6 +116,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     try{await restoreFactoryJoins(this.atlas);}catch{console.warn('厂区接缝画稿不可用，保留原图集');}
     await this.atmosphere.loadFactory(this.atlas,this.pieces);
    }
+   if([4,5,7,8].includes(this.stage))this.side=new SideAtmosphere(this.stage);
    this.ready=true;
   })().catch(error=>{this.error=String(error);this.loading=null;throw error;});return this.loading;
  }
@@ -174,6 +190,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     }
    }this.clipKey=clipKey;
   }
+  const side=this.animationEnabled?this.side:undefined;
+  side?.frame(core.nativeScene.atmosphereFrame/60,cx,cy,this.pieces);
   this.drawnPieces=[];
   for(const p of this.pieces){const r=p.rect;if(r.x+r.w<cx+8||r.x>cx+248||r.y+r.h<cy+8||r.y>cy+232)continue;
    if(p.fallbackReason)continue;
@@ -189,9 +207,33 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    // Both layers use the same native coordinates; nonzero parallax is withheld.
    const demo=this.animationEnabled?p.demo:undefined;
    ctx.drawImage(demo?demo.farImage:p.farImage,r.x-cx,r.y-cy,r.w,r.h);
+   this.cliffSky(ctx,p,cx,cy);
+   side?.composite(ctx,p.farImage,r.x-cx,r.y-cy,r.w,r.h);
    ctx.drawImage(demo?demo.nearImage:p.nearImage,r.x-cx,r.y-cy,r.w,r.h);
    if(demo)this.drawDemo(ctx,p,core.nativeScene.atmosphereFrame,cx,cy);
    ctx.restore();this.drawnPieces.push(p.id);
+  }
+  ctx.restore();
+ }
+ // The cliff approach has five overlapping paintings with unrelated skies.
+ // Keep one continuous cave behind the deck. The last two chunks of deck
+ // are embedded in far images, so restore them at their native coordinates.
+ private cliffSky(ctx:CanvasRenderingContext2D,p:Piece,cx:number,cy:number){
+  if(this.stage!==5)return;
+  const id=Number(p.id.slice(-3));
+  if(id===11){
+   const base=this.pieces[10];
+   if(base?.id==='screen-010')ctx.drawImage(base.farImage,base.rect.x-cx,base.rect.y-cy,240,224);
+   return;
+  }
+  if(id<15||id>20||this.pieces[17]?.id!=='screen-017')return;
+  const dx=this.animationEnabled?Math.min(530,Math.max(0,cx-1150))*.18:0;
+  const dy=this.animationEnabled?Math.min(480,Math.max(0,cy-230))*.18:0;
+  ctx.drawImage(this.pieces[17].farImage,-10-dx,-12-dy,368,348);
+  ctx.save();ctx.beginPath();ctx.rect(1250-cx,625-cy,278,90);ctx.clip();
+  for(const k of [15,19]){
+   const q=this.pieces[k],r=q.rect;
+   ctx.drawImage(q.farImage,r.x-cx,r.y-cy,r.w,r.h);
   }
   ctx.restore();
  }
