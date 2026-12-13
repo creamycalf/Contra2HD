@@ -51,7 +51,7 @@ export class StageAtmosphere {
  private plate?:Brush;
  private shields:{x:number;y:number;w:number;h:number;mask:HTMLCanvasElement}[]=[];
  async loadFactory(tiles:{rect:SceneCrop['rect'];image:HTMLImageElement}[],pieces:SceneCrop[]){
-  const city=new Image();city.src='/hdpack/scenes/stage13-depth/refinery.png';
+  const city=new Image();city.src='/hdpack/scenes/stage13-depth/moon-city.png';
   try{await city.decode();}catch{console.warn('工业远景不可用，保留原图');return;}
   // Hold out warm steel and pale structures baked into the old violet sky.
   // The registered terrain alpha takes precedence even in deep shadow.
@@ -65,6 +65,9 @@ export class StageAtmosphere {
    c.putImageData(im,0,0);c.scale(mask.width/r.w,mask.height/r.h);
    for(const {rect:q,nearImage} of pieces)if(q.x<r.x+r.w&&q.x+q.w>r.x&&q.y<r.y+r.h&&q.y+q.h>r.y)
     c.drawImage(nearImage,q.x-r.x,q.y-r.y,q.w,q.h);
+   c.fillStyle='#000';
+   c.fillRect(38-r.x,911-r.y,192,31);
+   c.fillRect(854-r.x,907-r.y,192,36);
    c.clearRect(655-r.x,650-r.y,97,68);
    this.shields.push({...r,mask});
   }
@@ -74,24 +77,29 @@ export class StageAtmosphere {
  factory(out:Brush,t:number,cx:number,cy:number,arena=false){
   const c=this.plate;if(!c||!this.city)return;
   c.clearRect(0,0,256,240);c.save();
-  const dx=5+cx*.187,dy=17+(cy-224)*.085;
+  const dx=5+cx*.187,dy=6+(cy-224)*.035;
   c.drawImage(this.city,-dx,-dy,960,320);
-  c.fillStyle='rgba(14,12,55,.27)';c.fillRect(0,0,256,240);
-  this.clouds(c,t,cx,.12);
+  c.fillStyle='rgba(9,6,31,.46)';c.fillRect(0,0,256,240);
+  this.clouds(c,t*2.4,cx,.19);
+  for(let i=0;i<5;i++){
+   const x=wrap(i*111+t*13-cx*.31,555)-155;
+   c.globalAlpha=.14;c.drawImage(this.vapor(),x,96+i*13+5*Math.sin(t+i),172,34);
+  }
+  c.globalAlpha=1;
   c.translate(-dx,-dy);c.scale(960/2172,960/2172);
-  for(const [x,y] of [[117,280],[217,249],[268,259],[452,357],[658,355],[783,386],[1070,421],[1168,433],[1269,449],[1622,355],[1815,367],[1953,420]]){
+  for(const [x,y] of [[77,225],[224,250],[326,305],[576,246],[778,185],[1047,302],[1245,272],[1500,307],[1774,344],[1962,325],[2053,325],[2130,342]]){
    if(x*.442<dx-110||x*.442>dx+260)continue;
    c.save();c.translate(x,y);
-   if(x===658||x===1953){
-    c.rotate(.74*Math.sin(.41*t+x));
+   if([77,576,1047,1500,1774].includes(x)){
+    c.rotate(1.04*Math.sin(.86*t+x));
     const beam=c.createLinearGradient(0,0,0,-245);
-    beam.addColorStop(0,'rgba(206,200,255,.22)');beam.addColorStop(1,'rgba(158,163,240,0)');
+    beam.addColorStop(0,'rgba(217,206,255,.35)');beam.addColorStop(1,'rgba(158,163,240,0)');
     c.fillStyle=beam;c.beginPath();c.moveTo(0,0);c.lineTo(-29,-245);c.lineTo(29,-245);c.fill();
-   }else if(x!==1622){
+   }else if(x===224||x===326||x>=1962){
     for(let i=0;i<16;i++){
-     const u=wrap(t*.12+i/16+x*.001,1),r=(x>=1070&&x<1300?48:10)+74*u;
-     c.globalAlpha=.16*Math.sin(Math.PI*Math.sqrt(u));
-     c.drawImage(this.vapor(),u*u*150+Math.sin(i+t)*u*14-r,-172*u-r*.7,2*r,1.3*r);
+     const u=wrap(t*.215+i/16+x*.001,1),r=(x>=1962?48:12)+74*u;
+     c.globalAlpha=.24*Math.sin(Math.PI*Math.sqrt(u));
+     c.drawImage(this.vapor(),-u*160+Math.sin(i+t)*u*14-r,-172*u-r*.7,2*r,1.3*r);
     }
    }
    c.globalAlpha=.22+.62*Math.pow(.5+.5*Math.sin(3*t+x),5);
@@ -123,22 +131,141 @@ export class StageAtmosphere {
   c.restore();
   out.save();out.globalAlpha*=.9;out.drawImage(c.canvas,0,0,256,240);out.restore();
  }
+ // Calculate one damped impulse per observed fracture, before drawing any layers.
+ private tremor={x:0,y:0,age:Infinity};
+ shock(clock:number,events:Iterable<{start:number}>){
+  let x=0,y=0,age=Infinity;
+  for(const event of events){
+   const a=clock-event.start;
+   if(a<0||a>=90)continue;
+   age=Math.min(age,a);
+   const amp=Math.exp(-a/22)*clamp((90-a)/18);
+   x+=amp*(Math.cos(a*.87)+.37*Math.sin(a*1.73));
+   y+=amp*(Math.sin(a*1.14)+.48*Math.cos(a*.42));
+  }
+  this.tremor={x:Math.tanh(x),y:Math.tanh(y),age};
+ }
+ shakeFace(c:Brush,top:number){
+  // Zero displacement along the registered contact line. Motion grows with depth.
+  const shear=this.tremor.x*.045;
+  c.transform(1,0,shear,1,-top*shear,0);
+ }
+ scree(c:Brush,cx:number,cy:number){
+  const {age,x,y}=this.tremor;
+  if(age>=80)return;
+  const t=age/60;
+  c.save();c.translate(4*x,3*y-cy);
+  // Heavy foreground chips stay below the playable edge.
+  for(let i=0;i<14;i++){
+   const u=t-(i%7)*.05;if(u<0)continue;
+   const px=wrap(i*79.6-cx*1.25,300)-22+u*12*Math.sin(i);
+   const py=204+16*Math.sin(i*4)+u*(178*u-68);
+   c.save();c.translate(px,py);c.rotate(i+u*8);
+   const r=1.3+2.4*(.5+.5*Math.sin(i*7));c.scale(r,r);
+   c.globalAlpha=.8*clamp((80-age)/25);
+   c.fillStyle='#211c20';c.beginPath();c.moveTo(-1,.2);c.lineTo(-.4,-1);c.lineTo(1,-.3);c.lineTo(.63,.7);c.lineTo(-.5,.8);c.fill();
+   c.fillStyle='#645444';c.beginPath();c.moveTo(-1,.2);c.lineTo(-.4,-1);c.lineTo(1,-.3);c.lineTo(.3,0);c.fill();c.restore();
+  }
+  c.globalAlpha=.23*Math.sin(Math.PI*age/80);
+  for(let i=0;i<5;i++)c.drawImage(this.vapor(),wrap(i*82-cx*1.23+t*20,410)-120,193-18*t+7*Math.sin(i),127,45);
+  c.restore();
+ }
  valleyWeight(cx:number){return this.valley?clamp((cx-3321)/135)*clamp((4850-cx)/150):0;}
  mountain(c:Brush,t:number,cx:number,cy:number){
   if(!this.valley)return;
-  const x=-12-(cx-3321)*.27,y=-cy;
+  const q=this.tremor;
+  const x=-12-(cx-3321)*.27+q.x*1.7,y=-cy+q.y*1.15;
   c.drawImage(this.valley,x,y,720,240);
   this.clouds(c,t,cx,.095);
+  if(q.age<85){
+   const u=q.age/85;
+   c.save();c.globalAlpha*=.19*Math.sin(Math.PI*Math.sqrt(u));
+   // Dust sweeps down distant ravines after the first impact.
+   for(let i=0;i<7;i++){
+    const px=wrap(i*87+32*Math.sin(i*39)-cx*.38,609)-116;
+    c.drawImage(this.vapor(),px+q.x*2-u*20,82+21*Math.sin(i*17)+u*30+q.y*2,76+u*82,25+u*31+14*Math.cos(i*7));
+   }
+   c.restore();
+  }
   const fx=x+297,fy=y+104;
   if(fx < -25||fx>280)return;
   c.save();c.fillStyle='#a6e5fc';
   for(let i=0;i<42;i++){
    const u=wrap(t*(.39+i%5*.04)+i*.618,1);
    c.globalAlpha=.24*Math.sin(Math.PI*u);
-   c.fillRect(fx+(i%7-3)*(.73+u*.5)+u*2,fy+u*u*76,.22+(i%3)*.08,1+u*5);
+   c.fillRect(fx+q.x*2*u+(i%7-3)*(.73+u*.5)+u*2,fy+u*u*76,.22+(i%3)*.08,1+u*5);
   }
   for(let i=0;i<3;i++){c.globalAlpha=.12;c.drawImage(this.vapor(),fx-26+7*Math.sin(t+i*2),fy+72+i*3,54,12);}
   c.restore();
+ }
+ private gorge?:HTMLImageElement;
+ private woodland=new Map<string,HTMLCanvasElement>();
+ async loadGorge(pieces:SceneCrop[]){
+  const image=new Image();image.src='/hdpack/scenes/stage13-depth/karst.png';
+  try{await image.decode();}catch{return;}
+  this.gorge=image;
+  // Extract the trunks from the cool blue gaps, preserving dark bark at the roots.
+  for(const p of pieces){
+   if(p.rect.x>3360)continue;
+   const a=document.createElement('canvas');a.width=1200;a.height=720;
+   const c=a.getContext('2d')!;c.drawImage(p.farImage,0,0);
+   const im=c.getImageData(0,0,a.width,a.height),d=im.data;
+   for(let i=0;i<d.length;i+=4){
+    const y=Math.floor(i/4800)/5;
+    d[i+3]=255*Math.max(clamp((y-99)/37),clamp((d[i]-d[i+2]+13)/14),clamp((d[i+1]-d[i+2]+2)/12));
+   }
+   c.putImageData(im,0,0);this.woodland.set(p.id,a);
+  }
+ }
+ private forest(c:Brush,t:number,cx:number,cy:number,visible:SceneCrop[]){
+  if(!this.gorge)return;
+  c.save();c.beginPath();c.rect(8,8,240,140);c.clip();
+  c.globalAlpha=clamp((3321-cx)/130)*.76;
+  c.drawImage(this.gorge,-cx*.15,-8-cy,780,260);
+  this.clouds(c,t*2,cx,.22);
+  for(let i=0;i<5;i++){
+   const x=wrap(i*110-t*11-cx*.34,550)-160;
+   c.save();c.globalAlpha*=.26;c.drawImage(this.vapor(),x,77+i*11+4*Math.sin(t*.7+i),152,29);c.restore();
+  }
+  c.globalAlpha=1;
+  for(const p of visible){
+   const m=this.woodland.get(p.id);if(m)c.drawImage(m,p.rect.x-cx,8-cy,240,144);
+  }
+  // Secondary fronds behind the upper canopy cover short trunks in the pool.
+  for(const a of this.crowns){
+   if(a.x<cx-20||a.x>cx+275||a.y<64)continue;
+   const q=visible.find(p=>a.x>=p.rect.x&&a.x<p.rect.x+240);
+   if(!q)continue;
+   const leaves=this.foliage.get(q.id);if(!leaves)continue;
+   c.save();c.translate(a.x-cx,a.y-cy-3);c.rotate(.045*Math.sin(t*2+a.x));
+   c.beginPath();c.ellipse(0,-3,17,16,0,0,Math.PI*2);c.clip();
+   c.globalAlpha=.84;
+   c.drawImage(leaves,Math.min(1000,Math.max(0,(a.x-q.rect.x-20)*5)),40,200,285,-17,-23,34,36);
+   c.restore();
+  }
+  c.restore();
+ }
+ private river(c:Brush,t:number,cx:number,pieces:SceneCrop[]){
+  const source=pieces.find(p=>p.id==='screen-012')?.farImage;
+  if(!source)return;
+  // Only sample open water. Counter-moving facets break up the flowing reflections.
+  for(let y=152;y<226;y+=2){
+   const depth=(y-152)/74,phase=y*.39+2*t;
+   const sy=155+depth*60+1.4*Math.sin(phase);
+   const offset=wrap(cx+t*(12+depth*18)+4*Math.sin(phase)+3*Math.cos(y*1.5+t),184);
+   c.globalAlpha=.74;
+   for(let x=cx-offset;x<cx+256;x+=184)
+    c.drawImage(source,120,(sy-8)*5,920,10,x,y,184,2.03);
+  }
+  for(let i=0;i<460;i++){
+   const y=154+wrap(i*37.37,69),speed=13+(y-154)*.25;
+   const x=1810+wrap(97*i-t*speed,1160);
+   if(x<cx-24||x>cx+255)continue;
+   const light=.5+.5*Math.sin(3.4*t+i*4);
+   c.globalAlpha=(.14+.52*light*light)*clamp((224-y)/9);
+   c.fillStyle=i%4?'#56b6c8':'#c0e7e8';
+   c.beginPath();c.ellipse(x,y+Math.sin(t*2+i)*.72,1+light*(2+i%7),.19+.28*light,.04*Math.sin(i+t),0,Math.PI*2);c.fill();
+  }
  }
  private crowns:{x:number;y:number}[]=[];
  private foliage=new Map<string,HTMLImageElement>();
@@ -222,14 +349,39 @@ export class StageAtmosphere {
   const r=wrap(t*1.4,1);c.globalAlpha=.5*(1-r);
   c.beginPath();c.ellipse(0,0,9+r*10,1+r*2,0,0,Math.PI*2);c.stroke();c.restore();
  }
- dust(c:Brush,t:number,x:number,y:number,height:number){
+ // Local +X points into the remaining cliff. Keep the grass contact line untouched.
+ fault(c:Brush,wx:number,h:number){
+  c.save();c.beginPath();c.rect(-6,0,24,h);c.clip();
+  const shade=c.createLinearGradient(-1,0,10,0);
+  shade.addColorStop(0,'rgba(9,6,15,.59)');shade.addColorStop(1,'rgba(17,10,12,0)');
+  c.fillStyle=shade;c.fillRect(0,3,11,h);
+  for(let j=6;j<h;j+=13+Math.floor(6*Math.sin(wx+j))){
+   const sign=Math.sin(wx*1.3+j)*5;
+   c.beginPath();c.moveTo(0,j);c.lineTo(4,j+sign);c.lineTo(7,j+sign-.7);c.lineTo(14+sign,j+sign+5);
+   c.lineTo(7,j+sign+.2);c.lineTo(4,j+sign+1.1);c.lineTo(0,j+1.8);c.fillStyle='rgba(21,15,20,.81)';c.fill();
+  }
+  c.restore();
+ }
+ rockfall(c:Brush,age:number,x:number,y:number,width:number,seed:number){
+  if(age<0||age>=76)return;
+  const t=age/60;
   c.save();c.translate(x,y);
-  c.globalAlpha=.27*clamp(height/18);c.drawImage(this.vapor(),-13,-5+Math.sin(t*3+x),26,11);
-  c.fillStyle='#a18b69';
-  for(let i=0;i<9;i++){
-   const u=wrap(t*(1.1+i*.05)+i*.618+x,1);
-   c.globalAlpha=.8*Math.sin(Math.PI*u);
-   c.fillRect(2+u*(4+6*Math.sin(i*31)),u*u*height,1+i%3*.4,.75+i%2);
+  for(const side of [-1,1]){
+   const edge=side<0?0:width;
+   c.globalAlpha=.52*Math.sin(Math.PI*Math.sqrt(age/76));
+   const r=9+27*t;
+   c.drawImage(this.vapor(),edge+side*8*t-r,-7-16*t,2*r,14+23*t);
+   for(let i=0;i<18;i++){
+    const u=t-(i%6)*.046;if(u<0)continue;
+    const k=seed*79+i*33+side,v=Math.sin(k)*.5+.5;
+    const dx=side*(u*(8+43*Math.cos(k*37))-i%5),dy=u*((126+42*v)*u-17-39*Math.sin(7*k));
+    if(dy>80)continue;
+    c.save();c.translate(edge+dx,dy);c.rotate(k+u*(5+i%7)*side);
+    const size=.42+1.86*v*v;c.scale(size,size);
+    c.globalAlpha=clamp((80-dy)/16);
+    c.fillStyle='#33282a';c.beginPath();c.moveTo(-1,-.35);c.lineTo(.1,-1);c.lineTo(.93,0);c.lineTo(.53,.92);c.lineTo(-.71,.5);c.fill();
+    c.fillStyle=i%2?'#9c845e':'#7c765e';c.beginPath();c.moveTo(-1,-.35);c.lineTo(.1,-1);c.lineTo(.93,0);c.lineTo(-.2,.28);c.fill();c.restore();
+   }
   }
   c.restore();
  }
@@ -250,6 +402,7 @@ export class StageAtmosphere {
     }
     c.lineTo(256,240);c.closePath();c.clip();
    }
+   if(cx>=3900)this.shakeFace(c,160-cy);
    for(const p of visible){
     const x=p.rect.x-cx,next=pieces.find(q=>q.rect.y===8&&q.rect.x>p.rect.x);
     const end=next?Math.min(240,next.rect.x-p.rect.x+16):240;
@@ -263,20 +416,14 @@ export class StageAtmosphere {
    // the same transform, so branches remain continuous as the camera scrolls.
    c.save();c.beginPath();c.rect(8,8,240,88);c.clip();
    for(const p of visible)c.drawImage(p.farImage,p.rect.x-cx,8-cy,240,224);
+   c.restore();this.forest(c,t,cx,cy,visible);c.save();
    this.canopy(c,t,cx,cy,visible);
    c.restore();
   }
   if(cx<3321)this.understory(c,t,cx,cy);
   if(cx<1616||cx>2950)return;
   c.save();c.translate(-cx,-cy);c.clip(this.water);
-  for(let i=0;i<330;i++){
-   const x=1810+wrap(97*i-t*(6+i%9),1160);
-   if(x<cx-20||x>cx+255)continue;
-   const y=134+(i*41)%91+Math.sin(t*2+i)*.65;
-   c.globalAlpha=.08+.15*(.5+.5*Math.sin(i+t*2.6));
-   c.fillStyle=i%3?'#6ed1db':'#b0e8fa';
-   c.fillRect(x,y,3+i%12,.34);c.fillRect(x+4,y+1,1+i%4,.24);
-  }
+  this.river(c,t,cx,pieces);
   c.restore();
  }
 }

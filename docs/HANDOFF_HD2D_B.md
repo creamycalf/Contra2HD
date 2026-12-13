@@ -1,3 +1,13 @@
+# 2026-12-13 最新交接 · 地震远近景联动
+
+[试玩](http://127.0.0.1:5217/) · [录像和未验项](REVIEW_SUMMARY_B.md)。从项目根目录运行 `node assets/candidates/moon-b/review/linked/final/serve.mjs` 可重启。旧端口与 dist 不含此次更新。
+
+新底板 moon-city.png、karst.png 和透明墙炮 sentry.png 位于 public/hdpack/scenes/stage13-depth，仅保存在本机。StageAtmosphere 管理水域采样、远景和分层震动，NativeStage3ArtPreview 在画场景前读取原版塌陷块，NativeQuakeDebris 避免动画被连续下沉重置。motion.json 按帧记录模拟帧、环境帧、相机横纵坐标、震动横纵分量和累计断裂块数。复录时使用新输出目录。下一步重点细查旧底板遮挡、短树干接冠、岩块断口和水面循环。其余六关未改。
+
+以下为历史记录。
+
+---
+
 # 最新交接 · 2026-12-13 工业远景与树冠支点
 
 先看 [本轮录像与逐屏检查](REVIEW_SUMMARY_B.md)。试玩使用 [5203](http://127.0.0.1:5203/)，重启命令为 `node assets/candidates/horizon-b/final/verify/serve.mjs`。该服务关闭文件监视，修改源码后需重启。未刷新旧 dist。

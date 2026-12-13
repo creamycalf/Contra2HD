@@ -1,3 +1,21 @@
+# 2026-12-13 月夜远景、河流与地震联动
+
+[本轮试玩](http://127.0.0.1:5217/) · [23 秒同帧对比，左旧右新](../assets/candidates/moon-b/review/linked/final/comparison.mp4) · [第 1 关 19.5 秒](../assets/candidates/moon-b/review/stage1-depth.mp4) · [第 3 关 28 秒](../assets/candidates/moon-b/review/linked/final/stage3-depth.mp4)
+
+三段为无声 60 帧实机选段。对比片从开场开始，4.5 秒进入墙炮，9 秒游泳，14 秒进入地震路段。单独第 3 关片从 9 秒进入地震路段，包含 15 处塌陷。两关片头各有 4 秒松开手柄展示。
+
+![绳降与工业城](../assets/candidates/moon-b/review/linked/final/game-305-occlusion.png)
+![墙炮](../assets/candidates/moon-b/review/linked/final/game-3100-occlusion.png)
+![泳姿与河面](../assets/candidates/moon-b/review/linked/5.7.jpg)
+![震动与碎石](../assets/candidates/moon-b/review/linked/final/quake.jpg)
+
+- 以用户截图为参考重绘墙炮，补接触阴影。月夜工业城、丛林雾谷为新底板，保留原有场景位置和遮挡。水流在登记的水域内分带采样并叠加波峰，岸边固定。
+- 同一原版塌陷事件驱动阻尼震动，远山、瀑布水雾、岩面、裂口、前景碎石与扬尘分别响应。脚下接触线不额外平移。未改模拟器、原版抖动、伤害或输入。保留环境开关。
+- [回放](../assets/candidates/moon-b/review/linked/final/runtime-verification.json)的 11 处检查未发现状态写入和页面错误。[连续抽查](../assets/candidates/moon-b/review/linked/final/sweep.json)覆盖两关 252 帧，进入第 4 关，未检出整条黑边。16:9 单人及 16:10 双人仅验证开局。三张新图密度与透明度检查通过，色调待确认。
+- 尚未终验。林内部分树冠和树干衔接、工业旧底板局部残影、岩块直边和水面周期纹理可能仍可见。震动由二维分层渲染，未改地形物理。旧录像保留供复核。
+
+---
+
 # 2026-12-13 工业远景与丛林支点试玩
 
 [本轮开发版](http://127.0.0.1:5203/) · [第 1 关 37.5 秒](../assets/candidates/horizon-b/final/stage1-depth.mp4) · [第 3 关 45.5 秒](../assets/candidates/horizon-b/final/stage3-depth.mp4)

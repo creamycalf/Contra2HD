@@ -1,0 +1,32 @@
+{
+  "file": "assets/candidates/moon-b/review/linked/final/stage3-depth.mp4",
+  "results": [
+    {
+      "stage": 3,
+      "start": 21500,
+      "end": 21740,
+      "swim": 0,
+      "idle": true,
+      "swimming": 0
+    },
+    {
+      "stage": 3,
+      "start": 23960,
+      "end": 24260,
+      "swim": true,
+      "idle": false,
+      "swimming": 246
+    },
+    {
+      "stage": 3,
+      "start": 27700,
+      "end": 28840,
+      "swim": false,
+      "idle": false,
+      "swimming": 0
+    }
+  ],
+  "errors": [],
+  "fps": 60,
+  "scope": "Selected controller replay excerpts, one frame per simulation step. Alternate swimming input flagged."
+}
