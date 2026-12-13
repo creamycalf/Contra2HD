@@ -47,6 +47,7 @@ export class NesCore {
   private audioWriteIdx = 0;
   private audioReadIdx = 0;
   public muted = false;
+  public mixAmbience?: (left:Float32Array,right:Float32Array)=>void;
 
   constructor() {
     this.nes = new NES({
@@ -155,6 +156,7 @@ export class NesCore {
           outR[i] = 0;
         }
       }
+      if(!this.muted)this.mixAmbience?.(outL,outR);
     };
     this.scriptNode.connect(this.audioCtx.destination);
   }

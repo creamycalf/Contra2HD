@@ -59,7 +59,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    const manifest=await response.json();
    this.nightLighting=this.stage===3&&manifest.artDirection==='stage3-night-reference';
    this.stage1Material=this.stage===1&&manifest.artDirection==='stage1-original-material';
-   if(this.stage1Material){const im=new Image();im.src='/hdpack/scenes/stage13-depth/sentry.png';try{await im.decode();}catch{im.src='/hdpack/props/stage1-wall-cannon/raised.png';await im.decode();}this.wallCannon=im;}
+   if(this.stage1Material){const im=new Image();im.src='/hdpack/scenes/stage13-depth/wall-fc.png';try{await im.decode();}catch{im.src='/hdpack/props/stage1-wall-cannon/raised.png';await im.decode();}this.wallCannon=im;}
    if(this.stage1Material&&manifest.bossArena?.far){const im=new Image();im.src=manifest.bossArena.far;await im.decode();this.stage1BossFar=im;}
    if(manifest.wideUnderlay){const image=new Image();image.src=manifest.wideUnderlay;await image.decode();this.wideUnderlay=image;}
    this.atlas=await Promise.all((manifest.seamAtlas?.tiles||[]).map(async(t:{rect:Rect;image:string})=>{const image=new Image();image.src=t.image;await image.decode();return{rect:t.rect,image};}));
@@ -347,7 +347,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    shade.addColorStop(0,'rgba(14,7,16,.88)');shade.addColorStop(1,'rgba(14,7,16,0)');
    ctx.fillStyle=shade;ctx.fillRect(0,267,40,40);ctx.restore();
    ctx.imageSmoothingQuality='high';
-   ctx.drawImage(this.wallCannon!,p.x-1,p.y-1,34,66);
+   // The upper 16 lines of the two-module registration are empty in the ROM.
+   ctx.drawImage(this.wallCannon!,p.x,p.y+16,32,48);
   }
   ctx.restore();
  }

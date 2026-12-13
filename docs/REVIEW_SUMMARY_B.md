@@ -1,3 +1,17 @@
+# 2026-12-13 原版墙炮校正与雷雨、地震复拍
+
+[试玩 5226](http://127.0.0.1:5226/) · [第 1 关 17 秒](../assets/candidates/storm-b/fc/storm.mp4) · [第 3 关 28 秒](../assets/candidates/storm-b/fc/valley/stage3-depth.mp4) · [地震左旧右新 13 秒](../assets/candidates/storm-b/fc/valley/quake-compare.mp4)
+
+![第 3100 帧左原版右高清](../assets/candidates/storm-b/fc/compare.jpg)
+
+按本地 ROM 的 9 个时点复核，墙炮在第 3100 帧可见区域约 32 × 48。原先把两个模块共 64 行都用于显示。现从第 16 行开始绘制，恢复浅色拱罩、左侧短管、右侧深格栅和斜底，撤下红色机头候选。新稿对照原画重绘，未逐像素验收。
+
+第 1 关约 1 秒有闪电，9.5 秒进入墙炮段。音轨仅含按实机装饰帧合成的雷声，没有录入原版音乐。第 3 关前 4 秒可查看树冠，9 秒起进入地震路段。保留静态后层，前层叶丛围绕树干支点旋转，移除分条剪切。远山与瀑布位移加强，远崖落尘错时，近景岩面和碎石随原塌陷联动。第 3 关录像及对比片无声，均为 60 帧选段。
+
+单人和双人开局、环境开关及单人连续进入第 4 关通过，抽检 252 帧未检出整条黑边。未验证全部姿势和双人全流程。叶丛仍复用一张独立图，色调和树冠疏密待复核。
+
+---
+
 # 2026-12-13 月夜远景、河流与地震联动
 
 [本轮试玩](http://127.0.0.1:5217/) · [23 秒同帧对比，左旧右新](../assets/candidates/moon-b/review/linked/final/comparison.mp4) · [第 1 关 19.5 秒](../assets/candidates/moon-b/review/stage1-depth.mp4) · [第 3 关 28 秒](../assets/candidates/moon-b/review/linked/final/stage3-depth.mp4)

@@ -1,3 +1,9 @@
+# 2026-12-13 本轮入口 5226
+
+[原版与高清同帧对照、录像](REVIEW_SUMMARY_B.md)。运行 `node assets/candidates/storm-b/fc/valley/serve.mjs` 启动。墙炮以后按原版形状和配色高清化，先取同帧原版。wall-fc.png 与 palm.png 仅本地，bastion.png 不接入。StageStorm.ts 负责雷声、闪电和远景交通，NesCore 仅扩展音频输出混合。树干保持固定，叶丛绕支点转动。地震远近联动按原版塌陷信号执行。旧 dist 保留。下方为历史。
+
+---
+
 # 2026-12-13 最新交接 · 地震远近景联动
 
 [试玩](http://127.0.0.1:5217/) · [录像和未验项](REVIEW_SUMMARY_B.md)。从项目根目录运行 `node assets/candidates/moon-b/review/linked/final/serve.mjs` 可重启。旧端口与 dist 不含此次更新。

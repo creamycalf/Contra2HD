@@ -1,3 +1,4 @@
+import {stormSky} from './StageStorm';
 type SceneCrop={id:string;rect:{x:number;y:number;w:number;h:number};nearImage:HTMLImageElement;farImage:HTMLImageElement};
 type Brush=CanvasRenderingContext2D;
 const clamp=(v:number)=>Math.max(0,Math.min(1,v));
@@ -86,6 +87,7 @@ export class StageAtmosphere {
    c.globalAlpha=.14;c.drawImage(this.vapor(),x,96+i*13+5*Math.sin(t+i),172,34);
   }
   c.globalAlpha=1;
+  stormSky(c,Math.round(t*60),dx);
   c.translate(-dx,-dy);c.scale(960/2172,960/2172);
   for(const [x,y] of [[77,225],[224,250],[326,305],[576,246],[778,185],[1047,302],[1245,272],[1500,307],[1774,344],[1962,325],[2053,325],[2130,342]]){
    if(x*.442<dx-110||x*.442>dx+260)continue;
@@ -139,22 +141,22 @@ export class StageAtmosphere {
    const a=clock-event.start;
    if(a<0||a>=90)continue;
    age=Math.min(age,a);
-   const amp=Math.exp(-a/22)*clamp((90-a)/18);
-   x+=amp*(Math.cos(a*.87)+.37*Math.sin(a*1.73));
-   y+=amp*(Math.sin(a*1.14)+.48*Math.cos(a*.42));
+   const amp=Math.exp(-a/32)*clamp((90-a)/18);
+   x+=amp*(Math.cos(a*.55)+.37*Math.sin(a*1.73));
+   y+=amp*(Math.sin(a*.64)+.48*Math.cos(a*.42));
   }
   this.tremor={x:Math.tanh(x),y:Math.tanh(y),age};
  }
  shakeFace(c:Brush,top:number){
   // Zero displacement along the registered contact line. Motion grows with depth.
-  const shear=this.tremor.x*.045;
+  const shear=this.tremor.x*.075;
   c.transform(1,0,shear,1,-top*shear,0);
  }
  scree(c:Brush,cx:number,cy:number){
   const {age,x,y}=this.tremor;
   if(age>=80)return;
   const t=age/60;
-  c.save();c.translate(4*x,3*y-cy);
+  c.save();c.translate(7*x,5*y-cy);
   // Heavy foreground chips stay below the playable edge.
   for(let i=0;i<14;i++){
    const u=t-(i%7)*.05;if(u<0)continue;
@@ -174,12 +176,29 @@ export class StageAtmosphere {
  mountain(c:Brush,t:number,cx:number,cy:number){
   if(!this.valley)return;
   const q=this.tremor;
-  const x=-12-(cx-3321)*.27+q.x*1.7,y=-cy+q.y*1.15;
+  const x=-12-(cx-3321)*.27+q.x*4.8,y=-cy+q.y*3.8;
   c.drawImage(this.valley,x,y,720,240);
   this.clouds(c,t,cx,.095);
   if(q.age<85){
+   // Secondary rockslides travel down the far escarpment, behind the actors.
+   c.save();
+   for(let i=0;i<4;i++){
+    const bx=x+[189,268,391,454][i],by=y+[109,84,115,93][i];
+    const v=clamp((q.age-[3,13,0,21][i])/(61+i*2));
+    if(bx< -48||bx>304||!v)continue;
+    const fade=Math.sin(Math.PI*Math.sqrt(v));
+    for(let j=0;j<9;j++){
+     const u=clamp(v*1.8-j*.047);
+     const r=4+i*1.4+u*16;
+     c.globalAlpha=(.15+.065*Math.sin(i*9+j*.2))*fade;
+     c.drawImage(this.vapor(),bx-r+Math.sin(j*18+i)*9+u*(11*i-15),by+u*u*55-r*.5,2*r,r*1.6);
+     c.fillStyle='#53687a';c.globalAlpha=.8*fade;
+     c.fillRect(bx+Math.sin(j*24)*12,by+u*u*72,1.2,2);
+    }
+   }
+   c.restore();
    const u=q.age/85;
-   c.save();c.globalAlpha*=.19*Math.sin(Math.PI*Math.sqrt(u));
+   c.save();c.globalAlpha*=.25*Math.sin(Math.PI*Math.sqrt(u));
    // Dust sweeps down distant ravines after the first impact.
    for(let i=0;i<7;i++){
     const px=wrap(i*87+32*Math.sin(i*39)-cx*.38,609)-116;
@@ -189,6 +208,10 @@ export class StageAtmosphere {
   }
   const fx=x+297,fy=y+104;
   if(fx < -25||fx>280)return;
+  if(q.age<60){
+   c.save();c.globalAlpha=.42*Math.sin(Math.PI*q.age/60);
+   c.drawImage(this.vapor(),fx-32+q.x*4,fy+35+q.age*.42,67,37);c.restore();
+  }
   c.save();c.fillStyle='#a6e5fc';
   for(let i=0;i<42;i++){
    const u=wrap(t*(.39+i%5*.04)+i*.618,1);
@@ -231,18 +254,6 @@ export class StageAtmosphere {
   for(const p of visible){
    const m=this.woodland.get(p.id);if(m)c.drawImage(m,p.rect.x-cx,8-cy,240,144);
   }
-  // Secondary fronds behind the upper canopy cover short trunks in the pool.
-  for(const a of this.crowns){
-   if(a.x<cx-20||a.x>cx+275||a.y<64)continue;
-   const q=visible.find(p=>a.x>=p.rect.x&&a.x<p.rect.x+240);
-   if(!q)continue;
-   const leaves=this.foliage.get(q.id);if(!leaves)continue;
-   c.save();c.translate(a.x-cx,a.y-cy-3);c.rotate(.045*Math.sin(t*2+a.x));
-   c.beginPath();c.ellipse(0,-3,17,16,0,0,Math.PI*2);c.clip();
-   c.globalAlpha=.84;
-   c.drawImage(leaves,Math.min(1000,Math.max(0,(a.x-q.rect.x-20)*5)),40,200,285,-17,-23,34,36);
-   c.restore();
-  }
   c.restore();
  }
  private river(c:Brush,t:number,cx:number,pieces:SceneCrop[]){
@@ -267,9 +278,17 @@ export class StageAtmosphere {
    c.beginPath();c.ellipse(x,y+Math.sin(t*2+i)*.72,1+light*(2+i%7),.19+.28*light,.04*Math.sin(i+t),0,Math.PI*2);c.fill();
   }
  }
+ private palm?:HTMLCanvasElement;
  private crowns:{x:number;y:number}[]=[];
  private foliage=new Map<string,HTMLImageElement>();
  async loadCrowns(pieces:SceneCrop[]){
+  const asset=new Image();asset.src='/hdpack/scenes/stage13-depth/palm.png';
+  try{
+   await asset.decode();
+   const a=document.createElement('canvas');a.width=480;a.height=240;
+   const brush=a.getContext('2d')!;brush.imageSmoothingQuality='high';
+   brush.drawImage(asset,0,0,480,240);this.palm=a;
+  }catch{console.warn('保留静态树冠');}
   const roots:{x:number;y:number}[]=[];
   await Promise.all(pieces.filter(p=>p.rect.x<3361).map(async p=>{
    const path='/hdpack/scenes/stage-3-night-reference/'+p.id;
@@ -288,28 +307,18 @@ export class StageAtmosphere {
  }
  canopy(c:Brush,t:number,cx:number,cy:number,pieces:SceneCrop[]){
   c.save();c.beginPath();c.rect(8,8,240,88);c.clip();
-  // Both sides meet at the same moving leaf tip. Trunk connections stay fixed.
-  const strength=clamp((3321-cx)/60);
-  const nodes=[{x:cx-96,y:0}];
-  const roots=this.crowns.filter(a=>a.x>cx-96&&a.x<cx+352);
-  for(let i=0;i<roots.length;i++){
-   const a=roots[i],b=roots[i+1];
-   nodes.push({x:a.x,y:0});
-   if(!b)continue;
-   const wind=Math.sin(t*1.63+a.x*.05)+.34*Math.sin(t*2.8+a.y*.16);
-   nodes.push({x:Math.round((a.x+b.x)/2),y:strength*wind*Math.min(.94,(b.x-a.x)*.053)});
-  }
-  nodes.push({x:cx+352,y:0});
-  const scale=c.getTransform().a;
-  for(let i=1;i<nodes.length;i++){
-   const a=nodes[i-1],b=nodes[i],slope=(b.y-a.y)/(b.x-a.x);
-   if(b.x<=cx+8||a.x>=cx+248)continue;
-   const l=Math.round((a.x-cx)*scale)/scale,r=Math.round((b.x-cx)*scale)/scale;
-   c.save();c.beginPath();c.rect(l,8,r-l,88);c.clip();
-   c.transform(1,slope,0,1,0,a.y-slope*(a.x-cx));
-   const owner=pieces.find(q=>q.rect.y===8&&q.rect.x<=a.x&&q.rect.x+240>=b.x);
-   for(const q of owner?[owner]:pieces)if(q.rect.y===8&&q.rect.x<b.x&&q.rect.x+240>a.x)
-    c.drawImage(this.foliage.get(q.id)??q.nearImage,q.rect.x-cx,8-cy,240,224);
+  // Fixed crown silhouettes and rigid front fronds share the very same pass
+  // for tree-shooter occlusion. No shear or moving strip boundaries.
+  for(const p of pieces)if(p.rect.y===8&&p.rect.x<cx+248&&p.rect.x+240>cx+8)
+   c.drawImage(this.foliage.get(p.id)??p.nearImage,p.rect.x-cx,8-cy,240,224);
+  if(this.palm)for(const a of this.crowns){
+   if(a.x<cx-36||a.x>cx+292)continue;
+   const phase=a.x*.043+a.y*.11;
+   const size=32+8*Math.sin(phase*5)+(a.y<60?12:0);
+   const wind=.055*Math.sin(1.46*t+phase)+.019*Math.sin(2.25*t+a.x*.031);
+   c.save();c.translate(a.x-cx,a.y-cy-4+2*Math.sin(phase*4));
+   c.rotate(.12*Math.sin(phase*3)+wind);
+   c.drawImage(this.palm,-size*.51,-size*.23,size,size*.5);
    c.restore();
   }
   c.restore();

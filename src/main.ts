@@ -1,3 +1,4 @@
+import {thunderAt} from './render/StageStorm';
 import './style.css';
 import { NesCore, type NesButtonName } from './emu/NesCore';
 import { NATIVE_ROM_SHA256 } from './emu/NativeSceneReader';
@@ -121,6 +122,24 @@ async function boot(count:1|2){
 }
 start.onclick=()=>{nes.initAudio();void boot(1);};start2.onclick=()=>{nes.initAudio();void boot(2);};
 $<HTMLInputElement>('rom-input').onchange=async e=>{const file=(e.target as HTMLInputElement).files?.[0];if(!file)return;release();running=false;await load(await file.arrayBuffer());overlay.classList.remove('hidden');status.textContent=verified?renderer.status:'此 ROM 使用原版显示；尚未建立高清映射';};
+let stormSample=0;
+nes.mixAmbience=(left,right)=>{
+ const scene=nes.nativeScene.scene;
+ if(!running||paused||booting||document.hidden||!verified||!renderer.artPreviewEnabled||
+    renderer.mode!=='hd'||!renderer.previewForStage(1)?.animationEnabled||scene?.stage!==0||
+    scene.gameRoutine!==4||![3,4].includes(scene.levelRoutine))return;
+ const target=nes.nativeScene.atmosphereFrame*735;
+ if(Math.abs(stormSample-target)>2940)stormSample=target;
+ if(stormSample>=target+1470)return;
+ for(let i=0;i<left.length;){
+  const offset=stormSample%735,chunk=thunderAt(Math.floor(stormSample/735));
+  const count=Math.min(735-offset,left.length-i);
+  if(chunk)for(let j=0;j<count;j++){
+   left[i+j]+=chunk[offset+j];right[i+j]+=chunk[offset+j];
+  }
+  i+=count;stormSample+=count;
+ }
+};
 function render(){
  present();const s=nes.nativeScene.scene;
  status.textContent=verified?(renderer.artPreviewEnabled?'八关新图试玩 · '+aspectSelect.value+' · 新图已开启':renderer.status):'当前 ROM 使用原版显示';
