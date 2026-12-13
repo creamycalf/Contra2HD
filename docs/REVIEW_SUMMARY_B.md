@@ -1,3 +1,11 @@
+# 2026-12-13 第 3 关地震落脚二次校准
+
+[试玩 5248](http://127.0.0.1:5248/) · [固定平台六倍慢放，左旧右新](../assets/candidates/foliage-c/feet.mp4) · [瀑布前重生实机](../assets/candidates/foliage-c/stage3-boots.mp4) · [回踩实机](../assets/candidates/foliage-c/stage3-walk.mp4)
+
+前次静态偏移修正未消除镜头震动时人物和平台的相位差。第 28470 至 28493 帧，世界横坐标 4184，原人物画面底边在 182 到 186 之间变化，平台接触线为 184。现在仅对已确认着地且相差不超过 2 原生像素的玩家绘制位置进行校准。不修改游戏状态、跳跃或坠落。旧端口仍缓存旧版。
+
+两条路线用 Canvas 绘制变换测量主角贴图底边。地面顶行 160 的 682 帧及 176 的 302 帧均对齐顶行加 8。仅覆盖可见着地姿势，非逐像素鞋底检测，未验证全部窄块或双人。
+
 # 2026-12-13 第 3 关回踩塌方平台、树冠与山裂
 
 [试玩 5241](http://127.0.0.1:5241/) · [落脚同帧对比，左旧右新](../assets/candidates/foliage-c/compare.mp4) · [林地、跑动与游泳](../assets/candidates/foliage-c/stage3-grove.mp4) · [地震全段](../assets/candidates/foliage-c/stage3-valley.mp4)

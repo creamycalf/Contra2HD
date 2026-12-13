@@ -175,7 +175,10 @@ export class NativeHdRenderer {
      // Align a background-priority body with its actual native tile footprint;
      // the old approximate art bounds can otherwise lower its head into leaves.
      if(actor.kind==='enemy'&&tiles.some(t=>t.attr&0x20)&&![55,56,57].includes(actor.code))b=sprite.bounds;
-     if(actor.kind==='player'&&actor.surface===2&&this.core.nativeScene.ram[0xae+actor.slot]===0)b={...b,y:20-b.height};
+     if(actor.kind==='player'&&actor.surface===2&&this.core.nativeScene.ram[0xae+actor.slot]===0){
+      const boot=s.stage===2&&this.artPreviewEnabled?actorPreview.quakeBootLine(actor):20;
+      b={...b,y:boot-b.height};
+     }
      // Hide tree shooters behind actual painted leaves, avoiding holes from unrelated CHR silhouettes.
      if(s.stage===2&&actor.kind==='enemy'&&actor.type===9&&tiles.some(t=>t.attr&32))b={...b,y:b.y-4};
      else actorPreview.clipBehindBackground(c,this.core,actor,tiles);

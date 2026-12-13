@@ -227,6 +227,17 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   this.atmosphere.shock(clock,this.breaks.values());
   return [...this.confirmedQuake.values()].filter(s=>s.piece.x+s.piece.width>cx+8&&s.piece.x<cx+248);
  }
+ // The OAM player pose can lag one shake phase (0/2 px) behind the
+ // background. Only reconcile that small discrepancy on a supported pose.
+ quakeBootLine(actor:NativeActor):number{
+  const wx=this.camera.x+actor.x;
+  if(!this.nightLighting||wx<3968||wx>=4840||this.camera.x<3700||this.camera.x>4840)return 20;
+  const piece=this.quakePieces.find(p=>p.x<=wx&&wx<p.x+p.width);
+  const state=piece&&this.confirmedQuake.get(piece.id);
+  if(piece&&(!state||state.hidden||state.top>=224))return 20;
+  const line=(state?.top??160)+8-this.camera.y-actor.y;
+  return Math.abs(line-20)<=2?line:20;
+ }
  private drawNativeCollapse(ctx:CanvasRenderingContext2D,core:NesCore,states:QuakeState[]):void{
   if(!this.nightLighting)return;
   const cx=this.camera.x,cy=this.camera.y,clock=core.nativeScene.atmosphereFrame;
