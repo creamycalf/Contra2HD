@@ -521,7 +521,7 @@ export class StageAtmosphere {
   const paths=[new Path2D(),new Path2D(),new Path2D(),new Path2D()];
   for(let i=Math.floor(cx/4);i*4<cx+260;i++){
    const x=i*4+Math.sin(i*12.2);
-   const cliff=x>=3968&&x<4840;
+   const cliff=x>=3870&&x<4840;
    const bank=x>1800&&x<2940;
    if(x>3290&&!cliff)continue;
    const b=cliff?blocks.find(v=>x>=v.piece.x&&x<v.piece.x+v.piece.width):undefined;
@@ -634,12 +634,14 @@ export class StageAtmosphere {
    c.save();c.globalAlpha=amount;this.mountain(c,t,cx,cy);c.restore();
    // Overlaps share identical world samples. Each pixel has one owner even at fractional output scales.
    c.save();
-   if(cx>=3705){
+   if(cx>=3600){
     // Keep the grass fringe, removing the flat registration strip above it.
     c.beginPath();c.moveTo(0,240);
     for(let x=0;x<=256;x++){
      const wx=x+cx;
-     c.lineTo(x,(wx<3953?145:162.5+Math.sin(wx*.67)+Math.sin(wx*2.34)*.7)-cy);
+     const blend=clamp((wx-3860)/16);
+     const fringe=162.5+Math.sin(wx*.67)+Math.sin(wx*2.34)*.7;
+     c.lineTo(x,145+(fringe-145)*blend*blend*(3-2*blend)-cy);
     }
     c.lineTo(256,240);c.closePath();c.clip();
    }

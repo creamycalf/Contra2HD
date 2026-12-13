@@ -1,0 +1,279 @@
+{
+  "sweep": {
+    "audit": {
+      "stages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "samples": [
+        0,
+        125,
+        0,
+        127
+      ],
+      "maxX": [
+        0,
+        3320,
+        0,
+        4865
+      ],
+      "emptyEdges": [],
+      "peakNearWhiteFraction": 0.0013273809523809523
+    },
+    "errors": []
+  },
+  "playable": {
+    "results": [
+      {
+        "stage": 1,
+        "entrance": {
+          "wideEffect": "native",
+          "aspect": "16:9",
+          "newArt": "true",
+          "p1Jump": "0",
+          "p1State": "6",
+          "p1Lives": "99",
+          "p2Lives": "0",
+          "cameraX": "0",
+          "frame": "293",
+          "replaced": "0",
+          "stage": "1",
+          "players": "1",
+          "p1Code": "0",
+          "p1X": "119",
+          "p1Y": "96"
+        },
+        "before": {
+          "wideEffect": "native",
+          "aspect": "16:9",
+          "newArt": "true",
+          "p1Jump": "0",
+          "p1State": "2",
+          "p1Lives": "99",
+          "p2Lives": "0",
+          "cameraX": "41",
+          "frame": "512",
+          "replaced": "1",
+          "stage": "1",
+          "players": "1",
+          "p1Code": "8",
+          "p1X": "128",
+          "p1Y": "158"
+        },
+        "after": {
+          "wideEffect": "native",
+          "aspect": "16:9",
+          "newArt": "true",
+          "p1Jump": "0",
+          "p1State": "2",
+          "p1Lives": "99",
+          "p2Lives": "0",
+          "cameraX": "53",
+          "frame": "539",
+          "replaced": "1",
+          "stage": "1",
+          "players": "1",
+          "p1Code": "8",
+          "p1X": "128",
+          "p1Y": "158"
+        }
+      },
+      {
+        "stage": 3,
+        "entrance": {
+          "wideEffect": "native",
+          "aspect": "16:9",
+          "newArt": "true",
+          "p1Jump": "64",
+          "p1State": "2",
+          "p1Lives": "99",
+          "p2Lives": "0",
+          "cameraX": "0",
+          "frame": "295",
+          "replaced": "1",
+          "stage": "3",
+          "players": "1",
+          "p1Code": "1",
+          "p1X": "72",
+          "p1Y": "96"
+        },
+        "before": {
+          "wideEffect": "native",
+          "aspect": "16:9",
+          "newArt": "true",
+          "p1Jump": "0",
+          "p1State": "2",
+          "p1Lives": "99",
+          "p2Lives": "0",
+          "cameraX": "0",
+          "frame": "344",
+          "replaced": "1",
+          "stage": "3",
+          "players": "1",
+          "p1Code": "8",
+          "p1X": "72",
+          "p1Y": "164"
+        },
+        "after": {
+          "wideEffect": "native",
+          "aspect": "16:9",
+          "newArt": "true",
+          "p1Jump": "0",
+          "p1State": "2",
+          "p1Lives": "99",
+          "p2Lives": "0",
+          "cameraX": "0",
+          "frame": "373",
+          "replaced": "1",
+          "stage": "3",
+          "players": "1",
+          "p1Code": "8",
+          "p1X": "84",
+          "p1Y": "164"
+        }
+      }
+    ],
+    "errors": []
+  },
+  "duo": {
+    "results": [
+      {
+        "stage": 1,
+        "entrance": {
+          "wideEffect": "native",
+          "aspect": "16:10",
+          "newArt": "true",
+          "p1Jump": "0",
+          "p1State": "6",
+          "p1Lives": "99",
+          "p2Lives": "99",
+          "cameraX": "0",
+          "frame": "298",
+          "replaced": "0",
+          "stage": "1",
+          "players": "2",
+          "p1Code": "0",
+          "p1X": "119",
+          "p1Y": "96"
+        },
+        "before": {
+          "wideEffect": "native",
+          "aspect": "16:10",
+          "newArt": "true",
+          "p1Jump": "0",
+          "p1State": "2",
+          "p1Lives": "99",
+          "p2Lives": "99",
+          "cameraX": "17",
+          "frame": "508",
+          "replaced": "2",
+          "stage": "1",
+          "players": "2",
+          "p1Code": "8",
+          "p1X": "152",
+          "p1Y": "158"
+        },
+        "after": {
+          "wideEffect": "native",
+          "aspect": "16:10",
+          "newArt": "true",
+          "p1Jump": "0",
+          "p1State": "2",
+          "p1Lives": "99",
+          "p2Lives": "99",
+          "cameraX": "29",
+          "frame": "535",
+          "replaced": "2",
+          "stage": "1",
+          "players": "2",
+          "p1Code": "8",
+          "p1X": "152",
+          "p1Y": "158"
+        }
+      },
+      {
+        "stage": 3,
+        "entrance": {
+          "wideEffect": "native",
+          "aspect": "16:10",
+          "newArt": "true",
+          "p1Jump": "64",
+          "p1State": "2",
+          "p1Lives": "99",
+          "p2Lives": "99",
+          "cameraX": "0",
+          "frame": "300",
+          "replaced": "2",
+          "stage": "3",
+          "players": "2",
+          "p1Code": "1",
+          "p1X": "72",
+          "p1Y": "96"
+        },
+        "before": {
+          "wideEffect": "native",
+          "aspect": "16:10",
+          "newArt": "true",
+          "p1Jump": "0",
+          "p1State": "2",
+          "p1Lives": "99",
+          "p2Lives": "99",
+          "cameraX": "0",
+          "frame": "349",
+          "replaced": "2",
+          "stage": "3",
+          "players": "2",
+          "p1Code": "8",
+          "p1X": "72",
+          "p1Y": "164"
+        },
+        "after": {
+          "wideEffect": "native",
+          "aspect": "16:10",
+          "newArt": "true",
+          "p1Jump": "0",
+          "p1State": "2",
+          "p1Lives": "99",
+          "p2Lives": "99",
+          "cameraX": "0",
+          "frame": "374",
+          "replaced": "2",
+          "stage": "3",
+          "players": "2",
+          "p1Code": "8",
+          "p1X": "84",
+          "p1Y": "164"
+        }
+      }
+    ],
+    "errors": []
+  },
+  "contact": {
+    "boundary": {
+      "samples": 513,
+      "maxRoundedError": 0,
+      "lastPositions": [
+        3982,
+        4000
+      ]
+    },
+    "edge2": {
+      "samples": 513,
+      "maxRoundedError": 0,
+      "lastPositions": [
+        3982,
+        4001
+      ]
+    },
+    "split2": {
+      "samples": 513,
+      "maxRoundedError": 0,
+      "lastPositions": [
+        3982,
+        4024
+      ]
+    }
+  }
+}

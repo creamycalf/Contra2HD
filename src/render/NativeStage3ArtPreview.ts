@@ -285,11 +285,30 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     // The authored edge occupies the middle fifth of its transparent sheet.
     ctx.save();if(this.animationEnabled)this.atmosphere.shakeFace(ctx,y-cy);ctx.translate(x-cx,y-cy);if(a<b)ctx.scale(-1,1);
     const offset=.04+.08*(1+Math.sin(x));
-    ctx.beginPath();ctx.rect(-7,3,17,height-3);ctx.clip();
+    // Follow the broken strata on the landward side. A rectangular
+    // crop here leaves a straight dark strip beside each lowered slab.
+    ctx.beginPath();ctx.moveTo(-6,3);
+    for(let j=3;j<height;j+=1.5){
+     const taper=Math.min(1,(j-3)/5,(height-j)/6);
+     ctx.lineTo(1+taper*(5+2*Math.sin(j*.65+x)+Math.cos(j*2)),j);
+    }
+    ctx.lineTo(1,height);ctx.lineTo(-6,height);ctx.closePath();ctx.clip();
     ctx.drawImage(im,im.width*.34,im.height*offset,im.width*.30,im.height*.78,-7,0,19,82);
     if(this.animationEnabled)this.atmosphere.fault(ctx,x,height);
     ctx.restore();
    }
+  }
+  // A soft contact shadow is confined to the actual supporting block.
+  for(const player of core.nativeScene.scene?.players??[]){
+   if(!player.visible||player.state!==2||player.surface!==2||core.nativeScene.ram[0xae+player.slot])continue;
+   const wx=cx+player.x;
+   const block=states.find(s=>!s.hidden&&wx>=s.piece.x&&wx<s.piece.x+s.piece.width);
+   if(!block||Math.abs(player.y+20+cy-block.top-8)>2)continue;
+   ctx.save();ctx.beginPath();ctx.rect(block.piece.x-cx,block.top+5-cy,block.piece.width,6);ctx.clip();
+   ctx.translate(player.x,block.top+8-cy);ctx.scale(1,.23);
+   const shade=ctx.createRadialGradient(0,0,0,0,0,10);
+   shade.addColorStop(0,'rgba(6,14,12,.65)');shade.addColorStop(1,'rgba(6,14,12,0)');
+   ctx.fillStyle=shade;ctx.fillRect(-10,-10,20,20);ctx.restore();
   }
   if(this.animationEnabled)for(const {piece} of states){
    const event=this.breaks.get(piece.id);

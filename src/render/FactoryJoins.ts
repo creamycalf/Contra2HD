@@ -68,6 +68,12 @@ export async function restoreFactoryJoins(tiles:Tile[]){
   paint(13,110,142,2449,486,16,34);
   paint(13,97,132.6,2569,476,21,43);
   paint(13,104,164,2568,514,6,6);
+  // Align the upper guard-post walkway with boots at world y=425.
+  // Leave the doorway, the soldiers and the moving objects in ROM space.
+  if(c&&r.x<=2356&&r.x+r.w>=2542&&r.y<=407&&r.y+r.h>434){
+   const ctx=c;
+   ctx.drawImage(ctx.canvas,(2356-r.x)*5,(407-r.y)*5,186*5,21*5,2356,407,186,26);
+  }
   // Remove the static grille from the last retractable module. Take a plain
   // strip from the centre of the concrete panel, between its expansion joints.
   paint(13,100,139,3057,377,16,35);

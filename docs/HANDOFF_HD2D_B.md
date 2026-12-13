@@ -1,3 +1,7 @@
+# 2026-12-13 试玩 5319
+
+FactoryJoins 在世界横坐标 2356 至 2542 内延长上层走道，未移动敌人。NativeStage3ArtPreview 沿断层裁边并按着地状态绘制接触阴影，StageAtmosphere 衔接草沿。验收录像与三组双人边界测试见 [复核记录](REVIEW_SUMMARY_B.md)。保持原版模拟逻辑和正式素材。
+
 # 2026-12-13 出林前的树后瀑布
 
 [试玩 5309](http://127.0.0.1:5309/) · [左旧右新，局部放大](../assets/candidates/falls-f/compare.mp4) · [第三关 60 帧实机](../assets/candidates/falls-f/stage3-cascade.mp4)
