@@ -6,6 +6,91 @@ const wrap=(v:number,n:number)=>v-n*Math.floor(v/n);
 
 // All positions are native pixels. Only the decorative clock advances these layers.
 export class StageAtmosphere {
+ private soot?:HTMLCanvasElement;
+ private warSmoke(c:Brush,t:number,dx:number,dy:number){
+  if(!this.soot){
+   const a=document.createElement('canvas');a.width=256;a.height=96;
+   const b=a.getContext('2d')!;b.drawImage(this.vapor(),0,0);
+   b.globalCompositeOperation='source-in';
+   const shade=b.createLinearGradient(0,0,0,96);
+   shade.addColorStop(0,'#b78a91');shade.addColorStop(.48,'#362640');shade.addColorStop(1,'#110d20');
+   b.fillStyle=shade;b.fillRect(0,0,256,96);this.soot=a;
+  }
+  c.save();c.translate(-dx,-dy);
+  for(const [x,y,h] of [[68,162,83],[197,153,102],[305,161,65],[351,112,91],[402,171,119],[536,147,104],[620,190,103],[758,179,76],[838,187,114]]){
+   if(x<dx-25||x>dx+400)continue;
+   for(let i=0;i<24;i++){
+    const u=wrap(t*(.17+h*.0006)+i/24+x,1),phase=i*41+x+t*1.5;
+    const r=(8+u*39)*(1+.17*Math.cos(phase));
+    const px=x-u*u*h*.84+Math.sin(phase)*r*.18,py=y-h*u+Math.sin(i*31+t)*r*.12;
+    c.globalAlpha=.58*clamp(u*16)*clamp((1-u)*3);
+    c.drawImage(this.soot,px-r,py-r*.64,2*r,r*1.28);
+    c.globalAlpha*=.31;
+    c.drawImage(this.vapor(),px-r*1.35,py-r*.81,1.65*r,r*.9);
+   }
+   c.save();c.translate(x,y);c.globalCompositeOperation='lighter';
+   const pulse=.54+.16*Math.sin(x+3*t)+.13*Math.cos(12*t+x)+.08*Math.sin(21*t);
+   const glow=c.createRadialGradient(0,0,0,0,0,22);
+   glow.addColorStop(0,'#ff762f');glow.addColorStop(.32,'#b63719');glow.addColorStop(1,'rgba(107,30,14,0)');
+   c.globalAlpha=pulse;c.fillStyle=glow;c.fillRect(-22,-22,44,44);
+   for(let i=0;i<14;i++){
+    const u=wrap(t*.61+i*.357,1);
+    c.fillStyle='#ff913e';c.globalAlpha=(1-u)*pulse;
+    c.fillRect(Math.cos(17*i)*5-u*u*12,-u*u*(19+9*Math.sin(i)),.6,1.3);
+   }
+   c.restore();
+  }
+  c.restore();
+ }
+ private faultAges:number[]=[];
+ // Each scarp belongs to a specific terrain break, independent of camera shake.
+ private scarps(c:Brush,x:number,y:number){
+  if(!this.valley)return;
+  for(const [index,bx,by,width] of [[0,220,79,17],[2,269,89,11],[4,350,93,19],[6,445,54,20],[9,502,85,13],[12,563,94,18]]){
+   const age=this.faultAges[index]-4;
+   if(!(age>0)||bx+x< -60||bx+x>290)continue;
+   const s=1-Math.pow(1-clamp(age/48),2),gap=s*width;
+   c.save();c.translate(x+bx,y+by);
+   c.transform(1,0,Math.sin(index*2+1)*.25*s,1-s*(.19+.14*Math.cos(index)),0,0);
+   const edge=(i:number)=>Math.sin(index*37+i*5.4)*3+Math.cos(i*2.6)*1.7-i*.23;
+   // A wedge of the original wooded ridge subsides into the ravine.
+   const wedge=new Path2D();
+   for(let i=0;i<=18;i++)wedge.lineTo(edge(i),i*4);
+   wedge.lineTo(33,37);wedge.lineTo(27,32);wedge.lineTo(36,16);wedge.lineTo(28,-5);wedge.lineTo(10,-7);wedge.closePath();
+   c.save();c.clip(wedge);
+   c.drawImage(this.valley,-bx-44*s,-by+21*s,720,240);
+   c.save();c.translate(gap*.46,gap*.91);c.rotate(.09*s);
+   c.clip(wedge);c.drawImage(this.valley,-bx,-by,720,240);c.restore();
+   const cleft=new Path2D();
+   for(let i=0;i<=18;i++)cleft.lineTo(edge(i),i*4);
+   for(let i=18;i>=0;i--)cleft.lineTo(edge(i)+gap*(1-i/18),i*4);
+   c.clip(cleft);c.globalAlpha*=clamp(s*4);
+   // Sample the shadowed waterfall wall for stratified rock inside the break.
+   c.drawImage(this.valley,-249,-78,720,240);
+   // Open the crest onto the haze immediately behind it.
+   c.save();c.globalAlpha*=s;
+   c.beginPath();c.moveTo(-12,-6);c.lineTo(gap+6,-6);c.lineTo(gap,6);
+   c.lineTo(gap*.67,12);c.lineTo(gap*.69,16);c.lineTo(gap*.32,21);
+   c.lineTo(-8,12);c.closePath();c.clip();
+   c.drawImage(this.valley,-bx,-by+26,720,240);c.restore();
+   const shade=c.createLinearGradient(0,0,0,67);
+   shade.addColorStop(0,'rgba(8,24,44,0)');
+   shade.addColorStop(.36,'rgba(4,13,29,.84)');
+   shade.addColorStop(1,'rgba(7,27,41,.45)');
+   c.fillStyle=shade;c.fillRect(-12,0,50,73);
+   c.restore();
+   if(age<120){
+    for(let i=0;i<25;i++){
+     const u=clamp((age-i*1.45)/79),px=edge(i)+gap*.55+Math.sin(i*137)*u*18,py=i%9+u*u*83;
+     c.save();c.globalAlpha*=Math.sin(Math.PI*Math.sqrt(u));
+     c.fillStyle=i%2?'#102538':'#304a59';c.fillRect(px,py,1+i%3,2+i%4);
+     c.globalAlpha*=.28;const r=5+18*u;
+     c.drawImage(this.vapor(),px-r-u*7,py-r*.8,2*r,r*1.3);c.restore();
+    }
+   }
+   c.restore();
+  }
+ }
  private valley?:HTMLImageElement;
  private water=new Path2D();
  private mist?:HTMLCanvasElement;
@@ -51,7 +136,7 @@ export class StageAtmosphere {
  private city?:HTMLImageElement;
  private plate?:Brush;
  private shields:{x:number;y:number;w:number;h:number;mask:HTMLCanvasElement}[]=[];
- async loadFactory(tiles:{rect:SceneCrop['rect'];image:HTMLImageElement}[],pieces:SceneCrop[]){
+ async loadFactory(tiles:{rect:SceneCrop['rect'];image:HTMLImageElement|HTMLCanvasElement}[],pieces:SceneCrop[]){
   const city=new Image();city.src='/hdpack/scenes/stage13-depth/moon-city.png';
   try{await city.decode();}catch{console.warn('工业远景不可用，保留原图');return;}
   // Hold out warm steel and pale structures baked into the old violet sky.
@@ -108,6 +193,7 @@ export class StageAtmosphere {
    c.fillStyle='#ff5541';c.fillRect(-2,-3,4,3);c.restore();
   }
   c.restore();
+  this.warSmoke(c,t,dx,dy);
   if(!arena){
    c.save();c.globalCompositeOperation='destination-out';
    for(const m of this.shields)if(m.x<cx+256&&m.x+m.w>cx&&m.y<cy+240&&m.y+m.h>cy)
@@ -136,9 +222,11 @@ export class StageAtmosphere {
  // Calculate one damped impulse per observed fracture, before drawing any layers.
  private tremor={x:0,y:0,age:Infinity};
  shock(clock:number,events:Iterable<{start:number}>){
+  this.faultAges.length=0;
   let x=0,y=0,age=Infinity;
   for(const event of events){
    const a=clock-event.start;
+   this.faultAges.push(a);
    if(a<0||a>=90)continue;
    age=Math.min(age,a);
    const amp=Math.exp(-a/32)*clamp((90-a)/18);
@@ -178,6 +266,7 @@ export class StageAtmosphere {
   const q=this.tremor;
   const x=-12-(cx-3321)*.27+q.x*4.8,y=-cy+q.y*3.8;
   c.drawImage(this.valley,x,y,720,240);
+  this.scarps(c,x,y);
   this.clouds(c,t,cx,.095);
   if(q.age<85){
    // Secondary rockslides travel down the far escarpment, behind the actors.

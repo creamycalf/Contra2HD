@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "id": "wall-steel",
+      "image": "public/hdpack/scenes/stage13-depth/wall-steel.png",
+      "nativeSize": [
+        32,
+        48
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": false
+    },
+    {
+      "id": "join-006",
+      "image": "public/hdpack/scenes/stage13-depth/join-006.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": false
+    },
+    {
+      "id": "join-007",
+      "image": "public/hdpack/scenes/stage13-depth/join-007.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": false
+    },
+    {
+      "id": "join-008",
+      "image": "public/hdpack/scenes/stage13-depth/join-008.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": false
+    },
+    {
+      "id": "join-009",
+      "image": "public/hdpack/scenes/stage13-depth/join-009.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": false
+    },
+    {
+      "id": "join-013",
+      "image": "public/hdpack/scenes/stage13-depth/join-013.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": false
+    },
+    {
+      "id": "join-014",
+      "image": "public/hdpack/scenes/stage13-depth/join-014.png",
+      "nativeSize": [
+        240,
+        224
+      ],
+      "sceneLayer": "near",
+      "requiresFoot": false
+    }
+  ]
+}

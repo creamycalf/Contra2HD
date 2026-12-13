@@ -1,3 +1,9 @@
+# 2026-12-13 厂区与断崖复查
+
+本轮试玩 http://127.0.0.1:5231/ ，录像和测试见 REVIEW_SUMMARY_B 顶部。只改第 1、3 关显示。沿用环境开关。FactoryJoins 在生成天空遮罩前使用世界坐标修补第 1 关图集，未覆盖原始贴图。join-006、007、008、009、013、014 来自 assets/candidates/stage1-night-material/full-stage 同编号原画。wall-steel 根据 wall-fc 保留原版造型重绘金属表面。七张本地 PNG 放在 public/hdpack/scenes/stage13-depth/，清单见 assets/candidates/fault-b/gate.json。
+
+StageAtmosphere 增加城市风吹烟柱和火光，远山跟随实机地面断裂序列。地震段有 15 次塌方。下一轮检查第 1697、2010、7650 帧附近的平台边缘及厂房左墙，继续弱化裂面轮廓的重复感，补色调证据。保留原有素材及旧录像。
+
 # 2026-12-13 本轮入口 5226
 
 [原版与高清同帧对照、录像](REVIEW_SUMMARY_B.md)。运行 `node assets/candidates/storm-b/fc/valley/serve.mjs` 启动。墙炮以后按原版形状和配色高清化，先取同帧原版。wall-fc.png 与 palm.png 仅本地，bastion.png 不接入。StageStorm.ts 负责雷声、闪电和远景交通，NesCore 仅扩展音频输出混合。树干保持固定，叶丛绕支点转动。地震远近联动按原版塌陷信号执行。旧 dist 保留。下方为历史。

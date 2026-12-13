@@ -1,3 +1,4 @@
+import {restoreFactoryJoins} from './FactoryJoins';
 import {StageAtmosphere} from './StageAtmosphere';
 import {NativeQuakeDebris} from './NativeQuakeDebris';
 import {resolveJungleQuake,type QuakePiece,type QuakeState} from '../emu/NativeJungleQuakeResolver';
@@ -48,7 +49,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private flowCanvas=document.createElement('canvas');
  private clipKey='';
  private pieceClips=new Map<Piece,Path2D>();
- private atlas:{rect:Rect;image:HTMLImageElement}[]=[];
+ private atlas:{rect:Rect;image:HTMLImageElement|HTMLCanvasElement}[]=[];
  private wideUnderlay:HTMLImageElement|null=null;
  constructor(public readonly stage=3){super();this.spriteCanvas.width=256;this.spriteCanvas.height=240;this.spritePixels=this.spriteCanvas.getContext('2d')!.createImageData(256,240);}
  async ensureReady():Promise<void>{
@@ -59,7 +60,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    const manifest=await response.json();
    this.nightLighting=this.stage===3&&manifest.artDirection==='stage3-night-reference';
    this.stage1Material=this.stage===1&&manifest.artDirection==='stage1-original-material';
-   if(this.stage1Material){const im=new Image();im.src='/hdpack/scenes/stage13-depth/wall-fc.png';try{await im.decode();}catch{im.src='/hdpack/props/stage1-wall-cannon/raised.png';await im.decode();}this.wallCannon=im;}
+   if(this.stage1Material){const im=new Image();im.src='/hdpack/scenes/stage13-depth/wall-steel.png';try{await im.decode();}catch{im.src='/hdpack/props/stage1-wall-cannon/raised.png';await im.decode();}this.wallCannon=im;}
    if(this.stage1Material&&manifest.bossArena?.far){const im=new Image();im.src=manifest.bossArena.far;await im.decode();this.stage1BossFar=im;}
    if(manifest.wideUnderlay){const image=new Image();image.src=manifest.wideUnderlay;await image.decode();this.wideUnderlay=image;}
    this.atlas=await Promise.all((manifest.seamAtlas?.tiles||[]).map(async(t:{rect:Rect;image:string})=>{const image=new Image();image.src=t.image;await image.decode();return{rect:t.rect,image};}));
@@ -95,7 +96,10 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     this.waterMasks.set(p.id,pixels);this.atmosphere.addWater(p,pixels);URL.revokeObjectURL(image.src);
    }
    if(this.nightLighting){await Promise.all([this.atmosphere.loadValley(),this.atmosphere.loadGorge(this.pieces),this.atmosphere.loadCrowns(this.pieces),this.ruptureDebris.load()]);this.quakePieces=(await(await fetch('/hdpack/scenes/world/jungle-quake.json')).json()).pieces;const load=async(name:string)=>{const im=new Image();im.src='/hdpack/scenes/stage-3-night-reference/'+name+'.png';await im.decode();return im;};[this.fractureEdge,this.soil,this.chunkNarrow,this.chunkWide]=await Promise.all([load('fractured-rock-edge'),load('coherent-grass-earth'),load('quake-chunk-32'),load('quake-chunk-64')]);}
-   if(this.stage1Material)await this.atmosphere.loadFactory(this.atlas,this.pieces);
+   if(this.stage1Material){
+    try{await restoreFactoryJoins(this.atlas);}catch{console.warn('厂区接缝画稿不可用，保留原图集');}
+    await this.atmosphere.loadFactory(this.atlas,this.pieces);
+   }
    this.ready=true;
   })().catch(error=>{this.error=String(error);this.loading=null;throw error;});return this.loading;
  }
