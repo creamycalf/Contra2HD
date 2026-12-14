@@ -33,7 +33,7 @@ export class TurbineHall {
  private freight(c:CanvasRenderingContext2D,dx:number,dy:number,t:number){
   c.save();c.translate(-140-dx,-10-dy);
   c.beginPath();c.rect(212,84,424,92);c.clip();
-  for(let x=212+(t*42)%206;x<735;x+=206){
+  for(let x=212+(t*42)%206;x<790;x+=206){
    c.save();c.translate(x,154);
    c.fillStyle='#15232b';c.fillRect(-91,-4,90,4);
    for(let i=0;i<3;i++){
@@ -53,6 +53,15 @@ export class TurbineHall {
    const beam=c.createLinearGradient(0,0,44,0);
    beam.addColorStop(0,'#ffda8899');beam.addColorStop(1,'#f6c87500');
    c.fillStyle=beam;c.beginPath();c.moveTo(0,-7);c.lineTo(44,-16);c.lineTo(44,0);c.lineTo(0,-4);c.fill();
+   // Exhaust trails the rear car and disperses above the bridge.
+   for(let i=0;i<9;i++){
+    const age=(t*.83+i/9)%1,r=3+age*12;
+    const px=-85-age*48,py=-15-age*age*24+2*Math.sin(t*3+i);
+    const puff=c.createRadialGradient(px,py,0,px,py,r);
+    puff.addColorStop(0,'rgba(164,213,218,'+(.26*(1-age))+')');
+    puff.addColorStop(1,'rgba(164,213,218,0)');
+    c.fillStyle=puff;c.fillRect(px-r,py-r,2*r,2*r);
+   }
    c.restore();
   }
   c.restore();

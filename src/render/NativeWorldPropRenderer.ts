@@ -26,7 +26,7 @@ export class NativeWorldPropRenderer {
    f.signatures.forEach((s,i)=>{if((frequency.get(s)||0)>2||new Set(s).size<3)return;const list=anchors.get(s)||[];list.push(i);anchors.set(s,list);});this.frames.push({...f,bitmap,anchors});
   }}
  }
- render(ctx:CanvasRenderingContext2D,core:NesCore,world:NativeWorldSceneRenderer,w:number,h:number,depth?:NativeDepthRenderer):void{
+ render(ctx:CanvasRenderingContext2D,core:NesCore,world:NativeWorldSceneRenderer,w:number,h:number,depth?:NativeDepthRenderer,widthScale=1):void{
   this.drawn=[];const scene=core.nativeScene.scene;if(!world.enabled||!scene?.supported||scene.gameRoutine!==4||scene.levelRoutine!==3)return;
   if(this.layer.width!==w||this.layer.height!==h){this.layer.width=w;this.layer.height=h;}const c=this.layer.getContext('2d')!,bg=core.nativeBackground;
   for(const f of this.frames){if(scene.stage+1!==(f.stage||2))continue;const votes=new Map<string,{x:number;y:number;count:number}>();for(const row of bg.rows){if(!row||row.y<8||row.y>=232||row.fineY!==0)continue;
@@ -54,7 +54,7 @@ export class NativeWorldPropRenderer {
    // are alternate evidence, rather than grounds to hide the same object.
    if(![0,2].includes(scene.stage)&&this.frames.some(other=>other!==f&&other.id!==f.id&&other.kind===f.kind&&other.columns===f.columns&&other.rows===f.rows&&matchNativeBossRegion(bg,other,x,y,232,clipTop)&&matchNativeBossPalette(bg,other,other.palettes,x,y,232,clipTop)))continue;
    c.clearRect(0,0,w,h);c.globalCompositeOperation='source-over';if(!world.renderKnownObjectBackdrop(c,core,w,h,{x,y,w:f.columns*8,h:f.rows*8},depth))continue;
-   c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';const b=f.bounds;c.save();c.beginPath();c.rect(0,clipTop*h/240,w,(232-clipTop)*h/240);c.clip();if(!f.clearOnly){const image=this.imageTransform?.(f.bitmap,x+b.x+b.w/2,y+b.y+b.h/2,b.h)||f.bitmap;c.drawImage(image,(x+b.x)*w/256,(y+b.y)*h/240,b.w*w/256,b.h*h/240);}c.restore();
+   c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';const b=f.bounds;c.save();c.beginPath();c.rect(0,clipTop*h/240,w,(232-clipTop)*h/240);c.clip();if(!f.clearOnly){const image=this.imageTransform?.(f.bitmap,x+b.x+b.w/2,y+b.y+b.h/2,b.h)||f.bitmap;c.drawImage(image,(x+b.x+b.w*(1-widthScale)/2)*w/256,(y+b.y)*h/240,b.w*widthScale*w/256,b.h*h/240);}c.restore();
    const mask=this.pixels.data;mask.fill(0);const clip=f.kind==='mouth-pit'&&f.clearOnly?{x:x+b.x,y:y+b.y,w:b.w,h:b.h}:{x,y,w:f.columns*8,h:f.rows*8};for(let yy=Math.max(8,clip.y);yy<Math.min(232,clip.y+clip.h);yy++)for(let xx=Math.max(8,clip.x);xx<Math.min(248,clip.x+clip.w);xx++){const i=yy*256+xx;if(!core.presentation.spriteVisible[i])mask[i*4+3]=255;}
    this.mc.putImageData(this.pixels,0,0);c.globalCompositeOperation='destination-in';c.imageSmoothingEnabled=false;c.drawImage(this.mask,0,0,w,h);c.globalCompositeOperation='source-over';ctx.drawImage(this.layer,0,0);this.drawn.push({id:f.id,kind:f.kind||'tank',x,y});
   }}

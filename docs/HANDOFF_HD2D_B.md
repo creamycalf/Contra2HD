@@ -1,3 +1,11 @@
+# 2026-12-14 八关高清交付版 B
+
+本轮用户追加了第 2、6 关和八关交付版、完整通关视频的要求，覆盖下方历史记录中的对应限制。其余边界保留。优先阅读 REVIEW_SUMMARY_B.md 最新一节。交付目录在 output/releases/SuperC-HD-8-B，双击 START-GAME.cmd。无需修改或覆盖已有 dist。重新构建使用 node scripts/build-hd-delivery.mjs 加全新目录名，需本机 Node 20.14.0 及本地许可证。仅本地交付。
+
+渲染入口为 src/main.ts 和 src/render/SideViewport.ts。高清实战只提供原比例和宽屏拉伸。画面宽度取自可用空间，角色在各自锚点抵消水平缩放。第四关吊架横跨原生列，第三关堡垒核心与两侧墙面分开合成。第 2、6 关进入 OverheadLight，按贴图生成两种亮度遮罩，沿世界坐标运动。仍使用现有 preview-b 图，不连接其他实验入口。
+
+本地测试在 assets/candidates/polish-n。test-review/test-duo 对应 full/joint，depth-review/depth-duo 对应 depth/double，lift-review/lift-duo 对应 shaft/shaft2。portable.mjs 依次接受 solo 或 coop、新证据目录名和交付目录。film.mjs 读取单人 FM2 的同一条输入，按 0 至 6 段各自从开机执行到对应帧，仅输出各自范围。output/run-hd-b/join.cjs 检查总帧数、音频、通关标志并写入章节。已有录制目录须保留，复跑请用新路径。
+
 # 2026-12-14 远景动态补强
 
 TurbineHall 在桥面绘制列车，SideDepth 在远山绘制鸟群、在巢穴绘制发光触须。SideAtmosphere 为第五关云层两端加渐隐。均沿用环境时钟和开关。实机与固定镜头对照见 REVIEW_SUMMARY_B.md 顶部。脚本在 assets/candidates/motion-m，both.mjs 使用该目录旧版渲染文件作对照，run.mjs 回放原版输入。复跑时另用新目录。

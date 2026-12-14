@@ -7,6 +7,57 @@ export class SideDepth {
  private atlas=new Image();
  private matte=new Image();
  private hall?:TurbineHall;
+ private ossuary?:HTMLImageElement;
+ private fog?:HTMLCanvasElement;
+ private rail?:HTMLCanvasElement;
+ private ledges?:HTMLCanvasElement;
+ // In this shaft the individual plates disagree on both position and
+ // length. Cache only their organic lips, excluding the old eggs and sky.
+ nestPlatforms(c:CanvasRenderingContext2D,im:HTMLImageElement,x:number,y:number){
+  if(y+232<2224||y>2836)return;
+  if(!this.ledges){
+   const layer=document.createElement('canvas');
+   layer.width=im.width;layer.height=Math.round(128*im.height/224);
+   const b=layer.getContext('2d')!;b.drawImage(im,0,0);
+   const pixels=b.getImageData(0,0,layer.width,layer.height),d=pixels.data;
+   for(let j=0;j<layer.height;j++)for(let i=0;i<layer.width;i++){
+    const k=(j*layer.width+i)*4;
+    const v=j*224/im.height,u=i*240/im.width;
+    const left=v<50;
+    const inside=left?u<176:u>=53;
+    const body=left?v-4:v-82;
+    const red=d[k]-Math.max(d[k+1],d[k+2]);
+    const core=body>9&&body<21&&(left?u<169:u>60);
+    d[k+3]=inside&&body>=0&&body<35?core?255:255*Math.min(1,Math.max(0,(red+6)/28)):0;
+   }
+   b.putImageData(pixels,0,0);this.ledges=layer;
+  }
+  const k=im.width/240,l=im.height/224;
+  // Screen Y wraps every 240 lines. These are displayed coordinates,
+  // including the single 96-pixel island and the alternating wall ledges.
+  for(const [left,top,w] of [[64,2226,96],[128,2290,120],[8,2354,152],[128,2434,120],
+   [8,2498,184],[32,2594,216],[8,2706,184],[64,2802,184]]){
+   if(top-y>232||top+32-y<8)continue;
+   const a=left===8;
+   c.save();c.beginPath();c.roundRect(left-x,top-y,w,32,[5,5,2,2]);c.clip();
+   c.drawImage(this.ledges,(a?18:53)*k,(a?4:82)*l,(a?158:187)*k,35*l,left-x,top-y-3,w,35);
+   c.restore();
+  }
+ }
+ coreRail(im:HTMLImageElement){
+  if(this.rail)return this.rail;
+  const canvas=document.createElement('canvas');
+  canvas.width=Math.round(im.width*96/240);canvas.height=Math.round(im.height*64/224);
+  const c=canvas.getContext('2d')!;
+  c.drawImage(im,32*im.width/240,144*im.height/224,96*im.width/240,64*im.height/224,0,0,canvas.width,canvas.height);
+  // Fade the blue backing below the rib while keeping its pink barbs.
+  const pixels=c.getImageData(0,0,canvas.width,canvas.height),d=pixels.data;
+  for(let y=0;y<canvas.height;y++)for(let x=0;x<canvas.width;x++){
+   const i=4*(y*canvas.width+x),v=64*y/canvas.height;
+   if(v>44)d[i+3]*=Math.min(1,(64-v)/4,Math.max((48-v)/4,(d[i]-d[i+1]-7)/20,0));
+  }
+  c.putImageData(pixels,0,0);this.rail=canvas;return canvas;
+ }
  private cache=new WeakMap<HTMLImageElement,HTMLCanvasElement>();
  constructor(private stage:number){}
  async load(){
@@ -15,8 +66,12 @@ export class SideDepth {
   if(this.stage===4)this.hall=new TurbineHall();
   else this.atlas.src=base+'horizons.png';
   await Promise.all([this.matte.decode(),this.hall?this.hall.load():this.atlas.decode()]);
+  if(this.stage===7){
+   const skulls=new Image();skulls.src='/hdpack/bosses/stage-7/body-0-v2.png';
+   try{await skulls.decode();this.ossuary=skulls;}catch{/* Keep the normal arena. */}
+  }
  }
- draw(c:CanvasRenderingContext2D,x:number,y:number,t:number,animated:boolean,margin=0){
+ draw(c:CanvasRenderingContext2D,x:number,y:number,t:number,animated:boolean,margin=0,bodyScale=1){
   if(this.hall)return this.hall.draw(c,x,y,t,animated);
   const mountain=this.stage===5,nest=this.stage===7;
   const row=mountain?0:nest?1:2;
@@ -27,12 +82,73 @@ export class SideDepth {
   c.drawImage(this.atlas,2,row*418+3,1250,412,-(animated?dx:(width-256)/2),-10-(animated?dy:42),width,height);
   if(animated){
    c.save();
-   if(mountain)this.flight(c,t,dx,dy);
+   if(mountain){
+    this.valleyFog(c,t,x,y,margin);
+    this.flight(c,t,dx,dy);
+   }
    else this.tendrils(c,t,dx,dy,nest);
    c.restore();
   }
   c.fillStyle=mountain?'rgba(3,8,31,.34)':nest?'rgba(1,11,16,.40)':'rgba(9,3,24,.54)';
   c.fillRect(-margin,0,256+2*margin,240);
+  if(this.ossuary&&y>2950){
+   c.save();c.translate(128*(1-bodyScale),0);c.scale(bodyScale,1);
+   this.nestEdges(c,this.ossuary,y,(120+margin)/bodyScale-120);
+   c.restore();
+  }
+ }
+ // Continue the buried bones into the dark side recesses. Keep the
+ // changing boss, eyes and destructible centre entirely in the actor pass.
+ private nestEdges(c:CanvasRenderingContext2D,im:HTMLImageElement,y:number,margin:number){
+  const k=im.width/240,l=im.height/208;
+  // The displayed body ends eight lines above the viewport bottom.
+  c.save();c.globalAlpha=.74;
+  c.drawImage(im,0,196*l,240*k,12*l,8,3326-y,240,12);
+  c.restore();
+  if(margin<=0)return;
+  for(const side of [-1,1]){
+   c.save();c.translate(side===1?248:8,3120-y);c.scale(side,1);
+   c.beginPath();c.rect(0,0,margin,216);c.clip();
+   // Give the outer beam a continuous taper. The pile below follows
+   // the natural transparent silhouette of the uncut outer skulls.
+   c.save();c.translate(0,72);c.transform(1,-.075,0,1,0,0);
+   for(let i=0;i<margin;i+=48){
+    c.globalAlpha=.7*Math.exp(-i/61);
+    c.drawImage(im,0,63*l,48*k,18*l,i,-9,48.2,18);
+   }
+   c.restore();
+   c.translate(0,206);c.scale(-1,1);c.globalAlpha=.78;
+   c.beginPath();
+   for(let i=0;i<margin+14;i+=13){
+    const top=-12+3*Math.sin(i*.7)+i*.1;
+    c.moveTo(10-i,top+10);c.ellipse(-i,top+10,10,17,0,0,2*Math.PI);
+   }
+   c.clip();c.drawImage(im,0,176*l,margin*k,32*l,-margin,-22,margin,32);
+   c.restore();
+  }
+ }
+ // Cache one seamless strip of overlapping wisps. It travels faster
+ // than the mountain plate and stays below the flight path.
+ private valleyFog(c:CanvasRenderingContext2D,t:number,x:number,y:number,margin:number){
+  if(!this.fog){
+   const layer=document.createElement('canvas');layer.width=1024;layer.height=144;
+   const b=layer.getContext('2d')!;
+   const g=b.createRadialGradient(0,0,0,0,0,1);
+   g.addColorStop(0,'rgba(127,180,235,.24)');g.addColorStop(1,'rgba(78,132,215,0)');
+   b.fillStyle=g;
+   for(let i=0;i<82;i++){
+    const px=i*317%1024,py=72+24*Math.sin(px*Math.PI/128)+11*Math.cos(i*27);
+    for(const shift of [-1024,0,1024]){
+     if(px+shift< -92||px+shift>1116)continue;
+     b.save();b.translate(px+shift,py);b.scale(58+32*Math.cos(i*11),15+9*Math.sin(i*7));
+     b.fillRect(-1,-1,2,2);b.restore();
+    }
+   }
+   this.fog=layer;
+  }
+  const start=(t*13-x*.29)%512,top=141-y*.083+3*Math.sin(t*.44);
+  for(let u=start-1024;u<256+margin;u+=512)
+   if(u+512> -margin)c.drawImage(this.fog,u,top,512,72);
  }
  private flight(c:CanvasRenderingContext2D,t:number,dx:number,dy:number){
   // Wind carries the flock across the ridgeline. Stagger the wingbeats
@@ -50,7 +166,10 @@ export class SideDepth {
     c.quadraticCurveTo(-5,1-wing*.35,-1,2);c.lineTo(3,1);
     c.quadraticCurveTo(5,-wing*.7,9,-wing-1);
     c.quadraticCurveTo(4,-wing-1,0,0);c.closePath();
-    c.fillStyle='#060e23';c.fill();c.restore();
+    c.fillStyle='#060e23';c.fill();
+    c.strokeStyle='rgba(146,183,218,.58)';c.lineWidth=.55;
+    c.beginPath();c.moveTo(.5,0);c.quadraticCurveTo(4,-wing-1,9,-wing-1);c.stroke();
+    c.restore();
    }
   }
  }
@@ -75,7 +194,7 @@ export class SideDepth {
    c.fillStyle=nest?'#061f24db':'#160e29de';c.fill(path);
    c.lineWidth=.8;c.strokeStyle=nest?'#35615d':'#583760';c.stroke(rim);
    for(let j=1;j<=24;j++){
-    const u=j/24,light=Math.pow(.5+.5*Math.cos(15*u-t*4+i),5);
+    const u=j/24,light=Math.pow(.5+.5*Math.cos(15*u-t*4+i),4);
     const px=point(u),py=u*length;
     if(light>.35){
      const glow=c.createRadialGradient(px,py,0,px,py,11);
@@ -109,7 +228,7 @@ export class SideDepth {
     const i=4*(y*240+x),b=rgb[i+2];
     if(b>52&&b>rgb[i]*1.7&&b>rgb[i+1]*1.36)
      m.fillRect(x-2,y-2,5,5);
-    else if(hints[i]&&rgb[i+1]>65&&rgb[i+1]>rgb[i]*1.55&&rgb[i+1]>b*1.5)
+    else if(n<12&&hints[i]&&rgb[i+1]>65&&rgb[i+1]>rgb[i]*1.55&&rgb[i+1]>b*1.5)
      m.fillRect(x-1,y-1,3,3);
    }
    if(n===4){
@@ -126,8 +245,8 @@ export class SideDepth {
    // Top chamber plates also include fragments of the photographed lift.
    // Its floor and the overhead carriage are both separate live objects.
    if(n>=18)m.clearRect(0,0,240,224);
-   for(const [x,y,hub] of fans[id]??[]){
-    const radius=hub===7?24:hub===4?17:8;
+   for(const [x,y,hub,rim] of fans[id]??[]){
+    const radius=hub===7?24:hub===4?17:hub===5?16:hub===3?rim+2:8;
     m.beginPath();m.arc(x,y,radius,0,Math.PI*2);m.fill();
    }
   }

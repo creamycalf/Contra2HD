@@ -59,7 +59,11 @@ export class StageAtmosphere {
    // A wedge of the original wooded ridge subsides into the ravine.
    const wedge=new Path2D();
    for(let i=0;i<=18;i+=.25)wedge.lineTo(edge(i),i*4);
-   wedge.lineTo(33,37);wedge.lineTo(27,32);wedge.lineTo(36,16);wedge.lineTo(26,4);wedge.lineTo(19,7);wedge.lineTo(13,3);wedge.lineTo(8,5);wedge.closePath();
+   // Vary the intact shoulder with the strata, never with elapsed time.
+   for(const [u,v] of [[33,37],[27,32],[36,16],[26,4],[19,7],[13,3],[8,5]]){
+    wedge.lineTo(u*(.91+.15*Math.sin(index*13+v)),v+2*Math.cos(index*7+u));
+   }
+   wedge.closePath();
    c.save();c.clip(wedge);
    c.drawImage(this.valley,-bx-44*s,-by+21*s,720,240);
    c.save();c.translate(gap*.46,gap*.91);c.rotate(.09*s);
@@ -199,12 +203,12 @@ export class StageAtmosphere {
    if([77,576,1047,1500,1774].includes(x)){
     c.rotate(1.04*Math.sin(.86*t+x));
     const beam=c.createLinearGradient(0,0,0,-245);
-    beam.addColorStop(0,'rgba(217,206,255,.35)');beam.addColorStop(1,'rgba(158,163,240,0)');
+    beam.addColorStop(0,'rgba(217,206,255,.40)');beam.addColorStop(1,'rgba(158,163,240,0)');
     c.fillStyle=beam;c.beginPath();c.moveTo(0,0);c.lineTo(-29,-245);c.lineTo(29,-245);c.fill();
    }else if(x===224||x===326||x>=1962){
     for(let i=0;i<16;i++){
      const u=wrap(t*.215+i/16+x*.001,1),r=(x>=1962?48:12)+74*u;
-     c.globalAlpha=.24*Math.sin(Math.PI*Math.sqrt(u));
+     c.globalAlpha=.28*Math.sin(Math.PI*Math.sqrt(u));
      c.drawImage(this.vapor(),-u*160+Math.sin(i+t)*u*14-r,-172*u-r*.7,2*r,1.3*r);
     }
    }
@@ -548,13 +552,13 @@ export class StageAtmosphere {
   const alpha=c.globalAlpha;
   for(let i=0;i<7;i++){
    const x=wrap(i*109+t*(7+i%3*5)-cx*.35,560)-159;
-   c.globalAlpha=alpha*(.09+.07*Math.sin(t*.71+i));
+   c.globalAlpha=alpha*(.12+.08*Math.sin(t*.71+i));
    c.drawImage(this.vapor(),x,67+14*i+6*Math.sin(t*.72+i*9),151,20+i*2);
   }
   c.globalAlpha=alpha*.86;c.strokeStyle='#071a27';c.lineWidth=.77;
   for(let i=0;i<6;i++){
    const x=wrap(28*t-cx*.12-i*8,470)-55,y=46+Math.sin(t*.87+i*.51)*5+Math.sin(21*i)*8;
-   const wing=2.1*Math.sin(t*9+i*3);
+   const wing=2.6*Math.sin(t*9+i*3);
    c.beginPath();c.moveTo(x-3,y-wing);c.quadraticCurveTo(x-1,y-1,x,y+.5);c.quadraticCurveTo(x+1,y-1,x+3,y-wing);c.stroke();
   }
   c.restore();

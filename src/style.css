@@ -47,7 +47,7 @@ html, body {
   z-index: 20;
 }
 
-#trial-stage {background:#182231;color:#e2e8f0;border:1px solid #475569;border-radius:4px;padding:3px;font:inherit;}
+#display-aspect, #trial-stage {background:#182231;color:#e2e8f0;border:1px solid #475569;border-radius:4px;padding:3px;font:inherit;}
 #trial-lives {color:#f5cf7d;font-size:13px;white-space:nowrap;}
 
 .brand {
@@ -113,6 +113,8 @@ html, body {
 }
 
 .actions {
+  flex-wrap: wrap;
+  max-width: 100%;
   display: flex;
   align-items: center;
   gap: 8px;

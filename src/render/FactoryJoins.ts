@@ -51,13 +51,15 @@ export async function restoreFactoryJoins(tiles:Tile[]){
   paint(9,19,20,1601,492,7,53);
   paint(8,160,40,1560,556,46,69);
   paint(9,130,150,1560,622,46,74);
-  paint(9,74,184,1557,656,6,40);
-  // Ease the last section of the incline into the higher factory deck.
+  // The original bevel already meets the upright at x=1560. Keep its
+  // diagonal expansion joint intact all the way through the fascia.
   for(let i=0;i<32;i++){
-   const u=i/31;
-   paint(8,126+i,105+6*u,1528+i,626,1,17);
-   paint(8,126+i,101+6*u,1528+i,622,1,4);
+   const rise=5*i/31;
+   paint(8,126+i,101+rise,1528+i,622,1,74);
   }
+  // Use the continuation of that same diagonal until it reaches the
+  // straight pavement seam, away from the bases of the red columns.
+  for(let i=0;i<16;i++)paint(8,158+i,106,1560+i,622,1,36,1-i/16);
   // Set the landing on the ROM foot line (world y=552). Extend the wall
   // above it; moving the actor independently would detach the throw.
   if(c&&r.x<=1560&&r.x+r.w>=1737&&r.y<=532&&r.y+r.h>565){
@@ -105,6 +107,13 @@ export async function restoreFactoryJoins(tiles:Tile[]){
    ctx.restore();
   }
   // Reuse the vertical wall below the deck, excluding the horizontal walkway.
-  paint(13,114,192,2616,538,101,30);
+  for(const x of [2616,2717])paint(13,114,192,x,538,101,30);
+  paint(13,114,192,2818,538,11,30);
+  // The camera can still see below the last guard post when it first
+  // enters from the right. Finish the recessed wall behind that corner.
+  for(const x of [2829,2954]){
+   paint(13,95,192,x,508,125,30);
+   paint(13,95,192,x,538,125,30);
+  }
  }
 }

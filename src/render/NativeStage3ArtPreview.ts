@@ -1,3 +1,4 @@
+import {OverheadLight,overheadCuts} from './OverheadLight';
 import { HallWalkway } from './HallWalkway';
 import { SideDepth } from './SideDepth';
 import { CliffPass } from './CliffPass';
@@ -26,6 +27,9 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  public error='';
  public animationEnabled=false;
  private atmosphere=new StageAtmosphere();
+ private overhead=new OverheadLight();
+ private cuts?:ReturnType<typeof overheadCuts>;
+ public actorWidthScale=1;
  public actorsOnly=false;
  public camera={x:0,y:0};
  public drawnPieces:string[]=[];
@@ -106,6 +110,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     }));this.pieces.push(...batch);
 
    }
+   if(this.stage===2||this.stage===6)this.cuts=overheadCuts(this.pieces);
    // Authored once from ROM water tiles, not classified by colour each frame.
    for(const p of this.pieces){if(!/^screen-0(09|1[0-3])$/.test(p.id))continue;
     if(this.stage!==3)continue;
@@ -222,12 +227,45 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   if(this.clipKey!==clipKey){
    this.pieceClips.clear();
    for(let y=8;y<232;y++){let previous:Piece|undefined,start=lo;
+    const band=this.pieces.filter(({rect:r})=>r.y<=y+terrainY&&r.y+r.h>y+terrainY&&r.x<cx+hi&&r.x+r.w>cx+lo);
     for(let x=lo;x<=hi;x++){
      let best:Piece|undefined,score=Infinity;
-     if(x<hi)for(const p of this.pieces){const r=p.rect,wx=x+cx,wy=y+terrainY;
+     if(x<hi)for(const p of band){const r=p.rect,wx=x+cx,wy=y+terrainY;
       if(wx<r.x||wx>=r.x+r.w||wy<r.y||wy>=r.y+r.h)continue;
       if(this.walkway&&wy>=2888&&wx>=792&&p.id==='screen-003')continue;
       if(this.walkway&&wy>=2888&&wx<792&&p.id==='screen-004')continue;
+      // Follow the bone contour through the 31-line overlap rather
+      // than cutting the entire nest entrance along one scanline.
+      if(this.stage===7&&this.sideDepth&&this.pieces[14]){
+       if(wy>=2208+4*Math.sin(wx*.17)&&wy<2839+6*Math.sin(wx*.09))continue;
+       if(wy>=200&&wy<232){
+        const join=215+6*Math.sin(wx*.072)+3*Math.cos(wx*.22);
+        if(p.id==='screen-000'?wy>=join:wy<join)continue;
+       }
+      }
+      if(this.stage===7&&wy>=393&&wy<424){
+       const join=408+7*Math.sin(wx*.059)+4*Math.sin(wx*.141);
+       if(p.id==='screen-001'?wy>=join:wy<join)continue;
+      }
+      if(this.stage===8&&this.sideDepth&&this.pieces[22]){
+       if(p.id==='screen-009'&&wx>1662&&wy>=490&&wy<528)continue;
+       if(p.id==='screen-009'&&wy>=506&&wx>1638+(526-wy)*.55&&wy<526)continue;
+       if(wx>=1408&&wx<1752&&wy>=526&&wy<610){
+        if(p.id!=='screen-007'||wy<566+(wx-1408)*.5)continue;
+       }
+       // Remove isolated jaw and floor fragments baked into the last
+       // registration mask. The live boss is drawn after the scenery.
+       if(wx>=3264&&(wy>=665||wx>=3800&&wy>=532))continue;
+      }
+      // Keep the complete hangar plate between its two door thresholds.
+      if(this.stage===2&&p.id==='screen-015'){best=p;break;}
+      // Keep the whole last nest room in the locked viewport.
+      if(this.stage===6&&p.id==='screen-015'){best=p;break;}
+      const cut=this.cuts?.get(p);
+      if(cut&&best){
+       if(wy<cut[wx-r.x])best=p;
+       continue;
+      }
       const d=((wx-r.x-r.w/2)/r.w)**2+((wy-r.y-r.h/2)/r.h)**2;
       if(d<score){score=d;best=p;}
      }
@@ -239,7 +277,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const bossType=this.stage===7?81:this.stage===8?109:0;
   const phase=bossType?core.nativeScene.scene?.enemies?.find(e=>e.type===bossType&&e.state>=3)?.state:0;
   side?.frame(core.nativeScene.atmosphereFrame/60,cx,terrainY,this.pieces,phase);
-  this.sideDepth?.draw(ctx,cx,terrainY,side?core.nativeScene.atmosphereFrame/60:0,!!side,margin);
+  this.sideDepth?.draw(ctx,cx,terrainY,side?core.nativeScene.atmosphereFrame/60:0,!!side,margin,this.actorWidthScale);
   if(crusher){
    this.drawCrusher(ctx,cx,cy,core);
    ctx.save();ctx.beginPath();ctx.rect(lo,8,hi-lo,224);
@@ -268,6 +306,8 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    const demo=this.animationEnabled?p.demo:undefined;
    ctx.drawImage(this.sideDepth?.plate(p.farImage,p.id)??demo?.farImage??p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
 
+   if(this.animationEnabled&&(this.stage===2||this.stage===6))
+    this.overhead.draw(ctx,p,this.stage,cx,terrainY,core.nativeScene.atmosphereFrame/60);
    if(this.stage===4)side?.turbines(ctx,p.id,r.x-cx,r.y-terrainY,core.nativeScene.atmosphereFrame/60);
    side?.composite(ctx,p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
    if(lift!==undefined&&(p.id==='screen-009'||p.id==='screen-012')){
@@ -280,11 +320,60 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    ctx.restore();this.drawnPieces.push(p.id);
   }
   if(crusher)ctx.restore();
+  if(this.stage===6){
+   // Lower the contrast of the ivory path without tinting the players.
+   ctx.fillStyle='rgba(15,8,27,.21)';ctx.fillRect(lo,8,hi-lo,224);
+  }
+  if(this.stage===7&&this.pieces[14])this.sideDepth?.nestPlatforms(ctx,this.pieces[14].farImage,cx,cy);
+  if(this.stage===8&&this.pieces[22]&&this.sideDepth){
+   // The two ledges continue beyond the right and left edges of plates
+   // 007 and 008. Carry the painted rail across the missing world spans.
+   const ledge=(index:number,u:number,v:number,width:number,height:number,left:number,top:number)=>{
+    if(left+width<cx+lo||left>cx+hi||top+height<cy+8||top>cy+232)return;
+    const p=this.pieces[index],im=this.sideDepth!.plate(p.farImage,p.id);
+    ctx.drawImage(im,u*im.width/240,v*im.height/224,width*im.width/240,height*im.height/224,left-cx,top-cy,width,height);
+   };
+   ledge(7,126,121,111,67,1489,673);
+   // One landing at world row 544 replaces the two staggered copies
+   // painted on the adjacent sloping plates.
+   if(cx+hi>1408&&cx+lo<1752&&cy<608&&cy+232>541){
+    const rail=this.sideDepth.coreRail(this.pieces[8].farImage);
+    for(let x=1408;x<1752;x+=96){
+     const width=Math.min(96,1752-x);
+     ctx.drawImage(rail,0,0,rail.width*width/96,rail.height,x-cx,541-cy,width,64);
+    }
+   }
+   // On the way down there is a vertical gap between the lower platform
+   // and the next camera plate. Fill underneath the lip, including the
+   // base of the step, without covering the drop above it.
+   if(cx+hi>3072&&cx+lo<3264&&cy>430){
+    const wall=this.pieces[21].farImage;
+    const k=wall.width/240,l=wall.height/224;
+    // Expose one tall run of ribs under the step, with no horizontal
+    // seams at the old plate boundaries.
+    for(let left=3072;left<3264;left+=64){
+     if(left<3200)ctx.drawImage(wall,176*k,6*l,64*k,152*l,left-cx,446-cy,64,152);
+     ctx.drawImage(wall,176*k,20*l,64*k,140*l,left-cx,598-cy,64,140);
+    }
+   }
+  }
   // Restore the lip lost to the arena mask on the lower core floor.
-  if(this.stage===8&&this.pieces[22]&&cx+hi>3296&&cy>=450){
+  if(this.stage===8&&this.sideDepth&&this.pieces[22]&&cx+hi>3264&&cy+232>=674){
    const im=this.pieces[22].farImage;
-   for(let left=3296;left<3840;left+=64)
-    ctx.drawImage(im,24*im.width/240,162*im.height/224,64*im.width/240,12*im.height/224,left-cx,674-cy,64,12);
+   for(let left=3264;left<cx+hi;left+=128)
+    ctx.drawImage(im,24*im.width/240,162*im.height/224,128*im.width/240,62*im.height/224,left-cx,674-cy,128,62);
+  }
+  if(this.stage===8&&this.sideDepth&&this.pieces[21]&&cx+hi>3824){
+   // Frame the end of the native boss strip with a recessed column.
+   // The animated body and player pass stay above this extension.
+   const wall=this.pieces[21].farImage;
+   ctx.save();ctx.translate(3824-cx,488-cy);
+   ctx.beginPath();ctx.rect(0,0,margin+10,186);ctx.clip();
+   ctx.drawImage(wall,148*wall.width/240,0,92*wall.width/240,156*wall.height/224,0,0,92,186);
+   const rim=ctx.createLinearGradient(0,0,84,0);
+   rim.addColorStop(0,'rgba(15,5,24,.32)');rim.addColorStop(.2,'rgba(17,9,30,.14)');
+   rim.addColorStop(1,'rgba(13,6,26,.77)');ctx.fillStyle=rim;ctx.fillRect(0,0,92,224);
+   ctx.restore();
   }
   this.walkway?.unions(ctx,cx,cy);
   if(lift!==undefined)this.walkway?.drawLift(ctx,lift);
@@ -366,7 +455,11 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    const state=visible.find(s=>wx>=s.piece.x&&wx<s.piece.x+s.piece.width);
    if(!state||state.top===160)continue;
    const top=Math.round((player.y+this.camera.y+20)/8)*8-8;
-   if(top>=160&&top<state.top&&state.top-top<=16)this.supportTops.set(state.piece.id,top);
+   if(top>=160&&top<state.top&&state.top-top<=16){
+    // Two players may straddle a row update. Keep the closest observed
+    // contact to the current block regardless of player enumeration order.
+    this.supportTops.set(state.piece.id,Math.max(top,this.supportTops.get(state.piece.id)??top));
+   }
   }
   return visible.map(s=>{
    const top=this.supportTops.get(s.piece.id);
@@ -530,7 +623,9 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    ctx.fillStyle=shade;ctx.fillRect(0,267,40,40);ctx.restore();
    ctx.imageSmoothingQuality='high';
    // The upper 16 lines of the two-module registration are empty in the ROM.
-   ctx.drawImage(this.wallCannon!,p.x,p.y+16,32,48);
+   ctx.save();ctx.shadowColor='rgba(19,10,29,.58)';
+   ctx.shadowBlur=2*w/256;ctx.shadowOffsetX=1.5*w/256;ctx.shadowOffsetY=h/240;
+   ctx.drawImage(this.wallCannon!,p.x,p.y+16,32,48);ctx.restore();
   }
   ctx.restore();
  }

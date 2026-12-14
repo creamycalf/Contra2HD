@@ -1,0 +1,106 @@
+// A slow layer inside recesses and a faster glint on exposed material.
+// Compute coverage once per painting. The source art stays at full resolution.
+type Surface={deep:Float32Array;rim:Float32Array;phase:Float32Array;light:ImageData};
+const surfaces=new WeakMap<HTMLImageElement,Surface>();
+const clamp=(x:number)=>Math.min(1,Math.max(0,x));
+
+function analyse(p:Panel,metal:boolean):Surface{
+ const canvas=document.createElement('canvas');canvas.width=240;canvas.height=224;
+ const c=canvas.getContext('2d')!;c.drawImage(p.farImage,0,0,240,224);
+ const light=c.getImageData(0,0,240,224),d=light.data;
+ const deep=new Float32Array(240*224),rim=new Float32Array(deep.length),phase=new Float32Array(deep.length);
+ for(let i=0;i<deep.length;i++){
+  const j=i*4,r=d[j],g=d[j+1],b=d[j+2],peak=Math.max(r,g,b);
+  const x=p.rect.x+i%240,y=p.rect.y+Math.floor(i/240);
+  if(metal){
+   const blue=b>r&&b>g;
+   const steel=clamp(Math.max(b-r,Math.min(g,r)-b)/26)*clamp((146-peak)/50);
+   const recess=clamp((52-peak)/32)*(1-steel)*clamp((peak-5)/12);
+   deep[i]=recess*clamp((Math.abs(x-128)-26)/32);
+   rim[i]=steel*clamp((peak-24)/60);
+   phase[i]=x*.042;
+   d[j]=blue?96:255;d[j+1]=blue?192:162;d[j+2]=blue?255:59;
+  }else{
+   // Leave the ivory walkway alone; illuminate its cavities and wet tissue.
+   const organic=clamp((peak-Math.min(r,g,b)-14)/34)*clamp((175-peak)/60);
+   const cavity=clamp((50-peak)/34)*clamp((peak-4)/14);
+   deep[i]=Math.max(cavity*.58,organic*clamp((108-peak)/64));
+   rim[i]=organic*clamp((peak-43)/60);
+   phase[i]=Math.sin(x*.072+y*.031)*1.3+Math.sin(x*.139-y*.05)*.55+peak*.012;
+   const blue=b>r&&b>g,green=g>r&&g>b;
+   d[j]=blue?54:green?67:255;d[j+1]=blue?147:green?255:64;d[j+2]=blue?255:green?125:48;
+  }
+ }
+ return {deep,rim,phase,light};
+}
+
+export class OverheadLight{
+ private buffer?:CanvasRenderingContext2D;
+ draw(c:CanvasRenderingContext2D,p:Panel,stage:2|6,x:number,y:number,t:number){
+  const metal=stage===2;
+  let map=surfaces.get(p.farImage);
+  if(!map){map=analyse(p,metal);surfaces.set(p.farImage,map);}
+  if(!this.buffer){
+   const canvas=document.createElement('canvas');canvas.width=240;canvas.height=224;
+   this.buffer=canvas.getContext('2d')!;
+  }
+  const {deep,rim,phase,light}=map;
+  for(let row=0;row<224;row++){
+   const v=row+p.rect.y;
+   const slow=metal?v*.058+t*2.2:v*.038+t*1.85;
+   const fast=metal?v*.046+t*3.9:v*.075+t*3.7;
+   for(let i=row*240;i<(row+1)*240;i++){
+    const a=phase[i];
+    const base=.5+.5*Math.cos(slow+a);
+    const shine=Math.max(0,Math.cos(fast+a));
+    const echo=metal?0:Math.max(0,Math.cos(fast+a-1.65));
+    const specular=shine**8+.46*echo**8;
+    light.data[i*4+3]=(metal?66:92)*deep[i]*base*base+(metal?62:104)*rim[i]*specular;
+   }
+  }
+  this.buffer.putImageData(light,0,0);
+  c.save();c.globalCompositeOperation='screen';
+  c.drawImage(this.buffer.canvas,p.rect.x-x,p.rect.y-y);c.restore();
+ }
+}
+
+type Panel={rect:{x:number;y:number;w:number;h:number};farImage:HTMLImageElement};
+
+// Select an unbroken path through the common part of adjacent overhead
+// paintings. Sample only for choosing the cut. Display the original HD pixels.
+export function overheadCuts(panels:Panel[]){
+ const cuts=new Map<Panel,Int16Array>();
+ const canvas=document.createElement('canvas');canvas.width=240;canvas.height=224;
+ const c=canvas.getContext('2d',{willReadFrequently:true})!;
+ const sample=(p:Panel)=>{
+  c.clearRect(0,0,240,224);c.drawImage(p.farImage,0,0,240,224);
+  return c.getImageData(0,0,240,224).data;
+ };
+ let previous:Uint8ClampedArray|undefined;
+ for(let n=0;n<panels.length;n++){
+  const p=panels[n],upper=sample(p),lower=previous;previous=upper;
+  if(!lower)continue;
+  const start=panels[n-1].rect.y,offset=start-p.rect.y,height=224-offset;
+  if(offset<=0||height<6||height>100)continue;
+  const parent=new Int16Array(240*height);
+  let costs=new Float64Array(height),next=new Float64Array(height);
+  for(let x=0;x<240;x++){
+   next.fill(Infinity);
+   for(let y=2;y<height-2;y++){
+    const a=(y*240+x)*4,b=a+offset*240*4;
+    let error=0;
+    for(let k=0;k<3;k++)error+=Math.abs(lower[a+k]-upper[b+k]);
+    let best=y;
+    for(const candidate of [y-1,y+1])if(costs[candidate]+9<costs[best])best=candidate;
+    parent[x*height+y]=best;
+    next[y]=costs[best]+error+(best===y?0:9);
+   }
+   [costs,next]=[next,costs];
+  }
+  let row=costs.indexOf(Math.min(...costs));
+  const cut=new Int16Array(240);
+  for(let x=239;x>=0;x--){cut[x]=start+row;row=parent[x*height+row];}
+  cuts.set(p,cut);
+ }
+ return cuts;
+}

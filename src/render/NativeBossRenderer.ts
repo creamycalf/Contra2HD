@@ -12,8 +12,8 @@ export class NativeBossRenderer {
  public matchedTiles=0;public partsDrawn=0;public ready=false;
  private bodies=[...Array.from({length:8},(_,i)=>new NativeBossBodyRenderer(i+1)),new NativeBossBodyRenderer(3,'stage-3-spider'),new NativeBossBodyRenderer(6,'stage-6-face'),new NativeBossBodyRenderer(6,'stage-6-entrance'),new NativeBossBodyRenderer(1,'stage-1-intro'),new NativeBossBodyRenderer(1,'stage-1-intro-storm')];
  async load(core:NesCore,trial=false):Promise<void>{await Promise.all(this.bodies.map(b=>b.load(core,trial)));this.ready=this.bodies.some(b=>b.ready);}
- render(ctx:CanvasRenderingContext2D,core:NesCore,depth:NativeDepthRenderer,width:number,height:number,world?:NativeWorldSceneRenderer):void {
-  this.matchedTiles=0;this.partsDrawn=0;for(const b of this.bodies){b.render(ctx,core,depth,width,height,world);this.matchedTiles+=b.matchedTiles;this.partsDrawn+=b.partsDrawn;}
+ render(ctx:CanvasRenderingContext2D,core:NesCore,depth:NativeDepthRenderer,width:number,height:number,world?:NativeWorldSceneRenderer,widthScale=1):void {
+  this.matchedTiles=0;this.partsDrawn=0;for(const b of this.bodies){b.render(ctx,core,depth,width,height,world,widthScale);this.matchedTiles+=b.matchedTiles;this.partsDrawn+=b.partsDrawn;}
  }
 }
 /** Whole native background bosses with independently observed moving parts.
@@ -47,7 +47,7 @@ class NativeBossBodyRenderer {
   pack.parts.parts.push(...(pack.extraPartSheets||[]).flatMap(s=>s.parts));
   this.ready=this.images.size>0;core.nativeBackground.enabled=true;
  }
- render(ctx:CanvasRenderingContext2D,core:NesCore,depth:NativeDepthRenderer,width:number,height:number,world?:NativeWorldSceneRenderer):void {
+ render(ctx:CanvasRenderingContext2D,core:NesCore,depth:NativeDepthRenderer,width:number,height:number,world?:NativeWorldSceneRenderer,widthScale=1):void {
   this.matchedTiles=0;this.partsDrawn=0;const pack=this.pack,scene=core.nativeScene.scene;
   if(!this.ready||!pack||!scene||scene.stage+1!==pack.stage)return;
   const primary=scene.enemies.some(e=>e.type===pack.enemyType&&(pack.activeStates?pack.activeStates.includes(e.state):e.state>=(pack.activeMinState??3)));
@@ -80,7 +80,11 @@ class NativeBossBodyRenderer {
   }))return;
   if(this.layer.width!==width||this.layer.height!==height){this.layer.width=width;this.layer.height=height;}
   const c=this.layer.getContext('2d')!,mask=this.pixels.data;mask.fill(0);c.clearRect(0,0,width,height);c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
+  // The preview already owns the clean floor. Scaling a second copy with
+  // the body would put a moving rectangular patch around the silhouette.
+  const transparent=widthScale!==1&&world?.enabled&&'allowUnreviewedForAudit' in world;
   const backdrop=()=>{
+   if(transparent){c.clearRect(0,0,width,height);return;}
    if(world&&'allowUnreviewedForAudit' in world&&world.enabled&&world.renderKnownObjectBackdrop(c,core,width,height,{x:origin.x,y:origin.y,w:frame.columns*8,h:frame.rows*8},depth))return;
    // Whole continuous floor owns this approach. The independently matched
    // native boss footprint can recover its floor under the transparent hull;
@@ -160,7 +164,28 @@ class NativeBossBodyRenderer {
     }if(visible)this.matchedTiles++;
    }this.partsDrawn++;
   }
-  c.restore();this.maskCtx.putImageData(this.pixels,0,0);c.globalCompositeOperation='destination-in';c.imageSmoothingEnabled=false;c.drawImage(this.mask,0,0,width,height);c.globalCompositeOperation='source-over';ctx.drawImage(this.layer,0,0);
+  c.restore();this.maskCtx.putImageData(this.pixels,0,0);c.globalCompositeOperation='destination-in';c.imageSmoothingEnabled=false;c.drawImage(this.mask,0,0,width,height);c.globalCompositeOperation='source-over';
+  // Fixed sockets on the fortress wall must stay under their OAM targets.
+  // Keep the core round and distribute the extra width over the masonry.
+  const middle=origin.x+frame.columns*4;
+  if(this.directory==='stage-3'&&widthScale!==1){
+   const x=middle*width/256,r=26*width/256;
+   const slice=(a:number,b:number,u:number,v:number)=>{
+    if(b>a&&v>u)ctx.drawImage(this.layer,a,0,b-a,height,u,0,v-u,height);
+   };
+   slice(0,x-r,0,x-r*widthScale);
+   slice(x-r,x+r,x-r*widthScale,x+r*widthScale);
+   slice(x+r,width,x+r*widthScale,width);
+  }else{
+   // The overhead rail spans nine independently registered effect columns.
+   const scale=pack.stage===4?1:widthScale;
+   // Pin clipped silhouettes to the edge without a jump on entry.
+   const half=frame.columns*4;
+   const pivot=pack.stage===8?middle+half:half>=120||pack.stage!==1?middle:
+    Math.max(8,Math.min(248,128+(middle-128)*120/(120-half)));
+   ctx.save();ctx.translate(pivot*width/256*(1-scale),0);ctx.scale(scale,1);
+   ctx.drawImage(this.layer,0,0);ctx.restore();
+  }
  }
 }
 

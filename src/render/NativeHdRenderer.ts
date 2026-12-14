@@ -27,8 +27,8 @@ export class NativeHdRenderer {
  public assetsReady:Promise<void>;
  public status='人物素材加载中';
  public replacedCount=0;
- /** Presentation comparison only; compensate actor width when stage3 fills the viewport. */
- public stage3ActorWidthScale=1;
+ /** Inverse horizontal display scaling for HD sprites. */
+ public actorWidthScale=1;
  public combatReadability=true;
  public plasmaEnabled=new URLSearchParams(location.search).get('plasma')==='v2';
  public readonly menu=new NativeMenuRenderer();
@@ -148,13 +148,13 @@ export class NativeHdRenderer {
     this.worldScenes.render(c,this.core,this.depth,w,h);
     this.terrain.render(c,this.core,w,h);
    }
-   if(preview){preview.actorsOnly=overlayOnly;preview.render(c,this.core,this.depth,w,h);preview.actorsOnly=false;}
+   if(preview){preview.actorWidthScale=this.actorWidthScale;preview.actorsOnly=overlayOnly;preview.render(c,this.core,this.depth,w,h);preview.actorsOnly=false;}
    const activeWorld=preview||this.worldScenes;
-   (preview&&this.trialBossesReady?this.trialBosses:this.bosses).render(c,this.core,this.depth,w,h,activeWorld);
+   (preview&&this.trialBossesReady?this.trialBosses:this.bosses).render(c,this.core,this.depth,w,h,activeWorld,this.actorWidthScale);
    if(!preview)this.arenaBands.render(c,this.core,this.depth,w,h);
-   if(!(preview&&s.stage===0))this.backgroundEffects.render(c,this.core,w,h,this.depth);
+   if(!(preview&&s.stage===0))this.backgroundEffects.render(c,this.core,w,h,this.depth,preview?this.actorWidthScale:1);
    this.worldProps.imageTransform=preview?(image,x,y,nativeHeight)=>preview.enemyImage(image,{x,y},nativeHeight):undefined;
-   this.worldProps.render(c,this.core,activeWorld,w,h,this.depth);
+   this.worldProps.render(c,this.core,activeWorld,w,h,this.depth,this.actorWidthScale);
    if(this.mode==='hd')this.fade.capture(this.canvas,this.core);
   }
   c.scale(w/256,h/240);c.beginPath();c.rect(8,8,240,224);c.clip();c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
@@ -188,16 +188,20 @@ export class NativeHdRenderer {
    if(surviving){c.beginPath();for(const tile of surviving)c.rect(tile.x,tile.y+1,8,16);c.clip();}
    const native=actor.kind!=='player'&&!compact?this.nativeSprites.get(actor.code):undefined;
    if(native){const tiles=actorTiles(actor,native);if(tiles.length<native.tiles.length){c.beginPath();for(const tile of tiles)c.rect(tile.x,tile.y+1,8,16);c.clip();}}
-   c.translate(actor.x-(compact&&actor.y<8?1:0),actor.y);if(s.stage===2)c.scale(this.stage3ActorWidthScale,1);if(actor.attr&64&&!compact)c.scale(-1,1);
+   c.translate(actor.x-(compact&&actor.y<8?1:0),actor.y);if(this.actorWidthScale!==1)c.scale(this.actorWidthScale,1);if(actor.attr&64&&!compact)c.scale(-1,1);
    // Native player vertical flips are encoded in the metasprite frame itself.
    let image=this.plasmaEnabled&&art.electricImage?art.electricImage:this.combatReadability?((actor.kind==='projectile'?art.laserImage:undefined)||art.readableImage||art.image):art.image;
    const specialEffect=image===art.laserImage||image===art.electricImage;
    if(actor.kind==='enemy'&&[0,2].includes(s.stage)&&actorPreview?.enabled&&actorPreview.ready)image=actorPreview.enemyImage(specialEffect?image:art.image,actor,b.height);
+   // Separate overhead silhouettes from the high-contrast bone and steel tiles.
+   if(s.overhead&&(actor.kind==='player'||actor.kind==='enemy')&&actorPreview?.enabled){
+    c.shadowColor='rgba(4,3,12,.90)';c.shadowBlur=h/150;c.shadowOffsetY=h/200;
+   }
    const recoil=art.recoil||(specialEffect&&native?.tiles.some(t=>t.recoil));
    c.drawImage(image,0,0,image.width,image.height,b.x,b.y+(recoil&&actor.attr&4?1:0),b.width,b.height);c.restore();this.replacedCount++;
    if(s.stage===2&&actorPreview?.enabled&&actorPreview.ready&&actor.kind==='enemy'&&actor.type===9&&(actor.attr&32))
     actorPreview.coverTreeShooter(c,this.core,actor);
   }
-  this.hud.render(c);c.restore();if(fading)this.fade.finish(c,w,h);
+  this.hud.render(c,this.actorWidthScale);c.restore();if(fading)this.fade.finish(c,w,h);
  }
 }

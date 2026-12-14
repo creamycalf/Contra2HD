@@ -17,7 +17,7 @@ export class NativeBackgroundEffectsRenderer {
   this.entries=await Promise.all(definitions.map(async definition=>{const image=new Image();image.src=definition.image;await image.decode();return {definition,image};}));
   if(this.entries.length)core.nativeBackground.enabled=true;
  }
- render(ctx:CanvasRenderingContext2D,core:NesCore,width:number,height:number,depth?:NativeDepthRenderer):void{
+ render(ctx:CanvasRenderingContext2D,core:NesCore,width:number,height:number,depth?:NativeDepthRenderer,widthScale=1):void{
   this.replacedPixels=0;const scene=core.nativeScene.scene;if(!scene)return;
   if(this.layer.width!==width||this.layer.height!==height){this.layer.width=width;this.layer.height=height;}
   const c=this.layer.getContext('2d')!;
@@ -32,8 +32,8 @@ export class NativeBackgroundEffectsRenderer {
      for(let xx=Math.max(8,x);xx<Math.min(248,x+8);xx++){const i=y*256+xx;if(!core.presentation.spriteVisible[i]){mask[i*4+3]=255;covered[i]=1;this.replacedPixels++;}}
     }
    }
-   if(!strips.size)continue;c.clearRect(0,0,width,height);if(d.restoreBackdrop){if(!depth)continue;depth.renderBackdrop(c,core,width,height);}c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
-   for(const [x,ys]of strips){let start=ys[0],end=start;const draw=()=>{const crop=d.crop||{sx:0,sy:0,sw:1,sh:1};c.drawImage(image,crop.sx*image.width,crop.sy*image.height,crop.sw*image.width,crop.sh*image.height,(x+(d.offsetX||0))/256*width,start/240*height,(d.width||8)/256*width,(end-start+1)/240*height);};
+   if(!strips.size)continue;c.clearRect(0,0,width,height);const scale=d.stage===4?widthScale:1;if(d.restoreBackdrop&&scale===1){if(!depth)continue;depth.renderBackdrop(c,core,width,height);}c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';
+   for(const [x,ys]of strips){let start=ys[0],end=start;const draw=()=>{const crop=d.crop||{sx:0,sy:0,sw:1,sh:1};c.drawImage(image,crop.sx*image.width,crop.sy*image.height,crop.sw*image.width,crop.sh*image.height,(x+(d.offsetX||0)+(d.width||8)*(1-scale)/2)/256*width,start/240*height,(d.width||8)*scale/256*width,(end-start+1)/240*height);};
     for(let i=1;i<ys.length;i++){if(ys[i]!==end+1){draw();start=ys[i];}end=ys[i];}draw();
    }
    this.maskContext.putImageData(this.pixels,0,0);c.globalCompositeOperation='destination-in';c.imageSmoothingEnabled=false;c.drawImage(this.mask,0,0,width,height);c.globalCompositeOperation='source-over';ctx.drawImage(this.layer,0,0);
