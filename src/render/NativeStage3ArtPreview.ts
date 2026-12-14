@@ -1,3 +1,4 @@
+import { HallWalkway } from './HallWalkway';
 import { SideDepth } from './SideDepth';
 import { CliffPass } from './CliffPass';
 import { SideAtmosphere } from './SideAtmosphere';
@@ -35,6 +36,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private waterMasks=new Map<string,Uint8ClampedArray>();
  private nightLighting=false;
  private pass?:CliffPass;
+ private walkway?:HallWalkway;
  private sideDepth?:SideDepth;
  private side?:SideAtmosphere;
  private stage1Material=false;
@@ -124,6 +126,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     const hall=new SideDepth(this.stage);
     try{await hall.load();this.sideDepth=hall;}catch{console.warn('独立图层不可用，保留原画');}
    }
+   if(this.stage===4&&this.sideDepth&&this.pieces[4]?.id==='screen-004')this.walkway=new HallWalkway(this.pieces);
    if(this.stage===5&&this.pieces[19]?.id==='screen-019')this.pass=new CliffPass(this.pieces);
    if([4,5,7,8].includes(this.stage))this.side=new SideAtmosphere(this.stage);
    this.ready=true;
@@ -138,6 +141,13 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  renderWideBackdrop(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number):void{
   this.nativeCamera(core);const scale=h/224,viewWidth=w/scale,left=this.camera.x+128-viewWidth/2,top=this.camera.y+8;
   ctx.save();const gradient=ctx.createLinearGradient(0,0,0,h);gradient.addColorStop(0,'#101a2d');gradient.addColorStop(1,'#071b1d');ctx.fillStyle=gradient;ctx.fillRect(0,0,w,h);ctx.scale(scale,scale);
+  if(this.walkway){
+   // The live wide view carries the terrain under a transparent actor pass.
+   // Keep the native camera origin so the same joint falls under both feet.
+   ctx.translate(viewWidth/2-128,-8);
+   this.paint(ctx,core,256,240,undefined,Math.max(0,Math.ceil((viewWidth-240)/2)));
+   ctx.restore();return;
+  }
   if(this.atlas.length){this.drawAtlas(ctx,left,top,viewWidth,224);ctx.restore();return;}
   for(const p of this.pieces){const r=p.rect;if(r.x+r.w<left||r.x>left+viewWidth||r.y+r.h<top||r.y>top+224||p.fallbackReason)continue;
    ctx.drawImage(p.farImage,r.x-left,r.y-top,r.w,r.h);ctx.drawImage(p.nearImage,r.x-left,r.y-top,r.w,r.h);
@@ -147,10 +157,11 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   if(this.wideUnderlay){const image=this.wideUnderlay,scale=Math.max(w/image.width,h/image.height);ctx.drawImage(image,(w-image.width*scale)/2,(h-image.height*scale)/2,image.width*scale,image.height*scale);}
   for(const t of this.atlas){const r=t.rect;if(r.x+r.w<=left||r.x>=left+w||r.y+r.h<=top||r.y>=top+h)continue;ctx.drawImage(t.image,r.x-left,r.y-top,r.w,r.h);}
  }
- private paint(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number,clip?:Rect):void{
+ private paint(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number,clip?:Rect,margin=0):void{
   this.nativeCamera(core);const {x:cx,y:cy}=this.camera;
   ctx.save();ctx.scale(w/256,h/240);
-  ctx.beginPath();ctx.rect(8,8,240,224);ctx.clip();
+  const lo=8-margin,hi=248+margin;
+  ctx.beginPath();ctx.rect(lo,8,hi-lo,224);ctx.clip();
   if(clip){ctx.beginPath();ctx.rect(clip.x,clip.y,clip.w,clip.h);ctx.clip();}
   ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
   if(this.atlas.length){
@@ -184,18 +195,20 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   }
   // The legacy presentation beneath remains only where an individual screen
   // was explicitly returned to old art. Do not reject the whole level.
-  const clipKey=`${cx}:${cy}`;
+  const clipKey=`${cx}:${cy}:${margin}`;
   if(this.clipKey!==clipKey){
    this.pieceClips.clear();
-   for(let y=8;y<232;y++){let previous:Piece|undefined,start=8;
-    for(let x=8;x<=248;x++){
+   for(let y=8;y<232;y++){let previous:Piece|undefined,start=lo;
+    for(let x=lo;x<=hi;x++){
      let best:Piece|undefined,score=Infinity;
-     if(x<248)for(const p of this.pieces){const r=p.rect,wx=x+cx,wy=y+cy;
+     if(x<hi)for(const p of this.pieces){const r=p.rect,wx=x+cx,wy=y+cy;
       if(wx<r.x||wx>=r.x+r.w||wy<r.y||wy>=r.y+r.h)continue;
+      if(this.walkway&&wy>=2888&&wx>=792&&p.id==='screen-003')continue;
+      if(this.walkway&&wy>=2888&&wx<792&&p.id==='screen-004')continue;
       const d=((wx-r.x-r.w/2)/r.w)**2+((wy-r.y-r.h/2)/r.h)**2;
       if(d<score){score=d;best=p;}
      }
-     if(best!==previous||x===248){if(previous){let path=this.pieceClips.get(previous);if(!path){path=new Path2D();this.pieceClips.set(previous,path);}path.rect(start,y,x-start,1);}start=x;previous=best;}
+     if(best!==previous||x===hi){if(previous){let path=this.pieceClips.get(previous);if(!path){path=new Path2D();this.pieceClips.set(previous,path);}path.rect(start,y,x-start,1);}start=x;previous=best;}
     }
    }this.clipKey=clipKey;
   }
@@ -205,7 +218,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   side?.frame(core.nativeScene.atmosphereFrame/60,cx,cy,this.pieces,phase);
   this.sideDepth?.draw(ctx,cx,cy,side?core.nativeScene.atmosphereFrame/60:0,!!side);
   this.drawnPieces=[];
-  for(const p of this.pieces){const r=p.rect;if(r.x+r.w<cx+8||r.x>cx+248||r.y+r.h<cy+8||r.y>cy+232)continue;
+  for(const p of this.pieces){const r=p.rect;if(r.x+r.w<cx+lo||r.x>cx+hi||r.y+r.h<cy+8||r.y>cy+232)continue;
    if(p.fallbackReason)continue;
    let left=r.x,right=r.x+r.w,top=r.y,bottom=r.y+r.h;
    for(const q of this.pieces){if(q===p)continue;const s=q.rect;
@@ -215,6 +228,11 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     if(s.x===r.x&&s.y>r.y&&s.y<r.y+r.h)bottom=Math.min(bottom,(r.y+r.h+s.y)/2);
    }
    const ownerClip=this.pieceClips.get(p);if(!ownerClip)continue;
+   if(this.walkway&&Number(p.id.slice(-3))<4){
+    ctx.save();ctx.clip(ownerClip);
+    side?.composite(ctx,p.farImage,r.x-cx,r.y-cy,r.w,r.h);
+    ctx.restore();this.drawnPieces.push(p.id);continue;
+   }
    if(this.pass&&Number(p.id.slice(-3))>=8){this.drawnPieces.push(p.id);continue;}
    ctx.save();ctx.clip(ownerClip);
    // Both layers use the same native coordinates; nonzero parallax is withheld.
@@ -227,6 +245,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    if(demo)this.drawDemo(ctx,p,core.nativeScene.atmosphereFrame,cx,cy);
    ctx.restore();this.drawnPieces.push(p.id);
   }
+  this.walkway?.draw(ctx,cx,cy,core.nativeScene.atmosphereFrame/60,side);
   this.pass?.draw(ctx,cx,cy,this.animationEnabled,side?.clouds,!!this.sideDepth);
   ctx.restore();
  }

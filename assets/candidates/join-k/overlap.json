@@ -1,0 +1,289 @@
+{
+  "out": [
+    {
+      "x": 64,
+      "t": -1,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 128,
+      "t": -1,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 192,
+      "t": -1,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 256,
+      "t": -1,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 320,
+      "t": -1,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 384,
+      "t": -1,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 448,
+      "t": -1,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 512,
+      "t": -1,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 576,
+      "t": -1,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 640,
+      "t": -1,
+      "checked": 79596,
+      "changed": 0
+    },
+    {
+      "x": 704,
+      "t": -1,
+      "checked": 62316,
+      "changed": 0
+    },
+    {
+      "x": 768,
+      "t": -1,
+      "checked": 47304,
+      "changed": 0
+    },
+    {
+      "x": 64,
+      "t": 126,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 128,
+      "t": 126,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 192,
+      "t": 126,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 256,
+      "t": 126,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 320,
+      "t": 126,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 384,
+      "t": 126,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 448,
+      "t": 126,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 512,
+      "t": 126,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 576,
+      "t": 126,
+      "checked": 94608,
+      "changed": 0
+    },
+    {
+      "x": 640,
+      "t": 126,
+      "checked": 79596,
+      "changed": 0
+    },
+    {
+      "x": 704,
+      "t": 126,
+      "checked": 62316,
+      "changed": 0
+    },
+    {
+      "x": 768,
+      "t": 126,
+      "checked": 47304,
+      "changed": 0
+    },
+    {
+      "s": 4,
+      "j": 0,
+      "motion": 8858,
+      "peak": 155,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 1,
+      "motion": 8761,
+      "peak": 157,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 2,
+      "motion": 6596,
+      "peak": 106,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 3,
+      "motion": 5157,
+      "peak": 58,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 4,
+      "motion": 8270,
+      "peak": 155,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 5,
+      "motion": 10772,
+      "peak": 129,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 6,
+      "motion": 10867,
+      "peak": 110,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 7,
+      "motion": 4747,
+      "peak": 133,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 8,
+      "motion": 3929,
+      "peak": 112,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 9,
+      "motion": 11194,
+      "peak": 57,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 10,
+      "motion": 14556,
+      "peak": 121,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 11,
+      "motion": 8289,
+      "peak": 121,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 12,
+      "motion": 6097,
+      "peak": 61,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 13,
+      "motion": 13088,
+      "peak": 55,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 14,
+      "motion": 7963,
+      "peak": 62,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 15,
+      "motion": 8692,
+      "peak": 60,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 16,
+      "motion": 10054,
+      "peak": 59,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 17,
+      "motion": 10037,
+      "peak": 60,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 18,
+      "motion": 7349,
+      "peak": 56,
+      "empty": 0
+    },
+    {
+      "s": 4,
+      "j": 19,
+      "motion": 7516,
+      "peak": 70,
+      "empty": 0
+    }
+  ],
+  "errors": []
+}

@@ -8,7 +8,7 @@ export const fans:Record<string,number[][]>={
  'screen-000':[[24,104,7,14,1.9]],
  'screen-002':[[126,110,7,14,-1.65]],
  'screen-003':[[127,102,2,5,2.7],[191,102,2,5,-2.4],[191,70,2,5,2.2]],
- 'screen-001':[[78,120,7,14,1.57]],
+ 'screen-001':[[78,110,7,14,1.57]],
  'screen-004':[[120,70,7,14,-1.48]],
  'screen-005':[[40,41,4,12,1.15],[168,41,4,12,-1.32]],
  'screen-007':[[71,142,4,11,1.3],[135,112,4,11,-1.1]],
@@ -116,7 +116,7 @@ export class SideAtmosphere {
  turbines(ctx:CanvasRenderingContext2D,id:string,x:number,y:number,t:number){
   for(const [cx,cy,hub,rim,speed] of fans[id]??[]){
    const u=x+cx,v=y+cy;
-   if(u+rim<8||v+rim<8||u-rim>248||v-rim>232)continue;
+   if(v+rim<8||v-rim>232)continue;
    ctx.save();ctx.translate(u,v);
    // Leave the four spokes in front of the blades on the green housings.
    if(hub===4){

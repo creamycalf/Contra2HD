@@ -10,12 +10,12 @@ export class TurbineHall {
  }
  draw(c:CanvasRenderingContext2D,x:number,y:number,t:number,enabled:boolean){
   const dx=enabled?x*.32:140,dy=enabled?y*.032:65;
-  c.drawImage(this.hall,-48-dx,-10-dy,800,348);
-  c.fillStyle='rgba(1,7,20,.28)';c.fillRect(0,0,256,240);
+  c.drawImage(this.hall,-140-dx,-10-dy,850,348);
+  c.fillStyle='rgba(1,7,20,.28)';c.fillRect(-140,0,536,240);
   const mx=enabled?x*.56:0,my=enabled?(y-2880)*.51:0;
   for(const [u,h,offset] of [[-9,358,-40],[208,405,-92],[394,326,-24],[616,412,-108]]){
    const left=u-mx;
-   if(left>256||left+h/3<0)continue;
+   if(left>396||left+h/3< -140)continue;
    const v=offset-my,top=v-Math.ceil(v/h)*h;
    for(let py=top;py<240;py+=h){
     c.save();c.globalAlpha=.84;c.drawImage(this.truss,left,py,h/3,h+.4);c.restore();

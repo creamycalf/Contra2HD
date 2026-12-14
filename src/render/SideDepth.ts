@@ -49,6 +49,17 @@ export class SideDepth {
     else if(hints[i]&&rgb[i+1]>65&&rgb[i+1]>rgb[i]*1.55&&rgb[i+1]>b*1.5)
      m.fillRect(x-1,y-1,3,3);
    }
+   if(n===4){
+    // Stop the pipes at the floor and platform sockets. The painting also
+    // has isolated blue brush marks inside the open shaft.
+    m.fillStyle='black';
+    m.fillRect(0,166,240,58);
+    m.fillRect(89,70,70,64);
+    m.fillRect(89,150,70,16);
+    m.fillRect(30,140,26,26);
+    m.fillRect(0,0,240,22);
+    m.fillStyle='white';
+   }
    for(const [x,y,hub] of fans[id]??[]){
     const radius=hub===7?24:hub===4?17:8;
     m.beginPath();m.arc(x,y,radius,0,Math.PI*2);m.fill();

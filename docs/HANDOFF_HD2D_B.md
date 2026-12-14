@@ -1,3 +1,7 @@
+# 2026-12-14 第四关入口平台与竖井接缝
+
+第四关入口统一使用 HallWalkway，宽屏由 NativeStage3ArtPreview.renderWideBackdrop 调用同一套地形绘制。现场对照和范围见 REVIEW_SUMMARY_B。
+
 # 2026-12-14 第四、五、七、八关第一批独立远景
 
 媒体只在本机 public/hdpack/scenes/side-depth-j。来源与文件校验见 assets/candidates/depth-j/sources.json。masks.mjs 从原版抽帧生成四张遮罩，已有同名文件时拒绝覆盖。素材未加载时沿用旧版画面。验收见 REVIEW_SUMMARY_B 开头。

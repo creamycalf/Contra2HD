@@ -1,3 +1,11 @@
+# 2026-12-14 第四关入口平台与竖井接缝
+
+[同帧修复前](../assets/candidates/depth-j/depth2-f34349.jpg) · [修复后](../assets/candidates/join-k/corridor-f34349.jpg) · [宽屏](../assets/candidates/join-k/corridor-wide34349.jpg) · [竖井入口](../assets/candidates/join-k/corridor-wide34724.jpg)
+
+旧版在世界横坐标 642 附近切换两张画稿。碰撞面一致，但金属板的斜边深度和蓝管高度不同。HallWalkway 以完整板块铺设入口两层走道，灯管按组安装，风机按原版位置绘制，修正第二组风机取样圆心。宽屏背景也走同一渲染路径。没有移动人物或地形碰撞。
+
+[单人回放](../assets/candidates/join-k/corridor.json) 从入口至竖井抽查 114 帧，无空边报警或页面错误。[重叠检查](../assets/candidates/join-k/overlap.json) 在环境动态开关两种状态下，对相距 64 原生像素的镜头做 24 组对比。平台表面重叠区未见超过 2 级的单通道色差。竖井转角另看截图。未覆盖整段纵向升降及双人路线。
+
 # 2026-12-14 第四、五、七、八关第一批独立远景
 
 [第四关](../assets/candidates/depth-j/depth2-f34349.jpg) · [第五关](../assets/candidates/depth-j/depth2-f52349.jpg) · [第七关](../assets/candidates/depth-j/depth2-7.jpg) · [第八关](../assets/candidates/depth-j/depth2-8.jpg)
