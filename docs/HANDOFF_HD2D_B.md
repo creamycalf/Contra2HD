@@ -1,3 +1,11 @@
+2026-12-14 八关高清版 C 更新第六关地面。保留 B 版作为对照。
+
+[交付包](../output/releases/SuperC-HD-8-C.zip) · [双人入口](../assets/candidates/polish-n/checkC/fill6.jpg) · [15 个固定镜头](../assets/candidates/polish-n/nest2.jpg)
+
+用户反馈高清地面的密集小孔引起不适。用 imagegen 重新生成实心骨板和大幅褶皱两种材质，本地文件在 public/hdpack/scenes/stage-6-preview-b 下，分别为 ivory-v2.png、fold-v2.png。素材只在本机和交付包中保留。NestFloor 按世界坐标铺设，保留两侧肋壁、岔路和巢穴入口。OverheadLight 改为采样新地面，骨板不随环境脉冲闪烁。未改游戏数据和判定。
+
+验证记录在 assets/candidates/polish-n。nest2 对照 15 个固定镜头，关闭动态后相隔 120 帧的画面保持一致。checkC 从交付目录进入双人，八关两种显示模式共 16 次截图。第六关两张新图均实际加载，未出现页面或资源错误。压缩包 1595 个清单文件逐项校验通过。视频复用 B 版未改动的片段，以同一单人输入重录第五、六关所在片段，脚本在 output/run-hd-b/joinC.cjs。
+
 # 2026-12-14 八关高清交付版 B
 
 本轮用户追加了第 2、6 关和八关交付版、完整通关视频的要求，覆盖下方历史记录中的对应限制。其余边界保留。优先阅读 REVIEW_SUMMARY_B.md 最新一节。交付目录在 output/releases/SuperC-HD-8-B，双击 START-GAME.cmd。无需修改或覆盖已有 dist。重新构建使用 node scripts/build-hd-delivery.mjs 加全新目录名，需本机 Node 20.14.0 及本地许可证。仅本地交付。

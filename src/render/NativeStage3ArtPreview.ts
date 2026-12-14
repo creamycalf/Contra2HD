@@ -1,3 +1,4 @@
+import {NestFloor} from './NestFloor';
 import {OverheadLight,overheadCuts} from './OverheadLight';
 import { HallWalkway } from './HallWalkway';
 import { SideDepth } from './SideDepth';
@@ -27,6 +28,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  public error='';
  public animationEnabled=false;
  private atmosphere=new StageAtmosphere();
+ private nestFloor?:NestFloor;
  private overhead=new OverheadLight();
  private cuts?:ReturnType<typeof overheadCuts>;
  public actorWidthScale=1;
@@ -110,6 +112,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     }));this.pieces.push(...batch);
 
    }
+   if(this.stage===6){const floor=new NestFloor();await floor.load();this.nestFloor=floor;}
    if(this.stage===2||this.stage===6)this.cuts=overheadCuts(this.pieces);
    // Authored once from ROM water tiles, not classified by colour each frame.
    for(const p of this.pieces){if(!/^screen-0(09|1[0-3])$/.test(p.id))continue;
@@ -304,10 +307,11 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    ctx.save();ctx.clip(ownerClip);
    // Both layers use the same native coordinates; nonzero parallax is withheld.
    const demo=this.animationEnabled?p.demo:undefined;
-   ctx.drawImage(this.sideDepth?.plate(p.farImage,p.id)??demo?.farImage??p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
+   const floor=this.nestFloor?.plate(p.farImage,r.y);
+   ctx.drawImage(floor??this.sideDepth?.plate(p.farImage,p.id)??demo?.farImage??p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
 
    if(this.animationEnabled&&(this.stage===2||this.stage===6))
-    this.overhead.draw(ctx,p,this.stage,cx,terrainY,core.nativeScene.atmosphereFrame/60);
+    this.overhead.draw(ctx,floor?{rect:r,farImage:floor}:p,this.stage,cx,terrainY,core.nativeScene.atmosphereFrame/60);
    if(this.stage===4)side?.turbines(ctx,p.id,r.x-cx,r.y-terrainY,core.nativeScene.atmosphereFrame/60);
    side?.composite(ctx,p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
    if(lift!==undefined&&(p.id==='screen-009'||p.id==='screen-012')){

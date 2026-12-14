@@ -1,7 +1,7 @@
 // A slow layer inside recesses and a faster glint on exposed material.
 // Compute coverage once per painting. The source art stays at full resolution.
 type Surface={deep:Float32Array;rim:Float32Array;phase:Float32Array;light:ImageData};
-const surfaces=new WeakMap<HTMLImageElement,Surface>();
+const surfaces=new WeakMap<HTMLImageElement|HTMLCanvasElement,Surface>();
 const clamp=(x:number)=>Math.min(1,Math.max(0,x));
 
 function analyse(p:Panel,metal:boolean):Surface{
@@ -24,8 +24,8 @@ function analyse(p:Panel,metal:boolean):Surface{
    // Leave the ivory walkway alone; illuminate its cavities and wet tissue.
    const organic=clamp((peak-Math.min(r,g,b)-14)/34)*clamp((175-peak)/60);
    const cavity=clamp((50-peak)/34)*clamp((peak-4)/14);
-   deep[i]=Math.max(cavity*.58,organic*clamp((108-peak)/64));
-   rim[i]=organic*clamp((peak-43)/60);
+   deep[i]=y>1410&&!(g>r||b>r)?0:Math.max(cavity*.38,organic*clamp((108-peak)/64));
+   rim[i]=y>1410&&!(g>r||b>r)?0:organic*clamp((peak-43)/60);
    phase[i]=Math.sin(x*.072+y*.031)*1.3+Math.sin(x*.139-y*.05)*.55+peak*.012;
    const blue=b>r&&b>g,green=g>r&&g>b;
    d[j]=blue?54:green?67:255;d[j+1]=blue?147:green?255:64;d[j+2]=blue?255:green?125:48;
@@ -64,7 +64,7 @@ export class OverheadLight{
  }
 }
 
-type Panel={rect:{x:number;y:number;w:number;h:number};farImage:HTMLImageElement};
+type Panel={rect:{x:number;y:number;w:number;h:number};farImage:HTMLImageElement|HTMLCanvasElement};
 
 // Select an unbroken path through the common part of adjacent overhead
 // paintings. Sample only for choosing the cut. Display the original HD pixels.
