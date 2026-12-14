@@ -1,3 +1,28 @@
+# 2026-12-14 新窗口交接 · 六个侧视关卡
+
+工作区为 Contra2HD 下的 superc-hd，代码基线 main 的 8452736。保留本地未跟踪素材和脚本。进入目录先检查 git status，避免覆盖其他窗口的工作。交接时已有未跟踪的 src/render/Stage1PolishLayer.ts、src/stage1-polish-entry.ts 和 docs/DESIGN_STAGE2_BATCH_2026-12-05.md，均不属于本轮。
+
+## 先做什么
+
+1. 先看下方第四关两次修复记录，再读 [美术规划](HD2D_PLAN_B.md)、[实机记录](REVIEW_SUMMARY_B.md)、[待办](NEXT_B.md)、[项目约定](../AGENTS.md)、[唯一规格](../../docs/魂2_唯一规格_2026-12-05.md) 和 [审计](../../docs/AUDIT_魂2.md) 第 25、26 条。用户后续已授权扩展到 4、5、7、8 关。历史试玩端口不代表当前服务。
+2. 从第四关两段升降台交接开始。此前按每 30 帧抽样，切换可能只持续一帧。单人重点逐帧看输入回放索引 36689–36719、38609–38639、39329–39359、43199–43259，索引为候选区间，实际判定按原版状态切换。双人从回放另找事件，不套单人帧号。检查平台缺失、重影、漂浮、侧墙和管线接缝。修复后跑同一段对照。
+3. 优先解决第五关锁屏切换。NativeHdRenderer.ts 的 oldCliffArena 在独立滚动时仍回退旧画面。先看 NativeCliffArena.ts 和 CliffPass.ts，分开处理固定地面和移动背景，核对约 53200–54400 帧。不要直接删回退条件。复查坡顶、阶梯及双人落脚。
+4. 逐关处理第七关进场骨弓下缘和入战裁边、第八关斜坡端部。回查第一关墙板与炮塔材质、投掷和坡脚，第三关地震全程落脚、远峰断裂、瀑布及植被动态。区分确凿缺陷和待提升的美术效果。
+5. 地形连续后继续独立绘制第 5、7、8 关透明中景、前景，并补第 4 关机械细节。相邻屏用 64 原生像素重叠参考，统一世界坐标，留足视差余量。保留动态开关，确保角色和弹体可读。最终按关录制 60 帧实机，覆盖静止、推进、地形事件和 Boss，分别记录已完成与未完成项。
+
+## 已有成果和验收边界
+
+- 第四关入口上下走道及蓝管已按世界坐标连续铺设。见 [原问题同帧](../assets/candidates/depth-j/depth2-f34349.jpg)、[修正后宽屏](../assets/candidates/join-k/corridor-wide34349.jpg)。两段升降和顶层地板已恢复。单人 435、双人 355 个抽样，另有分站输入。绿色像素统计只能排查漏绘，不能证明鞋底和地面贴合。
+- 第 4、5、7、8 关均接入新远景。第 4 关另有透明钢架。第 5、7、8 关远景共用三行图集，地形和部分中景仍沿用已有画稿。素材在 public/hdpack/scenes/side-depth-j，来源见 [文件记录](../assets/candidates/depth-j/sources.json)。本地高清媒体不在 Git，优先在当前目录工作。
+- 入口代码在 src/main.ts、src/render/NativeHdRenderer.ts 和 NativeStage3ArtPreview.ts。宽屏会把地形背景和角色分开画，必须同时检查 renderWideBackdrop 和角色覆盖路径。HallWalkway.ts 管第四关，SideDepth.ts 管遮罩，SideAtmosphere.ts 管动态。第一、三关另看 FactoryJoins.ts 和 StageAtmosphere.ts。
+- 可参考 assets/candidates/join-k 下 ascent.mjs、pair.mjs、split.mjs、overlap.mjs，原版输入位于 output/controller-validation。脚本与媒体仅在本机。新建独立输出目录和文件名，修改脚本的写入路径，保留旧证据。先运行 node node_modules/typescript/bin/tsc --noEmit，再做无头浏览器回放并实际查看截图和录像。遇到 Chrome 沙箱启动失败，按系统流程申请本地无头回放权限。
+
+## 用户约束
+
+保留原版布局、配色、玩法、碰撞、AI、伤害、计时。第 2、6 关不动。public/hdpack/gemini-stage1-audit23 原样保留且不接入。不删除、不移动、不覆盖正式素材或玩家数据。不打包、不另开试玩、不推送、不提交高清媒体。只按路径提交自己的代码、文档及文本证据。文档不加时区。用户希望自主执行，不需要例行进度汇报。继续更新本文件、REVIEW_SUMMARY_B.md 和 NEXT_B.md。
+
+---
+
 # 2026-12-14 第四关升降台与顶层地面
 
 HallWalkway.lift 读取 nativeElevatorBand，顶层使用固定地面。NativeStage3ArtPreview.paint 在角色层之前绘制平台。回放与像素抽查见 REVIEW_SUMMARY_B。
