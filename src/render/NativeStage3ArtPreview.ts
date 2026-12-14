@@ -132,6 +132,12 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    this.ready=true;
   })().catch(error=>{this.error=String(error);this.loading=null;throw error;});return this.loading;
  }
+ private cliffLocked(core:NesCore){
+  return this.stage===5&&(core.nativeScene.ram[0x27]===11||core.nativeScene.scene?.levelRoutine===4);
+ }
+ supportsCamera(core:NesCore){
+  return !this.cliffLocked(core)||!!(this.pass&&this.sideDepth);
+ }
  private nativeCamera(core:NesCore):void{
   const c=core.nativeScene.scene!.camera;
   this.camera={x:c.screenX*256+c.x,y:c.screenY*240+c.y};
@@ -141,7 +147,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  renderWideBackdrop(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number):void{
   this.nativeCamera(core);const scale=h/224,viewWidth=w/scale,left=this.camera.x+128-viewWidth/2,top=this.camera.y+8;
   ctx.save();const gradient=ctx.createLinearGradient(0,0,0,h);gradient.addColorStop(0,'#101a2d');gradient.addColorStop(1,'#071b1d');ctx.fillStyle=gradient;ctx.fillRect(0,0,w,h);ctx.scale(scale,scale);
-  if(this.walkway){
+  if(this.walkway||(this.sideDepth&&(this.stage===7||this.stage===8||this.pass))){
    // The live wide view carries the terrain under a transparent actor pass.
    // Keep the native camera origin so the same joint falls under both feet.
    ctx.translate(viewWidth/2-128,-8);
@@ -193,15 +199,32 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    }
    ctx.restore();return;
   }
+  // IRQ 11 scrolls the boss independently. Its X counter wraps at 256
+  // and its Y counter at 240. Unwrap the observed sweep for parallax,
+  // keeping the deck at the exact last approach position.
+  if(this.pass&&this.sideDepth&&this.cliffLocked(core)){
+   const side=this.animationEnabled?this.side:undefined;
+   const x=1280,y=424,t=core.nativeScene.atmosphereFrame/60;
+   const skyX=cx>=x+128?cx-256:cx,skyY=cy>y?cy-240:cy;
+   side?.frame(t,skyX,skyY,this.pieces,0);
+   this.sideDepth.draw(ctx,skyX,skyY,side?t:0,!!side,margin);
+   this.pass.draw(ctx,x,y,this.animationEnabled,side?.clouds,true,margin);
+   this.drawnPieces=['screen-015'];
+   ctx.restore();return;
+  }
   // The legacy presentation beneath remains only where an individual screen
   // was explicitly returned to old art. Do not reject the whole level.
-  const clipKey=`${cx}:${cy}:${margin}`;
+  // The two crushers scroll only the ceiling. Camera Y wraps from 240
+  // to 479, while the floor and its adjacent approaches remain fixed.
+  const crusher=this.stage===8&&this.pieces.length>=23&&cx+hi>2304&&cx+lo<3200&&cy>=240&&cy<480;
+  const terrainY=crusher&&core.nativeScene.ram[0x27]===6?240:cy;
+  const clipKey=`${cx}:${terrainY}:${margin}`;
   if(this.clipKey!==clipKey){
    this.pieceClips.clear();
    for(let y=8;y<232;y++){let previous:Piece|undefined,start=lo;
     for(let x=lo;x<=hi;x++){
      let best:Piece|undefined,score=Infinity;
-     if(x<hi)for(const p of this.pieces){const r=p.rect,wx=x+cx,wy=y+cy;
+     if(x<hi)for(const p of this.pieces){const r=p.rect,wx=x+cx,wy=y+terrainY;
       if(wx<r.x||wx>=r.x+r.w||wy<r.y||wy>=r.y+r.h)continue;
       if(this.walkway&&wy>=2888&&wx>=792&&p.id==='screen-003')continue;
       if(this.walkway&&wy>=2888&&wx<792&&p.id==='screen-004')continue;
@@ -215,11 +238,16 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const side=this.animationEnabled?this.side:undefined;
   const bossType=this.stage===7?81:this.stage===8?109:0;
   const phase=bossType?core.nativeScene.scene?.enemies?.find(e=>e.type===bossType&&e.state>=3)?.state:0;
-  side?.frame(core.nativeScene.atmosphereFrame/60,cx,cy,this.pieces,phase);
-  this.sideDepth?.draw(ctx,cx,cy,side?core.nativeScene.atmosphereFrame/60:0,!!side);
+  side?.frame(core.nativeScene.atmosphereFrame/60,cx,terrainY,this.pieces,phase);
+  this.sideDepth?.draw(ctx,cx,terrainY,side?core.nativeScene.atmosphereFrame/60:0,!!side,margin);
+  if(crusher){
+   this.drawCrusher(ctx,cx,cy,core);
+   ctx.save();ctx.beginPath();ctx.rect(lo,8,hi-lo,224);
+   ctx.rect(2304-cx,8,896,224);ctx.clip('evenodd');
+  }
   const lift=this.walkway?.lift(core);
   this.drawnPieces=[];
-  for(const p of this.pieces){const r=p.rect;if(r.x+r.w<cx+lo||r.x>cx+hi||r.y+r.h<cy+8||r.y>cy+232)continue;
+  for(const p of this.pieces){const r=p.rect;if(r.x+r.w<cx+lo||r.x>cx+hi||r.y+r.h<terrainY+8||r.y>terrainY+232)continue;
    if(p.fallbackReason)continue;
    let left=r.x,right=r.x+r.w,top=r.y,bottom=r.y+r.h;
    for(const q of this.pieces){if(q===p)continue;const s=q.rect;
@@ -231,31 +259,71 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    const ownerClip=this.pieceClips.get(p);if(!ownerClip)continue;
    if(this.walkway&&Number(p.id.slice(-3))<4){
     ctx.save();ctx.clip(ownerClip);
-    side?.composite(ctx,p.farImage,r.x-cx,r.y-cy,r.w,r.h);
+    side?.composite(ctx,p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
     ctx.restore();this.drawnPieces.push(p.id);continue;
    }
    if(this.pass&&Number(p.id.slice(-3))>=8){this.drawnPieces.push(p.id);continue;}
    ctx.save();ctx.clip(ownerClip);
    // Both layers use the same native coordinates; nonzero parallax is withheld.
    const demo=this.animationEnabled?p.demo:undefined;
-   ctx.drawImage(this.sideDepth?.plate(p.farImage,p.id)??demo?.farImage??p.farImage,r.x-cx,r.y-cy,r.w,r.h);
+   ctx.drawImage(this.sideDepth?.plate(p.farImage,p.id)??demo?.farImage??p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
 
-   if(this.stage===4)side?.turbines(ctx,p.id,r.x-cx,r.y-cy,core.nativeScene.atmosphereFrame/60);
-   side?.composite(ctx,p.farImage,r.x-cx,r.y-cy,r.w,r.h);
+   if(this.stage===4)side?.turbines(ctx,p.id,r.x-cx,r.y-terrainY,core.nativeScene.atmosphereFrame/60);
+   side?.composite(ctx,p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
    if(lift!==undefined&&(p.id==='screen-009'||p.id==='screen-012')){
-    const dock=(p.id==='screen-009'?2080:1360)-cy;
+    const dock=(p.id==='screen-009'?2080:1360)-terrainY;
     ctx.beginPath();ctx.rect(lo,8,hi-lo,224);
     ctx.rect(8,dock,240,24);ctx.clip('evenodd');
    }
-   ctx.drawImage(demo?demo.nearImage:p.nearImage,r.x-cx,r.y-cy,r.w,r.h);
-   if(demo)this.drawDemo(ctx,p,core.nativeScene.atmosphereFrame,cx,cy);
+   ctx.drawImage(demo?demo.nearImage:p.nearImage,r.x-cx,r.y-terrainY,r.w,r.h);
+   if(demo)this.drawDemo(ctx,p,core.nativeScene.atmosphereFrame,cx,terrainY);
    ctx.restore();this.drawnPieces.push(p.id);
+  }
+  if(crusher)ctx.restore();
+  // Restore the lip lost to the arena mask on the lower core floor.
+  if(this.stage===8&&this.pieces[22]&&cx+hi>3296&&cy>=450){
+   const im=this.pieces[22].farImage;
+   for(let left=3296;left<3840;left+=64)
+    ctx.drawImage(im,24*im.width/240,162*im.height/224,64*im.width/240,12*im.height/224,left-cx,674-cy,64,12);
   }
   this.walkway?.unions(ctx,cx,cy);
   if(lift!==undefined)this.walkway?.drawLift(ctx,lift);
   this.walkway?.draw(ctx,cx,cy,core.nativeScene.atmosphereFrame/60,side);
-  this.pass?.draw(ctx,cx,cy,this.animationEnabled,side?.clouds,!!this.sideDepth);
+  this.pass?.draw(ctx,cx,cy,this.animationEnabled,side?.clouds,!!this.sideDepth,margin);
   ctx.restore();
+ }
+ private drawCrusher(ctx:CanvasRenderingContext2D,x:number,y:number,core:NesCore){
+  const rib=this.pieces[16].farImage,lip=this.pieces[22].farImage;
+  const strip=(image:HTMLImageElement,u:number,v:number,w:number,h:number,left:number,top:number)=>{
+   const k=image.width/240,l=image.height/224;
+   ctx.drawImage(image,u*k,v*l,w*k,h*l,left-x,top,w,h);
+  };
+  // IRQ06 wraps at 240. The displayed nametable, including the frame
+  // just before the IRQ ends, gives the bottom of the 32-line cap.
+  const row=core.nativeBackground.rows[8];
+  const scroll=row?(row.coarseY*8+row.fineY-8+240)%240:y%240;
+  const active=core.nativeScene.ram[0x27]===6;
+  const bottom=active?32+(240-scroll)%240:272-y;
+  ctx.save();ctx.beginPath();ctx.rect(2304-x,8,896,176);ctx.clip();
+  for(let left=2304;left<3200;left+=128){
+   for(let top=bottom-96;top>-96;top-=96)
+    strip(rib,80,24,128,96,left,top);
+  }
+  ctx.restore();
+  // IRQ06 repeats the current nametable. The first crusher has an
+  // uninterrupted deck even when X wraps into the next painted screen.
+  // In the second, module 134 starts with two empty 8-pixel tiles.
+  const top=active?194:434-y;
+  for(let left=2304;left<3200;left+=32){
+   const col=(left/32)%8;
+   const broken=active?x>=2560:left>=2560&&left<3072;
+   if(broken&&(col===1||col===3||col===5))continue;
+   const inset=broken&&col===6?16:0;
+   ctx.save();ctx.beginPath();ctx.roundRect(left-x+inset,top,32-inset,240,2);ctx.clip();
+   for(let v=top;v<232;v+=80)strip(rib,80+left%128,32,32,80,left,v);
+   strip(lip,16+left%128,162,32,11,left,top);
+   ctx.restore();
+  }
  }
  private drawForestFoundation(ctx:CanvasRenderingContext2D):void{
   if(!this.nightLighting||!this.soil)return;const {x:cx,y:cy}=this.camera;

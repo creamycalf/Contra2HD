@@ -1,3 +1,16 @@
+# 2026-12-14 第四关停梯、第五关锁屏和巢穴宽屏
+
+[第四关单人修复前](../assets/candidates/relay-l/solo.jpg) · [同段复测及第五关](../assets/candidates/relay-l/fixed.jpg) · [双人修复前](../assets/candidates/relay-l/duo.jpg) · [双人复测](../assets/candidates/relay-l/pair.jpg)
+
+[第四关单人](../assets/candidates/relay-l/solo.mp4) · [第四关双人](../assets/candidates/relay-l/coop.mp4) · [第五关进入锁屏](../assets/candidates/relay-l/arena.mp4)
+
+三段均为本地 430 × 240、60 帧、静音诊断录像。第四关按手柄回放索引拼接交接短段，第五关连续 53257–53435。帧号均为从零开始的输入索引。
+
+- 第四关停梯时原版将平台转交给地图，高清层曾在 IRQ2 停止后提前撤台。现按世界纵坐标 1600 和 400 保持地面，顶层继续固定在屏幕第 200 行。单人 174 帧、双人 204 帧逐帧复测，保存的原版 JPEG、镜头、扫描带、状态字段及玩家记录与修复前逐帧相同。单人 38633–38644、43210–43250 和双人 44911–44944、49278–49318 共 128 个受测帧补回平台。区间端点是本次取样边界。单人 43251、双人 49319 转顶层。未测所有姿势的鞋底误差。
+- 第五关原先在锁屏时切到旧山景，宽屏两侧另有旧画稿。现在按最后的进场位置固定钢板，独立展开背景滚动计数，保留缺图回退。[锁屏前](../assets/candidates/relay-l/lock.jpg) · [新远景及坡顶](../assets/candidates/relay-l/cliffcheck.jpg) · [双人固定地面](../assets/candidates/relay-l/fifth2.jpg)。单人第 53362 帧开始 IRQ11，至 54399 抽到 87 帧。双人 59919–61039 抽到 15 帧，双人录像取样在远景计数调整前。两批中央画面从 192 行起查找红通道均值超过 100 的第一行，均为 202–203。这项检查只测钢板亮边。
+- [第七、八关宽屏初查](../assets/candidates/relay-l/rest.jpg) · [接入统一绘制后](../assets/candidates/relay-l/wide.jpg)。第七关抽查 77 帧，进场、骨弓和入战两侧已有连续远景。骨弓下缘及横梁止于原版边界处仍需美术复核。第一、三关各抽查 56、57 帧，只对照中央范围的厂房、投掷平台、坡脚、出林及地震段。未改这两关，未逐姿势核验投掷或逐帧复验地震。
+- 第八关第 79999 帧上下坡端与原版仍有局部形状差异。另发现两段压顶的地板跟随顶板移动。现在按原版扫描行定位顶板，首段循环时保持连续地面，第二段保留缺口和半宽支柱，出口随镜头下降，补回终点地板亮边。[中间版本](../assets/candidates/relay-l/tunnel1.jpg) · [修正后](../assets/candidates/relay-l/done.jpg)。单人每 40 帧抽查，共 241 帧，前后两次保存的原版 JPEG 一致。82199–85399 的 81 个样本中，按地面 194 行起的红通道均值区分地面和空隙，跳过 32 像素块两端各 5 列。原版取 13 行阈值 50，高清取 11 行阈值 94。在 12791 个取样点里，两边分类不同的点从 1336 减至 64。颜色分类会受贴图亮度、缩放和人物遮挡影响，不能证明碰撞或全部边缘对齐。压顶材质有重复，出口和双人路线仍需复查。
+
 # 2026-12-14 第四关升降台与顶层地面
 
 [升降台修复前](../assets/candidates/join-k/shaft-f39959.jpg) · [修复后](../assets/candidates/join-k/ascent-f39959.jpg) · [双人分站](../assets/candidates/join-k/split-f43769.jpg) · [顶层](../assets/candidates/join-k/ascent-f43559.jpg) · [检查记录](../assets/candidates/join-k/lift-review.json)

@@ -16,16 +16,17 @@ export class SideDepth {
   else this.atlas.src=base+'horizons.png';
   await Promise.all([this.matte.decode(),this.hall?this.hall.load():this.atlas.decode()]);
  }
- draw(c:CanvasRenderingContext2D,x:number,y:number,t:number,animated:boolean){
+ draw(c:CanvasRenderingContext2D,x:number,y:number,t:number,animated:boolean,margin=0){
   if(this.hall)return this.hall.draw(c,x,y,t,animated);
   const mountain=this.stage===5,nest=this.stage===7;
   const row=mountain?0:nest?1:2;
   const height=mountain?375:nest?422:326,width=height*2.85;
-  const dx=mountain?320+x*.18:nest?135+y*.16:18+x*.18;
+  // Reserve space for both wings throughout the horizontal core route.
+  const dx=mountain?320+x*.18:nest?135+y*.16:100+x*.128;
   const dy=mountain?y*.078:nest?y*.046:y*.09;
   c.drawImage(this.atlas,2,row*418+3,1250,412,-(animated?dx:(width-256)/2),-10-(animated?dy:42),width,height);
   c.fillStyle=mountain?'rgba(3,8,31,.34)':nest?'rgba(1,11,16,.40)':'rgba(9,3,24,.54)';
-  c.fillRect(0,0,256,240);
+  c.fillRect(-margin,0,256+2*margin,240);
  }
  plate(im:HTMLImageElement,id:string){
   const old=this.cache.get(im);if(old)return old;

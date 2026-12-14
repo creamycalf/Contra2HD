@@ -141,10 +141,7 @@ export class NativeHdRenderer {
    if(this.artPreviewEnabled&&candidate&&!candidate.ready&&!this.previewLoading.has(s.stage)){
     this.previewLoading.add(s.stage);void candidate.ensureReady().catch(error=>{this.status=String(error);}).finally(()=>this.previewLoading.delete(s.stage));
    }
-   // Cliff Boss IRQ moves independently of its fixed arena. Until that path
-   // is authored, only this arena uses legacy art; normal stage 5 stays new.
-   const oldCliffArena=s.stage===4&&(this.core.nativeScene.ram[0x27]===11||s.levelRoutine===4);
-   const preview=candidate?.enabled&&candidate.ready&&!oldCliffArena?candidate:undefined;
+   const preview=candidate?.enabled&&candidate.ready&&candidate.supportsCamera(this.core)?candidate:undefined;
    if(!overlayOnly){
     this.depth.render(c,this.core,w,h);
     this.scenes.render(c,this.core,this.depth,w,h);

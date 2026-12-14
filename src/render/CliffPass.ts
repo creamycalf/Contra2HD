@@ -15,7 +15,7 @@ export class CliffPass {
   fade.addColorStop(0,'#fff');fade.addColorStop(1,'transparent');
   c.fillStyle=fade;c.fillRect(-1,-1,2,2);
  }
- draw(c:CanvasRenderingContext2D,x:number,y:number,moving:boolean,clouds?:HTMLCanvasElement,hasVista=false){
+ draw(c:CanvasRenderingContext2D,x:number,y:number,moving:boolean,clouds?:HTMLCanvasElement,hasVista=false,margin=0){
   if(y>714||(x<8&&y>=256))return;
   c.save();c.translate(-x,-y);
   const sky=this.sky.getContext('2d')!;
@@ -35,7 +35,7 @@ export class CliffPass {
   }
   c.drawImage(this.sky,x,y,256,240);
   const strip=(idx:number,sx:number,sy:number,w:number,h:number,left:number,top:number,width=w,height=h)=>{
-   if(left>x+249||left+width<x+7||top>y+233||top+height<y+7)return;
+   if(left>x+249+margin||left+width<x+7-margin||top>y+233||top+height<y+7)return;
    const im=this.art[idx].farImage,k=im.width/240,l=im.height/224;
    c.drawImage(im,sx*k,sy*l,w*k,h*l,left,top,width,height);
   };
@@ -70,8 +70,9 @@ export class CliffPass {
   strip(14,0,152,114,68,1042,621,110,96);
   strip(15,0,134,98,90,1152,624);
   strip(15,0,134,240,90,1250,624);
-  strip(19,202,193,38,31,1490,625);
-  strip(15,202,166,38,58,1490,656);
+  // Carry the same steel deck through the right edge and the arena.
+  for(let left=1490;left<x+249+margin;left+=240)
+   strip(15,0,134,240,90,left,624);
   // Recover the pale deck lips at the same heights as the native steps.
   // Each lip is a single sample so panel seams never cross the walking line.
   for(const [left,top,width] of [[255,177,321],[576,257,96],[672,353,128],[800,449,160],[960,529,192]]){

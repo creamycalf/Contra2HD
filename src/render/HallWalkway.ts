@@ -49,7 +49,17 @@ export class HallWalkway {
   const ram=core.nativeScene.ram;
   if(!ram||!core.nativeBackground)return;
   if(ram[0x61]===2)return 200;
-  return nativeElevatorBand(ram,core.nativeBackground.rows)?.originY;
+  const band=nativeElevatorBand(ram,core.nativeBackground.rows);
+  if(band)return band.originY;
+  // When IRQ2 stops, the same deck becomes part of the scrolling map.
+  // Both arrivals are at row 160 of their respective destination screen.
+  const camera=core.nativeScene.scene?.camera;
+  if(!camera||ram[0x61]!==1||ram[0x27]!==0)return;
+  const y=camera.screenY*240+camera.y;
+  for(const stop of [1440,240]){
+   const top=stop+160-y;
+   if(y<=stop&&top<232)return top;
+  }
  }
  // Angled pipe unions bridge offsets between adjacent shaft paintings.
  // Keep the collars behind the climbing platforms and the moving lift.
