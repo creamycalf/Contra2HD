@@ -227,7 +227,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const crusher=this.stage===8&&this.pieces.length>=23&&cx+hi>2304&&cx+lo<3200&&cy>=240&&cy<480;
   const terrainY=crusher&&core.nativeScene.ram[0x27]===6?240:cy;
   const clipKey=`${cx}:${terrainY}:${margin}`;
-  if(this.clipKey!==clipKey){
+  if(!(this.stage===7&&this.sideDepth?.hive)&&this.clipKey!==clipKey){
    this.pieceClips.clear();
    for(let y=8;y<232;y++){let previous:Piece|undefined,start=lo;
     const band=this.pieces.filter(({rect:r})=>r.y<=y+terrainY&&r.y+r.h>y+terrainY&&r.x<cx+hi&&r.x+r.w>cx+lo);
@@ -237,28 +237,10 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
       if(wx<r.x||wx>=r.x+r.w||wy<r.y||wy>=r.y+r.h)continue;
       if(this.walkway&&wy>=2888&&wx>=792&&p.id==='screen-003')continue;
       if(this.walkway&&wy>=2888&&wx<792&&p.id==='screen-004')continue;
-      // Follow the bone contour through the 31-line overlap rather
-      // than cutting the entire nest entrance along one scanline.
-      if(this.stage===7&&this.sideDepth&&this.pieces[14]){
-       if(wy>=2208+4*Math.sin(wx*.17)&&wy<2839+6*Math.sin(wx*.09))continue;
-       if(wy>=200&&wy<232){
-        const join=215+6*Math.sin(wx*.072)+3*Math.cos(wx*.22);
-        if(p.id==='screen-000'?wy>=join:wy<join)continue;
-       }
-      }
-      if(this.stage===7&&wy>=393&&wy<424){
-       const join=408+7*Math.sin(wx*.059)+4*Math.sin(wx*.141);
-       if(p.id==='screen-001'?wy>=join:wy<join)continue;
-      }
       if(this.stage===8&&this.sideDepth&&this.pieces[22]){
-       if(p.id==='screen-009'&&wx>1662&&wy>=490&&wy<528)continue;
-       if(p.id==='screen-009'&&wy>=506&&wx>1638+(526-wy)*.55&&wy<526)continue;
-       if(wx>=1408&&wx<1752&&wy>=526&&wy<610){
-        if(p.id!=='screen-007'||wy<566+(wx-1408)*.5)continue;
-       }
        // Remove isolated jaw and floor fragments baked into the last
        // registration mask. The live boss is drawn after the scenery.
-       if(wx>=3264&&(wy>=665||wx>=3800&&wy>=532))continue;
+       if(wx<2304||wx>=3264&&(wy>=665||wx>=3800&&wy>=532))continue;
       }
       // Keep the complete hangar plate between its two door thresholds.
       if(this.stage===2&&p.id==='screen-015'){best=p;break;}
@@ -281,6 +263,15 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const phase=bossType?core.nativeScene.scene?.enemies?.find(e=>e.type===bossType&&e.state>=3)?.state:0;
   side?.frame(core.nativeScene.atmosphereFrame/60,cx,terrainY,this.pieces,phase);
   this.sideDepth?.draw(ctx,cx,terrainY,side?core.nativeScene.atmosphereFrame/60:0,!!side,margin,this.actorWidthScale);
+  if(this.sideDepth?.hive&&this.stage===7){
+   this.sideDepth.nestPlatforms(ctx,this.pieces[14].farImage,cx,cy);
+   this.sideDepth.hive.tower(ctx,core,cy,this.actorWidthScale);
+   ctx.restore();return;
+  }
+  if(this.sideDepth?.hive&&this.stage===8){
+   this.sideDepth.hive.reactor(ctx,cx,terrainY);
+   if(cx+hi<=2304){ctx.restore();return;}
+  }
   if(crusher){
    this.drawCrusher(ctx,cx,cy,core);
    ctx.save();ctx.beginPath();ctx.rect(lo,8,hi-lo,224);
@@ -308,7 +299,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    // Both layers use the same native coordinates; nonzero parallax is withheld.
    const demo=this.animationEnabled?p.demo:undefined;
    const floor=this.nestFloor?.plate(p.farImage,r.y);
-   ctx.drawImage(floor??this.sideDepth?.plate(p.farImage,p.id)??demo?.farImage??p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
+   ctx.drawImage(floor??this.sideDepth?.plate(p.farImage,p.id,r.x)??demo?.farImage??p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
 
    if(this.animationEnabled&&(this.stage===2||this.stage===6))
     this.overhead.draw(ctx,floor?{rect:r,farImage:floor}:p,this.stage,cx,terrainY,core.nativeScene.atmosphereFrame/60);
@@ -328,44 +319,22 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    // Lower the contrast of the ivory path without tinting the players.
    ctx.fillStyle='rgba(15,8,27,.21)';ctx.fillRect(lo,8,hi-lo,224);
   }
-  if(this.stage===7&&this.pieces[14])this.sideDepth?.nestPlatforms(ctx,this.pieces[14].farImage,cx,cy);
   if(this.stage===8&&this.pieces[22]&&this.sideDepth){
-   // The two ledges continue beyond the right and left edges of plates
-   // 007 and 008. Carry the painted rail across the missing world spans.
-   const ledge=(index:number,u:number,v:number,width:number,height:number,left:number,top:number)=>{
-    if(left+width<cx+lo||left>cx+hi||top+height<cy+8||top>cy+232)return;
-    const p=this.pieces[index],im=this.sideDepth!.plate(p.farImage,p.id);
-    ctx.drawImage(im,u*im.width/240,v*im.height/224,width*im.width/240,height*im.height/224,left-cx,top-cy,width,height);
-   };
-   ledge(7,126,121,111,67,1489,673);
-   // One landing at world row 544 replaces the two staggered copies
-   // painted on the adjacent sloping plates.
-   if(cx+hi>1408&&cx+lo<1752&&cy<608&&cy+232>541){
-    const rail=this.sideDepth.coreRail(this.pieces[8].farImage);
-    for(let x=1408;x<1752;x+=96){
-     const width=Math.min(96,1752-x);
-     ctx.drawImage(rail,0,0,rail.width*width/96,rail.height,x-cx,541-cy,width,64);
-    }
-   }
    // On the way down there is a vertical gap between the lower platform
    // and the next camera plate. Fill underneath the lip, including the
    // base of the step, without covering the drop above it.
    if(cx+hi>3072&&cx+lo<3264&&cy>430){
-    const wall=this.pieces[21].farImage;
-    const k=wall.width/240,l=wall.height/224;
-    // Expose one tall run of ribs under the step, with no horizontal
-    // seams at the old plate boundaries.
     for(let left=3072;left<3264;left+=64){
-     if(left<3200)ctx.drawImage(wall,176*k,6*l,64*k,152*l,left-cx,446-cy,64,152);
-     ctx.drawImage(wall,176*k,20*l,64*k,140*l,left-cx,598-cy,64,140);
+     const top=left<3200?432:560;
+     this.sideDepth.hive?.rail(ctx,left-cx,top-cy,64,736-top,left);
     }
    }
   }
   // Restore the lip lost to the arena mask on the lower core floor.
-  if(this.stage===8&&this.sideDepth&&this.pieces[22]&&cx+hi>3264&&cy+232>=674){
-   const im=this.pieces[22].farImage;
+  if(this.stage===8&&this.sideDepth&&this.pieces[22]&&cx+hi>3264&&cy+232>=672){
+
    for(let left=3264;left<cx+hi;left+=128)
-    ctx.drawImage(im,24*im.width/240,162*im.height/224,128*im.width/240,62*im.height/224,left-cx,674-cy,128,62);
+    this.sideDepth.hive?.rail(ctx,left-cx,672-cy,128,64,left);
   }
   if(this.stage===8&&this.sideDepth&&this.pieces[21]&&cx+hi>3824){
    // Frame the end of the native boss strip with a recessed column.
@@ -386,7 +355,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   ctx.restore();
  }
  private drawCrusher(ctx:CanvasRenderingContext2D,x:number,y:number,core:NesCore){
-  const rib=this.pieces[16].farImage,lip=this.pieces[22].farImage;
+  const rib=this.pieces[16].farImage;
   const strip=(image:HTMLImageElement,u:number,v:number,w:number,h:number,left:number,top:number)=>{
    const k=image.width/240,l=image.height/224;
    ctx.drawImage(image,u*k,v*l,w*k,h*l,left-x,top,w,h);
@@ -400,7 +369,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   ctx.save();ctx.beginPath();ctx.rect(2304-x,8,896,176);ctx.clip();
   for(let left=2304;left<3200;left+=128){
    for(let top=bottom-96;top>-96;top-=96)
-    strip(rib,80,24,128,96,left,top);
+    this.sideDepth?.hive?.rail(ctx,left-x,top,128,96,left,true);
   }
   ctx.restore();
   // IRQ06 repeats the current nametable. The first crusher has an
@@ -414,7 +383,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    const inset=broken&&col===6?16:0;
    ctx.save();ctx.beginPath();ctx.roundRect(left-x+inset,top,32-inset,240,2);ctx.clip();
    for(let v=top;v<232;v+=80)strip(rib,80+left%128,32,32,80,left,v);
-   strip(lip,16+left%128,162,32,11,left,top);
+   this.sideDepth?.hive?.rail(ctx,left-x,top,32,54,left);
    ctx.restore();
   }
  }

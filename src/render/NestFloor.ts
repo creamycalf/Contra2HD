@@ -17,7 +17,7 @@ export class NestFloor {
  }
  async load(){
   const dir='/hdpack/scenes/stage-6-preview-b/';
-  this.ivory.src=dir+'ivory-v2.png';this.fold.src=dir+'fold-v2.png';
+  this.ivory.src=dir+'ossuary-v3.png';this.fold.src=dir+'fold-v2.png';
   await Promise.all([this.ivory.decode(),this.fold.decode()]);
  }
  plate(im:HTMLImageElement,y:number){
@@ -53,10 +53,10 @@ export class NestFloor {
    // Trace the outer road, both forks and the central recesses.
    const road=new Path2D('M31 1382 L32 1378 Q120 1441 208 1378 L209 1382 L209 1472 L264 1518 L264 1530 L210 1530 L210 1558 L248 1564 L248 1658 L205 1658 L205 1687 L214 1687 L214 1750 L248 1750 L248 1811 L211 1820 L211 1861 L248 1866 L265 1866 L265 2385 Q207 2432 207 2460 L207 2570 Q241 2640 232 2770 Q213 2800 165 2853 L157 2880 L157 3130 L83 3130 L83 2880 L75 2853 Q27 2800 8 2770 Q-1 2640 33 2570 L33 2460 Q33 2432 -24 2385 L-24 1913 L24 1913 L24 1856 L32 1856 L32 1774 L-22 1774 L-22 1717 L33 1717 L33 1671 L10 1652 L10 1624 L33 1612 L33 1556 L-22 1556 L-22 1534 L31 1500 L31 1382 Z M120 2399 Q148 2399 148 2455 L148 2562 L120 2595 L92 2562 L92 2455 Q92 2399 120 2399 Z M120 2637 Q151 2650 146 2702 L120 2773 L94 2702 Q89 2650 120 2637 Z');
    const tile=c.createPattern(this.mirror(this.ivory),'repeat')!;
-   tile.setTransform(new DOMMatrix().scale(148/this.ivory.width));
+   tile.setTransform(new DOMMatrix().translate(65,0).scale(232/this.ivory.width));
    c.save();c.clip(road,'evenodd');c.fillStyle=tile;c.fillRect(0,y,240,224);
    const light=c.createLinearGradient(0,0,240,0);
-   light.addColorStop(0,'#28152d99');light.addColorStop(.5,'#24183155');light.addColorStop(1,'#23132b99');
+   light.addColorStop(0,'#28152d42');light.addColorStop(.5,'#2418310d');light.addColorStop(1,'#23132b42');
    c.fillStyle=light;c.fillRect(0,y,240,224);
    c.lineJoin='round';
    for(let w=24;w>0;w-=2){

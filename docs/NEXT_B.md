@@ -1,3 +1,7 @@
+# 2026-12-15 八关高清版 D
+
+[八关交付包](../output/releases/SuperC-HD-8-D.zip) · [下塔实机](../output/releases/SuperC-HD-8-D-Tower.mp4) · [完整通关](../output/releases/SuperC-HD-8-D-Playthrough.mp4)
+
 2026-12-14 八关高清版 C 更新第六关地面。保留 B 版作为对照。
 
 2026-12-14 当前交付版以 HANDOFF_HD2D_B.md 和 REVIEW_SUMMARY_B.md 顶部为准。下方是旧记录。后续如更换画稿，保留俯视光照分离、宽屏角色比例、Boss 部件对齐与交接帧回归。

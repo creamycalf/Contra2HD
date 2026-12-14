@@ -1,15 +1,17 @@
+import {HiveForeground} from './HiveForeground';
 import {fans} from './SideAtmosphere';
 import {TurbineHall} from './TurbineHall';
 
 // Registration masks come from each native plate, not the lighting of the
 // generated vista. Opaque platforms and terrain stay in world space.
 export class SideDepth {
+ public hive?:HiveForeground;
  private atlas=new Image();
  private matte=new Image();
  private hall?:TurbineHall;
  private ossuary?:HTMLImageElement;
  private fog?:HTMLCanvasElement;
- private rail?:HTMLCanvasElement;
+
  private ledges?:HTMLCanvasElement;
  // In this shaft the individual plates disagree on both position and
  // length. Cache only their organic lips, excluding the old eggs and sky.
@@ -41,26 +43,16 @@ export class SideDepth {
    const a=left===8;
    c.save();c.beginPath();c.roundRect(left-x,top-y,w,32,[5,5,2,2]);c.clip();
    c.drawImage(this.ledges,(a?18:53)*k,(a?4:82)*l,(a?158:187)*k,35*l,left-x,top-y-3,w,35);
+   this.hive?.beam(c,left-x,top-y,w);
    c.restore();
   }
- }
- coreRail(im:HTMLImageElement){
-  if(this.rail)return this.rail;
-  const canvas=document.createElement('canvas');
-  canvas.width=Math.round(im.width*96/240);canvas.height=Math.round(im.height*64/224);
-  const c=canvas.getContext('2d')!;
-  c.drawImage(im,32*im.width/240,144*im.height/224,96*im.width/240,64*im.height/224,0,0,canvas.width,canvas.height);
-  // Fade the blue backing below the rib while keeping its pink barbs.
-  const pixels=c.getImageData(0,0,canvas.width,canvas.height),d=pixels.data;
-  for(let y=0;y<canvas.height;y++)for(let x=0;x<canvas.width;x++){
-   const i=4*(y*canvas.width+x),v=64*y/canvas.height;
-   if(v>44)d[i+3]*=Math.min(1,(64-v)/4,Math.max((48-v)/4,(d[i]-d[i+1]-7)/20,0));
-  }
-  c.putImageData(pixels,0,0);this.rail=canvas;return canvas;
  }
  private cache=new WeakMap<HTMLImageElement,HTMLCanvasElement>();
  constructor(private stage:number){}
  async load(){
+  if(this.stage===7||this.stage===8){
+   const hive=new HiveForeground(this.stage);await hive.load();this.hive=hive;
+  }
   const base='/hdpack/scenes/side-depth-j/';
   this.matte.src=base+'matte-'+this.stage+'.png';
   if(this.stage===4)this.hall=new TurbineHall();
@@ -209,7 +201,7 @@ export class SideDepth {
    }
   }
  }
- plate(im:HTMLImageElement,id:string){
+ plate(im:HTMLImageElement,id:string,wx=0){
   const old=this.cache.get(im);if(old)return old;
   const n=Number(id.slice(-3));
   const mask=document.createElement('canvas');mask.width=240;mask.height=224;
@@ -258,6 +250,8 @@ export class SideDepth {
   c.drawImage(im,0,0);c.globalCompositeOperation='destination-in';
   c.filter='blur('+im.width/240*(this.stage===4 ? .65:1.65)+'px)';
   c.drawImage(mask,0,0,plate.width,plate.height);
+  c.filter='none';
+  this.hive?.paint(c,px,wx);
   this.cache.set(im,plate);return plate;
  }
 }

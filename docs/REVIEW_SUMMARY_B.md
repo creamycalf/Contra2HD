@@ -1,3 +1,11 @@
+# 2026-12-15 八关高清版 D
+
+[八关交付包](../output/releases/SuperC-HD-8-D.zip) · [下塔实机](../output/releases/SuperC-HD-8-D-Tower.mp4) · [完整通关](../output/releases/SuperC-HD-8-D-Playthrough.mp4)
+
+第六关用 ossuary-v3.png 将大块肋骨和残骨铺回地面。第七关 nest-v3.png 用于入口、坡道、塔壁、卵壳及孵化囊。HiveForeground 读取原版背景行的图块索引，分别绘制完整、破裂、残缺状态，空格不再绘制。第八关 reactor-v3.png 用于斜坡和压顶通道等近景。保留第七、八关动态远景和原游戏判定。三张新图分别位于本地对应关卡的 preview-b 目录，未提交媒体。
+
+交付版双人切换检查见 assets/candidates/polish-n/checkD，单人八关过关标志、章节和时长见 output/run-hd-b/resultD.json。前四关沿用原录像，后四关以同一输入重录。全片与下塔片段通过解码，压缩包清单 1598 项校验通过。已清理单帧缓存、中间音视频、B 版重复解压目录。重录需在新路径重新生成分段，旧记录的临时帧不再保留。人工抽查不覆盖全部路线与姿态。
+
 2026-12-14 八关高清版 C 更新第六关地面。保留 B 版作为对照。
 
 [交付包](../output/releases/SuperC-HD-8-C.zip) · [双人入口](../assets/candidates/polish-n/checkC/fill6.jpg) · [15 个固定镜头](../assets/candidates/polish-n/nest2.jpg)
