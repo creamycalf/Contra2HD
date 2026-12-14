@@ -78,6 +78,12 @@ export class SideAtmosphere {
     haze(px,py,48+22*Math.sin(i),9+4*Math.cos(i*.4),i%2?'#91b5ed':'#686acc',.22);
     haze(px+12,py-4*Math.cos(i),19,7,'#9aa8eb',.12);
    }
+   // Feather the cloud sheet into the two wide mountain extensions.
+   const fade=c.createLinearGradient(0,0,256,0);
+   fade.addColorStop(0,'transparent');fade.addColorStop(.15,'white');
+   fade.addColorStop(.85,'white');fade.addColorStop(1,'transparent');
+   c.save();c.globalCompositeOperation='destination-in';c.fillStyle=fade;
+   c.fillRect(0,0,256,240);c.restore();
   }else{
    const nest=s===7;
    // Keep the centre of the arena clear. Illuminate the side walls through

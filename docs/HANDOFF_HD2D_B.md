@@ -1,3 +1,7 @@
+# 2026-12-14 远景动态补强
+
+TurbineHall 在桥面绘制列车，SideDepth 在远山绘制鸟群、在巢穴绘制发光触须。SideAtmosphere 为第五关云层两端加渐隐。均沿用环境时钟和开关。实机与固定镜头对照见 REVIEW_SUMMARY_B.md 顶部。脚本在 assets/candidates/motion-m，both.mjs 使用该目录旧版渲染文件作对照，run.mjs 回放原版输入。复跑时另用新目录。
+
 # 2026-12-14 停梯与锁屏复测
 
 先看 REVIEW_SUMMARY_B.md 最新一节和 NEXT_B.md。下方旧交接第 2、3 步已执行，保留原记录。新证据在 assets/candidates/relay-l，a、b 是停梯修复前，final1、final2 是第四关单人和双人复测，cliff 是第五关远景展开后的单人复测，other 是全程抽查，tunnel 是第八关压顶中间版本，passage 是再次修正后的版本。复跑脚本时使用独立目录名。第四关用 verify.mjs，单人第五关用 cliff.mjs，第八关用 core.mjs，参数依次为 solo 或 coop、输出目录名。脚本仅保存在本机，浏览器为临时无头验证，退出后不保留服务。

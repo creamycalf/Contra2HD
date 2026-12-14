@@ -1,3 +1,9 @@
+# 2026-12-14 停住镜头看远景
+
+[原速实机，第四关与第五关各五秒](../assets/candidates/motion-m/gameplay.mp4) · [固定镜头，左旧右新，每关六秒](../assets/candidates/motion-m/still-camera.mp4)
+
+实机为单人输入索引 39840–40139 和 53350–53649，960 × 540，静音 60 帧。第四关看管线后方的列车和车灯，第五关看山峰前向左飞的鸟群。固定镜头对照仅绘制环境，分别在第 0、6、12、18 秒切至第四、五、七、八关，第七关看两侧下垂的绿光触须，第八关看紫红光点沿触须向下传播。四关检查关闭动态后固定镜头相隔 120 帧输出相同，开启时同一时刻重复绘制一致。第七、八关本次没有录制带角色的战斗，也未全程检查动态遮挡。
+
 # 2026-12-14 第四关停梯、第五关锁屏和巢穴宽屏
 
 [第四关单人修复前](../assets/candidates/relay-l/solo.jpg) · [同段复测及第五关](../assets/candidates/relay-l/fixed.jpg) · [双人修复前](../assets/candidates/relay-l/duo.jpg) · [双人复测](../assets/candidates/relay-l/pair.jpg)
