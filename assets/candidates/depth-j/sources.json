@@ -1,0 +1,33 @@
+{
+  "dir": "public/hdpack/scenes/side-depth-j/",
+  "assets": {
+    "hall.png": {
+      "sha256": "a498c9344aef8ec79bd0640a134958bf42f513841d10e1976d0b6c89f7aed2b0",
+      "source": "27d961c7-33c9-43ca-a93b-056ba7eb8c22"
+    },
+    "horizons.png": {
+      "sha256": "7680c37b0ec81f1e08297f130a60057fb61735c4864c83fe0218e2559e607e46",
+      "source": "ac572ead-32b6-4209-bb02-3805e3aa5214"
+    },
+    "matte-4.png": {
+      "sha256": "50d2b0b16f1d038f39ae391276ff0c2e5a79ecea8ba9a71065cc42e3dfda5c2a",
+      "source": "masks.mjs"
+    },
+    "matte-5.png": {
+      "sha256": "0f2f5c142d5ad844ef8406d5d4561e661068f77fc60dbc2466e87b8c7e75d31a",
+      "source": "masks.mjs"
+    },
+    "matte-7.png": {
+      "sha256": "f49bfb8264a6312740b0f886d69a05bf114282a64622375fb625e2f9adb8e974",
+      "source": "masks.mjs"
+    },
+    "matte-8.png": {
+      "sha256": "3c6079eef772863594d05a383d5e2002c44f58e5bf2c1fdc58504159d0a3229b",
+      "source": "masks.mjs"
+    },
+    "truss.png": {
+      "sha256": "55e4872b11273435f2bc3bdf93500881c24c5b8d1a333eadca62307f55f458a0",
+      "source": "a2db3532-3925-4534-8bdd-353560357c32"
+    }
+  }
+}

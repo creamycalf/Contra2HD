@@ -1,3 +1,7 @@
+# 2026-12-14 第四、五、七、八关第一批独立远景
+
+媒体只在本机 public/hdpack/scenes/side-depth-j。来源与文件校验见 assets/candidates/depth-j/sources.json。masks.mjs 从原版抽帧生成四张遮罩，已有同名文件时拒绝覆盖。素材未加载时沿用旧版画面。验收见 REVIEW_SUMMARY_B 开头。
+
 # 2026-12-14 第五关连续洞景与巢穴战斗光照
 
 CliffPass.ts 已取代旧 cliffSky，负责坡顶至锁屏前的洞景和阶梯。SideAtmosphere.ts 负责风机、骨边遮罩与战斗光。后续检查必须包含实际滚动中的彩色缺口。详见 REVIEW_SUMMARY_B。

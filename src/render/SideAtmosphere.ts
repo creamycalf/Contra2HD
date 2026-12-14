@@ -4,10 +4,12 @@ const wrap=(x:number,n:number)=>x-n*Math.floor(x/n);
 const tau=Math.PI*2;
 // Local hub centres, hub radius, inner rim radius and angular speed.
 // The metal casing and cross braces stay fixed in the original painting.
-const fans:Record<string,number[][]>={
+export const fans:Record<string,number[][]>={
  'screen-000':[[24,104,7,14,1.9]],
  'screen-002':[[126,110,7,14,-1.65]],
  'screen-003':[[127,102,2,5,2.7],[191,102,2,5,-2.4],[191,70,2,5,2.2]],
+ 'screen-001':[[78,120,7,14,1.57]],
+ 'screen-004':[[120,70,7,14,-1.48]],
  'screen-005':[[40,41,4,12,1.15],[168,41,4,12,-1.32]],
  'screen-007':[[71,142,4,11,1.3],[135,112,4,11,-1.1]],
  'screen-008':[[135,124,4,11,1.26]],

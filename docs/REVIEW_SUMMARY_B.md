@@ -1,3 +1,11 @@
+# 2026-12-14 第四、五、七、八关第一批独立远景
+
+[第四关](../assets/candidates/depth-j/depth2-f34349.jpg) · [第五关](../assets/candidates/depth-j/depth2-f52349.jpg) · [第七关](../assets/candidates/depth-j/depth2-7.jpg) · [第八关](../assets/candidates/depth-j/depth2-8.jpg)
+
+新生成工业深井远景、透明钢架管束以及一张三行全景图集。三行分别为冷蓝山谷、青绿骨弓和紫色巢室。SideDepth 按原版各屏生成遮罩，保留已有高清地面、平台和部分管线。第四关额外使用 TurbineHall 独立滚动钢架与微弱灯光。远景开关沿用侧视环境动态，关闭时保留新画面并固定远景位置。第五关锁屏战仍走旧渲染路径。
+
+[固定镜头](../assets/candidates/depth-j/check2.json) 的 84 个画面均有帧差且未新增透明缺口。[单人回放](../assets/candidates/depth-j/depth2.json) 经过八关，在四关分别抽查 87、84、104、64 帧。未触发空边检测或页面错误。第七关进入锁屏区附近仍见水平裁边，第四关部分管线有零碎暗边，第八关需继续处理个别斜坡端部。没有逐屏重画全部地形或验证双人全程。
+
 # 2026-12-14 第五关连续洞景与巢穴战斗光照
 
 [第 52349 帧修正前](../assets/candidates/side-i/pre-f52349.jpg) · [修正后](../assets/candidates/side-i/finish-f52349.jpg) · [坡顶](../assets/candidates/side-i/finish-f51899.jpg) · [最后一级落差](../assets/candidates/side-i/finish-f52979.jpg) · [四关固定镜头](../assets/candidates/side-i/check.json) · [回放](../assets/candidates/side-i/final.json)

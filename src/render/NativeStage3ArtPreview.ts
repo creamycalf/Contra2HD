@@ -1,3 +1,4 @@
+import { SideDepth } from './SideDepth';
 import { CliffPass } from './CliffPass';
 import { SideAtmosphere } from './SideAtmosphere';
 import {restoreFactoryJoins} from './FactoryJoins';
@@ -34,6 +35,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private waterMasks=new Map<string,Uint8ClampedArray>();
  private nightLighting=false;
  private pass?:CliffPass;
+ private sideDepth?:SideDepth;
  private side?:SideAtmosphere;
  private stage1Material=false;
  private wallCannon:HTMLCanvasElement|null=null;
@@ -118,6 +120,10 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     try{await restoreFactoryJoins(this.atlas);}catch{console.warn('厂区接缝画稿不可用，保留原图集');}
     await this.atmosphere.loadFactory(this.atlas,this.pieces);
    }
+   if([4,5,7,8].includes(this.stage)){
+    const hall=new SideDepth(this.stage);
+    try{await hall.load();this.sideDepth=hall;}catch{console.warn('独立图层不可用，保留原画');}
+   }
    if(this.stage===5&&this.pieces[19]?.id==='screen-019')this.pass=new CliffPass(this.pieces);
    if([4,5,7,8].includes(this.stage))this.side=new SideAtmosphere(this.stage);
    this.ready=true;
@@ -197,6 +203,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const bossType=this.stage===7?81:this.stage===8?109:0;
   const phase=bossType?core.nativeScene.scene?.enemies?.find(e=>e.type===bossType&&e.state>=3)?.state:0;
   side?.frame(core.nativeScene.atmosphereFrame/60,cx,cy,this.pieces,phase);
+  this.sideDepth?.draw(ctx,cx,cy,side?core.nativeScene.atmosphereFrame/60:0,!!side);
   this.drawnPieces=[];
   for(const p of this.pieces){const r=p.rect;if(r.x+r.w<cx+8||r.x>cx+248||r.y+r.h<cy+8||r.y>cy+232)continue;
    if(p.fallbackReason)continue;
@@ -212,7 +219,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    ctx.save();ctx.clip(ownerClip);
    // Both layers use the same native coordinates; nonzero parallax is withheld.
    const demo=this.animationEnabled?p.demo:undefined;
-   ctx.drawImage(demo?demo.farImage:p.farImage,r.x-cx,r.y-cy,r.w,r.h);
+   ctx.drawImage(this.sideDepth?.plate(p.farImage,p.id)??demo?.farImage??p.farImage,r.x-cx,r.y-cy,r.w,r.h);
 
    if(this.stage===4)side?.turbines(ctx,p.id,r.x-cx,r.y-cy,core.nativeScene.atmosphereFrame/60);
    side?.composite(ctx,p.farImage,r.x-cx,r.y-cy,r.w,r.h);
@@ -220,7 +227,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    if(demo)this.drawDemo(ctx,p,core.nativeScene.atmosphereFrame,cx,cy);
    ctx.restore();this.drawnPieces.push(p.id);
   }
-  this.pass?.draw(ctx,cx,cy,this.animationEnabled,side?.clouds);
+  this.pass?.draw(ctx,cx,cy,this.animationEnabled,side?.clouds,!!this.sideDepth);
   ctx.restore();
  }
  private drawForestFoundation(ctx:CanvasRenderingContext2D):void{

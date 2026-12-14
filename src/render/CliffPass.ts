@@ -15,14 +15,14 @@ export class CliffPass {
   fade.addColorStop(0,'#fff');fade.addColorStop(1,'transparent');
   c.fillStyle=fade;c.fillRect(-1,-1,2,2);
  }
- draw(c:CanvasRenderingContext2D,x:number,y:number,moving:boolean,clouds?:HTMLCanvasElement){
+ draw(c:CanvasRenderingContext2D,x:number,y:number,moving:boolean,clouds?:HTMLCanvasElement,hasVista=false){
   if(y>714||(x<8&&y>=256))return;
   c.save();c.translate(-x,-y);
   const sky=this.sky.getContext('2d')!;
   sky.setTransform(3,0,0,3,0,0);sky.clearRect(0,0,256,240);
   const dx=moving?Math.max(0,x-170)*.18:0,dy=moving?y*.18:0;
-  sky.drawImage(this.art[17].farImage,-6-dx,-6-dy,520,386);
-  sky.fillStyle='rgba(4,10,33,.23)';sky.fillRect(0,0,256,240);
+  if(!hasVista)sky.drawImage(this.art[17].farImage,-6-dx,-6-dy,520,386);
+  if(!hasVista){sky.fillStyle='rgba(4,10,33,.23)';sky.fillRect(0,0,256,240);}
   const shift=moving?(x-448)*.38:0;
   sky.drawImage(this.works,368+shift-x,8-y,320,184);
   if(clouds)sky.drawImage(clouds,0,0,256,240);
