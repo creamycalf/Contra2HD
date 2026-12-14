@@ -1,3 +1,7 @@
+# 2026-12-14 第四关升降台与顶层地面
+
+HallWalkway.lift 读取 nativeElevatorBand，顶层使用固定地面。NativeStage3ArtPreview.paint 在角色层之前绘制平台。回放与像素抽查见 REVIEW_SUMMARY_B。
+
 # 2026-12-14 第四关入口平台与竖井接缝
 
 第四关入口统一使用 HallWalkway，宽屏由 NativeStage3ArtPreview.renderWideBackdrop 调用同一套地形绘制。现场对照和范围见 REVIEW_SUMMARY_B。

@@ -217,6 +217,7 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const phase=bossType?core.nativeScene.scene?.enemies?.find(e=>e.type===bossType&&e.state>=3)?.state:0;
   side?.frame(core.nativeScene.atmosphereFrame/60,cx,cy,this.pieces,phase);
   this.sideDepth?.draw(ctx,cx,cy,side?core.nativeScene.atmosphereFrame/60:0,!!side);
+  const lift=this.walkway?.lift(core);
   this.drawnPieces=[];
   for(const p of this.pieces){const r=p.rect;if(r.x+r.w<cx+lo||r.x>cx+hi||r.y+r.h<cy+8||r.y>cy+232)continue;
    if(p.fallbackReason)continue;
@@ -241,10 +242,17 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
 
    if(this.stage===4)side?.turbines(ctx,p.id,r.x-cx,r.y-cy,core.nativeScene.atmosphereFrame/60);
    side?.composite(ctx,p.farImage,r.x-cx,r.y-cy,r.w,r.h);
+   if(lift!==undefined&&(p.id==='screen-009'||p.id==='screen-012')){
+    const dock=(p.id==='screen-009'?2080:1360)-cy;
+    ctx.beginPath();ctx.rect(lo,8,hi-lo,224);
+    ctx.rect(8,dock,240,24);ctx.clip('evenodd');
+   }
    ctx.drawImage(demo?demo.nearImage:p.nearImage,r.x-cx,r.y-cy,r.w,r.h);
    if(demo)this.drawDemo(ctx,p,core.nativeScene.atmosphereFrame,cx,cy);
    ctx.restore();this.drawnPieces.push(p.id);
   }
+  this.walkway?.unions(ctx,cx,cy);
+  if(lift!==undefined)this.walkway?.drawLift(ctx,lift);
   this.walkway?.draw(ctx,cx,cy,core.nativeScene.atmosphereFrame/60,side);
   this.pass?.draw(ctx,cx,cy,this.animationEnabled,side?.clouds,!!this.sideDepth);
   ctx.restore();

@@ -60,6 +60,9 @@ export class SideDepth {
     m.fillRect(0,0,240,22);
     m.fillStyle='white';
    }
+   // Top chamber plates also include fragments of the photographed lift.
+   // Its floor and the overhead carriage are both separate live objects.
+   if(n>=18)m.clearRect(0,0,240,224);
    for(const [x,y,hub] of fans[id]??[]){
     const radius=hub===7?24:hub===4?17:8;
     m.beginPath();m.arc(x,y,radius,0,Math.PI*2);m.fill();

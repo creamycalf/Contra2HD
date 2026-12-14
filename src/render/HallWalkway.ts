@@ -1,3 +1,5 @@
+import type {NesCore} from '../emu/NesCore';
+import {nativeElevatorBand} from '../emu/NativeElevatorScanlines';
 import type {SideAtmosphere} from './SideAtmosphere';
 import {fans} from './SideAtmosphere';
 
@@ -40,6 +42,48 @@ export class HallWalkway {
      64*im.width/240,(upper?40:32)*im.height/224,i*256,0,256,sheet.height);
    }
   }
+ }
+ // The moving floor is scanned separately from the shaft. Remove its
+ // painted departure copy while the camera passes the landing.
+ lift(core:NesCore){
+  const ram=core.nativeScene.ram;
+  if(!ram||!core.nativeBackground)return;
+  if(ram[0x61]===2)return 200;
+  return nativeElevatorBand(ram,core.nativeBackground.rows)?.originY;
+ }
+ // Angled pipe unions bridge offsets between adjacent shaft paintings.
+ // Keep the collars behind the climbing platforms and the moving lift.
+ unions(c:CanvasRenderingContext2D,x:number,y:number){
+  if(y>1950||y<530)return;
+  c.save();c.translate(768-x,-y);
+  // The upper junction is a horizontal manifold. The two runs below
+  // terminate on it rather than continuing the vertical pipes above.
+  if(Math.abs(783-y-120)<130){
+   const pipe=this.plates[16].farImage;
+   const k=pipe.width/240,l=pipe.height/224;
+   c.save();c.beginPath();c.roundRect(110,779,112,8,4);c.clip();
+   c.drawImage(pipe,105*k,205*l,97*k,6*l,110,779,112,8);
+   c.restore();
+  }
+  for(const [wy,upper,lower] of [[1935,83,91],[1935,142,146],[783,74,83]]){
+   if(wy-y<0||wy-y>240)continue;
+   c.save();c.translate(upper,wy);
+   c.beginPath();c.moveTo(0,-10);c.lineTo(0,-6);c.lineTo(lower-upper,6);c.lineTo(lower-upper,10);
+   for(const [width,color] of [[8,'#070d16'],[6,'#182846'],[3,'#224595'],[1,'#6e9ad1']] as const){
+    c.lineWidth=width;c.strokeStyle=color;c.lineJoin='round';c.stroke();
+   }
+   for(const [u,v] of [[0,-9],[lower-upper,9]]){
+    const brass=c.createLinearGradient(u-4,0,u+4,0);
+    brass.addColorStop(0,'#271e19');brass.addColorStop(.32,'#ab8653');brass.addColorStop(.6,'#866135');brass.addColorStop(1,'#1c1714');
+    c.fillStyle=brass;c.fillRect(u-4,v-1.5,8,3);
+   }
+   c.restore();
+  }
+  c.restore();
+ }
+ drawLift(c:CanvasRenderingContext2D,origin:number){
+  const im=this.plates[12].nearImage;
+  c.drawImage(im,0,23*im.height/224,im.width,24*im.height/224,8,origin,240,24);
  }
  draw(c:CanvasRenderingContext2D,x:number,y:number,t:number,side?:SideAtmosphere){
   if(y+232<2888)return;

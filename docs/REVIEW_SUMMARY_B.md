@@ -1,3 +1,11 @@
+# 2026-12-14 第四关升降台与顶层地面
+
+[升降台修复前](../assets/candidates/join-k/shaft-f39959.jpg) · [修复后](../assets/candidates/join-k/ascent-f39959.jpg) · [双人分站](../assets/candidates/join-k/split-f43769.jpg) · [顶层](../assets/candidates/join-k/ascent-f43559.jpg) · [检查记录](../assets/candidates/join-k/lift-review.json)
+
+新版预览漏绘了独立滚动的升降台，顶层也缺地板。现在读取原版升降台扫描行位置，复用第 12 号画稿的绿色平台。升降中裁去静态出发平台，进入顶层后按原版画面固定地板。修补两处蓝管错口，清理顶层背景中的残留贴片。未改角色位置、碰撞或时序。
+
+单人回放抽查 435 帧，双人 355 帧。两段升降共抽到 387 帧，顶层共 157 帧。另用双人分开输入测试站位。三条路线保存的 102 张升降或顶层画面中，预期平台中部取 540 × 8 像素检查，绿色占比最低 81.8%。此项检测仅用于排查地板漏绘。未逐帧覆盖全部交接状态，其他墙面与管线细节仍待复核。
+
 # 2026-12-14 第四关入口平台与竖井接缝
 
 [同帧修复前](../assets/candidates/depth-j/depth2-f34349.jpg) · [修复后](../assets/candidates/join-k/corridor-f34349.jpg) · [宽屏](../assets/candidates/join-k/corridor-wide34349.jpg) · [竖井入口](../assets/candidates/join-k/corridor-wide34724.jpg)
