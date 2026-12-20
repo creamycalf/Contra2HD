@@ -1,7 +1,7 @@
 import fs from 'node:fs';import zlib from 'node:zlib';import crypto from 'node:crypto';
 const s=fs.readFileSync('scripts/split-foreground-layers.mjs','utf8'),read=new Function('fs','zlib',s.slice(s.indexOf('function read('),s.indexOf('const hash='))+';return read;')(fs,zlib);const{encodePng}=await import('../../../scripts/png-utils.mjs');
 const stage=Number(process.argv[2]);if(![1,2,3,4,5,6,7,8].includes(stage))throw Error('stage required');
-const deliveryPath=`assets/candidates/rom-foreground/stage-${stage}/world-delivery-audit22.json`,d=JSON.parse(fs.readFileSync(deliveryPath));if(!fs.existsSync(d.source))throw Error('Final master not delivered');if(/raw/.test(d.source))throw Error('Do not publish raw assembly as final');
+const deliveryPath=`assets/candidates/rom-foreground/stage-${stage}/world-delivery-audit${Number(process.argv[3]||22)}.json`,d=JSON.parse(fs.readFileSync(deliveryPath));if(!fs.existsSync(d.source))throw Error('Final master not delivered');if(/raw/.test(d.source))throw Error('Do not publish raw assembly as final');
 const audit=Number(process.argv[3]||d.audit||22);if(![22,23].includes(audit))throw Error('Unsupported audit');
 if(/crop original|crop ORIGINAL|covered-route/i.test(d.usage||d.status||''))throw Error('Covered-route candidate has unpainted world outside: wait for complete final delivery');
 const im=read(d.source),scale=d.density,r=d.worldRect,dir=`public/hdpack/scenes/stage-${stage}-preview-b`,tileDir=dir+`/world${audit}`;fs.mkdirSync(tileDir,{recursive:true});if(im.w!==r.w*scale||im.h!==r.h*scale)throw Error('World master density mismatch');

@@ -151,6 +151,46 @@
       "scope": "Offline installed-painting composition/edge/seam checks only. Native contact, character inspection and intact/destroyed object state screenshots pending; no automatic accepted preset.",
       "previewEligible": false,
       "withdrawalReason": "Two fixed-frame seam checks still show patch-edge hairlines. Offline assets retained; rendering withheld pending compositing repair."
+    },
+    {
+      "id": "stage-2-lower-detail",
+      "region": "stage-2-olive-lower",
+      "rect": {
+        "x": 0,
+        "y": 2000,
+        "w": 256,
+        "h": 256
+      },
+      "image": "/hdpack/candidates/refine/stage-2-lower-detail.png",
+      "compositionAccepted": true,
+      "runtimeAccepted": false,
+      "visualAccepted": false,
+      "SSIM": 0.9413115518884625,
+      "density": 4.8984375,
+      "reference": "assets/candidates/stage-2-lower-detail/reference.json",
+      "preserveRects": [],
+      "scope": "Offline installed-painting composition/edge/seam checks only. Native contact, character inspection and intact/destroyed object state screenshots pending; no automatic accepted preset. Retained offline after switch to full-screen artwork pipeline; no further local-patch integration.",
+      "previewEligible": false
+    },
+    {
+      "id": "stage-2-bridge-detail",
+      "region": "stage-2-bridge",
+      "rect": {
+        "x": 0,
+        "y": 960,
+        "w": 256,
+        "h": 256
+      },
+      "image": "/hdpack/candidates/refine/stage-2-bridge-detail.png",
+      "compositionAccepted": true,
+      "runtimeAccepted": false,
+      "visualAccepted": false,
+      "SSIM": 0.9289643894470893,
+      "density": 4.8984375,
+      "reference": "assets/candidates/stage-2-bridge-detail/reference.json",
+      "preserveRects": [],
+      "scope": "Offline installed-painting composition/edge/seam checks only. Native contact, character inspection and intact/destroyed object state screenshots pending; no automatic accepted preset. Retained offline after switch to full-screen artwork pipeline; no further local-patch integration.",
+      "previewEligible": false
     }
   ]
 }

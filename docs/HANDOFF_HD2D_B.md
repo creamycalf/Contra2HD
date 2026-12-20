@@ -1,3 +1,21 @@
+# 2026-12-15 八关高清版 F1
+
+[交付包 F1](../output/releases/SuperC-HD-8-F1.zip) · [通关录像 F](../output/releases/SuperC-HD-8-F-Playthrough.mp4) · [同帧对照](../output/releases/SuperC-HD-8-F-Compare.png)
+
+修整第一关厂区、直升机边缘和无敌期间的角色显示，降低第二关地板亮度。第四关根据原版图块移除已落下的滚筒并调整激光，第五关侧门跟随原版敌人类型 88 的状态。第六关采用本地 bosses/stage-6/skull-f.png，第七、八关采用 scenes/stage-7-preview-b/hive-f.png，均位于 public/hdpack。第七关补首领战地面，卵墙沿用逐格破坏。玩法与判定未改。
+
+F 录像采用软件渲染重录，见 output/run-hd-b/resultSW.json。早期并发录制有缺层，旧 resultF.json 不作为验收依据。F1 在录像版基础上给部分缓存加入 willReadFrequently 提示，未改绘制内容。交付包八关双人原比例与宽屏入口检查见 assets/candidates/polish-n/checkPackF1。1601 个文件通过校验，录像完整解码，人工抽查未遍历全部帧。录制分段与临时截图已清理。
+
+# 2026-12-15 八关高清版 E2
+
+[八关交付包](../output/releases/SuperC-HD-8-E2.zip) · [同帧对照](../output/releases/SuperC-HD-8-E2-Compare.png) · [完整通关](../output/releases/SuperC-HD-8-E2-Playthrough.mp4)
+
+第五关远景使用本地 public/hdpack/scenes/stage-5-preview-b/ravine-e.png，保留雾、飞鸟与动态开关。近景沿草沿修整山石遮罩。第五至八关在载入和建立缓存时压低地形的高光、饱和度，不对屏幕整体套滤镜。第七关按原版卵道收口补台阶，第八关宽屏按首领实时图层延长可站立的前爪。
+
+第四、五、七、八关分别处理主角、跑兵和部分固定敌人的绘制基准。第一、三关保留原先的水面、树冠和地裂处理。第二、六关从俯视角检查阴影与道路。未修改模拟器、碰撞或关卡逻辑。第七关斜坡和第八关轨道复用地形绘制坐标。
+
+核验记录位于 assets/candidates/polish-n。单人 footE 和双视图 dualE 对照 footD，每六帧采集的 14580 组镜头及角色数据一致。双人最终版 pairFinal 与调整前 pairE 共 14456 组数据一致。八关单人录像通过完整解码，45922 帧，含结局和制作人员。录制分段、单帧缓存和临时音轨已清理。交付包复核见 checkE2，八关原比例和宽屏共 16 个视图，资源请求及页面无报错。压缩包内 1599 个清单文件通过 SHA-256 校验。画面为抽查，未遍历所有站位、伤亡及敌人组合。
+
 # 2026-12-15 八关高清版 D
 
 [八关交付包](../output/releases/SuperC-HD-8-D.zip) · [下塔实机](../output/releases/SuperC-HD-8-D-Tower.mp4) · [完整通关](../output/releases/SuperC-HD-8-D-Playthrough.mp4)

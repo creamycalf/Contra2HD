@@ -4,7 +4,8 @@ export function strike(frame:number){
  const second=local>=514;
  return {id:cycle*2+Number(second),age:local-(second?514:63)};
 }
-const rate=44100;
+export const stormSamplesPerFrame=800;
+const rate=stormSamplesPerFrame*60;
 let roll:Float32Array|undefined;
 function thunder(){
  if(roll)return roll;
@@ -22,7 +23,7 @@ function thunder(){
 }
 export function thunderAt(frame:number){
  const {age}=strike(frame);
- return age>=22&&age<262?thunder().subarray((age-22)*735,(age-21)*735):undefined;
+ return age>=22&&age<262?thunder().subarray((age-22)*stormSamplesPerFrame,(age-21)*stormSamplesPerFrame):undefined;
 }
 
 export function stormSky(c:CanvasRenderingContext2D,frame:number,dx:number){

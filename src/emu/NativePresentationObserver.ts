@@ -34,7 +34,7 @@ export class NativePresentationObserver {
  private backgroundIndices:number[]=Array(32).fill(-1);
  constructor(private ppu:any,private scene:NativeSceneObserver) {
   const start=ppu.startFrame,scan=ppu.renderBgScanline,part=ppu.renderFramePartially,observer=this;
-  ppu.startFrame=function(...args:any[]){const result=start.apply(this,args);observer.pixels.set(this.buffer);observer.priority.fill(65);observer.backgroundOpaque.fill(0);observer.backgroundEmpty.fill(0);observer.spriteVisible.fill(0);observer.visibleNativeOam.fill(0);observer.nativeSpriteSamples.fill(0);return result;};
+  ppu.startFrame=function(...args:any[]){const result=start.apply(this,args);observer.pixels.fill(this.buffer[0]);observer.priority.fill(65);observer.backgroundOpaque.fill(0);observer.backgroundEmpty.fill(0);observer.spriteVisible.fill(0);observer.visibleNativeOam.fill(0);observer.nativeSpriteSamples.fill(0);return result;};
   ppu.renderBgScanline=function(buffer:boolean,y:number){
    const valid=y>=0&&y<240&&y-this.cntFV>=0,fineX=this.regFH,fineY=this.cntFV;
    if(valid&&!this.validTileData)observer.backgroundIndices=readNativeBackgroundIndices(this);

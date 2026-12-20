@@ -17,6 +17,7 @@
     "jsnes": "^1.2.1"
   },
   "devDependencies": {
+    "resedit": "^2.0.3",
     "typescript": "^5.6.2",
     "vite": "^5.4.10"
   }

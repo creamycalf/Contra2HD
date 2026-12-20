@@ -1,0 +1,74 @@
+[
+  {
+    "repository": "https://github.com/GuitarML/Chameleon",
+    "commit": "bf0b03b4ebead33c84432e3beabe199ff0fa847e",
+    "files": [
+      {
+        "file": "LICENSE.txt",
+        "bytes": 35149,
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+        "url": "https://raw.githubusercontent.com/GuitarML/Chameleon/bf0b03b4ebead33c84432e3beabe199ff0fa847e/LICENSE.txt"
+      },
+      {
+        "file": "README.md",
+        "bytes": 3122,
+        "sha256": "2c0f6a838a317d7342600daed9168db5d35376b543251006a9a8b860301bedae",
+        "url": "https://raw.githubusercontent.com/GuitarML/Chameleon/bf0b03b4ebead33c84432e3beabe199ff0fa847e/README.md"
+      },
+      {
+        "file": "models/red.json",
+        "bytes": 98487,
+        "sha256": "0c15279eb82c8590c31c6d6a8ae36be9a5f20930aedc74cd3e470bc493f8bb16",
+        "url": "https://raw.githubusercontent.com/GuitarML/Chameleon/bf0b03b4ebead33c84432e3beabe199ff0fa847e/models/red.json"
+      },
+      {
+        "file": "Source/RTNeuralLSTM.cpp",
+        "bytes": 1686,
+        "sha256": "1d9f38da4a0ceddf79d682bc78973739419522739a4880e83d58d6a5536354e8",
+        "url": "https://raw.githubusercontent.com/GuitarML/Chameleon/bf0b03b4ebead33c84432e3beabe199ff0fa847e/Source/RTNeuralLSTM.cpp"
+      },
+      {
+        "file": "Source/PluginProcessor.cpp",
+        "bytes": 11922,
+        "sha256": "bb39235c456dee28cb6a03df98f3fd1e519c22bbbe828e3a6e0cea33aecccdf0",
+        "url": "https://raw.githubusercontent.com/GuitarML/Chameleon/bf0b03b4ebead33c84432e3beabe199ff0fa847e/Source/PluginProcessor.cpp"
+      }
+    ]
+  },
+  {
+    "repository": "https://github.com/averagenative/0xFX",
+    "commit": "5b248779c96dce6e64d0ed29cfa598014dc4d3c4",
+    "files": [
+      {
+        "file": "LICENSE",
+        "bytes": 1068,
+        "sha256": "26323e4ec3c2db31d82ee28593af49a4c99ae289c33b33809d17ce4bc99aeb56",
+        "url": "https://raw.githubusercontent.com/averagenative/0xFX/5b248779c96dce6e64d0ed29cfa598014dc4d3c4/LICENSE"
+      },
+      {
+        "file": "README.md",
+        "bytes": 14933,
+        "sha256": "b4d361fceb60171829d8aa86aa1ead9de8ed34fbce6a39306b49873e1df781c3",
+        "url": "https://raw.githubusercontent.com/averagenative/0xFX/5b248779c96dce6e64d0ed29cfa598014dc4d3c4/README.md"
+      },
+      {
+        "file": "resources/ir/bundled/README.md",
+        "bytes": 912,
+        "sha256": "fdd493c6cc41eb373708c7d548809d5cdce215cb9af4b37bf2470b45f75c8905",
+        "url": "https://raw.githubusercontent.com/averagenative/0xFX/5b248779c96dce6e64d0ed29cfa598014dc4d3c4/resources/ir/bundled/README.md"
+      },
+      {
+        "file": "resources/ir/bundled/4x12_straight.wav",
+        "bytes": 6700,
+        "sha256": "d1582603d5a70886dca61b4fb7dfe8d706fc4fd3341aef854c8c3f24a8ec422e",
+        "url": "https://raw.githubusercontent.com/averagenative/0xFX/5b248779c96dce6e64d0ed29cfa598014dc4d3c4/resources/ir/bundled/4x12_straight.wav"
+      },
+      {
+        "file": "resources/ir/bundled/4x12_slant.wav",
+        "bytes": 6444,
+        "sha256": "9c54a6e4d5144e8bdcda1a75875adaff384e2a0d0036724a5d24e746e416db32",
+        "url": "https://raw.githubusercontent.com/averagenative/0xFX/5b248779c96dce6e64d0ed29cfa598014dc4d3c4/resources/ir/bundled/4x12_slant.wav"
+      }
+    ]
+  }
+]

@@ -1,10 +1,10 @@
-param([int]$Stage,[string]$Frames)
+param([int]$Stage,[string]$Frames,[int]$Audit=22)
 $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Drawing
-$d=Get-Content "assets/candidates/rom-foreground/stage-$Stage/world-delivery-audit22.json" -Raw|ConvertFrom-Json
+$d=Get-Content "assets/candidates/rom-foreground/stage-$Stage/world-delivery-audit$Audit.json" -Raw|ConvertFrom-Json
 if($d.source -match 'raw'){throw 'Refuse raw assembly'}
 $im=[System.Drawing.Image]::FromFile((Join-Path (Get-Location) $d.source))
-$out="assets/candidates/actors-b/world22-offline-stage$Stage"
+$out="assets/candidates/actors-b/world$Audit-offline-stage$Stage"
 New-Item -ItemType Directory -Force $out|Out-Null
 $refs=$d.offlineViews
 $marked=[System.Drawing.Bitmap]::new(1600,[int][Math]::Ceiling($d.worldRect.h*1600.0/$d.worldRect.w))

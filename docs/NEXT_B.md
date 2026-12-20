@@ -1,3 +1,17 @@
+# 2026-12-15 八关高清版 F1
+
+[交付包 F1](../output/releases/SuperC-HD-8-F1.zip) · [通关录像 F](../output/releases/SuperC-HD-8-F-Playthrough.mp4) · [同帧对照](../output/releases/SuperC-HD-8-F-Compare.png)
+
+修整第一关厂区、直升机边缘和无敌期间的角色显示，降低第二关地板亮度。第四关根据原版图块移除已落下的滚筒并调整激光，第五关侧门跟随原版敌人类型 88 的状态。第六关采用本地 bosses/stage-6/skull-f.png，第七、八关采用 scenes/stage-7-preview-b/hive-f.png，均位于 public/hdpack。第七关补首领战地面，卵墙沿用逐格破坏。玩法与判定未改。
+
+F 录像采用软件渲染重录，见 output/run-hd-b/resultSW.json。早期并发录制有缺层，旧 resultF.json 不作为验收依据。F1 在录像版基础上给部分缓存加入 willReadFrequently 提示，未改绘制内容。交付包八关双人原比例与宽屏入口检查见 assets/candidates/polish-n/checkPackF1。1601 个文件通过校验，录像完整解码，人工抽查未遍历全部帧。录制分段与临时截图已清理。
+
+# 2026-12-15 八关高清版 E2
+
+[八关交付包](../output/releases/SuperC-HD-8-E2.zip) · [同帧对照](../output/releases/SuperC-HD-8-E2-Compare.png) · [完整通关](../output/releases/SuperC-HD-8-E2-Playthrough.mp4)
+
+后四关降低地形高光并修正落脚。检查记录及本地素材路径见 HANDOFF_HD2D_B.md 开头。
+
 # 2026-12-15 八关高清版 D
 
 [八关交付包](../output/releases/SuperC-HD-8-D.zip) · [下塔实机](../output/releases/SuperC-HD-8-D-Tower.mp4) · [完整通关](../output/releases/SuperC-HD-8-D-Playthrough.mp4)

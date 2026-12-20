@@ -1,3 +1,5 @@
+import {tonedPainting} from './TerrainTone';
+import {DECK_END} from './LairMouth';
 type Painting={id:string;farImage:HTMLImageElement};
 
 // The route descends faster than the 224-line plates overlap. Keep one
@@ -5,9 +7,11 @@ type Painting={id:string;farImage:HTMLImageElement};
 export class CliffPass {
  private sky=Object.assign(document.createElement('canvas'),{width:768,height:720});
  private works=document.createElement('canvas');
- constructor(private art:Painting[]){
+ private art:{farImage:HTMLCanvasElement|HTMLImageElement}[];
+ constructor(art:Painting[]){
+  this.art=art.map(({farImage},i)=>({farImage:i>=7&&i<=15?tonedPainting(farImage,5):farImage}));
   const a=this.works;a.width=960;a.height=552;
-  const c=a.getContext('2d')!,im=art[9].farImage;
+  const c=a.getContext('2d')!,im=this.art[9].farImage;
   c.drawImage(im,0,0,im.width,im.height*138/224,0,0,a.width,a.height);
   c.globalCompositeOperation='destination-in';
   c.translate(480,276);c.scale(480,276);
@@ -71,8 +75,19 @@ export class CliffPass {
   strip(15,0,134,98,90,1152,624);
   strip(15,0,134,240,90,1250,624);
   // Carry the same steel deck through the right edge and the arena.
-  for(let left=1490;left<x+249+margin;left+=240)
-   strip(15,0,134,240,90,left,624);
+  strip(15,0,134,DECK_END-1490,90,1490,624);
+  if(x+249+margin>DECK_END){
+   // The freight deck stops at the mouth of the hive.
+   for(let v=641;v<705;v+=24)strip(10,45,78,10,Math.min(24,705-v),DECK_END-11,v,11,Math.min(24,705-v));
+   strip(14,102,132,12,21,DECK_END-12,625,12,16);
+  }
+  // Continue the exposed side down to the lower deck without a second lip.
+  for(const [edge,top,bottom] of [[576,193,257],[672,273,353],[800,369,449],[960,465,529],[1152,545,625]]){
+   for(let v=top;v<bottom;v+=24){
+    const h=Math.min(24,bottom-v);
+    strip(10,45,78,10,h,edge-11,v,11,h);
+   }
+  }
   // Recover the pale deck lips at the same heights as the native steps.
   // Each lip is a single sample so panel seams never cross the walking line.
   for(const [left,top,width] of [[255,177,321],[576,257,96],[672,353,128],[800,449,160],[960,529,192]]){

@@ -7,7 +7,7 @@ const project=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..'),ro
 if(!fs.existsSync(path.join(root,'index.html'))){console.error('缺少构建文件，请先运行 npm run build。');process.exit(1);}
 const arg=process.argv.find(x=>x.startsWith('--port=')),port=arg?Number(arg.slice(7)):5178;
 if(!Number.isInteger(port)||(port!==0&&port<1024)||port>65535)throw Error('Invalid local port');
-const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.nes':'application/octet-stream'};
+const mime={'.ogg':'audio/ogg','.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.nes':'application/octet-stream'};
 const server=http.createServer((req,res)=>{
  if(req.method!=='GET'&&req.method!=='HEAD'){res.writeHead(405);res.end();return;}
  try{

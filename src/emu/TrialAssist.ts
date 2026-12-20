@@ -7,10 +7,10 @@ export class TrialAssist {
   // Original menu init has completed, before game_routine_03 starts level init.
   if(!this.selected&&r[0x18]===3){r[0x50]=this.stage-1;this.selected=true;}
  }
- finish(r:number[],players:1|2):void{
+ finish(r:number[],players:1|2,lives=3):void{
   if(!this.selected||r[0x50]!==this.stage-1)throw Error('试玩选关初始化失败');
   // Native counter stores spare lives; zero still includes the active life.
   // On the rope the first deployment has not yet consumed its reserve.
-  for(let p=0;p<players;p++)r[0x53+p]=this.stage===1&&r[0xa0+p]===6?99:98;
+  for(let p=0;p<players;p++)r[0x53+p]=this.stage===1&&r[0xa0+p]===6?lives:lives-1;
  }
 }

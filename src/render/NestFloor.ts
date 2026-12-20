@@ -1,3 +1,4 @@
+import {terrainTone} from './TerrainTone';
 /** Stage six only. Register the two new floor materials in camera-world
  * coordinates so a change of background plate never resets the texture. */
 export class NestFloor {
@@ -23,7 +24,7 @@ export class NestFloor {
  plate(im:HTMLImageElement,y:number){
   const old=this.cache.get(im);if(old)return old;
   const out=document.createElement('canvas');out.width=im.width;out.height=im.height;
-  const c=out.getContext('2d')!;c.drawImage(im,0,0);
+  const c=out.getContext('2d',{willReadFrequently:true})!;c.drawImage(im,0,0);
   c.scale(im.width/240,im.height/224);c.translate(0,-y);
   if(y<1410){
    // Retain the rib sockets. Fade the old pool into the folded membrane
@@ -64,6 +65,6 @@ export class NestFloor {
    }
    c.strokeStyle='#e2bf97';c.lineWidth=2;c.stroke(road);c.restore();
   }
-  this.cache.set(im,out);return out;
+  terrainTone(out,6);this.cache.set(im,out);return out;
  }
 }

@@ -1,12 +1,13 @@
+import {lightTexture} from './LightShader';
 // A slow layer inside recesses and a faster glint on exposed material.
 // Compute coverage once per painting. The source art stays at full resolution.
-type Surface={deep:Float32Array;rim:Float32Array;phase:Float32Array;light:ImageData};
+type Surface={deep:Float32Array;rim:Float32Array;cos:Float32Array;sin:Float32Array;light:ImageData};
 const surfaces=new WeakMap<HTMLImageElement|HTMLCanvasElement,Surface>();
 const clamp=(x:number)=>Math.min(1,Math.max(0,x));
 
 function analyse(p:Panel,metal:boolean):Surface{
  const canvas=document.createElement('canvas');canvas.width=240;canvas.height=224;
- const c=canvas.getContext('2d')!;c.drawImage(p.farImage,0,0,240,224);
+ const c=canvas.getContext('2d',{willReadFrequently:true})!;c.drawImage(p.farImage,0,0,240,224);
  const light=c.getImageData(0,0,240,224),d=light.data;
  const deep=new Float32Array(240*224),rim=new Float32Array(deep.length),phase=new Float32Array(deep.length);
  for(let i=0;i<deep.length;i++){
@@ -31,31 +32,43 @@ function analyse(p:Panel,metal:boolean):Surface{
    d[j]=blue?54:green?67:255;d[j+1]=blue?147:green?255:64;d[j+2]=blue?255:green?125:48;
   }
  }
- return {deep,rim,phase,light};
+ // The spatial phase never changes. Rotate it once per row at runtime.
+ return {deep,rim,cos:phase.map(Math.cos),sin:phase.map(Math.sin),light};
 }
 
 export class OverheadLight{
+ prepare(p:Panel,stage:2|6){
+  if(!surfaces.has(p.farImage))surfaces.set(p.farImage,analyse(p,stage===2));
+ }
  private buffer?:CanvasRenderingContext2D;
  draw(c:CanvasRenderingContext2D,p:Panel,stage:2|6,x:number,y:number,t:number){
   const metal=stage===2;
   let map=surfaces.get(p.farImage);
   if(!map){map=analyse(p,metal);surfaces.set(p.farImage,map);}
+  const gpu=lightTexture(map,metal,p.rect.y,t);
+  if(gpu){
+   c.save();c.globalCompositeOperation='screen';c.drawImage(gpu,p.rect.x-x,p.rect.y-y);c.restore();
+   return;
+  }
   if(!this.buffer){
    const canvas=document.createElement('canvas');canvas.width=240;canvas.height=224;
    this.buffer=canvas.getContext('2d')!;
   }
-  const {deep,rim,phase,light}=map;
+  const {deep,rim,cos,sin,light}=map;
+  const alpha=light.data;
+  const low=metal?66:92,high=metal?62:104;
   for(let row=0;row<224;row++){
    const v=row+p.rect.y;
    const slow=metal?v*.058+t*2.2:v*.038+t*1.85;
    const fast=metal?v*.046+t*3.9:v*.075+t*3.7;
-   for(let i=row*240;i<(row+1)*240;i++){
-    const a=phase[i];
-    const base=.5+.5*Math.cos(slow+a);
-    const shine=Math.max(0,Math.cos(fast+a));
-    const echo=metal?0:Math.max(0,Math.cos(fast+a-1.65));
-    const specular=shine**8+.46*echo**8;
-    light.data[i*4+3]=(metal?66:92)*deep[i]*base*base+(metal?62:104)*rim[i]*specular;
+   const a=Math.cos(slow),b=Math.sin(slow),d=Math.cos(fast),e=Math.sin(fast);
+   const f=metal?0:Math.cos(fast-1.65),g=metal?0:Math.sin(fast-1.65);
+   for(let i=row*240,end=i+240;i<end;i++){
+    const u=cos[i],v=sin[i];
+    const base=.5+.5*(a*u-b*v);
+    let shine=Math.max(0,d*u-e*v),echo=Math.max(0,f*u-g*v);
+    shine*=shine;shine*=shine;echo*=echo;echo*=echo;
+    alpha[i*4+3]=low*deep[i]*base*base+high*rim[i]*(shine*shine+.46*echo*echo);
    }
   }
   this.buffer.putImageData(light,0,0);

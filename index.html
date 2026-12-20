@@ -2,7 +2,7 @@
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
     <title>超级魂斗罗 · 八关高清版 | SUPER C HD</title>
     <link rel="icon" type="image/png" href="/hdpack/ui/title-logo-v1.png" />
   </head>
@@ -15,27 +15,21 @@
           <h1>SUPER C <span class="sub">超级魂斗罗</span></h1>
         </div>
 
-        <div class="mode-switcher" role="group" aria-label="画质模式">
-          <button class="mode-btn active" data-mode="hd">高清画面</button>
-          <button class="mode-btn" data-mode="split">分屏对比</button>
-          <button class="mode-btn" data-mode="classic">FC 原版</button>
-        </div>
-
         <div class="actions">
-          <label class="icon-btn">选关 <select id="trial-stage" aria-label="选择关卡"><option value="1">第1关</option><option value="2">第2关</option><option value="3">第3关</option><option value="4">第4关</option><option value="5">第5关</option><option value="6">第6关</option><option value="7">第7关</option><option value="8">第8关</option></select></label>
-          <button id="btn-stage-enter" class="icon-btn" disabled>进入所选关</button>
-          <label class="icon-btn">亮度 <input id="scene-brightness" type="range" min="85" max="150" value="100" aria-label="高清画面亮度" style="width:75px" /><output id="scene-brightness-value">100%</output></label>
-          <button id="btn-scenes" class="icon-btn" disabled>新版场景：开</button>
-          <button id="btn-audio" class="icon-btn" title="声音开关">🔊 声音</button>
           <button id="btn-pause" class="icon-btn" title="暂停/继续">⏸ 暂停</button>
-          <button id="btn-reset" class="icon-btn" title="重置游戏">↺ 重置</button>
-          <label class="icon-btn file-btn" title="加载其他 Super C .nes ROM">
-            📂 换ROM
-            <input id="rom-input" type="file" accept=".nes" hidden />
-          </label>
-          <button id="btn-debug" class="icon-btn" title="RAM状态调试">🛠 调试</button>
+          <button class="icon-btn" id="gear">设置</button>
+          <button class="icon-btn" id="game-home">回主菜单</button>
         </div>
       </header>
+      <div hidden>
+          <label hidden class="icon-btn">选关 <select id="trial-stage" aria-label="选择关卡"><option value="1">第1关</option><option value="2">第2关</option><option value="3">第3关</option><option value="4">第4关</option><option value="5">第5关</option><option value="6">第6关</option><option value="7">第7关</option><option value="8">第8关</option></select></label>
+          <label class="icon-btn">亮度 <input id="scene-brightness" type="range" min="85" max="150" value="100" aria-label="高清画面亮度" style="width:75px" /><output id="scene-brightness-value">100%</output></label>
+          <button id="btn-scenes" class="icon-btn" disabled>新版场景：开</button>
+          <button id="btn-music" class="icon-btn" title="切换原版音乐和重制音乐">重制音乐</button>
+          <button id="btn-stage-enter" class="icon-btn" disabled>选择关卡</button>
+          <button id="btn-debug" class="icon-btn" title="RAM状态调试">🛠 调试</button>
+          <input id="rom-input" type="file" accept=".nes" hidden />
+      </div>
 
       <!-- Main Stage Container -->
       <main class="stage-wrapper">
@@ -86,23 +80,6 @@
           <!-- Primary Render Canvas -->
           <canvas id="game-canvas" width="1024" height="960"></canvas>
 
-          <!-- Start / Click-to-Play Overlay -->
-          <div id="start-overlay" class="start-overlay">
-            <div class="overlay-card">
-              <div class="overlay-tag">SUPER C · HD ART REMASTER IN PROGRESS</div>
-              <img class="title-logo" src="/hdpack/ui/title-logo-v1.png" alt="SUPER C 超级魂斗罗" />
-              <p>99命 · 八关自由选择 · 单人／双人<br />原比例／宽屏拉伸 · 环境动态可切换</p>
-              <button id="btn-start-game" class="primary-btn">▶ 单人开始</button>
-              <button id="btn-start-2p" class="primary-btn">▶ 双人合作</button>
-              <div class="key-hints">
-                <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / 方向键：移动</span>
-                <span><kbd>J</kbd> / <kbd>Z</kbd>：射击</span>
-                <span><kbd>K</kbd> / <kbd>X</kbd>：跳跃</span>
-                <span>2P：<kbd>T</kbd><kbd>F</kbd><kbd>G</kbd><kbd>H</kbd> 移动 · <kbd>N</kbd> 射击 · <kbd>M</kbd> 跳跃</span>
-                <span><kbd>Enter</kbd>：原版暂停 / 菜单开始</span>
-              </div>
-            </div>
-          </div>
         </div>
 
         <!-- Collapsible RAM / OAM Debug Panel -->
@@ -117,7 +94,7 @@
 
       <!-- Bottom Control Bar & Touch Pad -->
       <footer class="bottom-bar">
-        <span id="trial-lives">99命 · 八关全开</span>
+        <span id="trial-lives">每人 3 命</span>
         <div class="controls-legend">
           <span><strong>移动</strong> WASD / 方向键</span>
           <span><strong>射击</strong> J / Z</span>
@@ -126,30 +103,104 @@
           <span><strong>选择</strong> Shift</span>
           <span><strong>切换画质</strong> 1 / 2 / 3</span>
         </div>
-        <button id="btn-touch-toggle" class="icon-btn small">📱 触屏手柄</button>
+        <button id="btn-touch-toggle" class="icon-btn small">显示/隐藏触屏按键</button>
       </footer>
       <div id="asset-status" role="status" style="padding:5px 16px;color:#a9b8c9;font-size:12px;text-align:center">正在加载…</div>
 
-      <!-- Virtual Touch Controller (for Android / Mobile) -->
-      <div id="touch-controls" class="touch-controls hidden">
-        <div class="dpad">
-          <button class="t-btn up" data-key="UP">▲</button>
-          <button class="t-btn left" data-key="LEFT">◀</button>
-          <button class="t-btn right" data-key="RIGHT">▶</button>
-          <button class="t-btn down" data-key="DOWN">▼</button>
+      <!-- Touch controls: a floating eight-way pad and two action keys -->
+      <div id="card-load" hidden><span>正在载入场景</span><b><i></i></b></div>
+      <button id="ending-done" hidden>恭喜通关 · 返回主菜单</button>
+<div id="touch-controls" class="touch-controls hidden">
+        <div class="touch-move" id="touch-move"><div class="stick" id="stick">
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <path data-dir="UP" d="M50 9 L61 24 H39Z"/><path data-dir="RIGHT" d="M91 50 L76 61 V39Z"/>
+            <path data-dir="DOWN" d="M50 91 L39 76 H61Z"/><path data-dir="LEFT" d="M9 50 L24 39 V61Z"/>
+          </svg><i id="stick-knob"></i></div></div>
+        <div class="center-btns" id="touch-meta" hidden>
+          <button class="t-btn meta" data-key="SELECT">切换</button>
+          <button class="t-btn meta" data-key="START">确定</button>
         </div>
-        <div class="center-btns">
-          <button class="t-btn meta" data-key="SELECT">SELECT</button>
-          <button class="t-btn meta" data-key="START">START</button>
-        </div>
-        <div class="ab-btns">
-          <button class="t-btn action b-btn" data-key="B">射 B</button>
-          <button class="t-btn action a-btn" data-key="A">跳 A</button>
+        <div class="touch-act" id="touch-act">
+          <div class="t-btn action b-btn" data-key="B" role="button" aria-label="射击">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="11"/><path d="M24 5v11M24 32v11M5 24h11M32 24h11"/></svg><span>射击</span></div>
+          <div class="t-btn action a-btn" data-key="A" role="button" aria-label="跳跃">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 25 24 12l13 13M11 37l13-13 13 13"/></svg><span>跳跃</span></div>
         </div>
       </div>
     </div>
+    <section id="pause-sheet" hidden><div>
+      <h2>游戏暂停</h2>
+      <button id="sheet-resume">继续游戏</button>
+      <button id="sheet-options">设置</button>
+      <button id="sheet-home">回主菜单</button>
+    </div></section>
 
     <script type="module" src="/src/main.ts"></script>
+
+  <div id="loading"><section><strong id="load-label">正在载入游戏</strong><b id="percent">0%</b><progress max="100" value="0"></progress><button hidden id="retry">重试</button></section></div>
+  <div id="start-overlay" class="start-overlay">
+   <section id="picker" hidden><header>剧情模式　 /　 选择关卡</header><div id="cards"></div><footer>方向键选择　 Enter 确认　 Esc 返回　 <button id="cancel-pick">返回</button></footer></section>
+   <section id="fighters" hidden>
+    <header>选择你的战士</header>
+    <div class="fighter-row">
+     <button class="fighter bill" data-who="0"><img alt="" src="/hdpack/ui/fighters/bill.jpg"><canvas width="240" height="240"></canvas><span><strong>比尔</strong><small>BILL RIZER</small></span></button>
+     <button class="fighter lance" data-who="1"><img alt="" src="/hdpack/ui/fighters/lance.jpg"><canvas width="240" height="240"></canvas><span><strong>兰斯</strong><small>LANCE BEAN</small></span></button>
+    </div>
+    <footer><span id="fighter-note">选中即出发 · 两人能力相同</span><button id="cancel-fighter">返回</button></footer>
+   </section>
+   <div class="title-stage">
+    <img src="/hdpack/ui/title-logo-v1.png" alt="SUPER C" class="title-logo">
+    <div class="front-menu">
+     <div id="routes">
+      <button id="return-play" hidden>返回游戏</button>
+      <button id="story">剧情模式</button>
+      <button id="challenge">闯关模式</button>
+      <button id="open-options">设置</button>
+     </div>
+     <div id="launch" hidden>
+      <strong id="mode-title"></strong>
+      <button id="resume-story" hidden>继续剧情</button>
+      <div class="player-row"><button id="btn-start-game" disabled>单人开始</button><button id="btn-start-2p" disabled>双人合作</button></div>
+      <button id="stage-choice">选择关卡</button>
+      <button id="back-title">返回</button>
+     </div>
+     <p id="route-note">正在加载…</p>
+     <small id="pad-info">方向键选择　Enter 确认　Esc 返回</small>
+    </div>
+   </div>
+  </div>
+  <dialog id="options">
+   <header><div><small>OPTIONS</small><h2>设置</h2></div><button id="close-options">返回</button></header>
+   <section id="video-settings">
+    <label>游戏画面<select id="graphics"><option value="hd">高清版</option><option value="classic">FC 原版</option><option value="split">分屏对比</option></select></label>
+    <label>音乐音量<input type="range" id="music-level" value="100"></label>
+    <label>音效音量<input type="range" id="effects-level" value="100"></label>
+    <label>背景音乐<select id="soundtrack"><option value="album">重制音乐</option><option value="native">原版音乐</option></select></label>
+    <div id="fit-slot"></div>
+    <label>金手指 · 初始生命<select id="lives"><option value="3">关（3 命）</option><option value="30">30 命</option><option value="99">99 命</option></select></label>
+    <label>金手指 · 默认散弹枪<select id="spread"><option value="0">关</option><option value="1">开</option></select></label>
+    <label class="touch-only">触屏方向键<select id="pad-follow"><option value="follow">跟随手指</option><option value="fixed">固定位置</option></select></label>
+    <label class="touch-only">射击和跳跃<select id="pad-order"><option value="jump">跳跃在右，射击在左</option><option value="fire">射击在右，跳跃在左</option></select></label>
+    <label class="touch-only">触屏按键大小<input type="range" id="pad-size" min="75" max="130" value="100"></label>
+    <label class="touch-only">触屏按键透明度<input type="range" id="pad-alpha" min="25" max="100" value="70"></label>
+    <label>手柄按键<select id="layout"><option value="normal">A 跳跃 · X / B 射击</option><option value="flip">A 射击 · X / B 跳跃</option></select></label>
+    <label>手柄分配<select id="assignment"><option value="auto">首个 1P · 第二个 2P</option><option value="swap">首个 2P · 第二个 1P</option><option value="off">仅键盘</option></select></label>
+    <label>总音量<input type="range" id="volume" value="100"><output id="volume-label">100%</output></label>
+   </section>
+   <p>金手指仅用于剧情新开局，双人同时生效。开局和复活时配备散弹枪。</p>
+   <section id="bindings">
+    <div><strong>自定义按键</strong><button id="kb1" aria-pressed="true">1P</button><button id="kb2" aria-pressed="false">2P</button><button id="defaults">恢复默认</button></div>
+    <p id="key-note">选择动作后按下新键，重复的按键会自动交换。</p>
+    <div id="key-grid"></div>
+   </section>
+   <section id="more-options">
+     <button id="btn-audio" class="icon-btn" title="声音开关">🔊 声音：开</button>
+     <span id="audio-state">声音状态：未启动</span>
+     <button id="btn-reset" class="icon-btn" title="重置游戏">↺ 重置</button>
+     <button id="home" class="icon-btn">主菜单</button>
+   </section>
+   <footer><span id="devices"></span><button id="fullscreen">切换全屏</button></footer>
+  </dialog>
   </body>
 </html>
 

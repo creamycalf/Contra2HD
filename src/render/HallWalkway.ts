@@ -49,6 +49,8 @@ export class HallWalkway {
   const ram=core.nativeScene.ram;
   if(!ram||!core.nativeBackground)return;
   if(ram[0x61]===2)return 200;
+  const cam=core.nativeScene.scene?.camera;
+  if(cam&&cam.screenY*240+cam.y===200)return 200;
   const band=nativeElevatorBand(ram,core.nativeBackground.rows);
   if(band)return band.originY;
   // When IRQ2 stops, the same deck becomes part of the scrolling map.
@@ -101,6 +103,17 @@ export class HallWalkway {
 
   for(let i=0;i<3;i++){
    const base=256*i;
+   // Recess the equipment between the two load-bearing rails.
+   const steel=c.createLinearGradient(0,78,0,154);
+   steel.addColorStop(0,'#060e13');steel.addColorStop(.52,'#24373c');steel.addColorStop(1,'#090f15');
+   c.fillStyle=steel;c.fillRect(base,78,256,76);
+   for(let u=base;u<base+256;u+=32){
+    c.lineWidth=.7;c.strokeStyle='#04080b';c.strokeRect(u,78,32,76);
+    c.strokeStyle='#435151';c.strokeRect(u+1,79,30,74);
+    for(let v=83;v<150;v+=64){c.fillStyle='#79817a';c.fillRect(u+3,v,1.4,1.4);}
+   }
+   c.fillStyle='#03070f';c.fillRect(base+97,82,134,60);
+   c.strokeStyle='#677066';c.lineWidth=1;c.strokeRect(base+97,82,134,60);
 
    const p=this.plates[i],im=p.farImage;
    const [u,v]=fans[p.id][0];

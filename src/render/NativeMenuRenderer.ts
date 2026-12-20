@@ -22,7 +22,7 @@ export class NativeMenuRenderer {
   this.logo.src='/hdpack/ui/title-logo-v1.png';this.backdrop.src='/hdpack/ui/v2/title-background.png';
   const response=await fetch('/hdpack/scenes/depth/manifest.json');if(!response.ok)throw Error('关卡展示素材不可用');
   const manifest:{planes:{stage:number;image:string}[]}=await response.json();
-  await Promise.all([this.logo.decode(),this.backdrop.decode(),...manifest.planes.map(async p=>{const image=new Image();image.src=p.image;await image.decode();const surface=document.createElement('canvas');surface.width=1024;surface.height=960;this.cover(surface.getContext('2d')!,image,0,0,1024,960);this.environments.set(p.stage,surface);})]);
+  await Promise.all([this.logo.decode(),this.backdrop.decode(),...manifest.planes.map(async p=>{const image=new Image();image.src=p.image;await image.decode();const surface=document.createElement('canvas');surface.width=1440;surface.height=960;this.cover(surface.getContext('2d')!,image,0,0,1440,960);this.environments.set(p.stage,surface);})]);
   // Rasterize scaled images once: browser image-resampling caches must not
   // change a paused frame when the same menu is rendered again.
   this.titleSurface.width=1024;this.titleSurface.height=960;const tc=this.titleSurface.getContext('2d')!;tc.imageSmoothingQuality='high';tc.drawImage(this.backdrop,0,35,1024,1024*this.backdrop.height/this.backdrop.width);
@@ -49,29 +49,50 @@ export class NativeMenuRenderer {
   }
   if(this.composedActive)ctx.drawImage(this.composed,0,0);return this.composedActive;
  }
+ /** A stage card that fills a wide screen instead of sitting in a 4:3 box. */
+ renderWide(ctx:CanvasRenderingContext2D,core:NesCore,width:number,height:number):boolean{
+  const r=core.getRam();
+  if(!this.ready||!core.nativeScene.scene?.supported||r[0x18]!==4||r[0x1f]!==0||![1,6,7].includes(r[0x38]))return false;
+  ctx.save();ctx.scale(height/960,height/960);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
+  ctx.fillStyle='#03080e';ctx.fillRect(0,0,width*960/height,960);
+  this.card(ctx,core,width*960/height);ctx.restore();return true;
+ }
+ /** Laid out on a 960-unit-high page of any width; wide pages use larger type. */
+ private card(ctx:CanvasRenderingContext2D,core:NesCore,vw:number):void{
+  const r=core.getRam(),stage=Math.max(0,Math.min(7,core.nativeScene.scene!.stage)),area=areas[stage],t=core.nativeScene.dmaCount||0;
+  const wide=vw>1100,m=wide?Math.round(vw*.075):66,k=wide?1.4:1,inner=vw-m*2;
+  const image=this.environments.get(stage+1)||this.titleSurface;
+  const zoom=Math.max(vw/image.width,960/image.height),sw=vw/zoom,sh=960/zoom;
+  ctx.drawImage(image,(image.width-sw)/2,(image.height-sh)/2,sw,sh,0,0,vw,960);
+  ctx.save();ctx.scale(vw/1024,1);this.shade(ctx);ctx.restore();
+  ctx.save();ctx.scale(vw/1024,1);this.atmosphere(ctx,t,stage>=5);ctx.restore();
+  const font=(weight:string,size:number,family='sans-serif')=>{ctx.font=weight+' '+Math.round(size)+'px '+family;};
+  ctx.fillStyle=area.color;ctx.textAlign='left';font('600',18*k);ctx.fillText('SUPER C  /  FIELD OPERATIONS',m,wide?84:66);
+  ctx.fillStyle='rgba(225,235,245,.08)';font('800',360*(wide?1.15:1));
+  if(wide){ctx.textAlign='right';ctx.fillText(String(stage+1).padStart(2,'0'),vw-m,470);ctx.textAlign='left';}
+  else ctx.fillText(String(stage+1).padStart(2,'0'),560,425);
+  ctx.fillStyle=area.color;ctx.fillRect(m,wide?428:455,52*k,3*k);font('600',22*k);ctx.fillText(`AREA ${String(stage+1).padStart(2,'0')}   /   ${area.en}`,m,wide?486:502);
+  ctx.fillStyle='#f0f1ed';font('700',76*k);ctx.fillText(r[0x38]===1?area.name:r[0x38]===6?'任务中断':'继续作战',m-6,wide?602:593);
+  font('400',24*k);ctx.fillStyle='#b1bec7';ctx.fillText(r[0x38]===1?area.line:r[0x38]===6?'防线暂时失守。':'重新投入行动，继续突破防线。',m,wide?666:640);
+  if(r[0x38]===7){
+   const gap=25,bw=Math.min(620,(inner-gap)/2);
+   for(let i=0;i<2;i++){const selected=r[0x2c]===i,x=m+i*(bw+gap);ctx.fillStyle=selected?'rgba(219,188,131,.16)':'rgba(4,10,16,.55)';ctx.fillRect(x,699,bw,72);ctx.strokeStyle=selected?'#dabb85':'#3d4a53';ctx.strokeRect(x,699,bw,72);ctx.fillStyle=selected?'#f1d29b':'#b1bec7';font('600',26*(wide?1.2:1));ctx.fillText(i?'结束行动  /  END':'继续  /  CONTINUE',x+24,745);}
+  }else{
+   const step=inner/8;
+   for(let i=0;i<8;i++){ctx.fillStyle=i<=stage?area.color:'rgba(187,202,215,.2)';ctx.fillRect(m+i*step,wide?728:716,step-16,wide?4:3);}
+  }
+  ctx.strokeStyle='rgba(190,210,225,.18)';ctx.beginPath();ctx.moveTo(m,wide?792:805);ctx.lineTo(vw-m,wide?792:805);ctx.stroke();
+  font('400',19*(wide?1.5:1),'monospace');ctx.fillStyle='#a5b4be';ctx.fillText('HI  '+this.score(r,0x7e0),m,wide?842:852);
+  // $20 holds the player count minus one: no second line in a solo game.
+  for(let p=0;p<=(r[0x20]?1:0);p++){ctx.fillStyle=p?'#d59e94':'#9fc9de';ctx.fillText(`${p+1}P  ${this.score(r,0x7e3+p*3)}  /  REST ${r[0x53+p].toString().padStart(2,'0')}`,m+p*inner/2,wide?892:902);}
+ }
  private paint(ctx:CanvasRenderingContext2D,core:NesCore,width:number,height:number):boolean{
   const s=core.nativeScene.scene,r=core.getRam();
   const intro=r[0x18]===0&&r[0x19]===1,title=r[0x18]===0&&[2,3].includes(r[0x19]),card=r[0x18]===4&&r[0x1f]===0&&[1,6,7].includes(r[0x38]);
   if(!this.ready||!s?.supported||(!intro&&!title&&!card))return false;
-  const stage=Math.max(0,Math.min(7,s.stage)),area=areas[stage],t=core.nativeScene.dmaCount||0;
+  const t=core.nativeScene.dmaCount||0;
   ctx.save();ctx.scale(width/1024,height/960);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.fillStyle='#03080e';ctx.fillRect(0,0,1024,960);
-  if(card){
-   const image=this.environments.get(stage+1)||this.titleSurface;ctx.drawImage(image,0,0);this.shade(ctx);this.atmosphere(ctx,t,stage>=5);
-   ctx.fillStyle=area.color;ctx.textAlign='left';ctx.font='600 18px sans-serif';ctx.fillText('SUPER C  /  FIELD OPERATIONS',64,66);
-   ctx.fillStyle='rgba(225,235,245,.08)';ctx.font='800 360px sans-serif';ctx.fillText(String(stage+1).padStart(2,'0'),560,425);
-   ctx.fillStyle=area.color;ctx.fillRect(66,455,52,3);ctx.font='600 22px sans-serif';ctx.fillText(`AREA ${String(stage+1).padStart(2,'0')}   /   ${area.en}`,66,502);
-   ctx.fillStyle='#f0f1ed';ctx.font='700 76px sans-serif';ctx.fillText(r[0x38]===1?area.name:r[0x38]===6?'任务中断':'继续作战',60,593);
-   ctx.font='24px sans-serif';ctx.fillStyle='#b1bec7';ctx.fillText(r[0x38]===1?area.line:r[0x38]===6?'防线暂时失守。':'重新投入行动，继续突破防线。',66,640);
-   if(r[0x38]===7){
-    for(let i=0;i<2;i++){const selected=r[0x2c]===i;ctx.fillStyle=selected?'rgba(219,188,131,.16)':'rgba(4,10,16,.55)';ctx.fillRect(66+i*455,699,430,72);ctx.strokeStyle=selected?'#dabb85':'#3d4a53';ctx.strokeRect(66+i*455,699,430,72);ctx.fillStyle=selected?'#f1d29b':'#b1bec7';ctx.font='600 26px sans-serif';ctx.fillText(i?'结束行动  /  END':'继续  /  CONTINUE',90+i*455,744);}
-   }else{
-    for(let i=0;i<8;i++){ctx.fillStyle=i<=stage?area.color:'rgba(187,202,215,.2)';ctx.fillRect(66+i*112,716,96,3);}
-   }
-   ctx.strokeStyle='rgba(190,210,225,.18)';ctx.beginPath();ctx.moveTo(66,805);ctx.lineTo(958,805);ctx.stroke();
-   ctx.font='19px monospace';ctx.fillStyle='#a5b4be';ctx.fillText('HI  '+this.score(r,0x7e0),66,852);
-   for(let p=0;p<2;p++){ctx.fillStyle=p?'#d59e94':'#9fc9de';ctx.fillText(`${p+1}P  ${this.score(r,0x7e3+p*3)}  /  REST ${r[0x53+p].toString().padStart(2,'0')}`,66+p*455,902);}
-   ctx.restore();return true;
-  }
+  if(card){this.card(ctx,core,1024);ctx.restore();return true;}
   // Preserve the wide authored composition so both commandos remain visible.
   ctx.drawImage(this.titleSurface,0,0);this.shade(ctx);this.atmosphere(ctx,t,false);
   ctx.textAlign='center';ctx.fillStyle='#b3c2cb';ctx.font='600 17px sans-serif';ctx.fillText('THE WAR RETURNS',512,83);

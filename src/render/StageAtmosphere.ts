@@ -1,3 +1,4 @@
+import {ArtWindow} from './ArtWindow';
 import {stormSky} from './StageStorm';
 type SceneCrop={id:string;rect:{x:number;y:number;w:number;h:number};nearImage:HTMLImageElement;farImage:HTMLImageElement};
 type Brush=CanvasRenderingContext2D;
@@ -158,7 +159,7 @@ export class StageAtmosphere {
  }
  private city?:HTMLImageElement;
  private plate?:Brush;
- private shields:{x:number;y:number;w:number;h:number;mask:HTMLCanvasElement}[]=[];
+ private shields:{x:number;y:number;w:number;h:number;mask:HTMLCanvasElement|ImageBitmap}[]=[];
  async loadFactory(tiles:{rect:SceneCrop['rect'];image:HTMLImageElement|HTMLCanvasElement}[],pieces:SceneCrop[]){
   const city=new Image();city.src='/hdpack/scenes/stage13-depth/moon-city.png';
   try{await city.decode();}catch{console.warn('工业远景不可用，保留原图');return;}
@@ -178,7 +179,13 @@ export class StageAtmosphere {
    c.fillRect(38-r.x,911-r.y,192,31);
    c.fillRect(854-r.x,907-r.y,192,36);
    c.clearRect(655-r.x,650-r.y,97,68);
-   this.shields.push({...r,mask});
+   // Old bullet streaks in the window matte otherwise punch a second
+   // dashed line through the moving sky after the plate is repaired.
+   for(const [left,right,y] of [[2349,2364,479],[2385,2413,479],[2435,2459,479],[2479,2508,479],[2528,2554,479],
+    [2832,2845,375],[2865,2897,375],[2917,2942,375],[2962,2991,375],[3012,3060,375]]){
+    for(const line of [y,y+8])c.clearRect(left-r.x,line-2-r.y,right-left,4);
+   }
+   this.shields.push({...r,mask:await createImageBitmap(mask).catch(()=>mask)});
   }
   const a=document.createElement('canvas');a.width=768;a.height=720;
   this.plate=a.getContext('2d')!;this.plate.scale(3,3);this.city=city;
@@ -327,14 +334,14 @@ export class StageAtmosphere {
   c.save();c.fillStyle='#a6e5fc';
   for(let i=0;i<42;i++){
    const u=wrap(t*(.39+i%5*.04)+i*.618,1);
-   c.globalAlpha=.24*Math.sin(Math.PI*u);
-   c.fillRect(fx+q.x*2*u+(i%7-3)*(.73+u*.5)+u*2,fy+u*u*76,.22+(i%3)*.08,1+u*5);
+   c.globalAlpha=.52*Math.sin(Math.PI*u);
+   c.fillRect(fx+q.x*2*u+(i%7-3)*(.73+u*.5)+u*2,fy+u*u*76,.42+(i%3)*.13,2+u*7);
   }
   for(let i=0;i<3;i++){c.globalAlpha=.12;c.drawImage(this.vapor(),fx-26+7*Math.sin(t+i*2),fy+72+i*3,54,12);}
   c.restore();
  }
  private gorge?:HTMLImageElement;
- private woodland=new Map<string,HTMLCanvasElement>();
+ private woodland=new Map<string,HTMLCanvasElement|ImageBitmap>();
  async loadGorge(pieces:SceneCrop[]){
   const image=new Image();image.src='/hdpack/scenes/stage13-depth/karst.png';
   try{await image.decode();}catch{return;}
@@ -343,13 +350,13 @@ export class StageAtmosphere {
   for(const p of pieces){
    if(p.rect.x>3360)continue;
    const a=document.createElement('canvas');a.width=1200;a.height=720;
-   const c=a.getContext('2d')!;c.drawImage(p.farImage,0,0);
+   const c=a.getContext('2d',{willReadFrequently:true})!;c.drawImage(p.farImage,0,0);
    const im=c.getImageData(0,0,a.width,a.height),d=im.data;
    for(let i=0;i<d.length;i+=4){
     const y=Math.floor(i/4800)/5;
     d[i+3]=255*Math.max(clamp((y-99)/37),clamp((d[i]-d[i+2]+13)/14),clamp((d[i+1]-d[i+2]+2)/12));
    }
-   c.putImageData(im,0,0);this.woodland.set(p.id,a);
+   c.putImageData(im,0,0);this.woodland.set(p.id,await createImageBitmap(a).catch(()=>a));await new Promise<void>(resolve=>setTimeout(resolve,0));
   }
  }
  // The outlet is at (662,99.5) in the 780 x 260 karst painting.
@@ -464,7 +471,7 @@ export class StageAtmosphere {
     // Extract the highest leaves from each transparent crown sheet. The
     // feathered base stays inside foliage and the trunk is never sampled.
     const strip=document.createElement('canvas');strip.width=240;strip.height=40;
-    const scan=strip.getContext('2d')!;
+    const scan=strip.getContext('2d',{willReadFrequently:true})!;
     scan.drawImage(image,0,0,240,224);
     const alpha=scan.getImageData(0,0,240,40).data;
     for(let x=16;x<224;x+=26){
@@ -495,7 +502,7 @@ export class StageAtmosphere {
   // Fixed crown silhouettes and rigid front fronds share the very same pass
   // for tree-shooter occlusion. No shear or moving strip boundaries.
   for(const p of pieces)if(p.rect.y===8&&p.rect.x<cx+248&&p.rect.x+240>cx+8)
-   c.drawImage(this.foliage.get(p.id)??p.nearImage,p.rect.x-cx,8-cy,240,224);
+   c.drawImage(this.art.get<CanvasImageSource>(this.foliage.get(p.id)??p.nearImage),p.rect.x-cx,8-cy,240,224);
   for(const a of this.peaks){
    if(a.x<cx-20||a.x>cx+276)continue;
    c.save();c.translate(a.x-cx,a.y-cy);
@@ -519,11 +526,17 @@ export class StageAtmosphere {
  }
  // Paint after the soil and falling pieces. Native grass CHR starts one row
  // above the boot line. No blades are emitted over a missing block.
+ private blades?:{key:string;paths:Path2D[]};
+ /** Phones rebuild the swaying blades at 30 Hz; they stay fixed to the world
+  * and scroll with every frame. */
+ private readonly bladeStep=typeof location!=='undefined'&&new URLSearchParams(location.search).has('mobile')?2:1;
  grass(c:Brush,t:number,cx:number,cy:number,blocks:{piece:{x:number;width:number};top:number;hidden?:boolean}[]){
   if(cy>2)return;
   c.save();c.translate(-cx,-cy);
-  const paths=[new Path2D(),new Path2D(),new Path2D(),new Path2D()];
-  for(let i=Math.floor(cx/4);i*4<cx+260;i++){
+  const first=Math.floor(cx/16)*4,key=[Math.floor(t*60/this.bladeStep+.01),first,...blocks.map(b=>b.hidden?'h':b.top)].join();
+  const known=this.bladeStep>1&&this.blades?.key===key?this.blades.paths:undefined;
+  const paths=known??[new Path2D(),new Path2D(),new Path2D(),new Path2D()];
+  if(!known)for(let i=this.bladeStep>1?first:Math.floor(cx/4);i*4<(this.bladeStep>1?first*4+276:cx+260);i++){
    const x=i*4+Math.sin(i*12.2);
    const cliff=x>=3870&&x<4840;
    const bank=x>1800&&x<2940;
@@ -543,6 +556,7 @@ export class StageAtmosphere {
     }
    }
   }
+  if(this.bladeStep>1)this.blades={key,paths};
   c.globalAlpha=.69;
   paths.forEach((p,i)=>{c.fillStyle=(cx>3600?['#374510','#738721','#abc43b','#596f16']:['#193810','#40621b','#69872c','#2b531a'])[i];c.fill(p);});
   c.restore();
@@ -552,7 +566,7 @@ export class StageAtmosphere {
   const alpha=c.globalAlpha;
   for(let i=0;i<7;i++){
    const x=wrap(i*109+t*(7+i%3*5)-cx*.35,560)-159;
-   c.globalAlpha=alpha*(.12+.08*Math.sin(t*.71+i));
+   c.globalAlpha=alpha*(.21+.12*Math.sin(t*.71+i));
    c.drawImage(this.vapor(),x,67+14*i+6*Math.sin(t*.72+i*9),151,20+i*2);
   }
   c.globalAlpha=alpha*.86;c.strokeStyle='#071a27';c.lineWidth=.77;
@@ -630,9 +644,11 @@ export class StageAtmosphere {
   }
   c.restore();
  }
+ readonly art=new ArtWindow();
  jungle(c:Brush,t:number,cx:number,cy:number,pieces:SceneCrop[]){
   if(cy>2)return;
   const amount=this.valleyWeight(cx);
+  this.art.track(pieces.map(p=>({rect:p.rect,images:[p.farImage,p.nearImage,this.foliage.get(p.id)??p.nearImage]})),cx,cy);
   const visible=pieces.filter(p=>p.rect.y===8&&p.rect.x<cx+252&&p.rect.x+240>cx+4);
   if(amount){
    c.save();c.globalAlpha=amount;this.mountain(c,t,cx,cy);c.restore();
@@ -654,7 +670,7 @@ export class StageAtmosphere {
     const x=p.rect.x-cx,next=pieces.find(q=>q.rect.y===8&&q.rect.x>p.rect.x);
     const end=next?Math.min(240,next.rect.x-p.rect.x+16):240;
     const start=p.id==='screen-000'?0:16;
-    c.drawImage(p.nearImage,start*5,0,(end-start)*5,1120,x+start,8-cy,end-start,224);
+    c.drawImage(this.art.get(p.nearImage),start*5,0,(end-start)*5,1120,x+start,8-cy,end-start,224);
    }
    c.restore();
   }
@@ -662,7 +678,7 @@ export class StageAtmosphere {
    // Separate canopy at its trunk line. Both overlapping source crops receive
    // the same transform, so branches remain continuous as the camera scrolls.
    c.save();c.beginPath();c.rect(8,8,240,88);c.clip();
-   for(const p of visible)c.drawImage(p.farImage,p.rect.x-cx,8-cy,240,224);
+   for(const p of visible)c.drawImage(this.art.get(p.farImage),p.rect.x-cx,8-cy,240,224);
    c.restore();this.forest(c,t,cx,cy,visible);c.save();
    this.canopy(c,t,cx,cy,visible);
    c.restore();

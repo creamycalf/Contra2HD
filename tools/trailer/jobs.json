@@ -1,0 +1,6 @@
+[{"name":"intro","from":480,"to":930,"native":true},{"name":"intro_s","from":480,"to":740,"song":true,"mute":true},
+{"name":"c1","from":1440,"to":1590,"native":true},{"name":"c3","from":24540,"to":24690,"native":true},{"name":"c7","from":74040,"to":74190,"native":true},{"name":"c8","from":87230,"to":87380,"native":true},
+{"name":"d1","from":8950,"to":9080},{"name":"d3","from":27960,"to":28090},{"name":"d5","from":52640,"to":52770},{"name":"d8","from":82420,"to":82550},
+{"name":"r1","from":2030,"to":2110},{"name":"r2","from":14980,"to":15060},{"name":"r3","from":23080,"to":23160},{"name":"r4","from":34180,"to":34260},{"name":"r5","from":47720,"to":47800},{"name":"r6","from":57240,"to":57320},{"name":"r7","from":62760,"to":62840},{"name":"r8","from":78880,"to":78960},
+{"name":"b1","from":11500,"to":11640},{"name":"b2","from":20340,"to":20430},{"name":"b3","from":29640,"to":29730},{"name":"b4","from":43560,"to":43650},{"name":"b5","from":54180,"to":54270},{"name":"b6","from":60900,"to":60990},{"name":"b7","from":74400,"to":74490},{"name":"w8","from":86020,"to":86310},{"name":"b8","from":87520,"to":87660},
+{"name":"x1","from":50800,"to":50990},{"name":"x2","from":16950,"to":17130}]

@@ -4,15 +4,25 @@ export interface BossPattern {columns:number;rows:number;signatures:string[]}
 export interface BossRegion {x:number;y:number;width:number;height:number;kind:string;slot?:number}
 export interface BossPlacement {x:number;y:number;matches:number}
 const occupied=(s:string)=>/[123]/.test(s)&&new Set(s).size>1;
-/** Locate a complete background boss by native CHR geometry. No palette/RGB
- * inference and no assumptions about its AI's next animation frame. */
-export function locateNativeBoss(observer:NativeBackgroundObserver,pattern:BossPattern,ignored:BossRegion[],minimumMatches=16,unique=false):BossPlacement|null {
+// Patterns and their moving regions come from the shipped packs and never
+// change, so each lookup is built once instead of on every displayed frame.
+const lookups=new WeakMap<string[],Map<string,Map<string,number[]>>>();
+function lookup(pattern:BossPattern,ignored:BossRegion[]):Map<string,number[]>{
+ const id=pattern.columns+'|'+ignored.map(r=>[r.x,r.y,r.width,r.height].join()).join('|');
+ let known=lookups.get(pattern.signatures);if(!known)lookups.set(pattern.signatures,known=new Map());
+ const ready=known.get(id);if(ready)return ready;
  const indices=new Map<string,number[]>();
  for(let i=0;i<pattern.signatures.length;i++){
   const x=i%pattern.columns*8,y=Math.floor(i/pattern.columns)*8,s=pattern.signatures[i];
   if(!occupied(s)||ignored.some(r=>x>=r.x&&x<r.x+r.width&&y>=r.y&&y<r.y+r.height))continue;
   const list=indices.get(s)||[];list.push(i);indices.set(s,list);
  }
+ known.set(id,indices);return indices;
+}
+/** Locate a complete background boss by native CHR geometry. No palette/RGB
+ * inference and no assumptions about its AI's next animation frame. */
+export function locateNativeBoss(observer:NativeBackgroundObserver,pattern:BossPattern,ignored:BossRegion[],minimumMatches=16,unique=false):BossPlacement|null {
+ const indices=lookup(pattern,ignored);
  const votes=new Map<string,BossPlacement>();
  for(const row of observer.rows){if(!row||row.fineY!==0)continue;
   for(let col=0;col<row.tiles.length;col++){

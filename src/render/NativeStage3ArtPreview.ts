@@ -1,7 +1,13 @@
+import {loadArtImage} from './loadArtImage';
+import {ChuteRelief} from './ChuteRelief';
 import {NestFloor} from './NestFloor';
 import {OverheadLight,overheadCuts} from './OverheadLight';
 import { HallWalkway } from './HallWalkway';
 import { SideDepth } from './SideDepth';
+import { BaseGate } from './BaseGate';
+import { CoreWall } from './CoreWall';
+import { LairMouth } from './LairMouth';
+import { drawBlast, drawPlume, rehearse } from './Blast';
 import { CliffPass } from './CliffPass';
 import { SideAtmosphere } from './SideAtmosphere';
 import {restoreFactoryJoins} from './FactoryJoins';
@@ -38,11 +44,14 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  public occlusionEnabled=true;
  public enemyLightingEnabled=true;
  public occlusionDiagnostics:{slot:number;type:number;code:number;hiddenPixels:number;waterPixels:number}[]=[];
+ private readonly gradeLut=new Float64Array(768);
  private gradeCache=new WeakMap<HTMLCanvasElement,Map<string,HTMLCanvasElement>>();
  private waterMasks=new Map<string,Uint8ClampedArray>();
  private nightLighting=false;
  private pass?:CliffPass;
  private walkway?:HallWalkway;
+ private gate?:BaseGate;
+ private hatchLift=[0,0];private hatchClock=-1;
  private sideDepth?:SideDepth;
  private side?:SideAtmosphere;
  private stage1Material=false;
@@ -63,8 +72,13 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
  private spritePixels:ImageData;
  private flowCanvas=document.createElement('canvas');
  private clipKey='';
+ private spans=new Map<number,Array<[Piece,number,number]>>();
  private pieceClips=new Map<Piece,Path2D>();
- private atlas:{rect:Rect;image:HTMLImageElement|HTMLCanvasElement}[]=[];
+ private atlas:{rect:Rect;image:HTMLImageElement|HTMLCanvasElement|ImageBitmap}[]=[];
+ disposeAtlas(){
+  for(const t of this.atlas)if(t.image instanceof ImageBitmap)t.image.close();
+  this.atlas=[];
+ }
  private wideUnderlay:HTMLImageElement|null=null;
  constructor(public readonly stage=3){super();this.spriteCanvas.width=256;this.spriteCanvas.height=240;this.spritePixels=this.spriteCanvas.getContext('2d')!.createImageData(256,240);}
  // Warm the midtones under the factory lights, preserving recesses and highlights.
@@ -80,18 +94,18 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   }
   c.putImageData(pixels,0,0);return sheet;
  }
- async ensureReady():Promise<void>{
+ async ensureReady(report?:(fraction:number)=>void):Promise<void>{
   if(this.loading)return this.loading;
   this.loading=(async()=>{
    const response=await fetch(`/hdpack/scenes/stage-${this.stage}-preview-b/manifest.json`);
-   if(!response.ok)throw Error('第3关预览清单加载失败');
+   if(!response.ok)throw Error('第'+this.stage+'关场景清单加载失败');
    const manifest=await response.json();
    this.nightLighting=this.stage===3&&manifest.artDirection==='stage3-night-reference';
    this.stage1Material=this.stage===1&&manifest.artDirection==='stage1-original-material';
    if(this.stage1Material){const im=new Image();im.src='/hdpack/scenes/stage13-depth/wall-steel.png';try{await im.decode();}catch{im.src='/hdpack/props/stage1-wall-cannon/raised.png';await im.decode();}this.wallCannon=this.enamel(im);}
-   if(this.stage1Material&&manifest.bossArena?.far){const im=new Image();im.src=manifest.bossArena.far;await im.decode();this.stage1BossFar=im;}
-   if(manifest.wideUnderlay){const image=new Image();image.src=manifest.wideUnderlay;await image.decode();this.wideUnderlay=image;}
-   this.atlas=await Promise.all((manifest.seamAtlas?.tiles||[]).map(async(t:{rect:Rect;image:string})=>{const image=new Image();image.src=t.image;await image.decode();return{rect:t.rect,image};}));
+   if(this.stage1Material&&manifest.bossArena?.far){const im=await loadArtImage(manifest.bossArena.far);this.stage1BossFar=im;}
+   if(manifest.wideUnderlay){const image=await loadArtImage(manifest.wideUnderlay);this.wideUnderlay=image;}
+   const atlas:{rect:Rect;image:HTMLImageElement|HTMLCanvasElement}[]=await Promise.all((manifest.seamAtlas?.tiles||[]).map(async(t:{rect:Rect;image:string})=>{const image=await loadArtImage(t.image);return{rect:t.rect,image};}));
    if(!this.allowUnreviewedForAudit&&manifest.audit!==17&&manifest.styleReview?.status!=='passed')throw Error('本关画稿尚未通过整关风格检查，继续使用旧图');
    if(manifest.audit===17&&manifest.trialReview?.status==='rejected')throw Error('本关试玩审看未通过，继续使用旧图');
    if(manifest.parallaxRatio!==0||manifest.maxParallaxNativePixels!==0)throw Error('隐藏区域尚未补画，当前预览必须使用零视差');
@@ -100,18 +114,18 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    // Limit image decoding concurrency and keep every source below 4096 pixels.
    for(let i=0;i<manifest.screens.length;i+=3){
     const batch=await Promise.all(manifest.screens.slice(i,i+3).map(async(p:Piece)=>{
-     const farImage=new Image(),nearImage=new Image();farImage.src=p.far;nearImage.src=p.near;
-     await Promise.all([farImage.decode(),nearImage.decode()]);
+     const [farImage,nearImage]=await Promise.all([loadArtImage(p.far),loadArtImage(p.near)]);
      if(Math.max(farImage.width,farImage.height,nearImage.width,nearImage.height)>4096)throw Error('预览贴图超过4096');
      const sample=document.createElement('canvas');sample.width=16;sample.height=16;
      const sc=sample.getContext('2d',{willReadFrequently:true})!;sc.drawImage(farImage,0,0,16,16);
      const rgba=sc.getImageData(0,0,16,16).data,rgb=[0,0,0];let left=0,right=0;
      for(let i=0;i<256;i++){for(let c=0;c<3;c++)rgb[c]+=rgba[i*4+c]/256;const v=rgba[i*4]+rgba[i*4+1]+rgba[i*4+2];if(i%16<8)left+=v;else right+=v;}
-     if(p.demo){const d=p.demo;d.farImage=new Image();d.nearImage=new Image();d.foliageImage=new Image();d.waterImage=new Image();d.farImage.src=d.fixedFar;d.nearImage.src=d.fixedNear;d.foliageImage.src=d.foliage;d.waterImage.src=d.water;await Promise.all([d.farImage.decode(),d.nearImage.decode(),d.foliageImage.decode(),d.waterImage.decode()]);}
+     if(p.demo){const d=p.demo;[d.farImage,d.nearImage,d.foliageImage,d.waterImage]=await Promise.all([d.fixedFar,d.fixedNear,d.foliage,d.water].map(loadArtImage));}
      return {...p,farImage,nearImage,ambient:{rgb,lightX:left>=right?-1:1,luma:rgb.reduce((a,b)=>a+b,0)/3}};
-    }));this.pieces.push(...batch);
+    }));this.pieces.push(...batch);report?.(.58*this.pieces.length/manifest.screens.length);
 
    }
+   if(this.stage===7){this.chute=new ChuteRelief();await this.chute.load();}
    if(this.stage===6){const floor=new NestFloor();await floor.load();this.nestFloor=floor;}
    if(this.stage===2||this.stage===6)this.cuts=overheadCuts(this.pieces);
    // Authored once from ROM water tiles, not classified by colour each frame.
@@ -125,23 +139,81 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
     if(this.nightLighting&&manifest.maskEncoding==='luminance')for(let i=0;i<pixels.length;i+=4)pixels[i+3]=pixels[i];
     this.waterMasks.set(p.id,pixels);this.atmosphere.addWater(p,pixels);URL.revokeObjectURL(image.src);
    }
-   if(this.nightLighting){await Promise.all([this.atmosphere.loadValley(),this.atmosphere.loadGorge(this.pieces),this.atmosphere.loadCrowns(this.pieces),this.ruptureDebris.load()]);this.quakePieces=(await(await fetch('/hdpack/scenes/world/jungle-quake.json')).json()).pieces;const load=async(name:string)=>{const im=new Image();im.src='/hdpack/scenes/stage-3-night-reference/'+name+'.png';await im.decode();return im;};[this.fractureEdge,this.soil,this.chunkNarrow,this.chunkWide]=await Promise.all([load('fractured-rock-edge'),load('coherent-grass-earth'),load('quake-chunk-32'),load('quake-chunk-64')]);}
+   if(this.nightLighting){await Promise.all([this.atmosphere.loadValley(),this.atmosphere.loadGorge(this.pieces),this.atmosphere.loadCrowns(this.pieces),this.ruptureDebris.load()]);this.quakePieces=(await(await fetch('/hdpack/scenes/world/jungle-quake.json')).json()).pieces;const load=async(name:string)=>{const im=await loadArtImage('/hdpack/scenes/stage-3-night-reference/'+name+'.png');return im;};[this.fractureEdge,this.soil,this.chunkNarrow,this.chunkWide]=await Promise.all([load('fractured-rock-edge'),load('coherent-grass-earth'),load('quake-chunk-32'),load('quake-chunk-64')]);}
    if(this.stage1Material){
-    try{await restoreFactoryJoins(this.atlas);}catch{console.warn('厂区接缝画稿不可用，保留原图集');}
-    await this.atmosphere.loadFactory(this.atlas,this.pieces);
+    try{await restoreFactoryJoins(atlas);}catch{console.warn('厂区接缝画稿不可用，保留原图集');}
+    await this.atmosphere.loadFactory(atlas,this.pieces);
+   }
+   this.atlas=atlas;
+   // Freeze only the active desktop atlas, after all seam repairs. Avoid
+   // pinning hundreds of MB of full-resolution bitmaps in Android WebView.
+   if(!new URLSearchParams(location.search).has('mobile')&&typeof createImageBitmap==='function'){
+    for(const t of this.atlas){
+     try{t.image=await createImageBitmap(t.image)}catch{ /* Keep the original drawing source. */ }
+    }
    }
    if([4,5,7,8].includes(this.stage)){
     const hall=new SideDepth(this.stage);
-    try{await hall.load();this.sideDepth=hall;}catch{console.warn('独立图层不可用，保留原画');}
+    try{await hall.load();if(this.stage===5)hall.prepareRock(this.pieces[6].farImage);this.sideDepth=hall;}catch{console.warn('独立图层不可用，保留原画');}
    }
+   if(this.stage===4)for(const p of this.pieces){
+    // Three platform caps were painted short of their original footing.
+    // Slide the painted end out and refill the plain span behind it.
+    const caps=({'screen-016':[[120.2,112.8,33,16.4],[184,187.5,33,16.4]],'screen-017':[[184.2,181.2,193,16]]} as Record<string,number[][]>)[p.id];
+    if(!caps)continue;
+    const im=p.nearImage,a=document.createElement('canvas');a.width=im.width;a.height=im.height;
+    const c=a.getContext('2d')!,k=im.width/240;c.drawImage(im,0,0);c.scale(k,k);
+    for(const [edge,painted,y,h] of caps){
+     const dir=edge>painted?1:-1,gap=Math.abs(edge-painted),w=gap+6;
+     // [inner..painted] moves by the gap; the joint is far from any panel seam.
+     const from=dir>0?painted-w:painted,to=dir>0?edge-w:edge;
+     c.clearRect(dir>0?painted:edge,y,gap,h);
+     c.drawImage(im,from*k,y*k,w*k,h*k,to,y,w,h);
+    }
+    (p as {nearImage:CanvasImageSource}).nearImage=a;
+   }
+   if(this.stage===4&&this.sideDepth)for(const p of this.pieces)
+    if(['screen-007'].includes(p.id))(p as {nearImage:CanvasImageSource}).nearImage=this.sideDepth.withoutGuns(p.nearImage,p.rect.y);
+   if(this.stage===2){this.gate=new BaseGate(this.pieces);this.gate.prepare(this.actorWidthScale);}
+   if(this.stage===8&&this.pieces[20]?.id==='screen-020'){this.coreWall=new CoreWall(this.pieces[20].farImage,this.actorWidthScale);const wall=this.coreWall;rehearse(c=>wall.prepare(c));}
+   if(this.stage===5)try{const lair=new LairMouth();await lair.load();this.lair=lair;rehearse(c=>{for(const x of [1440,1504]){lair.behind(c,x,424);lair.front(c,x,424);}});}catch{console.warn('洞口素材不可用');}
+   if(this.stage===5)rehearse(c=>{for(const lift of [0,.4,1])this.containerDoor(c,100,80,lift,0);});
    if(this.stage===4&&this.sideDepth&&this.pieces[4]?.id==='screen-004')this.walkway=new HallWalkway(this.pieces);
    if(this.stage===5&&this.pieces[19]?.id==='screen-019')this.pass=new CliffPass(this.pieces);
    if([4,5,7,8].includes(this.stage))this.side=new SideAtmosphere(this.stage);
-   this.ready=true;
+   // Prepare only this stage. A cached plate uses exactly the same world
+   // coordinates and input images as paint(), including the floor light map.
+   report?.(.72);
+   if(this.stage===7&&this.sideDepth)this.sideDepth.prepareLedges(this.pieces[14].farImage);
+   if([2,4,5,6,8].includes(this.stage)){
+    for(const [index,p] of this.pieces.entries()){
+     if(!p.fallbackReason){
+      if(this.stage===2||this.stage===6){
+       const farImage=this.nestFloor?.plate(p.farImage,p.rect.y)??p.farImage;
+       this.overhead.prepare({rect:p.rect,farImage},this.stage);
+      }else if(!(this.stage===4&&index<4)&&!(this.stage===5&&this.pass&&index>=8)&&
+        !(this.stage===8&&p.rect.x+p.rect.w<=2304)){
+       this.sideDepth?.plate(p.farImage,p.id,p.rect.x,p.rect.y);
+      }
+     }
+     report?.(.72+.27*(index+1)/this.pieces.length);
+     await new Promise<void>(resolve=>setTimeout(resolve,0));
+    }
+   }
+   if(this.stage===1)for(const left of [120,24])rehearse(c=>{c.translate(left,140);c.scale(this.actorWidthScale,1);for(let t=0;t<90;t++){drawBlast(c,t,52,17);if(t%3===0)drawBlast(c,t,36,63,.5);}for(let t=0;t<81;t+=9)drawPlume(c,t,15);});
+    this.ready=true;report?.(1);
   })().catch(error=>{this.error=String(error);this.loading=null;throw error;});return this.loading;
  }
  private cliffLocked(core:NesCore){
   return this.stage===5&&(core.nativeScene.ram[0x27]===11||core.nativeScene.scene?.levelRoutine===4);
+ }
+ private leavingCliff(core:NesCore){
+  const x=this.camera.x;return core.nativeScene.scene?.levelRoutine===4&&core.nativeScene.ram[0x27]!==11&&x>=1280&&x<=1504;
+ }
+ /** Scenery in front of the players. The context uses native units. */
+ drawForeground(ctx:CanvasRenderingContext2D,core:NesCore){
+  if(this.stage!==5||!this.ready||!this.cliffLocked(core))return;
+  this.nativeCamera(core);if(this.leavingCliff(core))this.lair?.front(ctx,this.camera.x,424);
  }
  supportsCamera(core:NesCore){
   return !this.cliffLocked(core)||!!(this.pass&&this.sideDepth);
@@ -167,9 +239,42 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    ctx.drawImage(p.farImage,r.x-left,r.y-top,r.w,r.h);ctx.drawImage(p.nearImage,r.x-left,r.y-top,r.w,r.h);
   }ctx.restore();
  }
+ private still?:HTMLCanvasElement;
+ private previousX=NaN;private previousY=NaN;
+ private stillX=NaN;
+ private stillY=NaN;
+ private paintAtlas(ctx:CanvasRenderingContext2D,left:number,top:number,w:number,h:number){
+  // Cache only the static world crop at the current output resolution.
+  // Smoke, leaves, collapse and water still advance every simulation frame.
+  const sx=ctx.canvas.width/256,sy=ctx.canvas.height/240;
+  if(this.previousX!==left||this.previousY!==top){
+   this.previousX=left;this.previousY=top;
+   this.drawAtlas(ctx,left,top,w,h);return;
+  }
+  const layer=this.still??=document.createElement('canvas');
+  if(left!==this.stillX||top!==this.stillY||layer.width!==ctx.canvas.width||layer.height!==ctx.canvas.height){
+   if(layer.width!==ctx.canvas.width||layer.height!==ctx.canvas.height){
+    layer.width=ctx.canvas.width;layer.height=ctx.canvas.height;
+   }
+   const b=layer.getContext('2d')!;
+   b.setTransform(sx,0,0,sy,0,0);b.clearRect(0,0,w,h);
+   b.imageSmoothingQuality='medium';this.drawAtlas(b,left,top,w,h);
+   this.stillX=left;this.stillY=top;
+  }
+  ctx.drawImage(layer,0,0,w,h);
+ }
  private drawAtlas(ctx:CanvasRenderingContext2D,left:number,top:number,w:number,h:number){
   if(this.wideUnderlay){const image=this.wideUnderlay,scale=Math.max(w/image.width,h/image.height);ctx.drawImage(image,(w-image.width*scale)/2,(h-image.height*scale)/2,image.width*scale,image.height*scale);}
-  for(const t of this.atlas){const r=t.rect;if(r.x+r.w<=left||r.x>=left+w||r.y+r.h<=top||r.y>=top+h)continue;ctx.drawImage(t.image,r.x-left,r.y-top,r.w,r.h);}
+  for(const t of this.atlas){const r=t.rect;if(r.x+r.w<=left||r.x>=left+w||r.y+r.h<=top||r.y>=top+h)continue;ctx.drawImage(this.atmosphere.art.get(t.image),r.x-left,r.y-top,r.w,r.h);
+   if(this.stage===1){
+    // Remove the dashed scanline baked into the open windows.
+    for(const [x,y,w] of [[2349,479,15],[2381,479,32],[2434,479,25],[2478,479,30],[2527,479,27],[2832,375,13],[2865,375,32],[2917,375,25],[2961,375,30],[3011,375,60],[3011,383,60],[2349,487,15],[2381,487,32],[2434,487,25],[2478,487,30],[2527,487,27]]){
+     if(x<r.x||x+w>r.x+r.w||y<r.y+5||y>=r.y+r.h)continue;
+     const k=t.image.width/r.w,l=t.image.height/r.h;
+     ctx.drawImage(t.image,(x-r.x)*k,(y-r.y-6)*l,w*k,3*l,x-left,y-top-2,w,4);
+    }
+   }
+  }
  }
  private paint(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number,clip?:Rect,margin=0):void{
   this.nativeCamera(core);const {x:cx,y:cy}=this.camera;
@@ -177,10 +282,11 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const lo=8-margin,hi=248+margin;
   ctx.beginPath();ctx.rect(lo,8,hi-lo,224);ctx.clip();
   if(clip){ctx.beginPath();ctx.rect(clip.x,clip.y,clip.w,clip.h);ctx.clip();}
-  ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
+  ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='medium';
   if(this.atlas.length){
    if(!this.drawHelicopterGround(ctx,core)&&!this.drawFortressGround(ctx,core)){
-    this.drawAtlas(ctx,cx,cy,256,240);
+    this.atmosphere.art.track(this.atlas.map(t=>({rect:t.rect,images:[t.image]})),cx,cy);
+    this.paintAtlas(ctx,cx,cy,256,240);
     // The ascending camera sees below the registered crop for a few frames.
     // Continue the service wall with the existing recessed fascia at native scale.
     if(this.stage1Material&&cx<254&&cy+232>900){
@@ -212,11 +318,13 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   // keeping the deck at the exact last approach position.
   if(this.pass&&this.sideDepth&&this.cliffLocked(core)){
    const side=this.animationEnabled?this.side:undefined;
-   const x=1280,y=424,t=core.nativeScene.atmosphereFrame/60;
-   const skyX=cx>=x+128?cx-256:cx,skyY=cy>y?cy-240:cy;
+   // After the kill the ROM gives the camera back for the walk to the lair.
+   const walk=this.leavingCliff(core),x=walk?cx:1280,y=424,t=core.nativeScene.atmosphereFrame/60;
+   const skyX=!walk&&cx>=x+128?cx-256:cx,skyY=cy>y?cy-240:cy;
    side?.frame(t,skyX,skyY,this.pieces,0);
    this.sideDepth.draw(ctx,skyX,skyY,side?t:0,!!side,margin);
    this.pass.draw(ctx,x,y,this.animationEnabled,side?.clouds,true,margin);
+   if(walk)this.lair?.behind(ctx,x,y);
    this.drawnPieces=['screen-015'];
    ctx.restore();return;
   }
@@ -224,17 +332,26 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   // was explicitly returned to old art. Do not reject the whole level.
   // The two crushers scroll only the ceiling. Camera Y wraps from 240
   // to 479, while the floor and its adjacent approaches remain fixed.
-  const crusher=this.stage===8&&this.pieces.length>=23&&cx+hi>2304&&cx+lo<3200&&cy>=240&&cy<480;
+  const crusher=this.stage===8&&this.pieces.length>=23&&cx+hi>2256&&cx+lo<3200&&cy>=240&&cy<480;
   const terrainY=crusher&&core.nativeScene.ram[0x27]===6?240:cy;
   const clipKey=`${cx}:${terrainY}:${margin}`;
-  if(!(this.stage===7&&this.sideDepth?.hive)&&this.clipKey!==clipKey){
+  if(!(this.stage===7&&this.sideDepth?.hive)&&!(this.stage===8&&this.sideDepth?.hive&&cx+hi<=2304)&&this.clipKey!==clipKey){
    this.pieceClips.clear();
-   for(let y=8;y<232;y++){let previous:Piece|undefined,start=lo;
-    const band=this.pieces.filter(({rect:r})=>r.y<=y+terrainY&&r.y+r.h>y+terrainY&&r.x<cx+hi&&r.x+r.w>cx+lo);
-    for(let x=lo;x<=hi;x++){
+   // Ownership depends only on world coordinates. Reuse full 256-pixel
+   // row spans across adjacent camera positions, including boss shake.
+   for(let y=8;y<232;y++)for(let block=Math.floor((lo+cx)/256)*256;block<hi+cx;block+=256){
+    const key=(y+terrainY)*256+block/256;
+    let runs=this.spans.get(key);
+    if(!runs){
+    runs=[];
+    let previous:Piece|undefined,start=block;
+    const band=this.pieces.filter(({rect:r})=>r.y<=y+terrainY&&r.y+r.h>y+terrainY&&r.x<block+256&&r.x+r.w>block);
+    for(let x=block;x<=block+256;x++){
      let best:Piece|undefined,score=Infinity;
-     if(x<hi)for(const p of band){const r=p.rect,wx=x+cx,wy=y+terrainY;
+     if(x<block+256)for(const p of band){const r=p.rect,wx=x,wy=y+terrainY;
       if(wx<r.x||wx>=r.x+r.w||wy<r.y||wy>=r.y+r.h)continue;
+      // The boss hall ends in a level coping on top of the shaft wall.
+      if(this.walkway&&wx>=776&&wx<1016&&(wy<408?p.id==='screen-017':p.id==='screen-018'||p.id==='screen-019'))continue;
       if(this.walkway&&wy>=2888&&wx>=792&&p.id==='screen-003')continue;
       if(this.walkway&&wy>=2888&&wx<792&&p.id==='screen-004')continue;
       if(this.stage===8&&this.sideDepth&&this.pieces[22]){
@@ -254,7 +371,14 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
       const d=((wx-r.x-r.w/2)/r.w)**2+((wy-r.y-r.h/2)/r.h)**2;
       if(d<score){score=d;best=p;}
      }
-     if(best!==previous||x===hi){if(previous){let path=this.pieceClips.get(previous);if(!path){path=new Path2D();this.pieceClips.set(previous,path);}path.rect(start,y,x-start,1);}start=x;previous=best;}
+     if(best!==previous||x===block+256){if(previous)runs.push([previous,start,x]);start=x;previous=best;}
+    }
+    this.spans.set(key,runs);
+    }
+    for(const [piece,a,b] of runs){
+     const left=Math.max(lo,a-cx),right=Math.min(hi,b-cx);if(left>=right)continue;
+     let path=this.pieceClips.get(piece);if(!path){path=new Path2D();this.pieceClips.set(piece,path);}
+     path.rect(left,y,right-left,1);
     }
    }this.clipKey=clipKey;
   }
@@ -262,20 +386,36 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const bossType=this.stage===7?81:this.stage===8?109:0;
   const phase=bossType?core.nativeScene.scene?.enemies?.find(e=>e.type===bossType&&e.state>=3)?.state:0;
   side?.frame(core.nativeScene.atmosphereFrame/60,cx,terrainY,this.pieces,phase);
-  this.sideDepth?.draw(ctx,cx,terrainY,side?core.nativeScene.atmosphereFrame/60:0,!!side,margin,this.actorWidthScale);
+  if(!this.sideDepth?.covers(cx,terrainY,margin))this.sideDepth?.draw(ctx,cx,terrainY,side?core.nativeScene.atmosphereFrame/60:0,!!side,margin,this.actorWidthScale);
   if(this.sideDepth?.hive&&this.stage===7){
    this.sideDepth.nestPlatforms(ctx,this.pieces[14].farImage,cx,cy);
    this.sideDepth.hive.tower(ctx,core,cy,this.actorWidthScale);
+   if(cy<512)this.nativeDetails(ctx,core,cx,cy);
    ctx.restore();return;
   }
   if(this.sideDepth?.hive&&this.stage===8){
-   this.sideDepth.hive.reactor(ctx,cx,terrainY);
-   if(cx+hi<=2304){ctx.restore();return;}
+   this.sideDepth.hive.unit=this.actorWidthScale;
+   this.sideDepth.hive.reactor(ctx,cx,terrainY,this.animationEnabled?core.nativeScene.atmosphereFrame/60:-1);
+   if(cx>1248&&cx<1736)this.nativeDetails(ctx,core,cx,cy);
+   if(cx+hi<=2304){if(crusher)this.drawCrusher(ctx,cx,cy,core);ctx.restore();return;}
   }
   if(crusher){
    this.drawCrusher(ctx,cx,cy,core);
    ctx.save();ctx.beginPath();ctx.rect(lo,8,hi-lo,224);
    ctx.rect(2304-cx,8,896,224);ctx.clip('evenodd');
+  }
+  if(this.walkway&&cy+232>2888&&cx+hi>768){
+   ctx.save();ctx.translate(768-cx,2888-cy);
+   ctx.beginPath();ctx.rect(8,0,240,157);ctx.clip();
+   const panel=ctx.createLinearGradient(0,0,0,157);
+   panel.addColorStop(0,'#080f17');panel.addColorStop(.44,'#294046');panel.addColorStop(1,'#0b1921');
+   ctx.fillStyle=panel;ctx.fillRect(8,0,240,157);
+   for(let u=8;u<248;u+=40)for(let v=0;v<157;v+=52){
+    ctx.lineWidth=.9;ctx.strokeStyle='#080f12';ctx.strokeRect(u,v,40,52);
+    ctx.strokeStyle='#425156';ctx.strokeRect(u+1,v+1,38,50);
+    ctx.fillStyle='#92917f';ctx.fillRect(u+3,v+3,1.2,1.2);
+   }
+   ctx.restore();
   }
   const lift=this.walkway?.lift(core);
   this.drawnPieces=[];
@@ -299,12 +439,27 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    // Both layers use the same native coordinates; nonzero parallax is withheld.
    const demo=this.animationEnabled?p.demo:undefined;
    const floor=this.nestFloor?.plate(p.farImage,r.y);
-   ctx.drawImage(floor??this.sideDepth?.plate(p.farImage,p.id,r.x)??demo?.farImage??p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
+   ctx.drawImage(floor??this.sideDepth?.plate(p.farImage,p.id,r.x,r.y)??demo?.farImage??p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
 
    if(this.animationEnabled&&(this.stage===2||this.stage===6))
     this.overhead.draw(ctx,floor?{rect:r,farImage:floor}:p,this.stage,cx,terrainY,core.nativeScene.atmosphereFrame/60);
    if(this.stage===4)side?.turbines(ctx,p.id,r.x-cx,r.y-terrainY,core.nativeScene.atmosphereFrame/60);
-   side?.composite(ctx,p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
+   const walled=this.stage===4&&!!this.sideDepth&&Number(p.id.slice(-3))>4&&Number(p.id.slice(-3))<18;
+   if(walled){if(side)this.sideDepth!.lamps(ctx,p.id,r.x-cx,r.y-terrainY,core.nativeScene.atmosphereFrame/60);}
+   else side?.composite(ctx,p.farImage,r.x-cx,r.y-terrainY,r.w,r.h);
+   if(this.walkway&&cy>=1952&&cy<=2880&&cx>=560){
+    // Each suspended drum is removed from the ceiling before its fall.
+    const y=(cy<=2160?2176:2896)-cy,row=core.nativeBackground.rows[y];
+    if(row){
+     ctx.beginPath();ctx.rect(lo,8,hi-lo,224);
+     for(let col=1;col<31;col++){
+      const x=col*8-row.fineX;
+      if(x+cx>=816&&x+cx<976&&row.indices[col]===0)ctx.rect(x,y-4,8,24);
+     }
+     if(cy<=2160)ctx.rect(64,y+26,96,8);
+     ctx.clip('evenodd');
+    }
+   }
    if(lift!==undefined&&(p.id==='screen-009'||p.id==='screen-012')){
     const dock=(p.id==='screen-009'?2080:1360)-terrainY;
     ctx.beginPath();ctx.rect(lo,8,hi-lo,224);
@@ -315,18 +470,51 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
    ctx.restore();this.drawnPieces.push(p.id);
   }
   if(crusher)ctx.restore();
+  if(this.stage===2){
+   // The bulkhead is painted shut in the static stage-2 registration.
+   // Type 13 owns its centre until the destruction routine runs.
+   const gate=core.nativeScene.scene?.enemies.find(e=>e.type===13&&e.state>0);
+   this.gate?.draw(ctx,cx,cy,core.nativeScene.atmosphereFrame,gate?.state,this.actorWidthScale);
+   if(cy<240){
+    ctx.save();ctx.translate(0,128-cy);
+    ctx.clip(new Path2D('M48 25 H208 L166 144 H90 Z'));
+    const shade=ctx.createLinearGradient(0,25,0,144);
+    shade.addColorStop(0,'#020407');shade.addColorStop(.65,'#16211d');shade.addColorStop(1,'#28341c');
+    ctx.fillStyle=shade;ctx.fillRect(40,25,176,120);
+    for(const sign of [-1,1]){
+     ctx.save();ctx.translate(128,0);ctx.scale(sign,1);
+     ctx.fillStyle='#101615';ctx.fill(new Path2D('M80 25 L24 62 L38 144 H84 Z'));
+     ctx.strokeStyle='#646250';ctx.lineWidth=1;ctx.stroke(new Path2D('M24 62 L38 144 M80 25 L38 144'));
+     for(let i=0;i<4;i++){ctx.fillStyle='#c88839';ctx.fillRect(32+i*3,64+i*20,3,1);}
+     ctx.restore();
+    }
+    ctx.strokeStyle='#070c0b';for(const v of [66,76,91,112,140]){ctx.beginPath();ctx.moveTo(90,v);ctx.lineTo(166,v);ctx.stroke();}
+    ctx.restore();
+   }
+   ctx.fillStyle='rgba(13,22,31,.31)';ctx.fillRect(lo,8,hi-lo,224);
+  }
   if(this.stage===6){
+   if(cy<672&&cy+232>608)this.nativeDetails(ctx,core,cx,cy);
    // Lower the contrast of the ivory path without tinting the players.
    ctx.fillStyle='rgba(15,8,27,.21)';ctx.fillRect(lo,8,hi-lo,224);
   }
   if(this.stage===8&&this.pieces[22]&&this.sideDepth){
-   // On the way down there is a vertical gap between the lower platform
-   // and the next camera plate. Fill underneath the lip, including the
-   // base of the step, without covering the drop above it.
-   if(cx+hi>3072&&cx+lo<3264&&cy>430){
-    for(let left=3072;left<3264;left+=64){
-     const top=left<3200?432:560;
-     this.sideDepth.hive?.rail(ctx,left-cx,top-cy,64,736-top,left);
+   // Anchor both steps to the world throughout the descent. Keep the
+   // surface at its native height and repeat only the solid wall below.
+   if(cx+hi>3072&&cx+lo<3264){
+    const wall=this.pieces[16].farImage;
+    for(const [left,top,width] of [[3072,432,128],[3200,560,64]]){
+     if(top>=cy+232)continue;
+     ctx.save();ctx.translate(left-cx,top-cy);
+     ctx.beginPath();ctx.rect(0,0,width,736-top);ctx.clip();
+     // One continuous sample per riser, matched at its bottom edge.
+     const height=736-top-12;
+     if(this.sideDepth.hive){
+      for(let v=12;v<height+12;v+=58)this.sideDepth.hive.rail(ctx,0,v,width,59,left);
+     }else ctx.drawImage(wall,(left===3072?24:152)*wall.width/240,0,width*wall.width/240,wall.height,0,12,width,height);
+     ctx.fillStyle='#190e2b55';ctx.fillRect(0,12,width,height);
+     this.sideDepth.hive?.rail(ctx,0,0,width,54,left);
+     ctx.restore();
     }
    }
   }
@@ -334,25 +522,199 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   if(this.stage===8&&this.sideDepth&&this.pieces[22]&&cx+hi>3264&&cy+232>=672){
 
    for(let left=3264;left<cx+hi;left+=128)
-    this.sideDepth.hive?.rail(ctx,left-cx,672-cy,128,64,left);
+    if(left+128>=cx+lo)this.sideDepth.hive?.rail(ctx,left-cx,672-cy,128,64,left);
   }
-  if(this.stage===8&&this.sideDepth&&this.pieces[21]&&cx+hi>3824){
-   // Frame the end of the native boss strip with a recessed column.
-   // The animated body and player pass stay above this extension.
-   const wall=this.pieces[21].farImage;
-   ctx.save();ctx.translate(3824-cx,488-cy);
-   ctx.beginPath();ctx.rect(0,0,margin+10,186);ctx.clip();
-   ctx.drawImage(wall,148*wall.width/240,0,92*wall.width/240,156*wall.height/224,0,0,92,186);
-   const rim=ctx.createLinearGradient(0,0,84,0);
-   rim.addColorStop(0,'rgba(15,5,24,.32)');rim.addColorStop(.2,'rgba(17,9,30,.14)');
-   rim.addColorStop(1,'rgba(13,6,26,.77)');ctx.fillStyle=rim;ctx.fillRect(0,0,92,224);
-   ctx.restore();
-  }
+  if(this.stage===8)this.coreWall?.draw(ctx,core,cx,cy,phase);
   this.walkway?.unions(ctx,cx,cy);
   if(lift!==undefined)this.walkway?.drawLift(ctx,lift);
   this.walkway?.draw(ctx,cx,cy,core.nativeScene.atmosphereFrame/60,side);
   this.pass?.draw(ctx,cx,cy,this.animationEnabled,side?.clouds,!!this.sideDepth,margin);
+  if(this.stage===5&&cx>400&&cx<960)this.nativeDetails(ctx,core,cx,cy);
+
   ctx.restore();
+ }
+ // The ROM animates these background objects separately from OAM.
+ private chute?:ChuteRelief;
+ private coreWall?:CoreWall;private lair?:LairMouth;
+ private detailCanvas=document.createElement('canvas');
+ private detailPixels=new ImageData(256,240);
+ private nativeDetails(ctx:CanvasRenderingContext2D,core:NesCore,cx:number,cy:number){
+  const bg=core.nativeBackground,pixels=new Uint32Array(this.detailPixels.data.buffer);
+  pixels.fill(0);
+  for(let y=8;y<232;y++){
+   const row=bg.rows[y];if(!row)continue;
+   const wy=y+cy;
+   for(let col=0;col<row.indices.length;col++){
+    const x=col*8-row.fineX,wx=x+cx,id=row.indices[col];
+    if(this.stage===5){
+     if(!(wx>=664&&wx<672&&wy>=312&&wy<352||wx>=952&&wx<960&&wy>=488&&wy<528))continue;
+    }else if(this.stage===6){
+     if(wy<608||wy>=672||wx<24||wx>=232)continue;
+    }else if(this.stage===7){
+     if(wy<184||wy>=512||!id||id===12||id===13||id>=181)continue;
+    }else{
+     // Jameera changes its central tiles before each shot.
+     if(!(wx>=1504&&wx<1536&&wy>=640&&wy<672||wx>=1696&&wx<1728&&wy>=512&&wy<544))continue;
+     if(!(id>=33&&id<=36||id>=115&&id<=136))continue;
+    }
+    const tile=bg.tiles[row.tiles[col]];if(!tile)continue;
+    for(let u=0;u<8;u++){
+     if(x+u<8||x+u>=248)continue;
+     const sample=tile.pixels[row.fineY*8+u];
+     if(!sample&&(this.stage===8||this.stage===6))continue;
+     const color=row.palettes[col][sample];
+     if(this.stage===6){
+      const red=color&255,green=(color>>8)&255;
+      if(red>green*2&&red<145)continue;
+      pixels[y*256+x+u]=0xff000000|color;
+     }else if(this.stage===7){
+      pixels[y*256+x+u]=sample+1;
+     }else pixels[y*256+x+u]=0xff000000|color;
+    }
+   }
+  }
+  // Follow the two inner edges. The cropped outside borders are solid.
+  if(this.stage===7)for(let y=8;y<232;y++){
+   const start=y*256;
+   for(let x=9;x<247;x++){
+    const k=start+x;
+    if(pixels[k]===1&&!pixels[k-1])pixels[k]=0;
+   }
+   for(let x=246;x>8;x--){
+    const k=start+x;
+    if(pixels[k]===1&&!pixels[k+1])pixels[k]=0;
+   }
+  }
+  if(this.stage===7){this.chute?.draw(ctx,pixels,cy);return;}
+  if(this.stage===5||this.stage===6){this.paintedDetails(ctx,pixels,cx,cy,core);return;}
+  const layer=this.detailCanvas;
+  if(layer.width!==256){layer.width=256;layer.height=240;}
+  layer.getContext('2d')!.putImageData(this.detailPixels,0,0);
+  ctx.save();ctx.imageSmoothingEnabled=false;
+  if(this.stage===8){
+   const width=32*this.actorWidthScale;
+   for(const [x,y] of [[1504,640],[1696,512]]){
+    ctx.drawImage(layer,x-cx,y-cy,32,32,x-cx+16-width/2,y-cy,width,32);
+   }
+  }else ctx.drawImage(layer,0,0);
+  ctx.restore();
+ }
+ private boneStrip?:HTMLCanvasElement;
+ /** Straighten two of the rib bones painted on the side wall of this stage. */
+ private gateBones():HTMLCanvasElement|undefined{
+  if(this.boneStrip)return this.boneStrip;
+  const source=this.pieces.find(p=>p.rect.y===574)?.farImage;if(!source)return;
+  const c=document.createElement('canvas');c.width=872;c.height=512;const g=c.getContext('2d')!,z=1298/source.width;
+  g.imageSmoothingQuality='high';
+  for(const [row,x0,y0,x1,y1] of [[0,0,216.6,199.9,303.8],[1,0,308.9,169.1,380.7]]){
+   g.save();g.beginPath();g.rect(0,row*256,872,256);g.clip();g.translate(0,row*256+128);g.scale(4,4);
+   g.rotate(-Math.atan2(y1-y0,x1-x0));g.translate(-x0,-y0);g.scale(z,z);g.drawImage(source,0,0);g.restore();
+  }
+  return this.boneStrip=c;
+ }
+ /** Roll-up side door seen at an angle: frame, lit hold and rising leaf.
+  * x,y is the native 8x40 strip; its far jamb is at x+8, the sill at y+41. */
+ private containerDoor(c:CanvasRenderingContext2D,x:number,y:number,lift:number,clock:number){
+  const l=x-3.4,r=x+7.6,slope=(v:number)=>(v-l)/(r-l)*-9;
+  const quad=(a:number,b:number,u=l,w=r)=>{const p=new Path2D();p.moveTo(u,y+a+slope(u));p.lineTo(w,y+a+slope(w));p.lineTo(w,y+b);p.lineTo(u,y+b);p.closePath();return p;};
+  c.save();
+  // Heavy jambs on the container end.
+  c.fillStyle='#0b1411';c.fill(quad(5,42,l-1.6,r+.4));
+  const post=c.createLinearGradient(l-2,0,l+1,0);post.addColorStop(0,'#1a2b20');post.addColorStop(.5,'#6d7a52');post.addColorStop(1,'#151f18');
+  c.fillStyle=post;c.fillRect(l-1.8,y+7,1.7,35);c.fillStyle='#2a3a2c';c.fillRect(r-.3,y-2,1,44);
+  c.save();c.clip(quad(8,41.5));
+  // The lit hold behind the leaf: work lamps, ribs and a pale floor.
+  const hold=c.createLinearGradient(l,y,r,y+41);hold.addColorStop(0,'#1c130c');hold.addColorStop(.45,'#7a4a1c');hold.addColorStop(1,'#e0a052');
+  c.fillStyle=hold;c.fillRect(l,y-4,12,48);
+  c.fillStyle='rgba(10,7,5,.6)';for(const u of [2.4,5.4,8.6])c.fillRect(l+u,y-4,1,44);
+  c.fillStyle='rgba(8,6,4,.5)';c.fillRect(l,y-4,12,12);
+  const lamp=c.createRadialGradient(l+7,y+12,0,l+7,y+12,17);lamp.addColorStop(0,'rgba(255,232,170,.95)');lamp.addColorStop(.3,'rgba(255,184,92,.5)');lamp.addColorStop(1,'rgba(255,150,60,0)');
+  c.fillStyle=lamp;c.fillRect(l,y-4,12,44);
+  const floor=c.createLinearGradient(0,y+36,0,y+42);floor.addColorStop(0,'#caa468');floor.addColorStop(1,'#6b4a26');c.fillStyle=floor;c.fillRect(l,y+38,12,4);
+  // Leaf with the original diagonal stripes, travelling as one plate.
+  const bottom=8+34*(1-lift);
+  if(lift<1){
+   c.save();c.clip(quad(0,bottom));
+   c.fillStyle='#0d1c13';c.fillRect(l,y-6,12,50);c.strokeStyle='#3f7348';c.lineWidth=1.9;
+   const roll=-34*lift;for(let v=-50;v<90;v+=5){c.beginPath();c.moveTo(l-1,y+v+roll+8);c.lineTo(r+1,y+v+roll);c.stroke();}
+   const sheen=c.createLinearGradient(l,0,r,0);sheen.addColorStop(0,'rgba(0,0,0,.45)');sheen.addColorStop(.55,'rgba(150,190,140,.12)');sheen.addColorStop(1,'rgba(0,0,0,.3)');
+   c.fillStyle=sheen;c.fillRect(l,y-6,12,50);c.restore();
+   if(lift>.02){c.fillStyle='#c9b46a';c.fillRect(l,y+bottom-1.4,12,1.5);c.fillStyle='rgba(0,0,0,.5)';c.fillRect(l,y+bottom,12,2);}
+  }
+  c.restore();
+  if(lift>.02){
+   // Light falls out through the doorway onto the next roof, and the
+   // warning lamp above the jamb turns while the shutter travels.
+   c.save();c.globalCompositeOperation='lighter';
+   c.save();c.beginPath();c.rect(r,y+41,44,7);c.clip();c.translate(r,y+41);c.scale(1,.2);
+   const spill=c.createRadialGradient(0,0,0,0,0,40);spill.addColorStop(0,`rgba(255,178,86,${.62*lift})`);spill.addColorStop(1,'rgba(255,160,60,0)');
+   c.fillStyle=spill;c.fillRect(0,-40,42,80);c.restore();
+   c.save();c.translate(r,y+30);c.scale(.6,1);const air=c.createRadialGradient(0,0,0,0,0,24);air.addColorStop(0,`rgba(255,178,86,${.2*lift})`);air.addColorStop(1,'rgba(255,160,60,0)');
+   c.fillStyle=air;c.fillRect(0,-24,24,48);c.restore();
+   const k=lift<1?.5+.5*Math.sin(clock*.55):.55,g=c.createRadialGradient(0,0,0,0,0,6);
+   g.addColorStop(0,`rgba(255,120,40,${.9*k})`);g.addColorStop(1,'rgba(255,80,20,0)');c.translate(r-3,y-6);c.scale(.75,1);c.fillStyle=g;c.fillRect(-6,-6,12,12);c.restore();
+  }
+  c.restore();
+ }
+ /** Repaint two live nametable objects with the surrounding materials. The
+  * displayed tiles still decide whether, where and how far each one exists. */
+ private paintedDetails(ctx:CanvasRenderingContext2D,pixels:Uint32Array,cx:number,cy:number,core:NesCore){
+  const count=(x:number,y0:number,y1:number)=>{let n=0;for(let y=Math.max(8,y0);y<Math.min(232,y1);y++)if(pixels[y*256+x])n++;return n;};
+  ctx.save();
+  if(this.stage===5){
+   const clock=core.nativeScene.atmosphereFrame,steps=clock-this.hatchClock;this.hatchClock=clock;
+   [[664,312],[952,488]].forEach(([wx,wy],index)=>{
+    const x=wx-cx,y=wy-cy;
+    if(x< -12||x>248||y>232||y+42<8){if(x>248||y>232)this.hatchLift[index]=0;return;}
+    // The striped leaf is the only green in this strip. Its lowest visible
+    // line is how far the ROM has raised the shutter.
+    let leaf=0;const column=x+5;
+    if(column>=8&&column<248&&y+40<=232){
+     for(let v=39;v>=0&&!leaf;v--){
+      if(y+v<8)break;
+      for(let u=column-2;u<=column+1;u++){const p=pixels[(y+v)*256+u],g=(p>>8)&255;if(g>50&&g>(p&255)*1.6&&g>((p>>16)&255)*1.6){leaf=v+1;break;}}
+     }
+     const target=1-leaf/40,now=this.hatchLift[index];
+     this.hatchLift[index]=steps<0||steps>20||this.hatchLift[index]<0?target:now+Math.sign(target-now)*Math.min(Math.abs(target-now),steps*.045);
+    }
+    this.containerDoor(ctx,x,y,Math.max(0,Math.min(1,this.hatchLift[index])),clock);
+   });
+   ctx.restore();return;
+  }
+  const y=608-cy,strip=this.gateBones();
+  for(const side of [-1,1]){
+   // Innermost column still carrying the live lattice on this side.
+   let edge=-1;
+   for(let i=0;i<120;i++){const x=128+side*i;if(x>=8&&x<248&&count(x,y,y+64)>=3){edge=x;break;}}
+   if(edge<0)continue;
+   const wall=side<0?26:230,length=Math.abs(edge-wall);if(length<12)continue;
+   ctx.save();ctx.translate(wall,y);ctx.scale(-side,1);
+   const back=ctx.createLinearGradient(0,6,0,54);
+   back.addColorStop(0,'#16080c00');back.addColorStop(.25,'#16080cdd');back.addColorStop(.8,'#16080cdd');back.addColorStop(1,'#16080c00');
+   ctx.fillStyle=back;ctx.fillRect(0,6,length*.8,48);
+   for(const [top,size,reach] of [[38,13,.86],[10,15,1],[24,16,.95]]){
+    const end=length*reach;
+    if(!strip)continue;
+    // Four vertebrae repeat from the wall; a joint closes the free end.
+    const k=size/215,joint=232*k,span=450*k,radius=size*.46;
+    ctx.save();ctx.beginPath();ctx.roundRect(-7,top,end+7,size,radius);ctx.clip();
+    for(let x=end-joint-span;x>-span;x-=span)ctx.drawImage(strip,40,290,450,215,x,top,span+.15,size);
+    ctx.drawImage(strip,640,35,232,215,end-joint,top,joint,size);
+    ctx.fillStyle='#1608143d';ctx.fillRect(-7,top,end+7,size);
+    ctx.restore();
+   }
+   ctx.restore();
+  }
+  ctx.restore();
+ }
+ drawNestFloor(c:CanvasRenderingContext2D,w:number,h:number){
+  if(!this.sideDepth?.hive||this.camera.y+232<3326)return;
+  c.save();c.scale(w/256,h/240);
+  const y=3328-this.camera.y;
+  c.beginPath();c.rect(8,y,240,Math.max(0,232-y));c.clip();
+  for(let x=8;x<248;x+=80)this.sideDepth.hive.beam(c,x,y,80.1);
+  c.fillStyle='#c5a887';c.fillRect(8,y,240,1);
+  c.restore();
  }
  private drawCrusher(ctx:CanvasRenderingContext2D,x:number,y:number,core:NesCore){
   const rib=this.pieces[16].farImage;
@@ -366,22 +728,27 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const scroll=row?(row.coarseY*8+row.fineY-8+240)%240:y%240;
   const active=core.nativeScene.ram[0x27]===6;
   const bottom=active?32+(240-scroll)%240:272-y;
-  ctx.save();ctx.beginPath();ctx.rect(2304-x,8,896,176);ctx.clip();
-  for(let left=2304;left<3200;left+=128){
-   for(let top=bottom-96;top>-96;top-=96)
+  // The solid ceiling starts 48 pixels before the first painted screen.
+  ctx.save();ctx.beginPath();ctx.rect(2256-x,8,944,176);ctx.clip();
+  for(let left=2176;left<3200;left+=128){
+   if(left+128<x||left>x+256)continue;
+   for(let top=bottom-96;top>-96;top-=96){
+    this.sideDepth?.hive?.masonry(ctx,left-x,top,128,96);
     this.sideDepth?.hive?.rail(ctx,left-x,top,128,96,left,true);
+   }
   }
   ctx.restore();
   // IRQ06 repeats the current nametable. The first crusher has an
   // uninterrupted deck even when X wraps into the next painted screen.
   // In the second, module 134 starts with two empty 8-pixel tiles.
-  const top=active?194:434-y;
+  const top=active?192:432-y;
   for(let left=2304;left<3200;left+=32){
+   if(left+32<x||left>x+256)continue;
    const col=(left/32)%8;
    const broken=active?x>=2560:left>=2560&&left<3072;
    if(broken&&(col===1||col===3||col===5))continue;
    const inset=broken&&col===6?16:0;
-   ctx.save();ctx.beginPath();ctx.roundRect(left-x+inset,top,32-inset,240,2);ctx.clip();
+   ctx.save();ctx.beginPath();ctx.rect(left-x+inset,top,32-inset+.1,240);ctx.clip();
    for(let v=top;v<232;v+=80)strip(rib,80+left%128,32,32,80,left,v);
    this.sideDepth?.hive?.rail(ctx,left-x,top,32,54,left);
    ctx.restore();
@@ -558,12 +925,22 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   c.globalCompositeOperation='destination-in';c.drawImage(d.waterImage,0,0,r.w,r.h);c.globalCompositeOperation='source-over';
   ctx.drawImage(this.flowCanvas,r.x-cx,r.y-cy,r.w,r.h);
  }
+ private frameBackdrop?:HTMLCanvasElement;
  override render(ctx:CanvasRenderingContext2D,core:NesCore,_depth:NativeDepthRenderer,w:number,h:number):void{
   if(!this.enabled||!this.ready||core.nativeScene.scene?.stage!==this.stage-1)return;
-  if(!this.actorsOnly)this.paint(ctx,core,w,h);
+  if(!this.actorsOnly&&[2,3,4,6].includes(this.stage)){
+   // Keep a clean copy before actors and the moving gun masks are drawn.
+   const layer=this.frameBackdrop??=document.createElement('canvas');
+   if(layer.width!==w||layer.height!==h){layer.width=w;layer.height=h}
+   const bg=layer.getContext('2d')!;
+   bg.clearRect(0,0,w,h);this.paint(bg,core,w,h);
+   ctx.drawImage(layer,0,0);
+  }else if(!this.actorsOnly)this.paint(ctx,core,w,h);
   this.restoreNativeObjects(ctx,core,w,h);
   this.occlusionDiagnostics=[];
   // Preserve only OAM pixels for actors whose HD replacement is not available.
+  const visible=core.presentation.spriteVisible;
+  if(visible.indexOf(1)<0){this.replacedPixels=240*224;return}
   const data=this.spritePixels.data;new Uint32Array(data.buffer).set(core.presentation.pixels);
   for(let i=0;i<256*240;i++)data[i*4+3]=core.presentation.spriteVisible[i]?255:0;
   this.spriteCanvas.getContext('2d')!.putImageData(this.spritePixels,0,0);
@@ -641,17 +1018,33 @@ export class NativeStage3ArtPreview extends NativeWorldSceneRenderer {
   const piece=candidates.sort((a,b)=>Math.abs(wx-a.rect.x-a.rect.w/2)-Math.abs(wx-b.rect.x-b.rect.w/2))[0];if(!piece)return image;
   let cache=this.gradeCache.get(image);if(!cache){cache=new Map();this.gradeCache.set(image,cache);}const old=cache.get(piece.id);if(old)return old;
   const canvas=document.createElement('canvas');canvas.width=image.width;canvas.height=image.height;const c=canvas.getContext('2d',{willReadFrequently:true})!;c.drawImage(image,0,0);
-  const pixels=c.getImageData(0,0,canvas.width,canvas.height),d=pixels.data,original=new Uint8ClampedArray(d),ambient=piece.ambient;
+  const pixels=c.getImageData(0,0,canvas.width,canvas.height),d=pixels.data,ambient=piece.ambient;
   const mean=ambient.rgb.reduce((a,b)=>a+b,0)/3||1,tint=ambient.rgb.map(v=>Math.max(.84,Math.min(1.13,v/mean))),gain=((this.nightLighting||this.stage1Material)?1.12:.82)+Math.min(.29,ambient.luma/255*.7),radius=Math.max(1,Math.round(canvas.height/Math.max(1,nativeHeight)*.65));
-  const alpha=(x:number,y:number)=>x<0||y<0||x>=canvas.width||y>=canvas.height?0:original[(y*canvas.width+x)*4+3]/255;
-  for(let y=0;y<canvas.height;y++)for(let x=0;x<canvas.width;x++){const k=(y*canvas.width+x)*4;if(!d[k+3])continue;
-   const nx=alpha(x-radius,y)-alpha(x+radius,y),ny=alpha(x,y-radius)-alpha(x,y+radius),rim=Math.max(0,nx*ambient.lightX*.6-ny*.8);
-   for(let ch=0;ch<3;ch++)d[k+ch]=Math.max(0,Math.min(255,((Math.pow(original[k+ch]/255,(this.nightLighting||this.stage1Material) ? .86 : .91)*255-96)*1.08+96)*tint[ch]*gain+rim*[32,37,25][ch]));
+  // Alpha is never written. Read it in place and evaluate the nonlinear
+  // colour curve just once for each of the 256 input intensities.
+  const lut=this.gradeLut,gamma=(this.nightLighting||this.stage1Material) ? .86 : .91;
+  for(let i=0;i<256;i++){
+   const base=(Math.pow(i/255,gamma)*255-96)*1.08+96;
+   lut[i]=base*tint[0]*gain;lut[256+i]=base*tint[1]*gain;lut[512+i]=base*tint[2]*gain;
+  }
+  const w=canvas.width,h=canvas.height,dx=radius*4,dy=dx*w;
+  for(let y=0,k=0;y<h;y++)for(let x=0;x<w;x++,k+=4){
+   if(!d[k+3])continue;
+   const nx=(x>=radius?d[k+3-dx]:0)-(x+radius<w?d[k+3+dx]:0);
+   const ny=(y>=radius?d[k+3-dy]:0)-(y+radius<h?d[k+3+dy]:0);
+   const rim=Math.max(0,nx*ambient.lightX*.6-ny*.8)/255;
+   d[k]=lut[d[k]]+rim*32;d[k+1]=lut[256+d[k+1]]+rim*37;d[k+2]=lut[512+d[k+2]]+rim*25;
   }
   c.putImageData(pixels,0,0);cache.set(piece.id,canvas);return canvas;
  }
  override renderKnownObjectBackdrop(ctx:CanvasRenderingContext2D,core:NesCore,w:number,h:number,rect:Rect,_depth?:NativeDepthRenderer):boolean{
   if(!this.enabled||!this.ready||core.nativeScene.scene?.stage!==this.stage-1)return false;
+  if(this.frameBackdrop&&!this.actorsOnly&&this.frameBackdrop.width===w&&this.frameBackdrop.height===h){
+   const x=rect.x*w/256,y=rect.y*h/240,width=rect.w*w/256,height=rect.h*h/240;
+   ctx.drawImage(this.frameBackdrop,x,y,width,height,x,y,width,height);
+   return true;
+  }
   this.paint(ctx,core,w,h,rect);return true;
  }
 }
+

@@ -1,0 +1,911 @@
+{
+  "source": "ContraHD-Transfer-v076/project/production-dependencies/music-v050 + music-v051",
+  "licenses": [
+    "Bass-GeneralUser-GS-LICENSE.txt",
+    "BigRustyDrums-CC0-LICENSE.txt",
+    "Cabinet-IR-SOURCE.md",
+    "Chameleon-GPL-3-LICENSE.txt",
+    "Emilyguitar-CC0-LICENSE.txt",
+    "amp-provenance.json"
+  ],
+  "tracks": [
+    {
+      "name": "第1关",
+      "file": "28.ogg",
+      "musicCodes": [
+        40,
+        40,
+        40,
+        40
+      ],
+      "sampleRate": 44100,
+      "duration": 56.6,
+      "loopStart": 2.2,
+      "loopEnd": 56.6,
+      "loopSamples": [
+        97020,
+        2496060
+      ],
+      "sha256": "6afc83f30febcc9576ed862d7dbf07e4f49d80e14f82d571ca051ff5390e7cf7",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "gainDB": {
+          "lead": -1.8,
+          "harmony": -1.8,
+          "rhythm-0": -3.0,
+          "rhythm-1": -3.0,
+          "bass": 0,
+          "drums": 1.3
+        },
+        "drumsAdditionalDB": 1.2,
+        "tailDB": 0,
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        },
+        "master": "music_dsp_v058.master",
+        "relativeToV1DB": {
+          "lead": [
+            1.5,
+            4.5
+          ],
+          "harmony": [
+            11,
+            4
+          ],
+          "rhythm-0": [
+            0,
+            0
+          ],
+          "rhythm-1": [
+            0,
+            0
+          ],
+          "bass": [
+            -1.5,
+            -1.5
+          ],
+          "drums": [
+            -2,
+            -2
+          ]
+        },
+        "secondSectionFrames": [
+          2052,
+          2820
+        ]
+      },
+      "measurement": {
+        "LUFS": -14.55,
+        "dBTP": -1.67,
+        "dBFS": -1.685,
+        "percent": [
+          77.325,
+          21.601,
+          1.074
+        ],
+        "loopJump": 0.005002628546208143,
+        "frames": 3396,
+        "drumHits": 852
+      },
+      "stage": 1
+    },
+    {
+      "name": "第2关",
+      "file": "2b.ogg",
+      "musicCodes": [
+        43,
+        43,
+        43,
+        43
+      ],
+      "sampleRate": 44100,
+      "duration": 66.1,
+      "loopStart": 33.7,
+      "loopEnd": 66.1,
+      "loopSamples": [
+        1486170,
+        2915010
+      ],
+      "sha256": "b5f9ab49bcd4717f96991b56e3eb0f3782d284a1a15be6d526a2081753fef0a9",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 3966,
+        "intro": 2022,
+        "unit": 6,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -14.36,
+        "dBTP": -1.64,
+        "dBFS": -1.653,
+        "percent": [
+          74.302,
+          24.964,
+          0.735
+        ],
+        "loopJump": 0.00019362039165571332,
+        "frames": 3966,
+        "drumHits": 1109
+      },
+      "stage": 2
+    },
+    {
+      "name": "第3关",
+      "file": "2a.ogg",
+      "musicCodes": [
+        42,
+        42,
+        42,
+        42
+      ],
+      "sampleRate": 44100,
+      "duration": 44.8,
+      "loopStart": 0.0,
+      "loopEnd": 44.8,
+      "loopSamples": [
+        0,
+        1975680
+      ],
+      "sha256": "b10d75133303c96055fa36d5600245165f4529098f91bdd96cde9ff9faf96a92",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 2688,
+        "intro": 0,
+        "unit": 6,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -14.29,
+        "dBTP": -1.65,
+        "dBFS": -1.694,
+        "percent": [
+          83.27,
+          16.076,
+          0.654
+        ],
+        "loopJump": 0.00041127510485239327,
+        "frames": 2688,
+        "drumHits": 442
+      },
+      "stage": 3
+    },
+    {
+      "name": "第4关",
+      "file": "29.ogg",
+      "musicCodes": [
+        41,
+        41,
+        41,
+        41
+      ],
+      "sampleRate": 44100,
+      "duration": 46.666666666666664,
+      "loopStart": 0.0,
+      "loopEnd": 46.666666666666664,
+      "loopSamples": [
+        0,
+        2058000
+      ],
+      "sha256": "957965633610dc1c75e3f51249ff8ac33553e1ee25b647f6b75869ddbd22458e",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 2800,
+        "intro": 0,
+        "unit": 7,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -14.46,
+        "dBTP": -1.66,
+        "dBFS": -1.671,
+        "percent": [
+          74.016,
+          25.708,
+          0.276
+        ],
+        "loopJump": 0.00028450117679312825,
+        "frames": 2800,
+        "drumHits": 554
+      },
+      "stage": 4
+    },
+    {
+      "name": "第5关",
+      "file": "2c.ogg",
+      "musicCodes": [
+        44,
+        44,
+        44,
+        44
+      ],
+      "sampleRate": 44100,
+      "duration": 61.6,
+      "loopStart": 31.5,
+      "loopEnd": 61.6,
+      "loopSamples": [
+        1389150,
+        2716560
+      ],
+      "sha256": "05e07ec67830bfb23d138702a45bf36fcd47e99f8b866022c97870039a8c2cb4",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 3696,
+        "intro": 1890,
+        "unit": 7,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -14.61,
+        "dBTP": -1.74,
+        "dBFS": -1.742,
+        "percent": [
+          70.027,
+          29.343,
+          0.63
+        ],
+        "loopJump": 0.00043981295311823487,
+        "frames": 3696,
+        "drumHits": 1069
+      },
+      "stage": 5
+    },
+    {
+      "name": "第6关",
+      "file": "2d.ogg",
+      "musicCodes": [
+        45,
+        45,
+        45,
+        45
+      ],
+      "sampleRate": 44100,
+      "duration": 67.2,
+      "loopStart": 33.6,
+      "loopEnd": 67.2,
+      "loopSamples": [
+        1481760,
+        2963520
+      ],
+      "sha256": "bb2847b31160d6fab4b2355525b35064844d20c758ed5d21585cc3d6c27ad3da",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 4032,
+        "intro": 2016,
+        "unit": 9,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -14.57,
+        "dBTP": -1.72,
+        "dBFS": -1.747,
+        "percent": [
+          74.928,
+          23.911,
+          1.161
+        ],
+        "loopJump": 0.0017860943917185068,
+        "frames": 4032,
+        "drumHits": 644
+      },
+      "stage": 6
+    },
+    {
+      "name": "第7关",
+      "file": "29.ogg",
+      "musicCodes": [
+        46,
+        46,
+        46,
+        46
+      ],
+      "sampleRate": 44100,
+      "duration": 46.666666666666664,
+      "loopStart": 0.0,
+      "loopEnd": 46.666666666666664,
+      "loopSamples": [
+        0,
+        2058000
+      ],
+      "sha256": "957965633610dc1c75e3f51249ff8ac33553e1ee25b647f6b75869ddbd22458e",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 2800,
+        "intro": 0,
+        "unit": 7,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -14.46,
+        "dBTP": -1.66,
+        "dBFS": -1.671,
+        "percent": [
+          74.016,
+          25.708,
+          0.276
+        ],
+        "loopJump": 0.00028450117679312825,
+        "frames": 2800,
+        "drumHits": 554
+      },
+      "stage": 7
+    },
+    {
+      "name": "第8关",
+      "file": "2f.ogg",
+      "musicCodes": [
+        47,
+        47,
+        47,
+        47
+      ],
+      "sampleRate": 44100,
+      "duration": 74.66666666666667,
+      "loopStart": 37.333333333333336,
+      "loopEnd": 74.66666666666667,
+      "loopSamples": [
+        1646400,
+        3292800
+      ],
+      "sha256": "fb7944a04399d8768a3b28f4e83b90b98354b6ce3daa67765f2c9315ad03f53b",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 4480,
+        "intro": 2240,
+        "unit": 7,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -14.71,
+        "dBTP": -1.73,
+        "dBFS": -1.72,
+        "percent": [
+          69.406,
+          29.325,
+          1.269
+        ],
+        "loopJump": 0.00021632842253893614,
+        "frames": 4480,
+        "drumHits": 944
+      },
+      "stage": 8
+    }
+  ],
+  "cues": {
+    "30": {
+      "name": "Boss GREAT",
+      "file": "30.ogg",
+      "musicCodes": [
+        48,
+        48,
+        48,
+        48
+      ],
+      "sampleRate": 44100,
+      "duration": 51.6,
+      "loopStart": 32.4,
+      "loopEnd": 51.6,
+      "loopSamples": [
+        1428840,
+        2275560
+      ],
+      "sha256": "f7988f797c0a6027f6d716992819b9a623e0c7eed2980187ef0645a58d03e786",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 3096,
+        "intro": 1944,
+        "unit": 9,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -14.76,
+        "dBTP": -1.81,
+        "dBFS": -1.806,
+        "percent": [
+          71.644,
+          27.383,
+          0.973
+        ],
+        "loopJump": 0.001079003093764186,
+        "frames": 3096,
+        "drumHits": 804
+      }
+    },
+    "31": {
+      "name": "Boss BGM",
+      "file": "31.ogg",
+      "musicCodes": [
+        49,
+        49,
+        49,
+        49
+      ],
+      "sampleRate": 44100,
+      "duration": 20.55,
+      "loopStart": 1.35,
+      "loopEnd": 20.55,
+      "loopSamples": [
+        59535,
+        906255
+      ],
+      "sha256": "3cb359b255260f2c122931d0f5a2ffca586cffa57101eb1831bfedda79fb25f1",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 1233,
+        "intro": 81,
+        "unit": 9,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -14.43,
+        "dBTP": -1.83,
+        "dBFS": -1.836,
+        "percent": [
+          65.458,
+          33.631,
+          0.912
+        ],
+        "loopJump": 0.004844223614782095,
+        "frames": 1233,
+        "drumHits": 326
+      }
+    },
+    "32": {
+      "name": "Boss BGM2",
+      "file": "32.ogg",
+      "musicCodes": [
+        50,
+        50,
+        50,
+        50
+      ],
+      "sampleRate": 44100,
+      "duration": 49.38333333333333,
+      "loopStart": 25.05,
+      "loopEnd": 49.38333333333333,
+      "loopSamples": [
+        1104705,
+        2177805
+      ],
+      "sha256": "81d54225843a0b4b9831f0c8aef181e8240f9d1f70d92a54e8520349a9046bb5",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 2963,
+        "intro": 1503,
+        "unit": 6,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -14.15,
+        "dBTP": -1.51,
+        "dBFS": -1.507,
+        "percent": [
+          76.046,
+          22.663,
+          1.291
+        ],
+        "loopJump": 0.004166305530816317,
+        "frames": 2963,
+        "drumHits": 603
+      }
+    },
+    "33": {
+      "name": "过关",
+      "file": "33.ogg",
+      "musicCodes": [
+        51,
+        51,
+        51,
+        51
+      ],
+      "sampleRate": 44100,
+      "duration": 3.8666666666666667,
+      "loopStart": null,
+      "loopEnd": null,
+      "loopSamples": null,
+      "sha256": "2bf85fda09381e3dbdc2e866e457fa1931d821318f8eeee4409684b81e21b22a",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 232,
+        "intro": 0,
+        "unit": 7,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -15.27,
+        "dBTP": -1.77,
+        "dBFS": -1.771,
+        "percent": [
+          62.572,
+          35.615,
+          1.813
+        ],
+        "loopJump": null,
+        "frames": 232,
+        "drumHits": 37
+      }
+    },
+    "34": {
+      "name": "最终过关",
+      "file": "34.ogg",
+      "musicCodes": [
+        52,
+        52,
+        52,
+        52
+      ],
+      "sampleRate": 44100,
+      "duration": 5.583333333333333,
+      "loopStart": null,
+      "loopEnd": null,
+      "loopSamples": null,
+      "sha256": "9d2ef727e4f3f2173b0c7f1f005bae2c5f5950f19f3dc82e269b1ef43a41a9b0",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 335,
+        "intro": 0,
+        "unit": 9,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -16.16,
+        "dBTP": -1.71,
+        "dBFS": -1.722,
+        "percent": [
+          68.352,
+          29.324,
+          2.323
+        ],
+        "loopJump": null,
+        "frames": 335,
+        "drumHits": 59
+      }
+    },
+    "35": {
+      "name": "Game Over",
+      "file": "35.ogg",
+      "musicCodes": [
+        53,
+        53,
+        53,
+        53
+      ],
+      "sampleRate": 44100,
+      "duration": 3.3833333333333333,
+      "loopStart": null,
+      "loopEnd": null,
+      "loopSamples": null,
+      "sha256": "e5cb98b243376bb7ed7fcc2cab85ee1e588a814fc513a9b3b35c0540612af0f8",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 203,
+        "intro": 0,
+        "unit": 7,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -14.55,
+        "dBTP": -1.75,
+        "dBFS": -1.75,
+        "percent": [
+          74.03,
+          24.04,
+          1.93
+        ],
+        "loopJump": null,
+        "frames": 203,
+        "drumHits": 56
+      }
+    },
+    "36": {
+      "name": "结尾",
+      "file": "36.ogg",
+      "musicCodes": [
+        54,
+        54,
+        54,
+        54
+      ],
+      "sampleRate": 44100,
+      "duration": 48.016666666666666,
+      "loopStart": null,
+      "loopEnd": null,
+      "loopSamples": null,
+      "sha256": "8a8b85461109cae8402446cfc300bc399af2229dd139065b092736e4dbe02e01",
+      "instrumentSources": {
+        "leadAndRhythm": "Karoryfer Emilyguitar DI recordings / GuitarML Chameleon Red / 4x12 IR",
+        "bass": "GeneralUser GS pick bass 34",
+        "drums": "Karoryfer Big Rusty Drums recorded acoustic kit"
+      },
+      "mixChanges": {
+        "frames": 2881,
+        "intro": 0,
+        "unit": 8,
+        "relativeToV1DB": {
+          "lead": 1.5,
+          "harmony": 11,
+          "rhythm-0": 0,
+          "rhythm-1": 0,
+          "bass": -1.5,
+          "drums": -2
+        },
+        "targetsRMS": {
+          "lead": 0.06383673699280674,
+          "harmony": 0.018854894494189506,
+          "rhythm-0": 0.048767046269476554,
+          "rhythm-1": 0.04880132739827321,
+          "bass": 0.07061800007258166,
+          "drums": 0.19334442117700934
+        }
+      },
+      "measurement": {
+        "LUFS": -14.38,
+        "dBTP": -1.79,
+        "dBFS": -1.795,
+        "percent": [
+          60.382,
+          38.19,
+          1.427
+        ],
+        "loopJump": null,
+        "frames": 2881,
+        "drumHits": 693
+      }
+    }
+  }
+}

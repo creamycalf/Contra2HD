@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>超级魂斗罗 · 第 1 & 4 关真 16:9 无缝母图展示页（零改动原工程）</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="top-bar">
+        <div class="brand">
+          <span class="brand-badge">STAGE 1 & 4 · 16:9</span>
+          <h1>SUPER C <span class="sub">第 1 / 4 关无缝母图实机展示</span></h1>
+        </div>
+
+        <div class="mode-switcher" role="group" aria-label="画质模式">
+          <button class="mode-btn active" data-mode="hd">HD 重制</button>
+          <button class="mode-btn" data-mode="split">分屏</button>
+          <button class="mode-btn" data-mode="classic">FC 原版</button>
+        </div>
+
+        <div class="actions">
+          <label class="icon-btn" title="直接切换关卡">
+            选关
+            <select id="stage-picker" style="background: #141c2b; color: #fde68a; border: none; font-weight: 700; margin-left: 4px;">
+              <option value="1" selected>第 1 关 · 前哨基地 (audit23)</option>
+              <option value="4">第 4 关 · 电梯高塔 (audit23)</option>
+            </select>
+          </label>
+          <button id="btn-ab-compare" class="icon-btn active" title="按 Tab 对比 audit23 16:9 母图与旧预览">✨ 16:9母图精修：开 (Tab)</button>
+          <button id="btn-actor-pop" class="icon-btn">人物干净提亮：开</button>
+          <button id="btn-atmo" class="icon-btn">环境微动态：开</button>
+          <label class="icon-btn" title="微压背景亮度突出人物，不加黑边">
+            背景
+            <input id="slider-bg-dim" type="range" min="65" max="100" value="84" style="width: 64px; vertical-align: middle" />
+            <span id="bg-dim-val">84%</span>
+          </label>
+          <button id="btn-grayscale" class="icon-btn">灰度自检：关 (G)</button>
+          <button id="btn-audio" class="icon-btn">🔊 声音</button>
+          <button id="btn-pause" class="icon-btn">⏸ 暂停</button>
+          <button id="btn-reset" class="icon-btn">↺ 重置</button>
+        </div>
+      </header>
+
+      <main class="stage-wrapper">
+        <div class="viewport-frame">
+          <canvas id="game-canvas" width="1280" height="720"></canvas>
+
+          <div id="start-overlay" class="start-overlay">
+            <div class="overlay-card" style="max-width: 560px;">
+              <div class="overlay-tag">STAGE 1 & 4 · TRUE 16:9 SEAMLESS AUDIT23 MASTERS</div>
+              <h2>第 1 关 & 第 4 关 · 真 16:9 无缝母图展示</h2>
+              <p>直接切片加载最新 <strong>audit23 整关 16:9 无缝母图</strong>（含第 4 关完整深青厂房宽屏侧壁，彻底无两边空块），<strong>彻底去除人物黑边/黑圈</strong>，只做干净提亮与背景明度分层。按 <kbd>Tab</kbd> 可瞬间对比旧版预览。</p>
+              <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 16px;">
+                <button id="btn-start-stage1" class="primary-btn">▶ 进入第 1 关（前哨基地）</button>
+                <button id="btn-start-stage4" class="primary-btn" style="background: linear-gradient(135deg, #0284c7, #0f766e);">▶ 进入第 4 关（电梯高塔）</button>
+              </div>
+              <div class="key-hints">
+                <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / 方向键：移动</span>
+                <span><kbd>J</kbd> / <kbd>Z</kbd>：射击</span>
+                <span><kbd>K</kbd> / <kbd>X</kbd>：跳跃</span>
+                <span><kbd>Tab</kbd>：对比 audit23 / 旧预览</span>
+                <span><kbd>G</kbd>：灰度自检</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="bottom-bar">
+        <div id="asset-status">正在初始化第 1 / 4 关真 16:9 展示页…</div>
+        <div class="controls-legend">
+          <span><strong>顶部选关</strong> 第1关 / 第4关直跳</span>
+          <span><strong>Tab</strong> 对比 audit23 / 旧预览</span>
+          <span><strong>G</strong> 灰度自检</span>
+        </div>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/stage1-polish-entry.ts"></script>
+  </body>
+</html>
